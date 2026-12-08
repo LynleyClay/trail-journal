@@ -240,6 +240,17 @@ function TrailLayer({
       <Polyline
         positions={positions}
         pathOptions={{
+          color: '#fafaf9',
+          weight: weight + 3,
+          opacity: 0.7,
+          lineCap: 'round',
+          lineJoin: 'round',
+        }}
+        eventHandlers={handlers}
+      />
+      <Polyline
+        positions={positions}
+        pathOptions={{
           color: trail.color,
           weight,
           opacity,

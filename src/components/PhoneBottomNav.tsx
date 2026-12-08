@@ -20,7 +20,7 @@ export function PhoneBottomNav({ isLoggedIn }: PhoneBottomNavProps) {
 
   return (
     <nav
-      className="lg:hidden shrink-0 border-t border-stone-200 bg-white pb-[env(safe-area-inset-bottom)]"
+      className="lg:hidden shrink-0 border-t border-stone-200 bg-white pb-[var(--safe-area-bottom)]"
       aria-label="Trail shortcuts"
     >
       <ul className="grid grid-cols-3">

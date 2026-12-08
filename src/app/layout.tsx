@@ -45,7 +45,7 @@ export default async function RootLayout({
         </Script>
         <Script src="/offline-draft.js?v=10" strategy="afterInteractive" />
         <ServiceWorkerRegistration />
-        <div className="lg:hidden shrink-0 bg-white h-[env(safe-area-inset-top)]" />
+        <div className="lg:hidden shrink-0 bg-white h-[var(--safe-area-top)]" />
         <SiteHeader siteName={config.name} user={user} />
         <div className="flex-1 min-h-0 overflow-y-auto flex flex-col">{children}</div>
         <PhoneBottomNav isLoggedIn={!!user} />

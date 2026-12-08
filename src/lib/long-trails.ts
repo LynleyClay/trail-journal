@@ -72,7 +72,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'CDT',
     region: 'West',
     miles: 3100,
-    color: '#8B4513',
+    color: '#C026D3',
     termini: ['Crazy Cook, NM (Mexico)', 'Waterton–Glacier, MT/Canada'],
     path: [
       { lat: 31.467, lng: -108.2 },
@@ -164,7 +164,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'AZT',
     region: 'Southwest',
     miles: 800,
-    color: '#C45C26',
+    color: '#F97316',
     termini: ['Mexico border, AZ', 'Utah border, AZ'],
     path: [
       { lat: 31.334, lng: -110.468 },
@@ -254,7 +254,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'CT',
     region: 'West',
     miles: 567,
-    color: '#A0522D',
+    color: '#DB2777',
     termini: ['Denver, CO', 'Durango, CO'],
     path: [
       { lat: 39.5, lng: -105.1 },
@@ -408,7 +408,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'BT',
     region: 'Midwest',
     miles: 1444,
-    color: '#6B4F3A',
+    color: '#8B5CF6',
     termini: ['Cincinnati loop', 'Lake Erie (loop system)'],
     path: [
       { lat: 39.1, lng: -84.5 },
@@ -444,7 +444,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'HDT',
     region: 'Southwest',
     miles: 800,
-    color: '#B85C38',
+    color: '#E11D48',
     termini: ['Arches NP, UT', 'Zion NP, UT'],
     path: [
       { lat: 38.73, lng: -109.59 },
@@ -478,7 +478,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'ST',
     region: 'South',
     miles: 290,
-    color: '#6B5B3A',
+    color: '#D946EF',
     termini: ['Morehead, KY', 'TN border'],
     path: [
       { lat: 38.18, lng: -83.43 },
@@ -558,7 +558,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'ADT',
     region: 'National',
     miles: 6800,
-    color: '#8B6914',
+    color: '#2563EB',
     termini: ['Cape Henlopen, DE', 'Point Reyes, CA'],
     path: [
       { lat: 38.79, lng: -75.09 },
@@ -580,7 +580,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'LST',
     region: 'South',
     miles: 128,
-    color: '#8B5A2B',
+    color: '#F43F5E',
     termini: ['Sam Houston NF west', 'Sam Houston NF east'],
     path: [
       { lat: 30.5, lng: -95.7 },
@@ -661,7 +661,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'GDT',
     region: 'West',
     miles: 700,
-    color: '#5C4033',
+    color: '#A855F7',
     termini: ['Waterton, AB', 'Kakwa Lake, BC'],
     path: [
       { lat: 49.05, lng: -113.9 },
@@ -714,7 +714,7 @@ export const LONG_TRAILS: LongTrail[] = [
     abbrev: 'NTNST',
     region: 'South',
     miles: 695,
-    color: '#6B5A3A',
+    color: '#FB7185',
     termini: ['Nashville, TN', 'Natchez, MS'],
     path: [
       { lat: 36.05, lng: -86.9 },

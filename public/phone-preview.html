@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>Phone preview</title>
+    <style>
+      :root {
+        color-scheme: light;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+      }
+      body {
+        display: flex;
+        flex-direction: column;
+        background: #e7e5e4;
+        color: #44403c;
+        font: 13px/1.4 system-ui, sans-serif;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 2;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+        padding: 8px 12px;
+        background: #f5f5f4;
+        border-bottom: 1px solid #d6d3d1;
+      }
+      header strong {
+        font-size: 11px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: #78716c;
+      }
+      button,
+      input {
+        font: inherit;
+      }
+      button {
+        border: 1px solid #d6d3d1;
+        background: #fff;
+        color: #44403c;
+        border-radius: 6px;
+        padding: 4px 8px;
+        cursor: pointer;
+      }
+      button[aria-pressed='true'] {
+        background: #059669;
+        border-color: #059669;
+        color: #fff;
+      }
+      button.page[aria-pressed='true'],
+      button.scale[aria-pressed='true'] {
+        background: #1c1917;
+        border-color: #1c1917;
+      }
+      form {
+        display: flex;
+        flex: 1;
+        min-width: 12rem;
+        gap: 4px;
+      }
+      input {
+        flex: 1;
+        min-width: 0;
+        border: 1px solid #d6d3d1;
+        border-radius: 6px;
+        padding: 4px 8px;
+        background: #fff;
+      }
+      main {
+        flex: 1;
+        min-height: 0;
+        overflow: hidden;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 16px;
+      }
+      .stage {
+        display: flex;
+        justify-content: center;
+      }
+      .phone {
+        padding: 10px;
+        background: #1c1917;
+        border-radius: 42px;
+        box-shadow: 0 18px 40px rgba(0, 0, 0, 0.28);
+      }
+      .screen {
+        position: relative;
+        overflow: hidden;
+        background: #fff;
+        border-radius: 32px;
+      }
+      iframe {
+        display: block;
+        border: 0;
+        width: 100%;
+        height: 100%;
+        background: #fff;
+      }
+      .status {
+        pointer-events: none;
+        position: absolute;
+        top: 0;
+        right: 0;
+        left: 0;
+        z-index: 2;
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        padding: 0 22px 8px;
+        color: #1c1917;
+        font: 600 15px/1 system-ui, sans-serif;
+      }
+      .island {
+        pointer-events: none;
+        position: absolute;
+        top: 11px;
+        left: 50%;
+        z-index: 3;
+        width: 120px;
+        height: 34px;
+        border-radius: 20px;
+        background: #0a0a0a;
+        transform: translateX(-50%);
+      }
+      .home {
+        pointer-events: none;
+        position: absolute;
+        right: 0;
+        bottom: 8px;
+        left: 0;
+        z-index: 2;
+        display: flex;
+        justify-content: center;
+      }
+      .home span {
+        width: 128px;
+        height: 5px;
+        border-radius: 99px;
+        background: #1c1917;
+      }
+      .phone.no-island .island,
+      .phone.no-island .home {
+        display: none;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <strong>Phone preview</strong>
+      <div id="devices"></div>
+      <div id="pages"></div>
+      <form id="path-form">
+        <input id="path-input" aria-label="Preview path" value="/map?tab=active" />
+        <button type="submit">Go</button>
+      </form>
+      <div id="scales"></div>
+    </header>
+    <main>
+      <div class="stage">
+        <div id="phone" class="phone">
+          <div id="screen" class="screen">
+            <iframe id="frame" title="Phone layout" src="/map?tab=active"></iframe>
+            <div class="status">
+              <span>9:41</span>
+              <span>5G</span>
+            </div>
+            <div class="island"></div>
+            <div class="home"><span></span></div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <script>
+      const devices = [
+        { id: 'iphone', label: 'iPhone', width: 393, height: 852, safeTop: 59, safeBottom: 34, island: true },
+        { id: 'se', label: 'iPhone SE', width: 375, height: 667, safeTop: 20, safeBottom: 0, island: false },
+        { id: 'max', label: 'iPhone Max', width: 430, height: 932, safeTop: 59, safeBottom: 34, island: true },
+      ];
+      const pages = [
+        { label: 'Journal', path: '/' },
+        { label: 'Map', path: '/map' },
+        { label: 'Active', path: '/map?tab=active' },
+        { label: 'Note', path: '/note' },
+      ];
+      const scales = [
+        { id: 'fit', label: 'Fit' },
+        { id: '100', label: '100%' },
+      ];
+
+      const state = { deviceId: 'iphone', path: '/map?tab=active', scale: 'fit' };
+      const phone = document.getElementById('phone');
+      const screen = document.getElementById('screen');
+      const frame = document.getElementById('frame');
+      const pathInput = document.getElementById('path-input');
+      const statusBar = document.querySelector('.status');
+
+      function normalize(path) {
+        return path.startsWith('/') ? path : '/' + path;
+      }
+
+      function currentDevice() {
+        return devices.find((item) => item.id === state.deviceId) || devices[0];
+      }
+
+      function renderButtons(rootId, items, current, onClick, extraClass) {
+        const root = document.getElementById(rootId);
+        root.replaceChildren(
+          ...items.map((item) => {
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = extraClass || '';
+            button.textContent = item.label;
+            button.setAttribute('aria-pressed', String(item.id === current));
+            button.addEventListener('click', () => onClick(item));
+            return button;
+          })
+        );
+      }
+
+      function currentScale(device) {
+        if (state.scale !== 'fit') return 1;
+        const main = document.querySelector('main');
+        const frameW = device.width + 20;
+        const frameH = device.height + 20;
+        const availW = Math.max(120, main.clientWidth - 32);
+        const availH = Math.max(180, main.clientHeight - 32);
+        return Math.min(1, availW / frameW, availH / frameH);
+      }
+
+      function applySafeAreas() {
+        const device = currentDevice();
+        const doc = frame.contentDocument;
+        if (!doc) return;
+        const root = doc.documentElement;
+        root.setAttribute('data-phone-preview', '1');
+        root.style.setProperty('--safe-area-top', device.safeTop + 'px');
+        root.style.setProperty('--safe-area-bottom', device.safeBottom + 'px');
+        root.style.colorScheme = 'light';
+      }
+
+      function render() {
+        const device = currentDevice();
+        const scale = currentScale(device);
+        screen.style.width = device.width + 'px';
+        screen.style.height = device.height + 'px';
+        statusBar.style.height = device.safeTop + 'px';
+        phone.classList.toggle('no-island', !device.island);
+        phone.style.transform = 'scale(' + scale + ')';
+        phone.style.transformOrigin = 'top left';
+        phone.parentElement.style.width = (device.width + 20) * scale + 'px';
+        phone.parentElement.style.height = (device.height + 20) * scale + 'px';
+        document.querySelector('main').style.overflow = state.scale === 'fit' ? 'hidden' : 'auto';
+        if (frame.getAttribute('src') !== state.path) {
+          frame.src = state.path;
+        } else {
+          applySafeAreas();
+        }
+        pathInput.value = state.path;
+        renderButtons('devices', devices, state.deviceId, (item) => {
+          state.deviceId = item.id;
+          render();
+        });
+        renderButtons(
+          'pages',
+          pages.map((item) => ({ id: item.path, label: item.label })),
+          state.path,
+          (item) => {
+            state.path = item.id;
+            render();
+          },
+          'page'
+        );
+        renderButtons('scales', scales, state.scale, (item) => {
+          state.scale = item.id;
+          render();
+        }, 'scale');
+      }
+
+      document.getElementById('path-form').addEventListener('submit', (event) => {
+        event.preventDefault();
+        state.path = normalize(pathInput.value.trim() || '/');
+        render();
+      });
+
+      frame.addEventListener('load', applySafeAreas);
+      window.addEventListener('resize', render);
+      render();
+    </script>
+  </body>
+</html>
