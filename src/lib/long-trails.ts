@@ -1,3 +1,4 @@
+import { WORLD_LONG_TRAILS } from '@/lib/world-long-trails';
 import { haversineMiles, uid, type Waypoint } from '@/lib/routes';
 
 export type LatLng = { lat: number; lng: number }
@@ -12,6 +13,9 @@ export type TrailRegion =
   | 'Oceania'
   | 'Asia'
   | 'Europe'
+  | 'Africa'
+  | 'South America'
+  | 'Central America'
 
 export type LongTrail = {
   id: string
@@ -25,7 +29,7 @@ export type LongTrail = {
   path: LatLng[]
 }
 
-/** Major U.S. (and select North American) long-distance hiking trails — simplified corridors for route stitching. */
+/** Major long-distance hiking trails — simplified corridors for route stitching. */
 export const LONG_TRAILS: LongTrail[] = [
   {
     id: 'at',
@@ -813,6 +817,7 @@ export const LONG_TRAILS: LongTrail[] = [
       { lat: 45.89, lng: 6.8 },
     ],
   },
+  ...WORLD_LONG_TRAILS,
 ]
 
 export function trailPositions(trail: LongTrail): [number, number][] {
@@ -1083,4 +1088,7 @@ export const TRAIL_REGIONS = [
   'Oceania',
   'Asia',
   'Europe',
+  'Africa',
+  'South America',
+  'Central America',
 ] as const satisfies readonly TrailRegion[]

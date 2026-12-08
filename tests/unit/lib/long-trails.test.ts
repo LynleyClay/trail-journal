@@ -2,6 +2,7 @@ import { describe, it, expect } from 'vitest';
 import {
   appendTrailPin,
   getTrailById,
+  LONG_TRAILS,
   nearestTrailSnap,
   snapToTrail,
   trailSegment,
@@ -96,6 +97,18 @@ describe('international trails', () => {
     expect(getTrailById('nakasendo')?.region).toBe('Asia');
     expect(getTrailById('japan-alps')?.region).toBe('Asia');
     expect(getTrailById('tmb')?.region).toBe('Europe');
+  });
+
+  it('covers every world region with unique ids and usable corridors', () => {
+    const ids = LONG_TRAILS.map((t) => t.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(LONG_TRAILS.every((t) => t.path.length >= 2)).toBe(true);
+    expect(getTrailById('camino')?.region).toBe('Europe');
+    expect(getTrailById('great-himalaya')?.region).toBe('Asia');
+    expect(getTrailById('bibbulmun')?.region).toBe('Oceania');
+    expect(getTrailById('gpt')?.region).toBe('South America');
+    expect(getTrailById('rim-of-africa')?.region).toBe('Africa');
+    expect(getTrailById('camino-cr')?.region).toBe('Central America');
   });
 });
 
