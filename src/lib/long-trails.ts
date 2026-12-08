@@ -2,11 +2,22 @@ import { haversineMiles, uid, type Waypoint } from '@/lib/routes';
 
 export type LatLng = { lat: number; lng: number }
 
+export type TrailRegion =
+  | 'East'
+  | 'Midwest'
+  | 'South'
+  | 'West'
+  | 'Southwest'
+  | 'National'
+  | 'Oceania'
+  | 'Asia'
+  | 'Europe'
+
 export type LongTrail = {
   id: string
   name: string
   abbrev: string
-  region: 'East' | 'Midwest' | 'South' | 'West' | 'Southwest' | 'National'
+  region: TrailRegion
   miles: number
   color: string
   termini: [string, string]
@@ -725,6 +736,83 @@ export const LONG_TRAILS: LongTrail[] = [
       { lat: 31.55, lng: -91.39 },
     ],
   },
+  {
+    id: 'teararoa',
+    name: 'Te Araroa',
+    abbrev: 'TA',
+    region: 'Oceania',
+    miles: 1864,
+    color: '#22D3EE',
+    termini: ['Cape Reinga, NZ', 'Bluff, NZ'],
+    path: [
+      { lat: -34.429, lng: 172.678 },
+      { lat: -35.4, lng: 173.8 },
+      { lat: -36.85, lng: 174.76 },
+      { lat: -38.69, lng: 176.07 },
+      { lat: -39.5, lng: 175.6 },
+      { lat: -41.29, lng: 174.78 },
+      { lat: -41.29, lng: 174.0 },
+      { lat: -41.27, lng: 173.28 },
+      { lat: -42.94, lng: 171.56 },
+      { lat: -43.6, lng: 170.15 },
+      { lat: -45.03, lng: 168.66 },
+      { lat: -45.41, lng: 167.72 },
+      { lat: -46.6, lng: 168.33 },
+    ],
+  },
+  {
+    id: 'nakasendo',
+    name: 'Nakasendo',
+    abbrev: 'NKS',
+    region: 'Asia',
+    miles: 332,
+    color: '#F472B6',
+    termini: ['Kyoto, Japan', 'Tokyo, Japan'],
+    path: [
+      { lat: 35.0116, lng: 135.7681 },
+      { lat: 35.39, lng: 136.47 },
+      { lat: 35.53, lng: 137.53 },
+      { lat: 35.575, lng: 137.595 },
+      { lat: 35.97, lng: 137.86 },
+      { lat: 36.35, lng: 138.64 },
+      { lat: 35.6812, lng: 139.7671 },
+    ],
+  },
+  {
+    id: 'japan-alps',
+    name: 'Japan Alps Traverse',
+    abbrev: 'JAT',
+    region: 'Asia',
+    miles: 80,
+    color: '#A78BFA',
+    termini: ['Kamikochi, Japan', 'Tateyama, Japan'],
+    path: [
+      { lat: 36.2505, lng: 137.647 },
+      { lat: 36.289, lng: 137.648 },
+      { lat: 36.342, lng: 137.647 },
+      { lat: 36.45, lng: 137.6 },
+      { lat: 36.575, lng: 137.596 },
+    ],
+  },
+  {
+    id: 'tmb',
+    name: 'Tour du Mont Blanc',
+    abbrev: 'TMB',
+    region: 'Europe',
+    miles: 105,
+    color: '#38BDF8',
+    termini: ['Les Houches, France', 'Les Houches, France'],
+    path: [
+      { lat: 45.89, lng: 6.8 },
+      { lat: 45.92, lng: 6.87 },
+      { lat: 45.87, lng: 7.05 },
+      { lat: 45.79, lng: 6.97 },
+      { lat: 45.87, lng: 7.17 },
+      { lat: 46.03, lng: 7.12 },
+      { lat: 46.02, lng: 6.94 },
+      { lat: 45.89, lng: 6.8 },
+    ],
+  },
 ]
 
 export function trailPositions(trail: LongTrail): [number, number][] {
@@ -992,4 +1080,7 @@ export const TRAIL_REGIONS = [
   'West',
   'Southwest',
   'National',
-] as const
+  'Oceania',
+  'Asia',
+  'Europe',
+] as const satisfies readonly TrailRegion[]

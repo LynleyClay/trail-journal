@@ -90,6 +90,15 @@ describe('uniqueTrailIds', () => {
   });
 });
 
+describe('international trails', () => {
+  it('includes Te Araroa, Nakasendo, and Tour du Mont Blanc', () => {
+    expect(getTrailById('teararoa')?.region).toBe('Oceania');
+    expect(getTrailById('nakasendo')?.region).toBe('Asia');
+    expect(getTrailById('japan-alps')?.region).toBe('Asia');
+    expect(getTrailById('tmb')?.region).toBe('Europe');
+  });
+});
+
 describe('nearestTrailSnap', () => {
   it('snaps a nearby click and ignores a far click', () => {
     const at = getTrailById('at');
