@@ -1,5 +1,6 @@
 import { getTrailById } from '@/lib/long-trails';
-import guidesData from '../../content/data/trail-guides.json';
+import coreGuides from '../../content/data/trail-guides.json';
+import moreGuides from '../../content/data/trail-guides-more.json';
 
 export type TrailStopKind = 'highlight' | 'resupply' | 'water';
 
@@ -18,10 +19,12 @@ export type TrailGuide = {
   synopsis: string;
   bestSeason?: string;
   typicalDuration?: string;
+  sourceName?: string;
+  sourceUrl?: string;
   stops: TrailStop[];
 };
 
-const TRAIL_GUIDES: TrailGuide[] = guidesData as TrailGuide[];
+const TRAIL_GUIDES: TrailGuide[] = [...(coreGuides as TrailGuide[]), ...(moreGuides as TrailGuide[])];
 
 export function getAllTrailGuides(): TrailGuide[] {
   return TRAIL_GUIDES;

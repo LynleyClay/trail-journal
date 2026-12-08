@@ -118,6 +118,18 @@ export function TrailGuidePanel({
                 {guide.typicalDuration && <span>{guide.typicalDuration}</span>}
               </p>
             )}
+            {guide.sourceUrl && (
+              <p className="text-xs">
+                <a
+                  href={guide.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-emerald-800 underline underline-offset-2 hover:text-emerald-950"
+                >
+                  Official guide{guide.sourceName ? `: ${guide.sourceName}` : ''}
+                </a>
+              </p>
+            )}
           </>
         ) : (
           <p className="text-sm text-stone-600">

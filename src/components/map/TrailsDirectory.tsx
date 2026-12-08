@@ -1,0 +1,229 @@
+'use client';
+
+import { useEffect, useMemo, useState } from 'react';
+import Link from 'next/link';
+import { LONG_TRAILS, TRAIL_REGIONS, getTrailById, type LongTrail } from '@/lib/long-trails';
+import { getTrailGuide, stopsByKind, type TrailGuide, type TrailStop } from '@/lib/trail-guides';
+import {
+  DIFFICULTY_HINT,
+  DIFFICULTY_LABEL,
+  getTrailDifficulty,
+  type TrailDifficulty,
+} from '@/lib/trail-difficulty';
+
+const DIFFICULTY_CLASS: Record<TrailDifficulty, string> = {
+  easier: 'bg-emerald-100 text-emerald-900',
+  moderate: 'bg-amber-100 text-amber-900',
+  challenging: 'bg-orange-100 text-orange-900',
+  expert: 'bg-rose-100 text-rose-900',
+};
+
+function DifficultyBadge({ trailId }: { trailId: string }) {
+  const difficulty = getTrailDifficulty(trailId);
+  return (
+    <span
+      className={`inline-flex rounded-full px-2 py-0.5 text-[11px] font-semibold ${DIFFICULTY_CLASS[difficulty]}`}
+    >
+      {DIFFICULTY_LABEL[difficulty]}
+    </span>
+  );
+}
+
+function GuideStops({ title, stops }: { title: string; stops: TrailStop[] }) {
+  if (stops.length === 0) return null;
+  const sorted = [...stops].sort((a, b) => (a.mile ?? 0) - (b.mile ?? 0));
+  return (
+    <section>
+      <h3 className="text-xs font-semibold uppercase tracking-wide text-stone-500 mb-2">
+        {title} ({sorted.length})
+      </h3>
+      <ul className="space-y-2">
+        {sorted.map((stop) => (
+          <li key={stop.id} className="rounded-lg border border-stone-200 bg-white p-3">
+            <p className="text-sm font-medium text-stone-900">
+              {stop.name}
+              {stop.mile != null && (
+                <span className="font-normal text-stone-500"> · ~mi {stop.mile.toLocaleString()}</span>
+              )}
+            </p>
+            <p className="text-sm text-stone-600 mt-0.5 leading-snug">{stop.note}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  );
+}
+
+function TrailDetail({
+  trail,
+  guide,
+  onBack,
+}: {
+  trail: LongTrail;
+  guide: TrailGuide | null;
+  onBack: () => void;
+}) {
+  const difficulty = getTrailDifficulty(trail.id);
+  return (
+    <div className="mx-auto w-full max-w-3xl px-4 py-6 space-y-5">
+      <button
+        type="button"
+        onClick={onBack}
+        className="text-sm text-stone-600 hover:text-stone-900"
+      >
+        ← All trails
+      </button>
+      <header className="space-y-2">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="h-3 w-3 rounded-full" style={{ backgroundColor: trail.color }} />
+          <h2 className="text-xl font-bold text-stone-900">
+            {trail.abbrev} · {trail.name}
+          </h2>
+          <DifficultyBadge trailId={trail.id} />
+        </div>
+        <p className="text-sm text-stone-500">
+          {trail.region} · {trail.miles.toLocaleString()} mi · {trail.termini[0]} to {trail.termini[1]}
+        </p>
+        <p className="text-sm text-stone-600">{DIFFICULTY_HINT[difficulty]}</p>
+      </header>
+
+      {guide ? (
+        <div className="space-y-4">
+          <p className="text-stone-800 leading-relaxed">{guide.synopsis}</p>
+          <p className="text-sm text-stone-500">
+            {guide.bestSeason && <span>Season: {guide.bestSeason}</span>}
+            {guide.bestSeason && guide.typicalDuration && ' · '}
+            {guide.typicalDuration}
+          </p>
+          {guide.sourceUrl && (
+            <p className="text-sm">
+              <a
+                href={guide.sourceUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-emerald-800 underline underline-offset-2 hover:text-emerald-950"
+              >
+                Official guide{guide.sourceName ? `: ${guide.sourceName}` : ''}
+              </a>
+            </p>
+          )}
+          <GuideStops title="Highlights" stops={stopsByKind(guide.stops, 'highlight')} />
+          <GuideStops title="Resupply" stops={stopsByKind(guide.stops, 'resupply')} />
+          <GuideStops title="Water" stops={stopsByKind(guide.stops, 'water')} />
+        </div>
+      ) : (
+        <p className="text-stone-600">No written guide for this trail yet.</p>
+      )}
+
+      <p className="text-sm text-stone-600">
+        Want to stitch a route on the map?{' '}
+        <Link href="/map?tab=planner" className="font-medium text-emerald-800 underline underline-offset-2">
+          Open Plan Routes
+        </Link>
+      </p>
+    </div>
+  );
+}
+
+type TrailsDirectoryProps = {
+  initialTrailId?: string | null;
+  onSelectTrail: (id: string | null) => void;
+};
+
+export function TrailsDirectory({ initialTrailId = null, onSelectTrail }: TrailsDirectoryProps) {
+  const [query, setQuery] = useState('');
+  const [selectedId, setSelectedId] = useState<string | null>(initialTrailId);
+
+  useEffect(() => {
+    setSelectedId(initialTrailId);
+  }, [initialTrailId]);
+
+  const selectedTrail = selectedId ? getTrailById(selectedId) : undefined;
+  const selectedGuide = selectedId ? getTrailGuide(selectedId) : null;
+
+  function selectTrail(id: string | null) {
+    setSelectedId(id);
+    onSelectTrail(id);
+  }
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    return LONG_TRAILS.filter((trail) => {
+      if (!q) return true;
+      const difficulty = DIFFICULTY_LABEL[getTrailDifficulty(trail.id)].toLowerCase();
+      return (
+        trail.name.toLowerCase().includes(q) ||
+        trail.abbrev.toLowerCase().includes(q) ||
+        trail.region.toLowerCase().includes(q) ||
+        difficulty.includes(q)
+      );
+    });
+  }, [query]);
+
+  if (selectedTrail) {
+    return (
+      <div className="flex-1 min-h-0 overflow-y-auto bg-stone-50">
+        <TrailDetail
+          trail={selectedTrail}
+          guide={selectedGuide}
+          onBack={() => selectTrail(null)}
+        />
+      </div>
+    );
+  }
+
+  return (
+    <div className="flex-1 min-h-0 overflow-y-auto bg-stone-50">
+      <div className="mx-auto w-full max-w-3xl px-4 py-6 space-y-4">
+        <input
+          type="search"
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder="Search by name, region, or difficulty…"
+          aria-label="Search trails"
+          className="w-full rounded-lg border border-stone-300 bg-white px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+        />
+        {TRAIL_REGIONS.map((region) => {
+          const group = filtered.filter((trail) => trail.region === region);
+          if (group.length === 0) return null;
+          return (
+            <section key={region}>
+              <h2 className="text-xs font-semibold uppercase tracking-wide text-stone-500 mb-2">
+                {region}
+              </h2>
+              <ul className="divide-y divide-stone-200 rounded-xl border border-stone-200 bg-white overflow-hidden">
+                {group.map((trail) => (
+                  <li key={trail.id}>
+                    <button
+                      type="button"
+                      onClick={() => selectTrail(trail.id)}
+                      className="flex w-full items-start gap-3 px-3 py-3 text-left hover:bg-stone-50"
+                    >
+                      <span
+                        className="mt-1 h-3 w-3 shrink-0 rounded-full"
+                        style={{ backgroundColor: trail.color }}
+                      />
+                      <span className="min-w-0 flex-1">
+                        <span className="flex flex-wrap items-center gap-2">
+                          <span className="font-semibold text-stone-900">{trail.abbrev}</span>
+                          <DifficultyBadge trailId={trail.id} />
+                        </span>
+                        <span className="block text-sm text-stone-600 truncate">{trail.name}</span>
+                        <span className="block text-xs text-stone-500">
+                          {trail.miles.toLocaleString()} mi · {trail.termini[0]} to {trail.termini[1]}
+                        </span>
+                      </span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          );
+        })}
+        {filtered.length === 0 && (
+          <p className="text-sm text-stone-500">No trails match that search.</p>
+        )}
+      </div>
+    </div>
+  );
+}

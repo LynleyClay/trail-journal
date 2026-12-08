@@ -1,0 +1,5381 @@
+[
+  {
+    "trailId": "nct",
+    "synopsis": "The North Country Trail Association maps the ~4,800 mi National Scenic Trail and lists official Trail Towns for resupply, water, and lodging from North Dakota to Vermont.",
+    "bestSeason": "May to October",
+    "typicalDuration": "6 to 8 months thru-hike, or section by state",
+    "sourceName": "North Country Trail Association",
+    "sourceUrl": "https://northcountrytrail.org/the-trail/hike-resources/",
+    "stops": [
+      {
+        "id": "sakakawea",
+        "name": "Lake Sakakawea, ND",
+        "lat": 47.59,
+        "lng": -102.33,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western terminus at Lake Sakakawea State Park."
+      },
+      {
+        "id": "lisbon-nd",
+        "name": "Lisbon, ND",
+        "lat": 46.44,
+        "lng": -97.68,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "Official NCTA Trail Town with grocery and lodging."
+      },
+      {
+        "id": "fergus-falls",
+        "name": "Fergus Falls, MN",
+        "lat": 46.28,
+        "lng": -96.08,
+        "kind": "resupply",
+        "mile": 480,
+        "note": "Trail Town services after the prairie sections."
+      },
+      {
+        "id": "grand-rapids-mn",
+        "name": "Grand Rapids, MN",
+        "lat": 47.24,
+        "lng": -93.53,
+        "kind": "resupply",
+        "mile": 780,
+        "note": "Trail runs downtown. Full grocery and post office."
+      },
+      {
+        "id": "marquette",
+        "name": "Marquette, MI",
+        "lat": 46.54,
+        "lng": -87.4,
+        "kind": "resupply",
+        "mile": 1600,
+        "note": "Upper Peninsula hub. Outfitter and Lake Superior access."
+      },
+      {
+        "id": "mackinaw",
+        "name": "Mackinaw City, MI",
+        "lat": 45.78,
+        "lng": -84.73,
+        "kind": "resupply",
+        "mile": 2100,
+        "note": "Straits crossing and Trail Town services."
+      },
+      {
+        "id": "lowell",
+        "name": "Lowell, MI",
+        "lat": 42.93,
+        "lng": -85.34,
+        "kind": "resupply",
+        "mile": 2800,
+        "note": "NCTA headquarters town. Full resupply on trail."
+      },
+      {
+        "id": "dayton",
+        "name": "Dayton, OH",
+        "lat": 39.76,
+        "lng": -84.19,
+        "kind": "resupply",
+        "mile": 3400,
+        "note": "Official Trail Town on the Ohio segments."
+      },
+      {
+        "id": "canastota",
+        "name": "Canastota, NY",
+        "lat": 43.08,
+        "lng": -75.75,
+        "kind": "resupply",
+        "mile": 4300,
+        "note": "New York Trail Town before the Adirondack country."
+      },
+      {
+        "id": "vt-end",
+        "name": "Green Mountain NF, VT",
+        "lat": 43.9,
+        "lng": -72.9,
+        "kind": "highlight",
+        "mile": 4800,
+        "note": "Eastern terminus in Vermont, shared with the Long Trail corridor."
+      }
+    ]
+  },
+  {
+    "trailId": "iat",
+    "synopsis": "The Ice Age Trail Alliance publishes maps, Thousand-Miler resources, and segment notes for the 1,200 mi National Scenic Trail across Wisconsin.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 8 weeks thru-hike",
+    "sourceName": "Ice Age Trail Alliance",
+    "sourceUrl": "https://www.iceagetrail.org/",
+    "stops": [
+      {
+        "id": "interstate",
+        "name": "Interstate State Park, WI",
+        "lat": 45.4,
+        "lng": -92.65,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western terminus on the St. Croix River."
+      },
+      {
+        "id": "st-croix-falls",
+        "name": "St. Croix Falls, WI",
+        "lat": 45.41,
+        "lng": -92.65,
+        "kind": "resupply",
+        "mile": 2,
+        "note": "First grocery and lodging near the western terminus."
+      },
+      {
+        "id": "devils-lake",
+        "name": "Devil’s Lake State Park",
+        "lat": 43.42,
+        "lng": -89.73,
+        "kind": "highlight",
+        "mile": 620,
+        "note": "Quartzite bluffs. Campground and concessions in season."
+      },
+      {
+        "id": "portage",
+        "name": "Portage, WI",
+        "lat": 43.54,
+        "lng": -89.46,
+        "kind": "resupply",
+        "mile": 680,
+        "note": "Full grocery on the central moraine sections."
+      },
+      {
+        "id": "whitewater",
+        "name": "Whitewater, WI",
+        "lat": 42.83,
+        "lng": -88.73,
+        "kind": "resupply",
+        "mile": 900,
+        "note": "University town resupply on the Kettle Moraine."
+      },
+      {
+        "id": "potawatomi",
+        "name": "Potawatomi State Park, WI",
+        "lat": 44.88,
+        "lng": -87.42,
+        "kind": "highlight",
+        "mile": 1200,
+        "note": "Eastern terminus on the Door Peninsula."
+      },
+      {
+        "id": "sturgeon-bay",
+        "name": "Sturgeon Bay, WI",
+        "lat": 44.83,
+        "lng": -87.38,
+        "kind": "resupply",
+        "mile": 1190,
+        "note": "Last full services before the eastern terminus."
+      }
+    ]
+  },
+  {
+    "trailId": "ft",
+    "synopsis": "The Florida Trail Association and U.S. Forest Service steward the 1,500 mi Florida National Scenic Trail from Big Cypress to Gulf Islands, with section maps and water notes.",
+    "bestSeason": "October to April",
+    "typicalDuration": "2 to 3 months thru-hike",
+    "sourceName": "Florida Trail Association",
+    "sourceUrl": "https://floridatrail.org/",
+    "stops": [
+      {
+        "id": "big-cypress",
+        "name": "Oasis Visitor Center, Big Cypress",
+        "lat": 25.86,
+        "lng": -81.03,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus. Check seasonal flooding before you start."
+      },
+      {
+        "id": "okeechobee",
+        "name": "Lake Okeechobee, FL",
+        "lat": 26.98,
+        "lng": -80.93,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Towns on the lake loop for grocery and water."
+      },
+      {
+        "id": "kissimmee",
+        "name": "Kissimmee, FL",
+        "lat": 28.29,
+        "lng": -81.41,
+        "kind": "resupply",
+        "mile": 420,
+        "note": "Central Florida resupply near the Orlando-area sections."
+      },
+      {
+        "id": "gold-head",
+        "name": "Gold Head Branch State Park",
+        "lat": 29.83,
+        "lng": -81.95,
+        "kind": "water",
+        "mile": 780,
+        "note": "Reliable water and camping on the northern forest sections."
+      },
+      {
+        "id": "st-marks",
+        "name": "St. Marks, FL",
+        "lat": 30.16,
+        "lng": -84.21,
+        "kind": "resupply",
+        "mile": 1100,
+        "note": "Coastal town before the Panhandle."
+      },
+      {
+        "id": "fort-pickens",
+        "name": "Fort Pickens, Gulf Islands",
+        "lat": 30.33,
+        "lng": -87.14,
+        "kind": "highlight",
+        "mile": 1500,
+        "note": "Northern terminus on Santa Rosa Island."
+      }
+    ]
+  },
+  {
+    "trailId": "azt",
+    "synopsis": "The Arizona Trail Association publishes passage maps, water charts, and gateway community notes for the 800 mi Mexico-to-Utah National Scenic Trail.",
+    "bestSeason": "March to May, then September to November",
+    "typicalDuration": "6 to 8 weeks thru-hike",
+    "sourceName": "Arizona Trail Association",
+    "sourceUrl": "https://aztrail.org/",
+    "stops": [
+      {
+        "id": "mexico",
+        "name": "Mexico border monument",
+        "lat": 31.33,
+        "lng": -110.47,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus. Montezuma Pass / Coronado National Memorial access."
+      },
+      {
+        "id": "patagonia",
+        "name": "Patagonia, AZ",
+        "lat": 31.54,
+        "lng": -110.75,
+        "kind": "resupply",
+        "mile": 45,
+        "note": "Early sky-island resupply and lodging."
+      },
+      {
+        "id": "tucson",
+        "name": "Tucson / Colossal Cave area",
+        "lat": 32.07,
+        "lng": -110.87,
+        "kind": "resupply",
+        "mile": 130,
+        "note": "Major desert resupply. Many hikers hitch from the trail."
+      },
+      {
+        "id": "oracle",
+        "name": "Oracle, AZ",
+        "lat": 32.61,
+        "lng": -110.77,
+        "kind": "resupply",
+        "mile": 170,
+        "note": "Small-town grocery after the Santa Catalinas."
+      },
+      {
+        "id": "pine-straw",
+        "name": "Pine / Strawberry, AZ",
+        "lat": 34.38,
+        "lng": -111.45,
+        "kind": "resupply",
+        "mile": 450,
+        "note": "Mogollon Rim towns. Full services."
+      },
+      {
+        "id": "flagstaff",
+        "name": "Flagstaff, AZ",
+        "lat": 35.2,
+        "lng": -111.65,
+        "kind": "resupply",
+        "mile": 540,
+        "note": "Best outfitter and grocery on the trail."
+      },
+      {
+        "id": "gc-south",
+        "name": "Grand Canyon South Rim",
+        "lat": 36.06,
+        "lng": -112.14,
+        "kind": "highlight",
+        "mile": 700,
+        "note": "Permit required to camp below the rim. Water at the corridor."
+      },
+      {
+        "id": "utah",
+        "name": "Stateline Campground, UT",
+        "lat": 36.98,
+        "lng": -112.03,
+        "kind": "highlight",
+        "mile": 800,
+        "note": "Northern terminus on the Arizona Strip."
+      }
+    ]
+  },
+  {
+    "trailId": "net",
+    "synopsis": "The New England National Scenic Trail is managed with the National Park Service and local clubs. Official maps cover Connecticut and Massachusetts from Long Island Sound to the New Hampshire line.",
+    "bestSeason": "April to November",
+    "typicalDuration": "2 to 3 weeks thru-hike",
+    "sourceName": "New England Trail",
+    "sourceUrl": "https://newenglandtrail.org/",
+    "stops": [
+      {
+        "id": "guilford",
+        "name": "Guilford, CT / Long Island Sound",
+        "lat": 41.26,
+        "lng": -72.68,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus near the Sound."
+      },
+      {
+        "id": "middletown",
+        "name": "Middletown, CT",
+        "lat": 41.56,
+        "lng": -72.65,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Connecticut River town with grocery and transit."
+      },
+      {
+        "id": "holyoke",
+        "name": "Holyoke Range / Amherst area",
+        "lat": 42.3,
+        "lng": -72.53,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Pioneer Valley resupply."
+      },
+      {
+        "id": "monadnock-nh",
+        "name": "Massachusetts / New Hampshire line",
+        "lat": 42.73,
+        "lng": -72.28,
+        "kind": "highlight",
+        "mile": 215,
+        "note": "Northern terminus of the designated NET."
+      }
+    ]
+  },
+  {
+    "trailId": "pnt",
+    "synopsis": "The Pacific Northwest Trail Association publishes maps and town notes for the 1,200 mi route from Glacier National Park to the Pacific at Cape Alava.",
+    "bestSeason": "July to September",
+    "typicalDuration": "8 to 10 weeks thru-hike",
+    "sourceName": "Pacific Northwest Trail Association",
+    "sourceUrl": "https://www.pnt.org/",
+    "stops": [
+      {
+        "id": "glacier",
+        "name": "Glacier National Park, MT",
+        "lat": 48.7,
+        "lng": -113.7,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern terminus. Park permits and seasonal closures apply."
+      },
+      {
+        "id": "eureka",
+        "name": "Eureka, MT",
+        "lat": 48.88,
+        "lng": -115.05,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "First Montana resupply west of Glacier."
+      },
+      {
+        "id": "metaline",
+        "name": "Metaline Falls, WA",
+        "lat": 48.86,
+        "lng": -117.37,
+        "kind": "resupply",
+        "mile": 420,
+        "note": "Northeast Washington trail town."
+      },
+      {
+        "id": "ross-lake",
+        "name": "Ross Lake / North Cascades",
+        "lat": 48.73,
+        "lng": -121.06,
+        "kind": "water",
+        "mile": 780,
+        "note": "Lake and ranger stations. Check dam and ferry logistics."
+      },
+      {
+        "id": "port-angeles",
+        "name": "Port Angeles, WA",
+        "lat": 48.12,
+        "lng": -123.43,
+        "kind": "resupply",
+        "mile": 1100,
+        "note": "Olympic Peninsula hub before the coastal terminus."
+      },
+      {
+        "id": "cape-alava",
+        "name": "Cape Alava, Olympic NP",
+        "lat": 48.16,
+        "lng": -124.73,
+        "kind": "highlight",
+        "mile": 1200,
+        "note": "Western terminus on the Pacific. Tides matter."
+      }
+    ]
+  },
+  {
+    "trailId": "pht",
+    "synopsis": "The National Park Service Potomac Heritage National Scenic Trail network includes the C&O Canal, Mount Vernon Trail, and connecting paths from the Chesapeake to the Alleghenies.",
+    "bestSeason": "March to November",
+    "typicalDuration": "3 to 6 weeks for the main historic corridor",
+    "sourceName": "Potomac Heritage NST, National Park Service",
+    "sourceUrl": "https://www.nps.gov/pohe/",
+    "stops": [
+      {
+        "id": "dc",
+        "name": "Washington, DC",
+        "lat": 38.89,
+        "lng": -77.04,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Tidewater end of the network. Museums and full services."
+      },
+      {
+        "id": "great-falls",
+        "name": "Great Falls, VA/MD",
+        "lat": 38.99,
+        "lng": -77.25,
+        "kind": "highlight",
+        "mile": 15,
+        "note": "Potomac gorge overlooks on the C&O / PATC side."
+      },
+      {
+        "id": "harpers",
+        "name": "Harpers Ferry, WV",
+        "lat": 39.32,
+        "lng": -77.74,
+        "kind": "resupply",
+        "mile": 60,
+        "note": "C&O Canal town. AT junction and grocery."
+      },
+      {
+        "id": "cumberland",
+        "name": "Cumberland, MD",
+        "lat": 39.65,
+        "lng": -78.76,
+        "kind": "resupply",
+        "mile": 185,
+        "note": "Western Maryland rail-trail and canal terminus area."
+      },
+      {
+        "id": "pittsburgh",
+        "name": "Pittsburgh, PA",
+        "lat": 40.44,
+        "lng": -80,
+        "kind": "resupply",
+        "mile": 335,
+        "note": "Allegheny corridor city on connecting heritage segments."
+      }
+    ]
+  },
+  {
+    "trailId": "lt",
+    "synopsis": "The Green Mountain Club publishes the Long Trail Guide, maps, and a digital End-to-Ender’s Guide covering shelters, water, and Vermont trail towns.",
+    "bestSeason": "June to September",
+    "typicalDuration": "3 to 4 weeks end-to-end",
+    "sourceName": "Green Mountain Club",
+    "sourceUrl": "https://greenmountainclub.org/hike/the-long-trail/",
+    "stops": [
+      {
+        "id": "williamstown",
+        "name": "Massachusetts line / Williamstown access",
+        "lat": 42.75,
+        "lng": -73.17,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus. GMC notes overlap with the AT for ~100 mi."
+      },
+      {
+        "id": "manchester",
+        "name": "Manchester / Routes 11/30",
+        "lat": 43.16,
+        "lng": -73.07,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Early Vermont town access from the ridge."
+      },
+      {
+        "id": "killington",
+        "name": "Killington / US-4",
+        "lat": 43.68,
+        "lng": -72.78,
+        "kind": "resupply",
+        "mile": 100,
+        "note": "AT splits east here. Grocery in town."
+      },
+      {
+        "id": "camels-hump",
+        "name": "Camel's Hump",
+        "lat": 44.32,
+        "lng": -72.89,
+        "kind": "highlight",
+        "mile": 180,
+        "note": "Classic Green Mountain summit. Shelter water nearby."
+      },
+      {
+        "id": "mansfield",
+        "name": "Mount Mansfield",
+        "lat": 44.54,
+        "lng": -72.81,
+        "kind": "highlight",
+        "mile": 215,
+        "note": "Vermont high point. Alpine zone, treat water."
+      },
+      {
+        "id": "journeys-end",
+        "name": "Journey's End, Canadian border",
+        "lat": 45.01,
+        "lng": -72.49,
+        "kind": "highlight",
+        "mile": 273,
+        "note": "Northern terminus. GMC register at the border approach."
+      }
+    ]
+  },
+  {
+    "trailId": "ct",
+    "synopsis": "The Colorado Trail Foundation publishes segment descriptions, travel alerts, and town notes for the 567 mi Denver-to-Durango route.",
+    "bestSeason": "July to September",
+    "typicalDuration": "4 to 6 weeks thru-hike",
+    "sourceName": "Colorado Trail Foundation",
+    "sourceUrl": "https://coloradotrail.org/",
+    "stops": [
+      {
+        "id": "waterton",
+        "name": "Waterton Canyon, Denver",
+        "lat": 39.49,
+        "lng": -105.09,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern terminus. No camping in the canyon itself."
+      },
+      {
+        "id": "kenosha",
+        "name": "Kenosha Pass",
+        "lat": 39.41,
+        "lng": -105.76,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "US-285 access. Jefferson and Fairplay for grocery."
+      },
+      {
+        "id": "leadville",
+        "name": "Leadville, CO",
+        "lat": 39.25,
+        "lng": -106.29,
+        "kind": "resupply",
+        "mile": 160,
+        "note": "Highest city resupply. Twin Lakes detour is common."
+      },
+      {
+        "id": "salida",
+        "name": "Salida / Monarch Pass",
+        "lat": 38.5,
+        "lng": -106.32,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "Arkansas River valley grocery and lodging."
+      },
+      {
+        "id": "spring-creek",
+        "name": "Spring Creek Pass",
+        "lat": 37.94,
+        "lng": -107.16,
+        "kind": "water",
+        "mile": 360,
+        "note": "Continental Divide access. Treat all alpine water."
+      },
+      {
+        "id": "durango",
+        "name": "Durango, CO",
+        "lat": 37.28,
+        "lng": -107.88,
+        "kind": "highlight",
+        "mile": 567,
+        "note": "Western terminus. Full services and transit."
+      }
+    ]
+  },
+  {
+    "trailId": "jmt",
+    "synopsis": "The Pacific Crest Trail Association hosts the official John Muir Trail overview. Permits, bear canisters, and resupply at Muir Trail Ranch or Vermilion Valley are the usual plan.",
+    "bestSeason": "July to September",
+    "typicalDuration": "2 to 3 weeks",
+    "sourceName": "Pacific Crest Trail Association (John Muir Trail)",
+    "sourceUrl": "https://www.pcta.org/discover-the-trail/john-muir-trail/",
+    "stops": [
+      {
+        "id": "happy-isles",
+        "name": "Happy Isles, Yosemite Valley",
+        "lat": 37.73,
+        "lng": -119.56,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern terminus. Wilderness permit required."
+      },
+      {
+        "id": "tuolumne",
+        "name": "Tuolumne Meadows",
+        "lat": 37.87,
+        "lng": -119.36,
+        "kind": "resupply",
+        "mile": 22,
+        "note": "Store and post office in season."
+      },
+      {
+        "id": "reds",
+        "name": "Reds Meadow / Mammoth",
+        "lat": 37.62,
+        "lng": -119.07,
+        "kind": "resupply",
+        "mile": 60,
+        "note": "Shuttle to Mammoth Lakes for full grocery."
+      },
+      {
+        "id": "mtr",
+        "name": "Muir Trail Ranch",
+        "lat": 37.23,
+        "lng": -118.89,
+        "kind": "resupply",
+        "mile": 108,
+        "note": "Classic JMT resupply ranch. Reserve buckets early."
+      },
+      {
+        "id": "kearsarge",
+        "name": "Kearsarge Pass / Onion Valley",
+        "lat": 36.77,
+        "lng": -118.34,
+        "kind": "resupply",
+        "mile": 175,
+        "note": "Exit to Independence or Bishop."
+      },
+      {
+        "id": "whitney",
+        "name": "Mount Whitney",
+        "lat": 36.58,
+        "lng": -118.29,
+        "kind": "highlight",
+        "mile": 211,
+        "note": "Southern high point. Extra permit quota for Whitney."
+      }
+    ]
+  },
+  {
+    "trailId": "sht",
+    "synopsis": "The Superior Hiking Trail Association publishes maps, a databook, and town guides for the 310 mi Lake Superior footpath.",
+    "bestSeason": "May to October",
+    "typicalDuration": "2 to 4 weeks thru-hike",
+    "sourceName": "Superior Hiking Trail Association",
+    "sourceUrl": "https://shta.org/",
+    "stops": [
+      {
+        "id": "jay-cooke",
+        "name": "Jay Cooke State Park",
+        "lat": 46.65,
+        "lng": -92.37,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus near Duluth / Carlton."
+      },
+      {
+        "id": "duluth",
+        "name": "Duluth, MN",
+        "lat": 46.79,
+        "lng": -92.1,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "First city resupply on the ridge above the lake."
+      },
+      {
+        "id": "two-harbors",
+        "name": "Two Harbors, MN",
+        "lat": 47.03,
+        "lng": -91.67,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Grocery and lodging on the North Shore."
+      },
+      {
+        "id": "tettegouche",
+        "name": "Tettegouche State Park",
+        "lat": 47.34,
+        "lng": -91.2,
+        "kind": "water",
+        "mile": 140,
+        "note": "Reliable park water and camping."
+      },
+      {
+        "id": "grand-marais",
+        "name": "Grand Marais, MN",
+        "lat": 47.75,
+        "lng": -90.33,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Last full town before the Canadian-border sections."
+      },
+      {
+        "id": "270-deg",
+        "name": "270 Degree Overlook terminus",
+        "lat": 48,
+        "lng": -90,
+        "kind": "highlight",
+        "mile": 310,
+        "note": "Northern terminus near the Border Route junction."
+      }
+    ]
+  },
+  {
+    "trailId": "ouachita",
+    "synopsis": "The Ouachita National Forest and volunteer groups maintain the ~223 mi Ouachita Trail from Talimena State Park, Oklahoma, to Pinnacle Mountain, Arkansas.",
+    "bestSeason": "October to April",
+    "typicalDuration": "2 to 3 weeks",
+    "sourceName": "USFS Ouachita National Forest",
+    "sourceUrl": "https://www.fs.usda.gov/ouachita",
+    "stops": [
+      {
+        "id": "talimena",
+        "name": "Talimena State Park, OK",
+        "lat": 34.78,
+        "lng": -94.95,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western terminus on Talimena Scenic Drive."
+      },
+      {
+        "id": "mena",
+        "name": "Mena, AR",
+        "lat": 34.59,
+        "lng": -94.24,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "First Arkansas grocery after the Oklahoma highlands."
+      },
+      {
+        "id": "queen",
+        "name": "Queen Wilhelmina State Park",
+        "lat": 34.69,
+        "lng": -94.37,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Lodge and water on Rich Mountain."
+      },
+      {
+        "id": "pinnacle",
+        "name": "Pinnacle Mountain State Park, AR",
+        "lat": 34.84,
+        "lng": -92.49,
+        "kind": "highlight",
+        "mile": 223,
+        "note": "Eastern terminus near Little Rock."
+      }
+    ]
+  },
+  {
+    "trailId": "oht",
+    "synopsis": "The Ozark Highlands Trail Association publishes maps and resupply notes for the trail from Lake Fort Smith to the Buffalo River country.",
+    "bestSeason": "October to April",
+    "typicalDuration": "10 to 14 days",
+    "sourceName": "Ozark Highlands Trail Association",
+    "sourceUrl": "https://ozarkhighlandstrail.com/",
+    "stops": [
+      {
+        "id": "fort-smith-lake",
+        "name": "Lake Fort Smith State Park",
+        "lat": 35.7,
+        "lng": -94.12,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western terminus. Park water and camping."
+      },
+      {
+        "id": "ozone",
+        "name": "Ozone, AR",
+        "lat": 35.62,
+        "lng": -93.45,
+        "kind": "resupply",
+        "mile": 55,
+        "note": "Small store access on AR-21."
+      },
+      {
+        "id": "haw-creek",
+        "name": "Haw Creek Falls",
+        "lat": 35.68,
+        "lng": -93.13,
+        "kind": "water",
+        "mile": 85,
+        "note": "Forest Service camp and reliable creek."
+      },
+      {
+        "id": "tyler-bend",
+        "name": "Tyler Bend, Buffalo National River",
+        "lat": 35.99,
+        "lng": -92.76,
+        "kind": "highlight",
+        "mile": 165,
+        "note": "Eastern access and visitor services on the Buffalo."
+      }
+    ]
+  },
+  {
+    "trailId": "pinhoti",
+    "synopsis": "The Pinhoti Trail Alliance and Alabama Hiking Trail Society publish maps linking Flagg Mountain, Alabama, toward the Appalachian Trail in Georgia.",
+    "bestSeason": "October to April",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "Pinhoti Trail Alliance",
+    "sourceUrl": "https://pinhoti.org/",
+    "stops": [
+      {
+        "id": "flagg",
+        "name": "Flagg Mountain, AL",
+        "lat": 32.98,
+        "lng": -86.34,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern fire-tower terminus."
+      },
+      {
+        "id": "cheaha",
+        "name": "Cheaha State Park",
+        "lat": 33.49,
+        "lng": -85.81,
+        "kind": "resupply",
+        "mile": 130,
+        "note": "Alabama high point. Lodge and store."
+      },
+      {
+        "id": "dalton",
+        "name": "Dalton, GA",
+        "lat": 34.77,
+        "lng": -84.97,
+        "kind": "resupply",
+        "mile": 280,
+        "note": "Georgia resupply before the AT approach."
+      },
+      {
+        "id": "springer-link",
+        "name": "Benton MacKaye / AT approach, GA",
+        "lat": 34.63,
+        "lng": -84.2,
+        "kind": "highlight",
+        "mile": 335,
+        "note": "Northern connection toward Springer Mountain."
+      }
+    ]
+  },
+  {
+    "trailId": "mst",
+    "synopsis": "Friends of the Mountains-to-Sea Trail publishes segment maps from Clingmans Dome to Jockey’s Ridge covering towns, ferries, and the Outer Banks.",
+    "bestSeason": "March to November (mountains earlier, coast later)",
+    "typicalDuration": "2 to 3 months thru-hike",
+    "sourceName": "Friends of the Mountains-to-Sea Trail",
+    "sourceUrl": "https://mountainstosea.org/",
+    "stops": [
+      {
+        "id": "clingmans",
+        "name": "Clingmans Dome, Great Smoky Mountains",
+        "lat": 35.56,
+        "lng": -83.5,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western high point. Park rules apply."
+      },
+      {
+        "id": "asheville",
+        "name": "Asheville, NC",
+        "lat": 35.6,
+        "lng": -82.55,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Major mountain resupply and outfitter."
+      },
+      {
+        "id": "pilot",
+        "name": "Pilot Mountain, NC",
+        "lat": 36.34,
+        "lng": -80.48,
+        "kind": "highlight",
+        "mile": 450,
+        "note": "Piedmont landmark and state park water."
+      },
+      {
+        "id": "raleigh",
+        "name": "Raleigh / Falls Lake",
+        "lat": 35.94,
+        "lng": -78.58,
+        "kind": "resupply",
+        "mile": 750,
+        "note": "Triangle cities for grocery and lodging."
+      },
+      {
+        "id": "jockeys",
+        "name": "Jockey's Ridge, Nags Head",
+        "lat": 35.96,
+        "lng": -75.63,
+        "kind": "highlight",
+        "mile": 1175,
+        "note": "Eastern terminus on the Outer Banks dunes."
+      }
+    ]
+  },
+  {
+    "trailId": "trt",
+    "synopsis": "The Tahoe Rim Trail Association publishes a thru-hike planner, water chart, and permit notes for the 165 mi loop around Lake Tahoe.",
+    "bestSeason": "July to September",
+    "typicalDuration": "10 to 14 days",
+    "sourceName": "Tahoe Rim Trail Association",
+    "sourceUrl": "https://tahoerimtrail.org/",
+    "stops": [
+      {
+        "id": "tahoe-city",
+        "name": "Tahoe City, CA",
+        "lat": 39.17,
+        "lng": -120.14,
+        "kind": "resupply",
+        "mile": 0,
+        "note": "Common start. Full grocery and TRTA info."
+      },
+      {
+        "id": "spooner",
+        "name": "Spooner Summit, NV",
+        "lat": 39.1,
+        "lng": -119.9,
+        "kind": "water",
+        "mile": 30,
+        "note": "Highway access and seasonal water."
+      },
+      {
+        "id": "kingsbury",
+        "name": "Kingsbury South / Stateline",
+        "lat": 38.96,
+        "lng": -119.94,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Casino-town services on the Nevada shore."
+      },
+      {
+        "id": "echo",
+        "name": "Echo Lake",
+        "lat": 38.83,
+        "lng": -120.07,
+        "kind": "resupply",
+        "mile": 90,
+        "note": "Chalet store in season. PCT overlap."
+      },
+      {
+        "id": "barker",
+        "name": "Barker Pass",
+        "lat": 39.07,
+        "lng": -120.23,
+        "kind": "water",
+        "mile": 130,
+        "note": "West-shore access. Treat snowmelt."
+      }
+    ]
+  },
+  {
+    "trailId": "oct",
+    "synopsis": "Oregon State Parks publishes Oregon Coast Trail maps and connecting-beach notes from the Columbia River to the California line.",
+    "bestSeason": "May to September",
+    "typicalDuration": "4 to 6 weeks",
+    "sourceName": "Oregon State Parks, Oregon Coast Trail",
+    "sourceUrl": "https://www.oregon.gov/oprd/PRP/Pages/PLA-oct.aspx",
+    "stops": [
+      {
+        "id": "columbia",
+        "name": "Columbia River / Fort Stevens",
+        "lat": 46.2,
+        "lng": -123.97,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern terminus at the river mouth."
+      },
+      {
+        "id": "cannon",
+        "name": "Cannon Beach, OR",
+        "lat": 45.89,
+        "lng": -123.96,
+        "kind": "resupply",
+        "mile": 25,
+        "note": "Haystack Rock town. Grocery and lodging."
+      },
+      {
+        "id": "newport",
+        "name": "Newport, OR",
+        "lat": 44.64,
+        "lng": -124.05,
+        "kind": "resupply",
+        "mile": 140,
+        "note": "Mid-coast hub with full services."
+      },
+      {
+        "id": "florence",
+        "name": "Florence, OR",
+        "lat": 43.98,
+        "lng": -124.1,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "Dunes country resupply."
+      },
+      {
+        "id": "brookings",
+        "name": "Brookings, OR",
+        "lat": 42.05,
+        "lng": -124.28,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Southern Oregon town before the California line."
+      },
+      {
+        "id": "ca-line",
+        "name": "California border",
+        "lat": 42,
+        "lng": -124.21,
+        "kind": "highlight",
+        "mile": 425,
+        "note": "Southern terminus of the OCT."
+      }
+    ]
+  },
+  {
+    "trailId": "buckeye",
+    "synopsis": "The Buckeye Trail Association publishes maps and a databook for the ~1,444 mi loop around Ohio, including the Cuyahoga Valley and Cincinnati segments.",
+    "bestSeason": "April to October",
+    "typicalDuration": "2 to 3 months for the full loop",
+    "sourceName": "Buckeye Trail Association",
+    "sourceUrl": "https://www.buckeyetrail.org/",
+    "stops": [
+      {
+        "id": "cincinnati",
+        "name": "Cincinnati, OH",
+        "lat": 39.1,
+        "lng": -84.51,
+        "kind": "resupply",
+        "mile": 0,
+        "note": "Common loop start in the southwest corner."
+      },
+      {
+        "id": "dayton-bt",
+        "name": "Dayton, OH",
+        "lat": 39.76,
+        "lng": -84.19,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Shared NCT / Buckeye Trail Town."
+      },
+      {
+        "id": "columbus",
+        "name": "Columbus / Scioto area",
+        "lat": 39.96,
+        "lng": -83,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Central Ohio resupply."
+      },
+      {
+        "id": "cuyahoga",
+        "name": "Cuyahoga Valley National Park",
+        "lat": 41.26,
+        "lng": -81.57,
+        "kind": "highlight",
+        "mile": 900,
+        "note": "Towpath and forest. Park water and visitor centers."
+      },
+      {
+        "id": "cleveland",
+        "name": "Cleveland, OH",
+        "lat": 41.5,
+        "lng": -81.67,
+        "kind": "resupply",
+        "mile": 950,
+        "note": "Lake Erie city services on the northern arc."
+      }
+    ]
+  },
+  {
+    "trailId": "flt",
+    "synopsis": "The Finger Lakes Trail Conference publishes maps and a guidebook for the main FLT across southern New York, much of it concurrent with the North Country Trail.",
+    "bestSeason": "May to October",
+    "typicalDuration": "4 to 6 weeks",
+    "sourceName": "Finger Lakes Trail Conference",
+    "sourceUrl": "https://www.fltconference.org/",
+    "stops": [
+      {
+        "id": "allegany",
+        "name": "Allegany State Park, NY",
+        "lat": 42.05,
+        "lng": -78.75,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western terminus area."
+      },
+      {
+        "id": "watkins",
+        "name": "Watkins Glen, NY",
+        "lat": 42.38,
+        "lng": -76.87,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Gorge town with grocery and lodging."
+      },
+      {
+        "id": "ithaca",
+        "name": "Ithaca, NY",
+        "lat": 42.44,
+        "lng": -76.5,
+        "kind": "resupply",
+        "mile": 280,
+        "note": "Full university-town resupply."
+      },
+      {
+        "id": "catskills",
+        "name": "Catskills eastern terminus",
+        "lat": 42.18,
+        "lng": -74.25,
+        "kind": "highlight",
+        "mile": 580,
+        "note": "Eastern end toward the Catskill Forest Preserve."
+      }
+    ]
+  },
+  {
+    "trailId": "hayduke",
+    "synopsis": "The Hayduke Route is a rugged desert link of NPS and BLM country. Planning notes and water caches are documented by the Hayduke Trail community and park pages for Arches, Canyonlands, Capitol Reef, Bryce, Grand Canyon, and Zion.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "2 to 3 months",
+    "sourceName": "Hayduke Trail planning notes",
+    "sourceUrl": "https://hayduketrail.org/",
+    "stops": [
+      {
+        "id": "arches",
+        "name": "Arches National Park",
+        "lat": 38.73,
+        "lng": -109.59,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Common northern start. Park water at the visitor center."
+      },
+      {
+        "id": "moab",
+        "name": "Moab, UT",
+        "lat": 38.57,
+        "lng": -109.55,
+        "kind": "resupply",
+        "mile": 10,
+        "note": "Main grocery and outfitter for the Utah desert."
+      },
+      {
+        "id": "canyonlands",
+        "name": "Canyonlands Needles",
+        "lat": 38.17,
+        "lng": -109.76,
+        "kind": "water",
+        "mile": 80,
+        "note": "Needles visitor area. Carry long water after this."
+      },
+      {
+        "id": "capitol-reef",
+        "name": "Capitol Reef / Torrey",
+        "lat": 38.28,
+        "lng": -111.26,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Fruita and Torrey for food and water."
+      },
+      {
+        "id": "kanab",
+        "name": "Kanab, UT",
+        "lat": 37.05,
+        "lng": -112.53,
+        "kind": "resupply",
+        "mile": 500,
+        "note": "Arizona Strip / Grand Canyon approach town."
+      },
+      {
+        "id": "zion",
+        "name": "Zion National Park",
+        "lat": 37.3,
+        "lng": -113.05,
+        "kind": "highlight",
+        "mile": 800,
+        "note": "Southern finish. Permits for the Narrows and backpacking."
+      }
+    ]
+  },
+  {
+    "trailId": "bmt",
+    "synopsis": "The Benton MacKaye Trail Association publishes maps from Springer Mountain, Georgia, to Davenport Gap on the north edge of the Smokies.",
+    "bestSeason": "March to November",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "Benton MacKaye Trail Association",
+    "sourceUrl": "https://bmta.org/",
+    "stops": [
+      {
+        "id": "springer-bmt",
+        "name": "Springer Mountain, GA",
+        "lat": 34.63,
+        "lng": -84.19,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Shared southern terminus with the AT."
+      },
+      {
+        "id": "three-forks",
+        "name": "Three Forks, GA",
+        "lat": 34.66,
+        "lng": -84.18,
+        "kind": "water",
+        "mile": 5,
+        "note": "Reliable creek near the AT/BMT split."
+      },
+      {
+        "id": "blue-ridge",
+        "name": "Blue Ridge, GA",
+        "lat": 34.86,
+        "lng": -84.32,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "First Georgia town off the ridge."
+      },
+      {
+        "id": "tellico",
+        "name": "Tellico Plains, TN",
+        "lat": 35.37,
+        "lng": -84.3,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Cherokee National Forest resupply."
+      },
+      {
+        "id": "davenport",
+        "name": "Davenport Gap, TN/NC",
+        "lat": 35.64,
+        "lng": -83.12,
+        "kind": "highlight",
+        "mile": 288,
+        "note": "Northern terminus at the Smokies boundary."
+      }
+    ]
+  },
+  {
+    "trailId": "sheltowee",
+    "synopsis": "The Sheltowee Trace Association publishes maps for the National Recreation Trail through Daniel Boone National Forest from Tennessee to northern Kentucky.",
+    "bestSeason": "March to November",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "Sheltowee Trace Association",
+    "sourceUrl": "https://www.sheltoweetrace.org/",
+    "stops": [
+      {
+        "id": "pickett",
+        "name": "Pickett State Park, TN",
+        "lat": 36.56,
+        "lng": -84.8,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus."
+      },
+      {
+        "id": "stearns",
+        "name": "Stearns, KY",
+        "lat": 36.7,
+        "lng": -84.7,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Big South Fork area town."
+      },
+      {
+        "id": "natural-bridge",
+        "name": "Natural Bridge State Resort Park",
+        "lat": 37.77,
+        "lng": -83.68,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Lodge, water, and Red River Gorge access."
+      },
+      {
+        "id": "morehead",
+        "name": "Morehead, KY",
+        "lat": 38.18,
+        "lng": -83.43,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Northern Kentucky grocery."
+      },
+      {
+        "id": "north-end",
+        "name": "Northern terminus, Rowan County",
+        "lat": 38.4,
+        "lng": -83.4,
+        "kind": "highlight",
+        "mile": 290,
+        "note": "Official northern end of the Trace."
+      }
+    ]
+  },
+  {
+    "trailId": "allegheny",
+    "synopsis": "West Virginia Scenic Trails and partner clubs document the Allegheny Trail from the Pennsylvania line south through the high Alleghenies.",
+    "bestSeason": "May to October",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "West Virginia Scenic Trails Association",
+    "sourceUrl": "https://www.wvscenictrails.org/",
+    "stops": [
+      {
+        "id": "blackwater",
+        "name": "Blackwater Falls State Park, WV",
+        "lat": 39.11,
+        "lng": -79.48,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern high-country start with park water."
+      },
+      {
+        "id": "davis",
+        "name": "Davis, WV",
+        "lat": 39.13,
+        "lng": -79.47,
+        "kind": "resupply",
+        "mile": 8,
+        "note": "Canaan Valley grocery and lodging."
+      },
+      {
+        "id": "cass",
+        "name": "Cass / Greenbrier area",
+        "lat": 38.4,
+        "lng": -79.92,
+        "kind": "resupply",
+        "mile": 150,
+        "note": "Rail-town services in the central mountains."
+      },
+      {
+        "id": "peterstown",
+        "name": "Peterstown, WV",
+        "lat": 37.4,
+        "lng": -80.8,
+        "kind": "highlight",
+        "mile": 330,
+        "note": "Southern terminus area toward the Virginia line."
+      }
+    ]
+  },
+  {
+    "trailId": "tuscarora",
+    "synopsis": "The Potomac Appalachian Trail Club maps the Tuscarora Trail as a western blue-blaze alternative to the AT through Virginia, West Virginia, Maryland, and Pennsylvania.",
+    "bestSeason": "April to November",
+    "typicalDuration": "2 to 3 weeks",
+    "sourceName": "Potomac Appalachian Trail Club",
+    "sourceUrl": "https://www.patc.net/",
+    "stops": [
+      {
+        "id": "shenandoah",
+        "name": "Shenandoah / AT junction, VA",
+        "lat": 38.3,
+        "lng": -78.8,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern connection to the Appalachian Trail."
+      },
+      {
+        "id": "hancock",
+        "name": "Hancock, MD",
+        "lat": 39.7,
+        "lng": -78.18,
+        "kind": "resupply",
+        "mile": 140,
+        "note": "C&O Canal town with grocery."
+      },
+      {
+        "id": "chambersburg",
+        "name": "Chambersburg area, PA",
+        "lat": 39.94,
+        "lng": -77.66,
+        "kind": "resupply",
+        "mile": 200,
+        "note": "Pennsylvania valley resupply."
+      },
+      {
+        "id": "at-pa",
+        "name": "AT junction, Pennsylvania",
+        "lat": 40.5,
+        "lng": -77.5,
+        "kind": "highlight",
+        "mile": 252,
+        "note": "Northern return to the Appalachian Trail."
+      }
+    ]
+  },
+  {
+    "trailId": "cohos",
+    "synopsis": "The Cohos Trail Association publishes maps from southern New Hampshire to the Canadian border through the White Mountains and the Great North Woods.",
+    "bestSeason": "June to September",
+    "typicalDuration": "2 to 3 weeks",
+    "sourceName": "Cohos Trail Association",
+    "sourceUrl": "https://cohostrail.org/",
+    "stops": [
+      {
+        "id": "south-cohos",
+        "name": "Southern Cohos, Crawford Notch area",
+        "lat": 44.2,
+        "lng": -71.4,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern access near the Whites."
+      },
+      {
+        "id": "lancaster",
+        "name": "Lancaster, NH",
+        "lat": 44.49,
+        "lng": -71.57,
+        "kind": "resupply",
+        "mile": 70,
+        "note": "North Country grocery."
+      },
+      {
+        "id": "pittsburg",
+        "name": "Pittsburg, NH",
+        "lat": 45.05,
+        "lng": -71.39,
+        "kind": "resupply",
+        "mile": 150,
+        "note": "Last US town before the border woods."
+      },
+      {
+        "id": "canada",
+        "name": "Canadian border",
+        "lat": 45.2,
+        "lng": -71.3,
+        "kind": "highlight",
+        "mile": 170,
+        "note": "Northern terminus of the Cohos Trail."
+      }
+    ]
+  },
+  {
+    "trailId": "midst",
+    "synopsis": "The Mid State Trail Association maps Pennsylvania’s north-south footpath from Maryland to New York, with water and town notes in the official guidebook.",
+    "bestSeason": "April to October",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "Mid State Trail Association",
+    "sourceUrl": "https://hike-mst.org/",
+    "stops": [
+      {
+        "id": "md-line",
+        "name": "Maryland line",
+        "lat": 39.72,
+        "lng": -78.5,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus."
+      },
+      {
+        "id": "bedford",
+        "name": "Bedford, PA",
+        "lat": 40.02,
+        "lng": -78.5,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Early valley grocery."
+      },
+      {
+        "id": "state-college",
+        "name": "State College, PA",
+        "lat": 40.79,
+        "lng": -77.86,
+        "kind": "resupply",
+        "mile": 140,
+        "note": "University-town resupply."
+      },
+      {
+        "id": "ny-line",
+        "name": "New York line",
+        "lat": 42,
+        "lng": -77.1,
+        "kind": "highlight",
+        "mile": 327,
+        "note": "Northern terminus."
+      }
+    ]
+  },
+  {
+    "trailId": "adt",
+    "synopsis": "The American Discovery Trail Society publishes the official east-west coast-to-coast route notes, split northern and southern in the Rockies.",
+    "bestSeason": "Season varies by region",
+    "typicalDuration": "6 to 12 months for the full crossing",
+    "sourceName": "American Discovery Trail Society",
+    "sourceUrl": "https://discoverytrail.org/",
+    "stops": [
+      {
+        "id": "henlopen",
+        "name": "Cape Henlopen, DE",
+        "lat": 38.78,
+        "lng": -75.1,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern ocean terminus."
+      },
+      {
+        "id": "cincinnati-adt",
+        "name": "Cincinnati, OH",
+        "lat": 39.1,
+        "lng": -84.51,
+        "kind": "resupply",
+        "mile": 700,
+        "note": "Ohio River city on the official route."
+      },
+      {
+        "id": "denver-adt",
+        "name": "Denver, CO",
+        "lat": 39.74,
+        "lng": -104.99,
+        "kind": "resupply",
+        "mile": 2800,
+        "note": "Rocky Mountain split. Check north vs south alternate."
+      },
+      {
+        "id": "sf",
+        "name": "Point Reyes / San Francisco area",
+        "lat": 37.8,
+        "lng": -122.5,
+        "kind": "highlight",
+        "mile": 6800,
+        "note": "Pacific terminus region of the ADT."
+      }
+    ]
+  },
+  {
+    "trailId": "lone-star",
+    "synopsis": "The Lone Star Hiking Trail Club publishes maps for the ~128 mi trail in Sam Houston National Forest north of Houston.",
+    "bestSeason": "October to April",
+    "typicalDuration": "8 to 12 days",
+    "sourceName": "Lone Star Hiking Trail Club",
+    "sourceUrl": "https://lonestartrail.org/",
+    "stops": [
+      {
+        "id": "cleveland-tx",
+        "name": "FS Road 219 / Richards area",
+        "lat": 30.55,
+        "lng": -95.83,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western forest terminus."
+      },
+      {
+        "id": "new-waverly",
+        "name": "New Waverly, TX",
+        "lat": 30.54,
+        "lng": -95.48,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "I-45 town for grocery."
+      },
+      {
+        "id": "hightower",
+        "name": "Hightower, TX",
+        "lat": 30.4,
+        "lng": -94.83,
+        "kind": "highlight",
+        "mile": 128,
+        "note": "Eastern terminus of the Lone Star Hiking Trail."
+      }
+    ]
+  },
+  {
+    "trailId": "r2r",
+    "synopsis": "The River to River Society documents the ~160 mi trail across southern Illinois from the Ohio River to the Mississippi.",
+    "bestSeason": "March to May, September to November",
+    "typicalDuration": "10 to 14 days",
+    "sourceName": "River to River Trail Society",
+    "sourceUrl": "https://rivertorivertrail.org/",
+    "stops": [
+      {
+        "id": "battery-rock",
+        "name": "Battery Rock, Ohio River",
+        "lat": 37.53,
+        "lng": -88.08,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern terminus on the Ohio."
+      },
+      {
+        "id": "garden",
+        "name": "Garden of the Gods, IL",
+        "lat": 37.6,
+        "lng": -88.39,
+        "kind": "highlight",
+        "mile": 40,
+        "note": "Shawnee National Forest overlooks."
+      },
+      {
+        "id": "harrisburg",
+        "name": "Harrisburg, IL",
+        "lat": 37.74,
+        "lng": -88.54,
+        "kind": "resupply",
+        "mile": 55,
+        "note": "Mid-trail grocery."
+      },
+      {
+        "id": "grand-tower",
+        "name": "Grand Tower, Mississippi River",
+        "lat": 37.63,
+        "lng": -89.5,
+        "kind": "highlight",
+        "mile": 160,
+        "note": "Western terminus on the Mississippi."
+      }
+    ]
+  },
+  {
+    "trailId": "wonderland",
+    "synopsis": "Mount Rainier National Park publishes the official Wonderland Trail page covering permits, caches, and the 93 mi loop around the mountain.",
+    "bestSeason": "July to September",
+    "typicalDuration": "8 to 14 days",
+    "sourceName": "Mount Rainier National Park",
+    "sourceUrl": "https://www.nps.gov/mora/planyourvisit/the-wonderland-trail.htm",
+    "stops": [
+      {
+        "id": "longmire",
+        "name": "Longmire",
+        "lat": 46.75,
+        "lng": -121.81,
+        "kind": "resupply",
+        "mile": 0,
+        "note": "Common start. Wilderness information center."
+      },
+      {
+        "id": "paradise",
+        "name": "Paradise",
+        "lat": 46.79,
+        "lng": -121.73,
+        "kind": "highlight",
+        "mile": 12,
+        "note": "Visitor services in season. Treat all water."
+      },
+      {
+        "id": "sunrise",
+        "name": "Sunrise",
+        "lat": 46.91,
+        "lng": -121.64,
+        "kind": "resupply",
+        "mile": 45,
+        "note": "Seasonal cafeteria. East-side cache spot."
+      },
+      {
+        "id": "mowich",
+        "name": "Mowich Lake",
+        "lat": 46.93,
+        "lng": -121.86,
+        "kind": "water",
+        "mile": 70,
+        "note": "Northwest camp. Food cache box in season."
+      }
+    ]
+  },
+  {
+    "trailId": "border-route",
+    "synopsis": "The Border Route Trail Association and Superior Hiking Trail Association describe the 65 mi wilderness trail along the Minnesota-Ontario line.",
+    "bestSeason": "June to September",
+    "typicalDuration": "5 to 8 days",
+    "sourceName": "Border Route Trail Association",
+    "sourceUrl": "https://borderroutetrail.org/",
+    "stops": [
+      {
+        "id": "sht-link",
+        "name": "SHT / Otter Lake area",
+        "lat": 48.05,
+        "lng": -91,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western connection toward the Superior Hiking Trail."
+      },
+      {
+        "id": "gunflint",
+        "name": "Gunflint Trail access",
+        "lat": 48.1,
+        "lng": -90.7,
+        "kind": "resupply",
+        "mile": 20,
+        "note": "Limited services. Resupply in Grand Marais before you start."
+      },
+      {
+        "id": "rose-lake",
+        "name": "Rose Lake",
+        "lat": 48.08,
+        "lng": -90.1,
+        "kind": "water",
+        "mile": 65,
+        "note": "Eastern high country near the Boundary Waters."
+      }
+    ]
+  },
+  {
+    "trailId": "iat-intl",
+    "synopsis": "The International Appalachian Trail / Sentier International des Appalaches publishes maps from Katahdin through New Brunswick and Quebec to Cap Gaspé.",
+    "bestSeason": "June to September",
+    "typicalDuration": "2 to 3 months for the Maine-to-Gaspé walk",
+    "sourceName": "International Appalachian Trail",
+    "sourceUrl": "https://iat-sia.org/",
+    "stops": [
+      {
+        "id": "katahdin-iat",
+        "name": "Mount Katahdin, ME",
+        "lat": 45.9,
+        "lng": -68.92,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern connection at Baxter State Park."
+      },
+      {
+        "id": "mars-hill",
+        "name": "Mars Hill, ME",
+        "lat": 46.51,
+        "lng": -67.87,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Aroostook County grocery."
+      },
+      {
+        "id": "edmundston",
+        "name": "Edmundston, NB",
+        "lat": 47.37,
+        "lng": -68.33,
+        "kind": "resupply",
+        "mile": 280,
+        "note": "New Brunswick city resupply."
+      },
+      {
+        "id": "gaspe",
+        "name": "Cap Gaspé, QC",
+        "lat": 48.75,
+        "lng": -64.16,
+        "kind": "highlight",
+        "mile": 1900,
+        "note": "Forillon National Park terminus of the IAT."
+      }
+    ]
+  },
+  {
+    "trailId": "gdt",
+    "synopsis": "The Great Divide Trail Association publishes the official GDT guidebook notes, maps, and resupply chart from Waterton to Kakwa.",
+    "bestSeason": "July to September",
+    "typicalDuration": "5 to 8 weeks",
+    "sourceName": "Great Divide Trail Association",
+    "sourceUrl": "https://www.greatdividetrail.com/",
+    "stops": [
+      {
+        "id": "waterton",
+        "name": "Waterton Lakes, AB",
+        "lat": 49.05,
+        "lng": -113.91,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus. Park permits required."
+      },
+      {
+        "id": "coleman",
+        "name": "Crowsnest / Coleman, AB",
+        "lat": 49.63,
+        "lng": -114.5,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "First Alberta trail town."
+      },
+      {
+        "id": "banff",
+        "name": "Banff / Field area",
+        "lat": 51.18,
+        "lng": -115.57,
+        "kind": "resupply",
+        "mile": 280,
+        "note": "National park services. Book campsites early."
+      },
+      {
+        "id": "jasper",
+        "name": "Jasper, AB",
+        "lat": 52.87,
+        "lng": -118.08,
+        "kind": "resupply",
+        "mile": 500,
+        "note": "Last full grocery before the remote north."
+      },
+      {
+        "id": "kakwa",
+        "name": "Kakwa Lake, BC",
+        "lat": 54.06,
+        "lng": -120.17,
+        "kind": "highlight",
+        "mile": 700,
+        "note": "Northern terminus. Exit logistics are serious."
+      }
+    ]
+  },
+  {
+    "trailId": "bruce",
+    "synopsis": "The Bruce Trail Conservancy publishes official maps from Queenston on the Niagara River to Tobermory on the Bruce Peninsula.",
+    "bestSeason": "April to October",
+    "typicalDuration": "4 to 6 weeks",
+    "sourceName": "Bruce Trail Conservancy",
+    "sourceUrl": "https://brucetrail.org/",
+    "stops": [
+      {
+        "id": "niagara",
+        "name": "Queenston / Niagara, ON",
+        "lat": 43.16,
+        "lng": -79.05,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern terminus above Niagara Gorge."
+      },
+      {
+        "id": "hamilton",
+        "name": "Hamilton, ON",
+        "lat": 43.26,
+        "lng": -79.87,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Escarpment city with full services."
+      },
+      {
+        "id": "collingwood",
+        "name": "Collingwood / Blue Mountain",
+        "lat": 44.5,
+        "lng": -80.22,
+        "kind": "resupply",
+        "mile": 350,
+        "note": "Georgian Bay town."
+      },
+      {
+        "id": "tobermory",
+        "name": "Tobermory, ON",
+        "lat": 45.25,
+        "lng": -81.66,
+        "kind": "highlight",
+        "mile": 550,
+        "note": "Northern terminus. National park and ferry."
+      }
+    ]
+  },
+  {
+    "trailId": "cct",
+    "synopsis": "Coastwalk / California Coastal Trail advocates and State Parks document the ~1,200 mi Mexico-to-Oregon walking route, with many beach and highway connectors.",
+    "bestSeason": "Year-round in the south, May to October in the north",
+    "typicalDuration": "2 to 3 months",
+    "sourceName": "California Coastal Trail",
+    "sourceUrl": "https://www.californiacoastaltrail.info/",
+    "stops": [
+      {
+        "id": "oregon-cct",
+        "name": "Oregon border, CA",
+        "lat": 42,
+        "lng": -124.21,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern terminus shared with the Oregon Coast Trail."
+      },
+      {
+        "id": "crescent",
+        "name": "Crescent City, CA",
+        "lat": 41.76,
+        "lng": -124.2,
+        "kind": "resupply",
+        "mile": 30,
+        "note": "Redwood coast grocery."
+      },
+      {
+        "id": "sf-cct",
+        "name": "San Francisco, CA",
+        "lat": 37.81,
+        "lng": -122.48,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Golden Gate and full city services."
+      },
+      {
+        "id": "santa-barbara",
+        "name": "Santa Barbara, CA",
+        "lat": 34.42,
+        "lng": -119.7,
+        "kind": "resupply",
+        "mile": 800,
+        "note": "South-coast resupply."
+      },
+      {
+        "id": "mexico-cct",
+        "name": "Border Field State Park",
+        "lat": 32.53,
+        "lng": -117.12,
+        "kind": "highlight",
+        "mile": 1200,
+        "note": "Southern terminus at the Mexico line."
+      }
+    ]
+  },
+  {
+    "trailId": "natchez",
+    "synopsis": "The National Park Service Natchez Trace Parkway page covers the Natchez Trace National Scenic Trail segments and town services along the Parkway.",
+    "bestSeason": "October to April",
+    "typicalDuration": "3 to 5 weeks if walking the Parkway corridor",
+    "sourceName": "Natchez Trace Parkway, National Park Service",
+    "sourceUrl": "https://www.nps.gov/natr/",
+    "stops": [
+      {
+        "id": "nashville",
+        "name": "Nashville, TN",
+        "lat": 36.16,
+        "lng": -86.78,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern Parkway end. Full city services."
+      },
+      {
+        "id": "tupelo",
+        "name": "Tupelo, MS",
+        "lat": 34.26,
+        "lng": -88.7,
+        "kind": "resupply",
+        "mile": 300,
+        "note": "Visitor center and grocery."
+      },
+      {
+        "id": "jackson",
+        "name": "Jackson, MS",
+        "lat": 32.3,
+        "lng": -90.18,
+        "kind": "resupply",
+        "mile": 450,
+        "note": "Capital-city resupply."
+      },
+      {
+        "id": "natchez",
+        "name": "Natchez, MS",
+        "lat": 31.56,
+        "lng": -91.4,
+        "kind": "highlight",
+        "mile": 695,
+        "note": "Southern terminus on the Mississippi River."
+      }
+    ]
+  },
+  {
+    "trailId": "teararoa",
+    "synopsis": "Te Araroa Trust publishes official trail notes, maps, and the free Trail App covering water, huts, towns, and hazards from Cape Reinga to Bluff.",
+    "bestSeason": "October to April (southbound notes are the official direction)",
+    "typicalDuration": "3 to 5 months",
+    "sourceName": "Te Araroa Trust",
+    "sourceUrl": "https://www.teararoa.org.nz/notes-and-maps/",
+    "stops": [
+      {
+        "id": "reinga",
+        "name": "Cape Reinga",
+        "lat": -34.43,
+        "lng": 172.68,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern terminus. Official notes start here for southbound walkers."
+      },
+      {
+        "id": "auckland",
+        "name": "Auckland",
+        "lat": -36.85,
+        "lng": 174.76,
+        "kind": "resupply",
+        "mile": 300,
+        "note": "Largest city resupply on the North Island."
+      },
+      {
+        "id": "wellington",
+        "name": "Wellington",
+        "lat": -41.29,
+        "lng": 174.78,
+        "kind": "resupply",
+        "mile": 900,
+        "note": "Ferry to the South Island. Full services."
+      },
+      {
+        "id": "queenstown",
+        "name": "Queenstown / Wanaka area",
+        "lat": -45.03,
+        "lng": 168.66,
+        "kind": "resupply",
+        "mile": 1600,
+        "note": "Southern Alps resupply. Check alpine notes in the app."
+      },
+      {
+        "id": "bluff",
+        "name": "Bluff",
+        "lat": -46.6,
+        "lng": 168.33,
+        "kind": "highlight",
+        "mile": 1864,
+        "note": "Southern terminus of Te Araroa."
+      }
+    ]
+  },
+  {
+    "trailId": "nakasendo",
+    "synopsis": "The Nakasendo is the historic Kyoto-Tokyo post road. The Japan National Tourism Organization and Magome-Tsumago notes are the usual walking guides for the preserved Kiso Valley stages.",
+    "bestSeason": "April to June, September to November",
+    "typicalDuration": "10 to 14 days for the classic Kiso walk, longer for Kyoto to Tokyo",
+    "sourceName": "JNTO Nakasendo walking notes",
+    "sourceUrl": "https://www.japan.travel/en/spot/2076/",
+    "stops": [
+      {
+        "id": "kyoto",
+        "name": "Kyoto",
+        "lat": 35.01,
+        "lng": 135.77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western historic terminus."
+      },
+      {
+        "id": "magome",
+        "name": "Magome-juku",
+        "lat": 35.53,
+        "lng": 137.53,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Preserved post town. Inns and shops."
+      },
+      {
+        "id": "tsumago",
+        "name": "Tsumago-juku",
+        "lat": 35.58,
+        "lng": 137.6,
+        "kind": "resupply",
+        "mile": 188,
+        "note": "Linked to Magome by the most walked stage."
+      },
+      {
+        "id": "narai",
+        "name": "Narai-juku",
+        "lat": 35.97,
+        "lng": 137.86,
+        "kind": "resupply",
+        "mile": 230,
+        "note": "Kiso valley town with lodging."
+      },
+      {
+        "id": "tokyo",
+        "name": "Nihonbashi, Tokyo",
+        "lat": 35.68,
+        "lng": 139.77,
+        "kind": "highlight",
+        "mile": 332,
+        "note": "Eastern historic terminus."
+      }
+    ]
+  },
+  {
+    "trailId": "japan-alps",
+    "synopsis": "The Kamikochi to Tateyama alpine traverse is covered by Chubu Sangaku National Park and the Tateyama-Kurobe Alpine Route hiking notes, including hut bookings.",
+    "bestSeason": "July to September",
+    "typicalDuration": "4 to 8 days",
+    "sourceName": "Kamikochi / Chubu Sangaku National Park",
+    "sourceUrl": "https://www.kamikochi.org/plan/hiking/",
+    "stops": [
+      {
+        "id": "kamikochi",
+        "name": "Kamikochi",
+        "lat": 36.25,
+        "lng": 137.65,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern trailhead. Bus access and visitor center."
+      },
+      {
+        "id": "yari",
+        "name": "Yarigatake area huts",
+        "lat": 36.34,
+        "lng": 137.65,
+        "kind": "water",
+        "mile": 25,
+        "note": "Mountain huts with paid lodging and water."
+      },
+      {
+        "id": "tateyama",
+        "name": "Tateyama",
+        "lat": 36.58,
+        "lng": 137.6,
+        "kind": "highlight",
+        "mile": 80,
+        "note": "Northern alpine finish. Cable car and hut services in season."
+      }
+    ]
+  },
+  {
+    "trailId": "tmb",
+    "synopsis": "The official Tour du Mont Blanc site and national park pages in France, Italy, and Switzerland cover stages, refuges, and the conventional counterclockwise circuit from Les Houches.",
+    "bestSeason": "late June to mid-September",
+    "typicalDuration": "7 to 11 days",
+    "sourceName": "Tour du Mont Blanc official stages",
+    "sourceUrl": "https://www.autourdumontblanc.com/en/",
+    "stops": [
+      {
+        "id": "houches",
+        "name": "Les Houches, France",
+        "lat": 45.89,
+        "lng": 6.8,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual start and finish of the circuit."
+      },
+      {
+        "id": "chamonix",
+        "name": "Chamonix",
+        "lat": 45.92,
+        "lng": 6.87,
+        "kind": "resupply",
+        "mile": 8,
+        "note": "Full grocery and gear. Many hikers sleep here night one."
+      },
+      {
+        "id": "courmayeur",
+        "name": "Courmayeur, Italy",
+        "lat": 45.79,
+        "lng": 6.97,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Italian valley town. Half-way resupply."
+      },
+      {
+        "id": "champex",
+        "name": "Champex-Lac, Switzerland",
+        "lat": 46.03,
+        "lng": 7.12,
+        "kind": "resupply",
+        "mile": 70,
+        "note": "Swiss lake village with shops and buses."
+      },
+      {
+        "id": "houches-end",
+        "name": "Les Houches finish",
+        "lat": 45.89,
+        "lng": 6.8,
+        "kind": "highlight",
+        "mile": 105,
+        "note": "Return to the Chamonix valley."
+      }
+    ]
+  },
+  {
+    "trailId": "camino",
+    "synopsis": "The Government of Galicia and the Cathedral of Santiago publish the official Camino Francés stages from Saint-Jean-Pied-de-Port to Santiago de Compostela.",
+    "bestSeason": "April to October",
+    "typicalDuration": "30 to 35 days",
+    "sourceName": "Camino de Santiago, Xunta de Galicia",
+    "sourceUrl": "https://www.caminodesantiago.gal/en/beginning/the-ways/french-way",
+    "stops": [
+      {
+        "id": "sjp",
+        "name": "Saint-Jean-Pied-de-Port",
+        "lat": 43.16,
+        "lng": -1.24,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Traditional start in France. Credential and pilgrim office."
+      },
+      {
+        "id": "pamplona",
+        "name": "Pamplona",
+        "lat": 42.81,
+        "lng": -1.64,
+        "kind": "resupply",
+        "mile": 47,
+        "note": "First major Spanish city resupply."
+      },
+      {
+        "id": "burgos",
+        "name": "Burgos",
+        "lat": 42.34,
+        "lng": -3.7,
+        "kind": "resupply",
+        "mile": 170,
+        "note": "Meseta gateway. Full services."
+      },
+      {
+        "id": "leon",
+        "name": "León",
+        "lat": 42.6,
+        "lng": -5.57,
+        "kind": "resupply",
+        "mile": 270,
+        "note": "Cathedral city. Grocery and albergues."
+      },
+      {
+        "id": "sarria",
+        "name": "Sarria",
+        "lat": 42.78,
+        "lng": -7.41,
+        "kind": "resupply",
+        "mile": 430,
+        "note": "Last 100 km credential start for many."
+      },
+      {
+        "id": "santiago",
+        "name": "Santiago de Compostela",
+        "lat": 42.88,
+        "lng": -8.54,
+        "kind": "highlight",
+        "mile": 490,
+        "note": "Cathedral finish. Compostela office."
+      }
+    ]
+  },
+  {
+    "trailId": "camino-pt",
+    "synopsis": "Portuguese tourism and the Xunta publish the Camino Portugués from Lisbon or Porto to Santiago.",
+    "bestSeason": "April to October",
+    "typicalDuration": "10 to 25 days depending on start",
+    "sourceName": "Camino Português, Xunta de Galicia",
+    "sourceUrl": "https://www.caminodesantiago.gal/en/beginning/the-ways/portuguese-way",
+    "stops": [
+      {
+        "id": "lisbon",
+        "name": "Lisbon",
+        "lat": 38.72,
+        "lng": -9.14,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern start of the full Portuguese Way."
+      },
+      {
+        "id": "porto",
+        "name": "Porto",
+        "lat": 41.15,
+        "lng": -8.61,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "Most common start. Full city services."
+      },
+      {
+        "id": "tui",
+        "name": "Tui",
+        "lat": 42.05,
+        "lng": -8.64,
+        "kind": "resupply",
+        "mile": 300,
+        "note": "Spanish border. Last 100 km from here."
+      },
+      {
+        "id": "santiago-pt",
+        "name": "Santiago de Compostela",
+        "lat": 42.88,
+        "lng": -8.54,
+        "kind": "highlight",
+        "mile": 385,
+        "note": "Shared finish with the French Way."
+      }
+    ]
+  },
+  {
+    "trailId": "camino-norte",
+    "synopsis": "The Northern Way is an official Jacobean route along the Bay of Biscay, documented by the Xunta de Galicia and regional tourism boards.",
+    "bestSeason": "May to September",
+    "typicalDuration": "30 to 35 days",
+    "sourceName": "Camino del Norte, Xunta de Galicia",
+    "sourceUrl": "https://www.caminodesantiago.gal/en/beginning/the-ways/northern-way",
+    "stops": [
+      {
+        "id": "irun",
+        "name": "Irún",
+        "lat": 43.34,
+        "lng": -1.79,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual start on the French border."
+      },
+      {
+        "id": "bilbao",
+        "name": "Bilbao",
+        "lat": 43.26,
+        "lng": -2.93,
+        "kind": "resupply",
+        "mile": 90,
+        "note": "Basque city resupply."
+      },
+      {
+        "id": "santander",
+        "name": "Santander",
+        "lat": 43.46,
+        "lng": -3.8,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Cantabrian capital."
+      },
+      {
+        "id": "gijon",
+        "name": "Gijón / Avilés area",
+        "lat": 43.54,
+        "lng": -5.66,
+        "kind": "resupply",
+        "mile": 300,
+        "note": "Asturias coast resupply."
+      },
+      {
+        "id": "santiago-n",
+        "name": "Santiago de Compostela",
+        "lat": 42.88,
+        "lng": -8.54,
+        "kind": "highlight",
+        "mile": 510,
+        "note": "Finish after joining inland routes."
+      }
+    ]
+  },
+  {
+    "trailId": "via-francigena",
+    "synopsis": "The European Association of the Via Francigena Ways publishes official stage notes from Canterbury to Rome.",
+    "bestSeason": "April to October",
+    "typicalDuration": "70 to 90 days for the full historic way",
+    "sourceName": "Via Francigena official stages",
+    "sourceUrl": "https://www.viefrancigene.org/en/",
+    "stops": [
+      {
+        "id": "canterbury",
+        "name": "Canterbury",
+        "lat": 51.28,
+        "lng": 1.08,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "English start at the cathedral."
+      },
+      {
+        "id": "lausanne",
+        "name": "Lausanne",
+        "lat": 46.52,
+        "lng": 6.63,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Lake Geneva city before the Great St Bernard."
+      },
+      {
+        "id": "lucca",
+        "name": "Lucca",
+        "lat": 43.84,
+        "lng": 10.5,
+        "kind": "resupply",
+        "mile": 1000,
+        "note": "Tuscany resupply on the Italian stages."
+      },
+      {
+        "id": "rome",
+        "name": "Rome / St Peter’s",
+        "lat": 41.9,
+        "lng": 12.46,
+        "kind": "highlight",
+        "mile": 1250,
+        "note": "Vatican finish of the Via Francigena."
+      }
+    ]
+  },
+  {
+    "trailId": "gr20",
+    "synopsis": "The Parc Naturel Régional de Corse publishes GR20 / Fra Li Monti notes. Refuges must be booked in season.",
+    "bestSeason": "June to September",
+    "typicalDuration": "12 to 16 days",
+    "sourceName": "Parc Naturel Régional de Corse, GR20",
+    "sourceUrl": "https://www.pnr.corsica/",
+    "stops": [
+      {
+        "id": "calenzana",
+        "name": "Calenzana",
+        "lat": 42.51,
+        "lng": 8.86,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start of the conventional north-south hike."
+      },
+      {
+        "id": "asinao",
+        "name": "Refuge d’Asinao area",
+        "lat": 41.86,
+        "lng": 9.21,
+        "kind": "water",
+        "mile": 80,
+        "note": "Southern high refuges. Carry cash for hut meals."
+      },
+      {
+        "id": "conca",
+        "name": "Conca",
+        "lat": 41.73,
+        "lng": 9.33,
+        "kind": "highlight",
+        "mile": 112,
+        "note": "Southern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "whw",
+    "synopsis": "The official West Highland Way site lists the eight stages from Milngavie to Fort William with distances and GPS tracks.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 8 days",
+    "sourceName": "West Highland Way",
+    "sourceUrl": "https://www.westhighlandway.org/the-route/",
+    "stops": [
+      {
+        "id": "milngavie",
+        "name": "Milngavie",
+        "lat": 55.94,
+        "lng": -4.32,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Official southern start, 30 minutes from Glasgow."
+      },
+      {
+        "id": "rowardennan",
+        "name": "Rowardennan",
+        "lat": 56.14,
+        "lng": -4.64,
+        "kind": "resupply",
+        "mile": 27,
+        "note": "Loch Lomond hotel and water."
+      },
+      {
+        "id": "tyndrum",
+        "name": "Tyndrum",
+        "lat": 56.43,
+        "lng": -4.71,
+        "kind": "resupply",
+        "mile": 53,
+        "note": "Classic resupply and bunkhouse stop."
+      },
+      {
+        "id": "kinlochleven",
+        "name": "Kinlochleven",
+        "lat": 56.71,
+        "lng": -4.96,
+        "kind": "resupply",
+        "mile": 81,
+        "note": "Last village before the Devil’s Staircase finish."
+      },
+      {
+        "id": "fort-william",
+        "name": "Fort William",
+        "lat": 56.82,
+        "lng": -5.11,
+        "kind": "highlight",
+        "mile": 96,
+        "note": "Official northern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "pennine",
+    "synopsis": "National Trails UK publishes the official Pennine Way page from Edale to Kirk Yetholm, with accommodation and transport notes.",
+    "bestSeason": "May to September",
+    "typicalDuration": "16 to 19 days",
+    "sourceName": "National Trails, Pennine Way",
+    "sourceUrl": "https://www.nationaltrail.co.uk/en_GB/trails/pennine-way/",
+    "stops": [
+      {
+        "id": "edale",
+        "name": "Edale",
+        "lat": 53.37,
+        "lng": -1.82,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern start in the Peak District."
+      },
+      {
+        "id": "haworth",
+        "name": "Haworth / Hebden area",
+        "lat": 53.83,
+        "lng": -1.96,
+        "kind": "resupply",
+        "mile": 45,
+        "note": "Yorkshire mill-town services."
+      },
+      {
+        "id": "dufton",
+        "name": "Dufton",
+        "lat": 54.57,
+        "lng": -2.48,
+        "kind": "resupply",
+        "mile": 160,
+        "note": "Eden Valley village before Cross Fell."
+      },
+      {
+        "id": "once-brewed",
+        "name": "Once Brewed / Hadrian’s Wall",
+        "lat": 55,
+        "lng": -2.39,
+        "kind": "resupply",
+        "mile": 200,
+        "note": "Wall crossing with youth hostel and shop."
+      },
+      {
+        "id": "yetholm",
+        "name": "Kirk Yetholm",
+        "lat": 55.55,
+        "lng": -2.28,
+        "kind": "highlight",
+        "mile": 268,
+        "note": "Scottish Borders finish."
+      }
+    ]
+  },
+  {
+    "trailId": "swcp",
+    "synopsis": "The South West Coast Path Association publishes the official 630 mi guide from Minehead to Poole Harbour.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "South West Coast Path Association",
+    "sourceUrl": "https://www.southwestcoastpath.org.uk/",
+    "stops": [
+      {
+        "id": "minehead",
+        "name": "Minehead",
+        "lat": 51.2,
+        "lng": -3.47,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Official northern / western start in Somerset."
+      },
+      {
+        "id": "padstow",
+        "name": "Padstow",
+        "lat": 50.54,
+        "lng": -4.94,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "North Cornwall town."
+      },
+      {
+        "id": "landsend",
+        "name": "Land’s End",
+        "lat": 50.07,
+        "lng": -5.72,
+        "kind": "highlight",
+        "mile": 320,
+        "note": "Westernmost English headland."
+      },
+      {
+        "id": "plymouth",
+        "name": "Plymouth",
+        "lat": 50.37,
+        "lng": -4.14,
+        "kind": "resupply",
+        "mile": 450,
+        "note": "South Devon city resupply."
+      },
+      {
+        "id": "poole",
+        "name": "Poole Harbour / South Haven Point",
+        "lat": 50.68,
+        "lng": -1.95,
+        "kind": "highlight",
+        "mile": 630,
+        "note": "Official finish in Dorset."
+      }
+    ]
+  },
+  {
+    "trailId": "bibbulmun",
+    "synopsis": "The Bibbulmun Track Foundation publishes section guidebooks and Track Town notes from Kalamunda to Albany.",
+    "bestSeason": "April to November",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "Bibbulmun Track Foundation",
+    "sourceUrl": "https://www.bibbulmuntrack.org.au/the-track/",
+    "stops": [
+      {
+        "id": "kalamunda",
+        "name": "Kalamunda",
+        "lat": -31.97,
+        "lng": 116.06,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start in the Perth Hills."
+      },
+      {
+        "id": "dwellingup",
+        "name": "Dwellingup",
+        "lat": -32.71,
+        "lng": 116.06,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Official Track Town."
+      },
+      {
+        "id": "pemberton",
+        "name": "Pemberton",
+        "lat": -34.44,
+        "lng": 116.03,
+        "kind": "resupply",
+        "mile": 350,
+        "note": "Karri forest town."
+      },
+      {
+        "id": "walpole",
+        "name": "Walpole",
+        "lat": -34.98,
+        "lng": 116.73,
+        "kind": "resupply",
+        "mile": 480,
+        "note": "Tingle forest resupply."
+      },
+      {
+        "id": "albany",
+        "name": "Albany",
+        "lat": -35.03,
+        "lng": 117.88,
+        "kind": "highlight",
+        "mile": 620,
+        "note": "Southern terminus on the coast."
+      }
+    ]
+  },
+  {
+    "trailId": "kungsleden",
+    "synopsis": "The Swedish Tourist Association (STF) publishes official Kungsleden hut and stage notes from Abisko to Hemavan.",
+    "bestSeason": "July to September",
+    "typicalDuration": "3 to 4 weeks for the full trail",
+    "sourceName": "STF Kungsleden",
+    "sourceUrl": "https://www.swedishtouristassociation.com/areas/kungsleden/",
+    "stops": [
+      {
+        "id": "abisko",
+        "name": "Abisko",
+        "lat": 68.36,
+        "lng": 18.78,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start. STF mountain station."
+      },
+      {
+        "id": "kebnekaise",
+        "name": "Kebnekaise / Nikkaluokta access",
+        "lat": 67.9,
+        "lng": 18.53,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Side trail to Sweden’s high peak and a mountain station."
+      },
+      {
+        "id": "kvikkjokk",
+        "name": "Kvikkjokk",
+        "lat": 66.95,
+        "lng": 17.72,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Mid-trail village with STF hut."
+      },
+      {
+        "id": "hemavan",
+        "name": "Hemavan",
+        "lat": 65.82,
+        "lng": 15.09,
+        "kind": "highlight",
+        "mile": 270,
+        "note": "Southern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "great-himalaya",
+    "synopsis": "The Great Himalaya Trail is documented by the Great Himalaya Trails office in Nepal, covering the high and low routes across the country.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "3 to 5 months for a Nepal high-route crossing",
+    "sourceName": "Great Himalaya Trails",
+    "sourceUrl": "https://www.greathimalayatrails.com/",
+    "stops": [
+      {
+        "id": "hilsa",
+        "name": "Hilsa / Humla",
+        "lat": 30.15,
+        "lng": 81.6,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Far-west access toward the high route."
+      },
+      {
+        "id": "jomsom",
+        "name": "Jomsom / Mustang",
+        "lat": 28.78,
+        "lng": 83.73,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Kaligandaki resupply with flights and shops."
+      },
+      {
+        "id": "namche",
+        "name": "Namche Bazaar",
+        "lat": 27.81,
+        "lng": 86.71,
+        "kind": "resupply",
+        "mile": 800,
+        "note": "Khumbu hub. Permits and gear."
+      },
+      {
+        "id": "kanchenjunga",
+        "name": "Kanchenjunga region",
+        "lat": 27.7,
+        "lng": 88,
+        "kind": "highlight",
+        "mile": 1050,
+        "note": "Far-east high-route country."
+      }
+    ]
+  },
+  {
+    "trailId": "gpt",
+    "synopsis": "Jan’s Hut and the GPT community publish the Greater Patagonian Trail planning files, including GPT sections from central Chile into Patagonia.",
+    "bestSeason": "December to March",
+    "typicalDuration": "A full thru-hike is a season or more",
+    "sourceName": "Greater Patagonian Trail",
+    "sourceUrl": "https://www.greaterpatagoniantrail.org/",
+    "stops": [
+      {
+        "id": "santiago-andes",
+        "name": "Santiago Andes access",
+        "lat": -33.4,
+        "lng": -70,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern planning start in central Chile."
+      },
+      {
+        "id": "pucon",
+        "name": "Pucón",
+        "lat": -39.28,
+        "lng": -71.98,
+        "kind": "resupply",
+        "mile": 500,
+        "note": "Lakes district town."
+      },
+      {
+        "id": "coihaique",
+        "name": "Coyhaique",
+        "lat": -45.57,
+        "lng": -72.07,
+        "kind": "resupply",
+        "mile": 1200,
+        "note": "Aysén regional capital."
+      },
+      {
+        "id": "villa-ohiggins",
+        "name": "Villa O’Higgins",
+        "lat": -48.47,
+        "lng": -72.56,
+        "kind": "resupply",
+        "mile": 1600,
+        "note": "Carretera Austral south. Ferry logistics."
+      }
+    ]
+  },
+  {
+    "trailId": "israel-nt",
+    "synopsis": "The Israel Trails Committee / SPNI publishes the official Israel National Trail maps from Dan to Eilat.",
+    "bestSeason": "February to May, October to December",
+    "typicalDuration": "45 to 60 days",
+    "sourceName": "Israel National Trail (SPNI)",
+    "sourceUrl": "https://www.israeltrail.net/",
+    "stops": [
+      {
+        "id": "dan",
+        "name": "Tel Dan / Kiryat Shmona area",
+        "lat": 33.25,
+        "lng": 35.65,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern terminus."
+      },
+      {
+        "id": "haifa",
+        "name": "Haifa",
+        "lat": 32.8,
+        "lng": 34.99,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Coastal city resupply."
+      },
+      {
+        "id": "arad",
+        "name": "Arad",
+        "lat": 31.26,
+        "lng": 35.21,
+        "kind": "resupply",
+        "mile": 450,
+        "note": "Negev gateway."
+      },
+      {
+        "id": "eilat",
+        "name": "Eilat",
+        "lat": 29.55,
+        "lng": 34.95,
+        "kind": "highlight",
+        "mile": 680,
+        "note": "Red Sea southern terminus."
+      }
+    ]
+  },
+  {
+    "trailId": "jordan-trail",
+    "synopsis": "The Jordan Trail Association publishes official stage notes from Umm Qais to Aqaba, including Petra.",
+    "bestSeason": "February to April, October to November",
+    "typicalDuration": "40 to 45 days",
+    "sourceName": "Jordan Trail Association",
+    "sourceUrl": "https://www.jordantrail.org/",
+    "stops": [
+      {
+        "id": "umm-qais",
+        "name": "Umm Qais",
+        "lat": 32.65,
+        "lng": 35.68,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start overlooking the Sea of Galilee."
+      },
+      {
+        "id": "ajloun",
+        "name": "Ajloun",
+        "lat": 32.33,
+        "lng": 35.75,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Forest highlands town."
+      },
+      {
+        "id": "petra",
+        "name": "Petra",
+        "lat": 30.32,
+        "lng": 35.44,
+        "kind": "highlight",
+        "mile": 300,
+        "note": "Nabataean city. Ticketed site on the trail."
+      },
+      {
+        "id": "aqaba",
+        "name": "Aqaba",
+        "lat": 29.53,
+        "lng": 35,
+        "kind": "highlight",
+        "mile": 420,
+        "note": "Red Sea finish."
+      }
+    ]
+  },
+  {
+    "trailId": "get",
+    "synopsis": "The Grand Enchantment Trail is documented by Brett Tucker’s official GET notes linking Phoenix to Albuquerque across Arizona and New Mexico.",
+    "bestSeason": "March to May, September to November",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "Grand Enchantment Trail",
+    "sourceUrl": "https://www.simblissity.net/get/",
+    "stops": [
+      {
+        "id": "phoenix",
+        "name": "Superstition / Phoenix access",
+        "lat": 33.45,
+        "lng": -111.5,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western desert start. Cache water."
+      },
+      {
+        "id": "safford",
+        "name": "Safford, AZ",
+        "lat": 32.83,
+        "lng": -109.71,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Gila Valley grocery."
+      },
+      {
+        "id": "silver-city",
+        "name": "Silver City, NM",
+        "lat": 32.77,
+        "lng": -108.28,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "CDT town. Full services."
+      },
+      {
+        "id": "albuquerque",
+        "name": "Albuquerque, NM",
+        "lat": 35.08,
+        "lng": -106.65,
+        "kind": "highlight",
+        "mile": 770,
+        "note": "Eastern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "ect",
+    "synopsis": "The Eastern Continental Trail is a composite thru-hike using the Florida Trail, Pinhoti, AT, and International Appalachian Trail. Plan from each trail’s official guide.",
+    "bestSeason": "Staggered by latitude. Florida in winter, Maine in summer",
+    "typicalDuration": "A calendar year for many thru-hikers",
+    "sourceName": "Eastern Continental Trail overview",
+    "sourceUrl": "https://appalachiantrail.org/explore/hike-the-a-t/",
+    "stops": [
+      {
+        "id": "key-west",
+        "name": "Key West, FL",
+        "lat": 24.55,
+        "lng": -81.78,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern ocean start used by ECT hikers."
+      },
+      {
+        "id": "springer-ect",
+        "name": "Springer Mountain, GA",
+        "lat": 34.63,
+        "lng": -84.19,
+        "kind": "highlight",
+        "mile": 1400,
+        "note": "Join the Appalachian Trail."
+      },
+      {
+        "id": "katahdin-ect",
+        "name": "Katahdin, ME",
+        "lat": 45.9,
+        "lng": -68.92,
+        "kind": "highlight",
+        "mile": 3600,
+        "note": "AT northern terminus, then the IAT."
+      },
+      {
+        "id": "gaspe-ect",
+        "name": "Cap Gaspé, QC",
+        "lat": 48.75,
+        "lng": -64.16,
+        "kind": "highlight",
+        "mile": 5400,
+        "note": "IAT finish of the ECT."
+      }
+    ]
+  },
+  {
+    "trailId": "gr5",
+    "synopsis": "The GR5 / Grande Traversée des Alpes is documented by the French Fédération Française de la Randonnée Pédestre from Holland to the Mediterranean.",
+    "bestSeason": "June to September in the Alps",
+    "typicalDuration": "2 to 3 months for the alpine section",
+    "sourceName": "FFRandonnée GR5",
+    "sourceUrl": "https://www.ffrandonnee.fr/",
+    "stops": [
+      {
+        "id": "hook",
+        "name": "Hook of Holland",
+        "lat": 51.98,
+        "lng": 4.13,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start of the full GR5."
+      },
+      {
+        "id": "chamonix-gr5",
+        "name": "Chamonix",
+        "lat": 45.92,
+        "lng": 6.87,
+        "kind": "resupply",
+        "mile": 1200,
+        "note": "Alps resupply on the GTA."
+      },
+      {
+        "id": "nice",
+        "name": "Nice",
+        "lat": 43.7,
+        "lng": 7.27,
+        "kind": "highlight",
+        "mile": 1600,
+        "note": "Mediterranean finish."
+      }
+    ]
+  },
+  {
+    "trailId": "gr10",
+    "synopsis": "The French Pyrenean GR10 is covered by FFRP topos from Hendaye to Banyuls-sur-Mer.",
+    "bestSeason": "June to September",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "FFRandonnée GR10",
+    "sourceUrl": "https://www.ffrandonnee.fr/",
+    "stops": [
+      {
+        "id": "hendaye",
+        "name": "Hendaye",
+        "lat": 43.36,
+        "lng": -1.77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Atlantic start."
+      },
+      {
+        "id": "bareges",
+        "name": "Barèges / Luz",
+        "lat": 42.9,
+        "lng": 0,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "High Pyrenees town."
+      },
+      {
+        "id": "banyuls",
+        "name": "Banyuls-sur-Mer",
+        "lat": 42.48,
+        "lng": 3.13,
+        "kind": "highlight",
+        "mile": 540,
+        "note": "Mediterranean finish."
+      }
+    ]
+  },
+  {
+    "trailId": "gr11",
+    "synopsis": "The Spanish Senda Pirenaica (GR11) is documented by FEDME and regional federations from the Atlantic to Cap de Creus.",
+    "bestSeason": "June to September",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "FEDME GR11",
+    "sourceUrl": "https://www.fedme.es/",
+    "stops": [
+      {
+        "id": "higuer",
+        "name": "Cape Higuer",
+        "lat": 43.39,
+        "lng": -1.79,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Atlantic start."
+      },
+      {
+        "id": "jaca",
+        "name": "Jaca",
+        "lat": 42.57,
+        "lng": -0.55,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Aragonese Pyrenees town."
+      },
+      {
+        "id": "creus",
+        "name": "Cap de Creus",
+        "lat": 42.32,
+        "lng": 3.32,
+        "kind": "highlight",
+        "mile": 500,
+        "note": "Mediterranean finish."
+      }
+    ]
+  },
+  {
+    "trailId": "hrp",
+    "synopsis": "The Haute Randonnée Pyrénéenne is a high-level traverse documented in Georges Véron’s HRP notes and Pyrenean park pages.",
+    "bestSeason": "July to September",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "HRP / Pyrenees National Park notes",
+    "sourceUrl": "https://www.pyrenees-parcnational.fr/",
+    "stops": [
+      {
+        "id": "hendaye-hrp",
+        "name": "Hendaye",
+        "lat": 43.36,
+        "lng": -1.77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual western start."
+      },
+      {
+        "id": "gavarnie",
+        "name": "Gavarnie",
+        "lat": 42.73,
+        "lng": -0.01,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Cirque village and park services."
+      },
+      {
+        "id": "banyuls-hrp",
+        "name": "Banyuls-sur-Mer",
+        "lat": 42.48,
+        "lng": 3.13,
+        "kind": "highlight",
+        "mile": 500,
+        "note": "Eastern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "c2c",
+    "synopsis": "Wainwright’s Coast to Coast is now a National Trail in development. National Trails UK and the Wainwright Society publish route notes from St Bees to Robin Hood’s Bay.",
+    "bestSeason": "May to September",
+    "typicalDuration": "12 to 16 days",
+    "sourceName": "Wainwright Coast to Coast",
+    "sourceUrl": "https://www.wainwright.org.uk/coast-to-coast/",
+    "stops": [
+      {
+        "id": "stbees",
+        "name": "St Bees",
+        "lat": 54.49,
+        "lng": -3.61,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Irish Sea start. Dip your boots."
+      },
+      {
+        "id": "richmond",
+        "name": "Richmond",
+        "lat": 54.4,
+        "lng": -1.74,
+        "kind": "resupply",
+        "mile": 100,
+        "note": "Yorkshire town after the Dales."
+      },
+      {
+        "id": "rhb",
+        "name": "Robin Hood's Bay",
+        "lat": 54.43,
+        "lng": -0.53,
+        "kind": "highlight",
+        "mile": 182,
+        "note": "North Sea finish."
+      }
+    ]
+  },
+  {
+    "trailId": "cape-wrath",
+    "synopsis": "WalkHighlands and the Cape Wrath Trail community document this unmarked 230 mi walk from Fort William to Cape Wrath.",
+    "bestSeason": "May to September",
+    "typicalDuration": "2 to 3 weeks",
+    "sourceName": "WalkHighlands Cape Wrath Trail",
+    "sourceUrl": "https://www.walkhighlands.co.uk/cape-wrath-trail/",
+    "stops": [
+      {
+        "id": "fort-william-cwt",
+        "name": "Fort William",
+        "lat": 56.82,
+        "lng": -5.1,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual southern start."
+      },
+      {
+        "id": "shiel",
+        "name": "Shiel Bridge / Glen Affric access",
+        "lat": 57.22,
+        "lng": -5.42,
+        "kind": "resupply",
+        "mile": 70,
+        "note": "Limited shops. Plan food."
+      },
+      {
+        "id": "durness",
+        "name": "Durness / Cape Wrath ferry",
+        "lat": 58.57,
+        "lng": -4.75,
+        "kind": "resupply",
+        "mile": 220,
+        "note": "Minibus and ferry to the lighthouse."
+      },
+      {
+        "id": "cape-wrath-lh",
+        "name": "Cape Wrath lighthouse",
+        "lat": 58.63,
+        "lng": -4.99,
+        "kind": "highlight",
+        "mile": 230,
+        "note": "Northwestern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "southern-upland",
+    "synopsis": "Scotland’s Southern Upland Way is an official long-distance route from Portpatrick to Cockburnspath, with notes on the WalkHighlands and South of Scotland pages.",
+    "bestSeason": "April to October",
+    "typicalDuration": "12 to 16 days",
+    "sourceName": "Southern Upland Way",
+    "sourceUrl": "https://www.walkhighlands.co.uk/southern-upland-way/",
+    "stops": [
+      {
+        "id": "portpatrick",
+        "name": "Portpatrick",
+        "lat": 54.84,
+        "lng": -5.12,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Irish Sea start."
+      },
+      {
+        "id": "moffat",
+        "name": "Moffat",
+        "lat": 55.33,
+        "lng": -3.44,
+        "kind": "resupply",
+        "mile": 110,
+        "note": "Mid-route town."
+      },
+      {
+        "id": "cockburnspath",
+        "name": "Cockburnspath",
+        "lat": 55.93,
+        "lng": -2.35,
+        "kind": "highlight",
+        "mile": 214,
+        "note": "North Sea finish."
+      }
+    ]
+  },
+  {
+    "trailId": "hadrians",
+    "synopsis": "National Trails UK publishes Hadrian’s Wall Path from Wallsend to Bowness-on-Solway.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 8 days",
+    "sourceName": "Hadrian's Wall Path National Trail",
+    "sourceUrl": "https://www.nationaltrail.co.uk/en_GB/trails/hadrians-wall-path/",
+    "stops": [
+      {
+        "id": "wallsend",
+        "name": "Wallsend",
+        "lat": 54.99,
+        "lng": -1.53,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern start at Segedunum."
+      },
+      {
+        "id": "hexham",
+        "name": "Hexham / Once Brewed",
+        "lat": 54.97,
+        "lng": -2.1,
+        "kind": "resupply",
+        "mile": 35,
+        "note": "Central wall services."
+      },
+      {
+        "id": "bowness",
+        "name": "Bowness-on-Solway",
+        "lat": 54.95,
+        "lng": -3.21,
+        "kind": "highlight",
+        "mile": 84,
+        "note": "Solway Firth finish."
+      }
+    ]
+  },
+  {
+    "trailId": "kerry-way",
+    "synopsis": "Sport Ireland and Kerry tourism publish the Kerry Way loop around Ireland’s highest mountains.",
+    "bestSeason": "May to September",
+    "typicalDuration": "8 to 10 days",
+    "sourceName": "Kerry Way",
+    "sourceUrl": "https://www.irishtrails.ie/Trail/Kerry-Way/16/",
+    "stops": [
+      {
+        "id": "killarney",
+        "name": "Killarney",
+        "lat": 52.06,
+        "lng": -9.51,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual start and finish."
+      },
+      {
+        "id": "kenmare",
+        "name": "Kenmare",
+        "lat": 51.88,
+        "lng": -9.58,
+        "kind": "resupply",
+        "mile": 25,
+        "note": "South coast town."
+      },
+      {
+        "id": "dingle-side",
+        "name": "Glenbeigh / Cahersiveen area",
+        "lat": 51.95,
+        "lng": -10.22,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Iveragh Peninsula villages."
+      }
+    ]
+  },
+  {
+    "trailId": "laugavegur",
+    "synopsis": "Ferðafélag Íslands publishes the official Laugavegur hut trail from Landmannalaugar to Þórsmörk.",
+    "bestSeason": "late June to early September",
+    "typicalDuration": "3 to 4 days",
+    "sourceName": "Ferðafélag Íslands, Laugavegur",
+    "sourceUrl": "https://www.fi.is/en/hiking-trails/laugavegur",
+    "stops": [
+      {
+        "id": "landmannalaugar",
+        "name": "Landmannalaugar",
+        "lat": 63.99,
+        "lng": -19.06,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern hut and hot springs."
+      },
+      {
+        "id": "emstrur",
+        "name": "Emstrur huts",
+        "lat": 63.77,
+        "lng": -19.37,
+        "kind": "water",
+        "mile": 22,
+        "note": "Mid-trail huts. Book in season."
+      },
+      {
+        "id": "thorsmork",
+        "name": "Þórsmörk",
+        "lat": 63.68,
+        "lng": -19.51,
+        "kind": "highlight",
+        "mile": 34,
+        "note": "Southern finish. Bus out."
+      }
+    ]
+  },
+  {
+    "trailId": "arctic-circle",
+    "synopsis": "Visit Greenland and Sisimiut tourism publish Arctic Circle Trail notes between Kangerlussuaq and Sisimiut.",
+    "bestSeason": "July to August",
+    "typicalDuration": "7 to 10 days",
+    "sourceName": "Arctic Circle Trail, Visit Greenland",
+    "sourceUrl": "https://visitgreenland.com/things-to-do/arctic-circle-trail/",
+    "stops": [
+      {
+        "id": "kanger",
+        "name": "Kangerlussuaq",
+        "lat": 67.01,
+        "lng": -50.69,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Airport start. Last grocery."
+      },
+      {
+        "id": "sisimiut",
+        "name": "Sisimiut",
+        "lat": 66.94,
+        "lng": -53.67,
+        "kind": "highlight",
+        "mile": 100,
+        "note": "West-coast finish. Town services."
+      }
+    ]
+  },
+  {
+    "trailId": "av1",
+    "synopsis": "Club Alpino Italiano and Alta Via 1 hut pages cover the classic Dolomites traverse from Braies to Belluno.",
+    "bestSeason": "late June to September",
+    "typicalDuration": "8 to 10 days",
+    "sourceName": "Alta Via 1 Dolomiti",
+    "sourceUrl": "https://www.altaviadolomiti.it/",
+    "stops": [
+      {
+        "id": "braies",
+        "name": "Lago di Braies",
+        "lat": 46.69,
+        "lng": 12.08,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start."
+      },
+      {
+        "id": "lavaredo",
+        "name": "Tre Cime / Rifugio Auronzo area",
+        "lat": 46.62,
+        "lng": 12.3,
+        "kind": "resupply",
+        "mile": 20,
+        "note": "Hut meals. No full grocery."
+      },
+      {
+        "id": "belluno",
+        "name": "Belluno foothills",
+        "lat": 46.14,
+        "lng": 12.21,
+        "kind": "highlight",
+        "mile": 75,
+        "note": "Southern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "haute-route",
+    "synopsis": "The Walker's Haute Route from Chamonix to Zermatt is documented by Swiss and French alpine club stage notes and hut bookings.",
+    "bestSeason": "July to September",
+    "typicalDuration": "10 to 14 days",
+    "sourceName": "Walker's Haute Route",
+    "sourceUrl": "https://www.chamonix.net/english/summer/hiking/haute-route",
+    "stops": [
+      {
+        "id": "chamonix-hr",
+        "name": "Chamonix",
+        "lat": 45.92,
+        "lng": 6.87,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "French start."
+      },
+      {
+        "id": "arolla",
+        "name": "Arolla",
+        "lat": 46.02,
+        "lng": 7.48,
+        "kind": "resupply",
+        "mile": 70,
+        "note": "Valais village."
+      },
+      {
+        "id": "zermatt",
+        "name": "Zermatt",
+        "lat": 46.02,
+        "lng": 7.75,
+        "kind": "highlight",
+        "mile": 125,
+        "note": "Matterhorn finish. Car-free town."
+      }
+    ]
+  },
+  {
+    "trailId": "via-alpina",
+    "synopsis": "The Via Alpina red trail is the official five-country alpine walker route with stages on via-alpina.org.",
+    "bestSeason": "June to September",
+    "typicalDuration": "A full red-trail thru-hike is a long season",
+    "sourceName": "Via Alpina",
+    "sourceUrl": "https://via-alpina.org/",
+    "stops": [
+      {
+        "id": "trieste",
+        "name": "Trieste",
+        "lat": 45.65,
+        "lng": 13.77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Adriatic start of the red trail."
+      },
+      {
+        "id": "innsbruck",
+        "name": "Innsbruck area",
+        "lat": 47.27,
+        "lng": 11.39,
+        "kind": "resupply",
+        "mile": 500,
+        "note": "Tyrol city resupply."
+      },
+      {
+        "id": "monaco",
+        "name": "Monaco",
+        "lat": 43.73,
+        "lng": 7.42,
+        "kind": "highlight",
+        "mile": 1610,
+        "note": "Mediterranean finish."
+      }
+    ]
+  },
+  {
+    "trailId": "lycian",
+    "synopsis": "Culture Routes Society Turkey publishes the official Lycian Way culture route from Fethiye to near Antalya.",
+    "bestSeason": "February to May, September to November",
+    "typicalDuration": "4 to 5 weeks",
+    "sourceName": "Culture Routes in Turkey, Lycian Way",
+    "sourceUrl": "https://www.cultureroutesinturkey.com/lycian-way/",
+    "stops": [
+      {
+        "id": "fethiye",
+        "name": "Fethiye / Ovacık",
+        "lat": 36.62,
+        "lng": 29.12,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual western start."
+      },
+      {
+        "id": "kas",
+        "name": "Kaş",
+        "lat": 36.2,
+        "lng": 29.64,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Coastal town."
+      },
+      {
+        "id": "antalya",
+        "name": "Hisarçandır / Antalya access",
+        "lat": 36.82,
+        "lng": 30.6,
+        "kind": "highlight",
+        "mile": 335,
+        "note": "Eastern finish area."
+      }
+    ]
+  },
+  {
+    "trailId": "pob",
+    "synopsis": "Peaks of the Balkans is the official cross-border trail of Albania, Kosovo, and Montenegro, with a permit and stage booklet.",
+    "bestSeason": "June to September",
+    "typicalDuration": "10 to 13 days",
+    "sourceName": "Peaks of the Balkans",
+    "sourceUrl": "https://www.peaksofthebalkans.com/",
+    "stops": [
+      {
+        "id": "theth",
+        "name": "Theth, Albania",
+        "lat": 42.4,
+        "lng": 19.77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Popular start village."
+      },
+      {
+        "id": "valbona",
+        "name": "Valbona",
+        "lat": 42.45,
+        "lng": 19.89,
+        "kind": "resupply",
+        "mile": 12,
+        "note": "Valley guesthouses."
+      },
+      {
+        "id": "plav",
+        "name": "Plav, Montenegro",
+        "lat": 42.6,
+        "lng": 19.94,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Montenegrin town on the circuit."
+      }
+    ]
+  },
+  {
+    "trailId": "via-transilvanica",
+    "synopsis": "Tășuleasa Social publishes the official Via Transilvanica kilometre posts from Putna to Drobeta-Turnu Severin.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 10 weeks",
+    "sourceName": "Via Transilvanica",
+    "sourceUrl": "https://www.viatransilvanica.com/",
+    "stops": [
+      {
+        "id": "putna",
+        "name": "Putna",
+        "lat": 47.87,
+        "lng": 25.6,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start in Bucovina."
+      },
+      {
+        "id": "sighisoara",
+        "name": "Sighișoara",
+        "lat": 46.22,
+        "lng": 24.79,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Historic town resupply."
+      },
+      {
+        "id": "drobeta",
+        "name": "Drobeta-Turnu Severin",
+        "lat": 44.63,
+        "lng": 22.66,
+        "kind": "highlight",
+        "mile": 870,
+        "note": "Danube finish."
+      }
+    ]
+  },
+  {
+    "trailId": "stolav",
+    "synopsis": "Pilegrimsleden / National Pilgrim Centre Norway publishes St. Olav Ways from Oslo to Nidaros Cathedral in Trondheim.",
+    "bestSeason": "June to September",
+    "typicalDuration": "4 to 5 weeks from Oslo",
+    "sourceName": "St. Olav's Ways",
+    "sourceUrl": "https://pilegrimsleden.no/en",
+    "stops": [
+      {
+        "id": "oslo",
+        "name": "Oslo",
+        "lat": 59.91,
+        "lng": 10.75,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Gudbrandsdal start."
+      },
+      {
+        "id": "lillehammer",
+        "name": "Lillehammer",
+        "lat": 61.12,
+        "lng": 10.47,
+        "kind": "resupply",
+        "mile": 110,
+        "note": "Lake Mjøsa town."
+      },
+      {
+        "id": "trondheim",
+        "name": "Nidaros Cathedral, Trondheim",
+        "lat": 63.43,
+        "lng": 10.4,
+        "kind": "highlight",
+        "mile": 400,
+        "note": "Pilgrim finish."
+      }
+    ]
+  },
+  {
+    "trailId": "rota-vicentina",
+    "synopsis": "Rota Vicentina publishes the official Fishermen’s Trail and Historical Way along Portugal’s southwest coast.",
+    "bestSeason": "September to June",
+    "typicalDuration": "8 to 12 days",
+    "sourceName": "Rota Vicentina",
+    "sourceUrl": "https://rotavicentina.com/en/",
+    "stops": [
+      {
+        "id": "porto-covo",
+        "name": "Porto Covo",
+        "lat": 37.85,
+        "lng": -8.79,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern Fishermen’s Trail start."
+      },
+      {
+        "id": "odeceixe",
+        "name": "Odeceixe",
+        "lat": 37.43,
+        "lng": -8.77,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Village shops."
+      },
+      {
+        "id": "lagos",
+        "name": "Lagos / Cabo de São Vicente area",
+        "lat": 37.1,
+        "lng": -8.67,
+        "kind": "highlight",
+        "mile": 140,
+        "note": "Southern Algarve finish options."
+      }
+    ]
+  },
+  {
+    "trailId": "kumano-kodo",
+    "synopsis": "The Tanabe City Kumano Tourism Bureau publishes official Kumano Kodo Nakahechi notes, a UNESCO pilgrimage dual with Spain’s Camino.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "3 to 5 days for Nakahechi",
+    "sourceName": "Kumano Hongu Tourism",
+    "sourceUrl": "https://www.tb-kumano.jp/en/kumano-kodo/",
+    "stops": [
+      {
+        "id": "tanabe",
+        "name": "Tanabe / Takijiri-oji",
+        "lat": 33.73,
+        "lng": 135.38,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual Nakahechi start."
+      },
+      {
+        "id": "hongu",
+        "name": "Kumano Hongu Taisha",
+        "lat": 33.84,
+        "lng": 135.77,
+        "kind": "highlight",
+        "mile": 25,
+        "note": "Grand shrine. Stamp office."
+      },
+      {
+        "id": "nachi",
+        "name": "Kumano Nachi Taisha",
+        "lat": 33.67,
+        "lng": 135.89,
+        "kind": "highlight",
+        "mile": 44,
+        "note": "Waterfall shrine finish option."
+      }
+    ]
+  },
+  {
+    "trailId": "shikoku-88",
+    "synopsis": "The Shikoku 88 Temple Pilgrimage is documented by the Shikoku Hachijūhakkasho association and prefectural walking notes from Temple 1 around the island.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "40 to 60 days on foot",
+    "sourceName": "Shikoku 88 Temple Pilgrimage",
+    "sourceUrl": "https://shikoku-tourism.com/en/shikoku-henro",
+    "stops": [
+      {
+        "id": "ryozenji",
+        "name": "Temple 1 Ryōzenji, Tokushima",
+        "lat": 34.16,
+        "lng": 134.5,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Traditional start. Stamp office."
+      },
+      {
+        "id": "kochi",
+        "name": "Kōchi city temples",
+        "lat": 33.56,
+        "lng": 133.53,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Pacific-coast prefectural capital."
+      },
+      {
+        "id": "matsuyama",
+        "name": "Matsuyama",
+        "lat": 33.84,
+        "lng": 132.77,
+        "kind": "resupply",
+        "mile": 500,
+        "note": "Ehime capital. Dōgo Onsen."
+      },
+      {
+        "id": "temple1-end",
+        "name": "Return to Temple 1",
+        "lat": 34.16,
+        "lng": 134.5,
+        "kind": "highlight",
+        "mile": 750,
+        "note": "Circuit finish."
+      }
+    ]
+  },
+  {
+    "trailId": "michinoku",
+    "synopsis": "The Ministry of the Environment Japan publishes the Michinoku Coastal Trail from Soma to Hachinohe on the tsunami-recovery coast.",
+    "bestSeason": "April to June, September to October",
+    "typicalDuration": "4 to 6 weeks",
+    "sourceName": "Michinoku Coastal Trail",
+    "sourceUrl": "https://www.michinokutrail.com/",
+    "stops": [
+      {
+        "id": "soma",
+        "name": "Soma, Fukushima",
+        "lat": 37.8,
+        "lng": 140.92,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern start."
+      },
+      {
+        "id": "sendai",
+        "name": "Sendai / Matsushima area",
+        "lat": 38.27,
+        "lng": 140.87,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Largest city near the trail."
+      },
+      {
+        "id": "hachinohe",
+        "name": "Hachinohe, Aomori",
+        "lat": 40.51,
+        "lng": 141.49,
+        "kind": "highlight",
+        "mile": 620,
+        "note": "Northern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "baekdudaegan",
+    "synopsis": "The Korea Forest Service and Baekdudaegan trekking notes cover the ridge trail along Korea’s mountain spine.",
+    "bestSeason": "May to June, September to October",
+    "typicalDuration": "4 to 6 weeks for the open southern sections",
+    "sourceName": "Korea Forest Service, Baekdudaegan",
+    "sourceUrl": "https://english.forest.go.kr/",
+    "stops": [
+      {
+        "id": "jirisan",
+        "name": "Jirisan Cheonwangbong",
+        "lat": 35.34,
+        "lng": 127.73,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern high point start for many trekkers."
+      },
+      {
+        "id": "daegu",
+        "name": "Gimcheon / Daegu access",
+        "lat": 36.14,
+        "lng": 128.11,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Central ridge towns."
+      },
+      {
+        "id": "seorak",
+        "name": "Seoraksan / Hyangnobong area",
+        "lat": 38.12,
+        "lng": 128.47,
+        "kind": "highlight",
+        "mile": 456,
+        "note": "Northern national-park sections."
+      }
+    ]
+  },
+  {
+    "trailId": "maclehose",
+    "synopsis": "Hong Kong’s Agriculture, Fisheries and Conservation Department publishes the official MacLehose Trail from Sai Kung to Tuen Mun.",
+    "bestSeason": "October to April",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "AFCD MacLehose Trail",
+    "sourceUrl": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_tra/cou_vis_tra_mac.html",
+    "stops": [
+      {
+        "id": "pak-tam",
+        "name": "Pak Tam Chung",
+        "lat": 22.4,
+        "lng": 114.32,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Sai Kung start. Country park kiosk."
+      },
+      {
+        "id": "shatin",
+        "name": "Sha Tin access",
+        "lat": 22.38,
+        "lng": 114.19,
+        "kind": "resupply",
+        "mile": 30,
+        "note": "New Territories MTR and shops."
+      },
+      {
+        "id": "tuen-mun",
+        "name": "Tuen Mun",
+        "lat": 22.4,
+        "lng": 113.97,
+        "kind": "highlight",
+        "mile": 62,
+        "note": "Western finish."
+      }
+    ]
+  },
+  {
+    "trailId": "annapurna-circuit",
+    "synopsis": "Nepal Tourism Board and ACAP publish Annapurna Circuit permit and village notes via Besisahar, Manang, Thorong La, and Muktinath.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "12 to 18 days",
+    "sourceName": "Annapurna Conservation Area (ACAP)",
+    "sourceUrl": "https://ntb.gov.np/annapurna-circuit",
+    "stops": [
+      {
+        "id": "besisahar",
+        "name": "Besisahar",
+        "lat": 28.23,
+        "lng": 84.38,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Road-head start. ACAP permit check."
+      },
+      {
+        "id": "manang",
+        "name": "Manang",
+        "lat": 28.67,
+        "lng": 84.02,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Acclimatization village."
+      },
+      {
+        "id": "muktinath",
+        "name": "Muktinath / Jomsom",
+        "lat": 28.82,
+        "lng": 83.87,
+        "kind": "highlight",
+        "mile": 90,
+        "note": "After Thorong La. Jeep or trek out."
+      }
+    ]
+  },
+  {
+    "trailId": "manaslu",
+    "synopsis": "The Manaslu Circuit is a restricted ACAP/MCAP route with official permit rules via Soti Khola, Samagaon, and Larkya La.",
+    "bestSeason": "March to May, October to November",
+    "typicalDuration": "14 to 18 days",
+    "sourceName": "Manaslu Conservation Area",
+    "sourceUrl": "https://ntb.gov.np/manaslu-circuit",
+    "stops": [
+      {
+        "id": "soti",
+        "name": "Soti Khola",
+        "lat": 28.15,
+        "lng": 84.82,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual road-head."
+      },
+      {
+        "id": "samagaon",
+        "name": "Sama / Samagaon",
+        "lat": 28.58,
+        "lng": 84.64,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Acclimatization village under Manaslu."
+      },
+      {
+        "id": "dharapani",
+        "name": "Dharapani",
+        "lat": 28.54,
+        "lng": 84.35,
+        "kind": "highlight",
+        "mile": 110,
+        "note": "Join the Annapurna road after Larkya La."
+      }
+    ]
+  },
+  {
+    "trailId": "trans-bhutan",
+    "synopsis": "The Tourism Council of Bhutan and Trans Bhutan Trail office publish the restored 250 mi trail from Haa to Trashigang.",
+    "bestSeason": "March to May, September to November",
+    "typicalDuration": "2 to 4 weeks for longer sections",
+    "sourceName": "Trans Bhutan Trail",
+    "sourceUrl": "https://www.transbhutantrail.com/",
+    "stops": [
+      {
+        "id": "haa",
+        "name": "Haa",
+        "lat": 27.39,
+        "lng": 89.28,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western start."
+      },
+      {
+        "id": "thimphu",
+        "name": "Thimphu",
+        "lat": 27.47,
+        "lng": 89.64,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Capital city."
+      },
+      {
+        "id": "trashigang",
+        "name": "Trashigang",
+        "lat": 27.33,
+        "lng": 91.55,
+        "kind": "highlight",
+        "mile": 250,
+        "note": "Eastern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "snowman",
+    "synopsis": "Bhutan’s Snowman Trek is a restricted high route documented by licensed operators and the Tourism Council from Paro toward Bumthang.",
+    "bestSeason": "June to October (weather windows are short)",
+    "typicalDuration": "24 to 28 days",
+    "sourceName": "Tourism Council of Bhutan",
+    "sourceUrl": "https://www.bhutan.travel/",
+    "stops": [
+      {
+        "id": "paro",
+        "name": "Paro / Gunitsawa",
+        "lat": 27.43,
+        "lng": 89.42,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western trailhead after the airport."
+      },
+      {
+        "id": "laya",
+        "name": "Laya",
+        "lat": 28.06,
+        "lng": 89.68,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "High village. Limited supplies."
+      },
+      {
+        "id": "bumthang",
+        "name": "Bumthang",
+        "lat": 27.58,
+        "lng": 90.75,
+        "kind": "highlight",
+        "mile": 200,
+        "note": "Eastern cultural valley finish."
+      }
+    ]
+  },
+  {
+    "trailId": "tct",
+    "synopsis": "The Transcaucasian Trail Association publishes official corridor notes across Georgia, Armenia, and Azerbaijan highlands.",
+    "bestSeason": "June to September",
+    "typicalDuration": "A full thru-hike is a long season",
+    "sourceName": "Transcaucasian Trail",
+    "sourceUrl": "https://transcaucasiantrail.org/",
+    "stops": [
+      {
+        "id": "svaneti",
+        "name": "Mestia / Svaneti",
+        "lat": 43.05,
+        "lng": 42.73,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Common Georgia high-country start."
+      },
+      {
+        "id": "tbilisi",
+        "name": "Tbilisi access",
+        "lat": 41.72,
+        "lng": 44.79,
+        "kind": "resupply",
+        "mile": 250,
+        "note": "Capital resupply between ranges."
+      },
+      {
+        "id": "dilijan",
+        "name": "Dilijan, Armenia",
+        "lat": 40.74,
+        "lng": 44.86,
+        "kind": "resupply",
+        "mile": 400,
+        "note": "Armenian national-park town."
+      }
+    ]
+  },
+  {
+    "trailId": "lebanon-mtn",
+    "synopsis": "The Lebanon Mountain Trail Association publishes the official 470 km north-south trail from Andaket to Marjayoun.",
+    "bestSeason": "April to June, September to November",
+    "typicalDuration": "3 to 4 weeks",
+    "sourceName": "Lebanon Mountain Trail Association",
+    "sourceUrl": "https://www.lebanontrail.org/",
+    "stops": [
+      {
+        "id": "andaket",
+        "name": "Andaket",
+        "lat": 34.55,
+        "lng": 36.2,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern start."
+      },
+      {
+        "id": "afqa",
+        "name": "Afqa / Qartaba area",
+        "lat": 34.07,
+        "lng": 35.89,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Mount Lebanon villages."
+      },
+      {
+        "id": "marjayoun",
+        "name": "Marjayoun",
+        "lat": 33.36,
+        "lng": 35.59,
+        "kind": "highlight",
+        "mile": 290,
+        "note": "Southern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "heysen",
+    "synopsis": "The Friends of the Heysen Trail publish maps from Cape Jervis to the Flinders Ranges.",
+    "bestSeason": "April to October",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "Friends of the Heysen Trail",
+    "sourceUrl": "https://heysentrail.asn.au/",
+    "stops": [
+      {
+        "id": "jervis",
+        "name": "Cape Jervis",
+        "lat": -35.6,
+        "lng": 138.09,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern start. Kangaroo Island ferry."
+      },
+      {
+        "id": "adelaide",
+        "name": "Adelaide Hills towns",
+        "lat": -34.93,
+        "lng": 138.7,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "City-adjacent resupply."
+      },
+      {
+        "id": "parachilna",
+        "name": "Parachilna Gorge",
+        "lat": -31.13,
+        "lng": 138.53,
+        "kind": "highlight",
+        "mile": 746,
+        "note": "Northern Flinders finish."
+      }
+    ]
+  },
+  {
+    "trailId": "australian-alps",
+    "synopsis": "Parks Victoria and NSW NPWS document the Australian Alps Walking Track from Walhalla to Namadgi / Tharwa.",
+    "bestSeason": "December to March",
+    "typicalDuration": "5 to 8 weeks",
+    "sourceName": "Australian Alps Walking Track",
+    "sourceUrl": "https://www.parks.vic.gov.au/places-to-see/parks/australian-alps-walking-track",
+    "stops": [
+      {
+        "id": "walhalla",
+        "name": "Walhalla, VIC",
+        "lat": -37.94,
+        "lng": 146.45,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern gold-town start."
+      },
+      {
+        "id": "hotham",
+        "name": "Mount Hotham / Dinner Plain",
+        "lat": -36.98,
+        "lng": 147.13,
+        "kind": "resupply",
+        "mile": 120,
+        "note": "Alpine village."
+      },
+      {
+        "id": "tharwa",
+        "name": "Namadgi / Tharwa, ACT",
+        "lat": -35.52,
+        "lng": 149.07,
+        "kind": "highlight",
+        "mile": 404,
+        "note": "Northern finish near Canberra."
+      }
+    ]
+  },
+  {
+    "trailId": "overland",
+    "synopsis": "Tasmania Parks and Wildlife Service publishes the official Overland Track booking page from Cradle Mountain to Lake St Clair.",
+    "bestSeason": "October to May (booked season in summer)",
+    "typicalDuration": "6 days",
+    "sourceName": "Tasmania Parks, Overland Track",
+    "sourceUrl": "https://parks.tas.gov.au/explore-our-parks/cradle-mountain/overland-track",
+    "stops": [
+      {
+        "id": "cradle",
+        "name": "Ronny Creek, Cradle Mountain",
+        "lat": -41.64,
+        "lng": 145.94,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Official start. Ranger check-in."
+      },
+      {
+        "id": "windermere",
+        "name": "Windermere hut",
+        "lat": -41.77,
+        "lng": 145.96,
+        "kind": "water",
+        "mile": 12,
+        "note": "Booked hut. Treat lake water."
+      },
+      {
+        "id": "stclair",
+        "name": "Lake St Clair, Narcissus",
+        "lat": -42.1,
+        "lng": 146.17,
+        "kind": "highlight",
+        "mile": 40,
+        "note": "Southern finish. Ferry or walk the lake."
+      }
+    ]
+  },
+  {
+    "trailId": "larapinta",
+    "synopsis": "Northern Territory Parks publishes the official Larapinta Trail from Alice Springs Telegraph Station to Mount Sonder.",
+    "bestSeason": "April to September",
+    "typicalDuration": "12 to 16 days",
+    "sourceName": "NT Parks, Larapinta Trail",
+    "sourceUrl": "https://nt.gov.au/parks/find-a-park/tjoritja-west-macdonnell-national-park/larapinta-trail",
+    "stops": [
+      {
+        "id": "telegraph",
+        "name": "Alice Springs Telegraph Station",
+        "lat": -23.67,
+        "lng": 133.89,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern start."
+      },
+      {
+        "id": "standley",
+        "name": "Standley Chasm",
+        "lat": -23.72,
+        "lng": 133.47,
+        "kind": "resupply",
+        "mile": 27,
+        "note": "Kiosk in season."
+      },
+      {
+        "id": "sonder",
+        "name": "Mount Sonder lookout",
+        "lat": -23.59,
+        "lng": 132.68,
+        "kind": "highlight",
+        "mile": 139,
+        "note": "Western high-point finish."
+      }
+    ]
+  },
+  {
+    "trailId": "cape-to-cape",
+    "synopsis": "Parks and Wildlife Service WA publishes the Cape to Cape Track from Cape Naturaliste to Cape Leeuwin.",
+    "bestSeason": "September to November, March to May",
+    "typicalDuration": "5 to 8 days",
+    "sourceName": "Cape to Cape Track",
+    "sourceUrl": "https://parks.dpaw.wa.gov.au/park/leeuwin-naturaliste",
+    "stops": [
+      {
+        "id": "naturaliste",
+        "name": "Cape Naturaliste",
+        "lat": -33.54,
+        "lng": 115.02,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern lighthouse start."
+      },
+      {
+        "id": "margaret",
+        "name": "Margaret River",
+        "lat": -33.95,
+        "lng": 115.07,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Town resupply a short way off track."
+      },
+      {
+        "id": "leeuwin",
+        "name": "Cape Leeuwin",
+        "lat": -34.37,
+        "lng": 115.14,
+        "kind": "highlight",
+        "mile": 77,
+        "note": "Southern lighthouse finish."
+      }
+    ]
+  },
+  {
+    "trailId": "great-ocean-walk",
+    "synopsis": "Parks Victoria publishes the official Great Ocean Walk from Apollo Bay to the Twelve Apostles.",
+    "bestSeason": "September to May",
+    "typicalDuration": "7 to 8 days",
+    "sourceName": "Parks Victoria, Great Ocean Walk",
+    "sourceUrl": "https://www.parks.vic.gov.au/places-to-see/parks/great-ocean-walk",
+    "stops": [
+      {
+        "id": "apollo",
+        "name": "Apollo Bay",
+        "lat": -38.75,
+        "lng": 143.67,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern start."
+      },
+      {
+        "id": "wattle",
+        "name": "Wattle Hill / Johanna area",
+        "lat": -38.76,
+        "lng": 143.38,
+        "kind": "water",
+        "mile": 25,
+        "note": "Camp water. Book camps."
+      },
+      {
+        "id": "apostles",
+        "name": "Twelve Apostles",
+        "lat": -38.66,
+        "lng": 143.1,
+        "kind": "highlight",
+        "mile": 65,
+        "note": "Western finish at the visitor precinct."
+      }
+    ]
+  },
+  {
+    "trailId": "kokoda",
+    "synopsis": "The PNG Kokoda Track Authority publishes official trek permits and village notes from Owers’ Corner to Kokoda.",
+    "bestSeason": "April to November (dry windows vary)",
+    "typicalDuration": "8 to 10 days",
+    "sourceName": "Kokoda Track Authority",
+    "sourceUrl": "https://www.kokodatrackauthority.org/",
+    "stops": [
+      {
+        "id": "owers",
+        "name": "Owers' Corner",
+        "lat": -9.4,
+        "lng": 147.45,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Port Moresby-side trailhead."
+      },
+      {
+        "id": "efogi",
+        "name": "Efogi",
+        "lat": -9.15,
+        "lng": 147.64,
+        "kind": "resupply",
+        "mile": 30,
+        "note": "Village guesthouses. Limited food."
+      },
+      {
+        "id": "kokoda-stn",
+        "name": "Kokoda",
+        "lat": -8.88,
+        "lng": 147.74,
+        "kind": "highlight",
+        "mile": 60,
+        "note": "Northern finish. War memorial and airstrip."
+      }
+    ]
+  },
+  {
+    "trailId": "kepler",
+    "synopsis": "The New Zealand Great Walks page for the Kepler Track is the official booking site from Te Anau.",
+    "bestSeason": "October to April for huts",
+    "typicalDuration": "3 to 4 days",
+    "sourceName": "DOC Kepler Track",
+    "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/tracks/kepler-track/",
+    "stops": [
+      {
+        "id": "teanau",
+        "name": "Te Anau control gates",
+        "lat": -45.44,
+        "lng": 167.69,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Official start/finish."
+      },
+      {
+        "id": "luxmore",
+        "name": "Luxmore Hut",
+        "lat": -45.39,
+        "lng": 167.59,
+        "kind": "water",
+        "mile": 9,
+        "note": "Booked Great Walk hut."
+      },
+      {
+        "id": "iris",
+        "name": "Iris Burn Hut",
+        "lat": -45.44,
+        "lng": 167.52,
+        "kind": "water",
+        "mile": 22,
+        "note": "Valley hut on the loop."
+      }
+    ]
+  },
+  {
+    "trailId": "milford",
+    "synopsis": "DOC’s Milford Track is a booked Great Walk from Glade Wharf to Sandfly Point.",
+    "bestSeason": "late October to April",
+    "typicalDuration": "4 days",
+    "sourceName": "DOC Milford Track",
+    "sourceUrl": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/fiordland/tracks/milford-track/",
+    "stops": [
+      {
+        "id": "glade",
+        "name": "Glade Wharf",
+        "lat": -44.92,
+        "lng": 167.93,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Boat-in start from Te Anau Downs."
+      },
+      {
+        "id": "mintaro",
+        "name": "Mintaro Hut",
+        "lat": -44.81,
+        "lng": 167.77,
+        "kind": "water",
+        "mile": 16,
+        "note": "Before Mackinnon Pass."
+      },
+      {
+        "id": "sandfly",
+        "name": "Sandfly Point",
+        "lat": -44.67,
+        "lng": 167.92,
+        "kind": "highlight",
+        "mile": 33,
+        "note": "Boat pickup to Milford Sound."
+      }
+    ]
+  },
+  {
+    "trailId": "o-circuit",
+    "synopsis": "CONAF and Torres del Paine park publish the official O Circuit / Q booking rules from Laguna Amarga.",
+    "bestSeason": "October to April",
+    "typicalDuration": "7 to 9 days",
+    "sourceName": "CONAF Torres del Paine",
+    "sourceUrl": "https://www.conaf.cl/parques/parque-nacional-torres-del-paine/",
+    "stops": [
+      {
+        "id": "amarga",
+        "name": "Laguna Amarga",
+        "lat": -50.97,
+        "lng": -72.75,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Park entrance and bus drop."
+      },
+      {
+        "id": "seron",
+        "name": "Serón camp",
+        "lat": -50.89,
+        "lng": -72.92,
+        "kind": "water",
+        "mile": 20,
+        "note": "Booked camp on the backside."
+      },
+      {
+        "id": "paine-grande",
+        "name": "Paine Grande",
+        "lat": -51.09,
+        "lng": -73,
+        "kind": "resupply",
+        "mile": 55,
+        "note": "Refugio meals. Catamaran access."
+      }
+    ]
+  },
+  {
+    "trailId": "w-trek",
+    "synopsis": "The W Trek is the shorter CONAF Torres del Paine classic, booked through the same park system as the O.",
+    "bestSeason": "October to April",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "CONAF Torres del Paine W",
+    "sourceUrl": "https://www.conaf.cl/parques/parque-nacional-torres-del-paine/",
+    "stops": [
+      {
+        "id": "torres",
+        "name": "Hotel Las Torres / Base Torres",
+        "lat": -50.94,
+        "lng": -72.85,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "East end of the W."
+      },
+      {
+        "id": "franc",
+        "name": "Francés / Cuernos",
+        "lat": -51.02,
+        "lng": -73.04,
+        "kind": "water",
+        "mile": 25,
+        "note": "Valley camp. Book ahead."
+      },
+      {
+        "id": "grey",
+        "name": "Grey Glacier lookout",
+        "lat": -51.09,
+        "lng": -73.15,
+        "kind": "highlight",
+        "mile": 50,
+        "note": "West end of the W."
+      }
+    ]
+  },
+  {
+    "trailId": "huayhuash",
+    "synopsis": "The Huayhuash Circuit is documented by SERNANP and regional tourism in Lima/Ancash, usually starting at Llamac or Quartelhuain.",
+    "bestSeason": "May to September",
+    "typicalDuration": "8 to 12 days",
+    "sourceName": "SERNANP Huayhuash",
+    "sourceUrl": "https://www.gob.pe/sernanp",
+    "stops": [
+      {
+        "id": "llamac",
+        "name": "Llamac",
+        "lat": -10.08,
+        "lng": -77,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Common road-head."
+      },
+      {
+        "id": "siula",
+        "name": "Siula / Laguna Jahuacocha area",
+        "lat": -10.29,
+        "lng": -76.89,
+        "kind": "water",
+        "mile": 40,
+        "note": "High camps. Treat glacial water."
+      },
+      {
+        "id": "llamac-end",
+        "name": "Llamac finish",
+        "lat": -10.08,
+        "lng": -77,
+        "kind": "highlight",
+        "mile": 80,
+        "note": "Circuit return."
+      }
+    ]
+  },
+  {
+    "trailId": "salkantay",
+    "synopsis": "Peru’s Salkantay Trek to Machu Picchu is a licensed alternative to the Inca Trail, with notes from SERNANP and Cusco operators.",
+    "bestSeason": "April to October",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "SERNANP Salkantay / Machu Picchu",
+    "sourceUrl": "https://www.gob.pe/sernanp",
+    "stops": [
+      {
+        "id": "mollepata",
+        "name": "Mollepata / Challacancha",
+        "lat": -13.32,
+        "lng": -72.55,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual trailhead."
+      },
+      {
+        "id": "humantay",
+        "name": "Humantay Lake",
+        "lat": -13.39,
+        "lng": -72.59,
+        "kind": "water",
+        "mile": 8,
+        "note": "Side lake. Treat water."
+      },
+      {
+        "id": "aguas",
+        "name": "Aguas Calientes",
+        "lat": -13.15,
+        "lng": -72.53,
+        "kind": "highlight",
+        "mile": 46,
+        "note": "Town below Machu Picchu."
+      }
+    ]
+  },
+  {
+    "trailId": "inca-trail",
+    "synopsis": "The official Inca Trail to Machu Picchu is a SERNANP permit trail. Book licensed operators. The trailhead is Km 82.",
+    "bestSeason": "May to September",
+    "typicalDuration": "4 days",
+    "sourceName": "SERNANP Inca Trail",
+    "sourceUrl": "https://www.gob.pe/sernanp",
+    "stops": [
+      {
+        "id": "km82",
+        "name": "Km 82, Piscacucho",
+        "lat": -13.23,
+        "lng": -72.5,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Permit check start."
+      },
+      {
+        "id": "wiñay",
+        "name": "Wiñay Wayna",
+        "lat": -13.17,
+        "lng": -72.53,
+        "kind": "water",
+        "mile": 22,
+        "note": "Last camp before the sun gate."
+      },
+      {
+        "id": "mp",
+        "name": "Machu Picchu",
+        "lat": -13.16,
+        "lng": -72.55,
+        "kind": "highlight",
+        "mile": 26,
+        "note": "Inti Punku then the citadel."
+      }
+    ]
+  },
+  {
+    "trailId": "ausangate",
+    "synopsis": "The Ausangate Circuit around the sacred peak is a Cusco high-country route with community lodges, documented by regional tourism.",
+    "bestSeason": "April to October",
+    "typicalDuration": "5 to 7 days",
+    "sourceName": "Cusco Ausangate trekking notes",
+    "sourceUrl": "https://www.gob.pe/mincetur",
+    "stops": [
+      {
+        "id": "tinqui",
+        "name": "Tinqui",
+        "lat": -13.85,
+        "lng": -71.3,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Usual start village."
+      },
+      {
+        "id": "upis",
+        "name": "Upis hot springs",
+        "lat": -13.87,
+        "lng": -71.22,
+        "kind": "water",
+        "mile": 10,
+        "note": "Community camp and springs."
+      },
+      {
+        "id": "tinqui-end",
+        "name": "Tinqui finish",
+        "lat": -13.85,
+        "lng": -71.3,
+        "kind": "highlight",
+        "mile": 45,
+        "note": "Circuit return."
+      }
+    ]
+  },
+  {
+    "trailId": "dientes",
+    "synopsis": "The Dientes de Navarino circuit is documented by the Chilean MAGALLANES tourism and Puerto Williams info, a rugged southern trekking route.",
+    "bestSeason": "December to March",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "Puerto Williams / Navarino trekking",
+    "sourceUrl": "https://chile.travel/en",
+    "stops": [
+      {
+        "id": "williams",
+        "name": "Puerto Williams",
+        "lat": -54.93,
+        "lng": -67.62,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Start and finish. Last grocery."
+      },
+      {
+        "id": "dientes-pass",
+        "name": "Dientes high passes",
+        "lat": -54.97,
+        "lng": -67.7,
+        "kind": "water",
+        "mile": 15,
+        "note": "Snow possible in summer. Treat water."
+      }
+    ]
+  },
+  {
+    "trailId": "huemul",
+    "synopsis": "Parque Nacional Los Glaciares notes cover the Huemul Circuit near El Chaltén, including the two cable crossings.",
+    "bestSeason": "December to March",
+    "typicalDuration": "4 days",
+    "sourceName": "APN Los Glaciares, El Chaltén",
+    "sourceUrl": "https://www.argentina.gob.ar/parquesnacionales/losglaciares",
+    "stops": [
+      {
+        "id": "chalten",
+        "name": "El Chaltén",
+        "lat": -49.33,
+        "lng": -72.89,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Start/finish. Full grocery."
+      },
+      {
+        "id": "tunel",
+        "name": "Túnel / Glacier Viedma views",
+        "lat": -49.4,
+        "lng": -73.05,
+        "kind": "water",
+        "mile": 15,
+        "note": "Windy camps. Treat silty water."
+      }
+    ]
+  },
+  {
+    "trailId": "quilotoa",
+    "synopsis": "Ecuador’s Quilotoa Loop is a community trail documented by Latacunga and lake-community tourism offices.",
+    "bestSeason": "Year-round, driest June to September",
+    "typicalDuration": "3 to 4 days",
+    "sourceName": "Quilotoa Loop, Tungurahua / Cotopaxi tourism",
+    "sourceUrl": "https://ecuador.travel/",
+    "stops": [
+      {
+        "id": "latacunga",
+        "name": "Latacunga",
+        "lat": -0.93,
+        "lng": -78.62,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Bus hub start."
+      },
+      {
+        "id": "isinalqui",
+        "name": "Isinliví / Chugchilán",
+        "lat": -0.8,
+        "lng": -78.9,
+        "kind": "resupply",
+        "mile": 15,
+        "note": "Hostels. Limited shops."
+      },
+      {
+        "id": "quilotoa-lake",
+        "name": "Quilotoa crater",
+        "lat": -0.86,
+        "lng": -78.9,
+        "kind": "highlight",
+        "mile": 25,
+        "note": "Lake rim finish."
+      }
+    ]
+  },
+  {
+    "trailId": "camino-cr",
+    "synopsis": "The Camino de Costa Rica association publishes the official Caribbean-to-Pacific walking route.",
+    "bestSeason": "December to April",
+    "typicalDuration": "16 to 28 days",
+    "sourceName": "Camino de Costa Rica",
+    "sourceUrl": "https://www.caminodecostarica.org/",
+    "stops": [
+      {
+        "id": "pacuare",
+        "name": "Barra de Pacuare",
+        "lat": 10.22,
+        "lng": -83.28,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Caribbean start."
+      },
+      {
+        "id": "turrialba",
+        "name": "Turrialba",
+        "lat": 9.9,
+        "lng": -83.68,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Valley town."
+      },
+      {
+        "id": "quepos",
+        "name": "Quepos / Manuel Antonio",
+        "lat": 9.43,
+        "lng": -84.16,
+        "kind": "highlight",
+        "mile": 174,
+        "note": "Pacific finish."
+      }
+    ]
+  },
+  {
+    "trailId": "ciudad-perdida",
+    "synopsis": "Colombia’s Tayrona / Ciudad Perdida trek is a licensed Wiwa and Kogi guide route under ICANH rules from Machete Pelao.",
+    "bestSeason": "December to March, July to August",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "Ciudad Perdida (ICANH / licensed guides)",
+    "sourceUrl": "https://www.icanh.gov.co/",
+    "stops": [
+      {
+        "id": "machete",
+        "name": "Machete Pelao",
+        "lat": 11.2,
+        "lng": -73.9,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Mandatory guided start."
+      },
+      {
+        "id": "lost-city",
+        "name": "Teyuna / Ciudad Perdida",
+        "lat": 11.04,
+        "lng": -73.73,
+        "kind": "highlight",
+        "mile": 28,
+        "note": "Terraces of the lost city."
+      }
+    ]
+  },
+  {
+    "trailId": "rim-of-africa",
+    "synopsis": "Rim of Africa publishes the official Cape Fold Belt trail linking Cederberg toward the Outeniqua.",
+    "bestSeason": "October to April in the mountains, avoid high summer heat",
+    "typicalDuration": "A full traverse is several weeks",
+    "sourceName": "Rim of Africa",
+    "sourceUrl": "https://www.rimofafrica.co.za/",
+    "stops": [
+      {
+        "id": "cederberg",
+        "name": "Cederberg",
+        "lat": -32.4,
+        "lng": 19.1,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western mountain start."
+      },
+      {
+        "id": "montagu",
+        "name": "Montagu / Robertson area",
+        "lat": -33.79,
+        "lng": 20.12,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Breede River towns."
+      },
+      {
+        "id": "outeniqua",
+        "name": "Outeniqua",
+        "lat": -33.9,
+        "lng": 22.5,
+        "kind": "highlight",
+        "mile": 400,
+        "note": "Garden Route mountains."
+      }
+    ]
+  },
+  {
+    "trailId": "fish-river",
+    "synopsis": "Namibia Wildlife Resorts publishes the official Fish River Canyon Hiking Trail from Hobas to Ai-Ais, with a medical certificate required.",
+    "bestSeason": "May to September",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "NWR Fish River Canyon hike",
+    "sourceUrl": "https://www.nwr.com.na/resorts/ai-ais-hot-springs-spa/",
+    "stops": [
+      {
+        "id": "hobas",
+        "name": "Hobas",
+        "lat": -27.62,
+        "lng": 17.72,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Permit office and viewpoint start."
+      },
+      {
+        "id": "aiais",
+        "name": "Ai-Ais",
+        "lat": -27.92,
+        "lng": 17.49,
+        "kind": "highlight",
+        "mile": 53,
+        "note": "Hot springs finish."
+      }
+    ]
+  },
+  {
+    "trailId": "otter",
+    "synopsis": "SANParks publishes the official Otter Trail from Storms River Mouth to Nature’s Valley. Book far ahead.",
+    "bestSeason": "Year-round, hut trail",
+    "typicalDuration": "5 days",
+    "sourceName": "SANParks Otter Trail",
+    "sourceUrl": "https://www.sanparks.org/parks/garden-route/otter-trail",
+    "stops": [
+      {
+        "id": "storms",
+        "name": "Storms River Mouth",
+        "lat": -34.02,
+        "lng": 23.9,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Tsitsikamma start. Briefing required."
+      },
+      {
+        "id": "natures-valley",
+        "name": "Nature's Valley",
+        "lat": -33.98,
+        "lng": 23.56,
+        "kind": "highlight",
+        "mile": 26,
+        "note": "Western finish. Shop in the village."
+      }
+    ]
+  },
+  {
+    "trailId": "drakensberg-gt",
+    "synopsis": "KZN Wildlife and Drakensberg Grand Traverse notes cover the unmarked escarpment from Sentinel to Bushman’s Nek.",
+    "bestSeason": "April to May, September to October",
+    "typicalDuration": "10 to 14 days",
+    "sourceName": "KZN Wildlife Drakensberg",
+    "sourceUrl": "https://www.kznwildlife.com/",
+    "stops": [
+      {
+        "id": "sentinel",
+        "name": "Sentinel car park",
+        "lat": -28.74,
+        "lng": 28.89,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Chain ladders start."
+      },
+      {
+        "id": "sani",
+        "name": "Sani Top / Sani Pass",
+        "lat": -29.59,
+        "lng": 29.29,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "Limited lodge food. Cache if you can."
+      },
+      {
+        "id": "bushmans",
+        "name": "Bushman's Nek",
+        "lat": -29.87,
+        "lng": 29.2,
+        "kind": "highlight",
+        "mile": 140,
+        "note": "Southern border-post finish."
+      }
+    ]
+  },
+  {
+    "trailId": "atlas-mtn",
+    "synopsis": "The Atlas Mountain Trail is a community-mapped High Atlas traverse documented by Moroccan trekking associations around Toubkal and Mgoun.",
+    "bestSeason": "May to October (high passes)",
+    "typicalDuration": "2 to 4 weeks",
+    "sourceName": "Atlas Mountain Trail",
+    "sourceUrl": "https://www.atlasmountaintrail.com/",
+    "stops": [
+      {
+        "id": "imi",
+        "name": "Imlil / Toubkal approach",
+        "lat": 31.14,
+        "lng": -7.92,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Common High Atlas start."
+      },
+      {
+        "id": "ait-bouguemez",
+        "name": "Ait Bouguemez",
+        "lat": 31.5,
+        "lng": -6.5,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Happy Valley villages."
+      },
+      {
+        "id": "mgoun",
+        "name": "Mgoun massif",
+        "lat": 31.51,
+        "lng": -6.45,
+        "kind": "highlight",
+        "mile": 360,
+        "note": "Eastern high Atlas country."
+      }
+    ]
+  },
+  {
+    "trailId": "simien",
+    "synopsis": "Ethiopian Wildlife Conservation Authority publishes Simien Mountains National Park trekking rules from Debark toward Chenek and Ras Dashen.",
+    "bestSeason": "October to March",
+    "typicalDuration": "4 to 8 days",
+    "sourceName": "Simien Mountains National Park",
+    "sourceUrl": "https://www.ewca.gov.et/",
+    "stops": [
+      {
+        "id": "debark",
+        "name": "Debark",
+        "lat": 13.16,
+        "lng": 37.9,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Park HQ. Scout and cook required."
+      },
+      {
+        "id": "chenek",
+        "name": "Chenek camp",
+        "lat": 13.26,
+        "lng": 38.19,
+        "kind": "water",
+        "mile": 30,
+        "note": "High camp. Gelada country."
+      }
+    ]
+  },
+  {
+    "trailId": "sinai-trail",
+    "synopsis": "The Sinai Trail Bedouin cooperative publishes the official long-distance route from St. Catherine toward the Gulf of Aqaba.",
+    "bestSeason": "October to April",
+    "typicalDuration": "3 to 4 weeks for the full original trail",
+    "sourceName": "Sinai Trail",
+    "sourceUrl": "https://sinaitrail.net/",
+    "stops": [
+      {
+        "id": "catherine",
+        "name": "St. Catherine",
+        "lat": 28.56,
+        "lng": 33.95,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Monastery town start."
+      },
+      {
+        "id": "ein-hudra",
+        "name": "Ein Hudera area",
+        "lat": 28.7,
+        "lng": 33.67,
+        "kind": "water",
+        "mile": 80,
+        "note": "Oasis camps with Bedouin guides."
+      },
+      {
+        "id": "aqaba-gulf",
+        "name": "Gulf of Aqaba coast",
+        "lat": 28.23,
+        "lng": 34.43,
+        "kind": "highlight",
+        "mile": 340,
+        "note": "Red Sea finish of longer variants."
+      }
+    ]
+  },
+  {
+    "trailId": "congo-nile",
+    "synopsis": "Rwanda’s Congo Nile Trail along Lake Kivu is published by the Rwanda Development Board from Rubavu toward Rusizi.",
+    "bestSeason": "June to September, December to February",
+    "typicalDuration": "10 days walking or cycling",
+    "sourceName": "Rwanda Congo Nile Trail",
+    "sourceUrl": "https://www.visitrwanda.com/",
+    "stops": [
+      {
+        "id": "rubavu",
+        "name": "Rubavu / Gisenyi",
+        "lat": -1.7,
+        "lng": 29.26,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern lake start."
+      },
+      {
+        "id": "kibuye",
+        "name": "Karongi / Kibuye",
+        "lat": -2.07,
+        "lng": 29.35,
+        "kind": "resupply",
+        "mile": 70,
+        "note": "Mid-lake town."
+      },
+      {
+        "id": "rusizi",
+        "name": "Rusizi / Cyangugu",
+        "lat": -2.48,
+        "lng": 28.9,
+        "kind": "highlight",
+        "mile": 141,
+        "note": "Southern lake finish."
+      }
+    ]
+  },
+  {
+    "trailId": "whale-trail",
+    "synopsis": "CapeNature publishes the official Whale Trail in De Hoop Nature Reserve, a booked hut-to-hut coast walk.",
+    "bestSeason": "Year-round, booked",
+    "typicalDuration": "5 days",
+    "sourceName": "CapeNature Whale Trail",
+    "sourceUrl": "https://www.capenature.co.za/reserves/de-hoop-nature-reserve",
+    "stops": [
+      {
+        "id": "potberg",
+        "name": "Potberg",
+        "lat": -34.37,
+        "lng": 20.54,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Orientation and first hut."
+      },
+      {
+        "id": "koppie",
+        "name": "Koppie Alleen",
+        "lat": -34.47,
+        "lng": 20.72,
+        "kind": "highlight",
+        "mile": 34,
+        "note": "Coastal finish. Whale season in winter."
+      }
+    ]
+  },
+  {
+    "trailId": "west-coast-trail",
+    "synopsis": "Parks Canada publishes the official West Coast Trail from Pachena Bay to Gordon River, including the ferry and cable cars.",
+    "bestSeason": "May 1 to September 30",
+    "typicalDuration": "6 to 8 days",
+    "sourceName": "Parks Canada West Coast Trail",
+    "sourceUrl": "https://parks.canada.ca/pn-np/bc/pacificrim/visit/west-coast-trail",
+    "stops": [
+      {
+        "id": "pachena",
+        "name": "Pachena Bay",
+        "lat": 48.79,
+        "lng": -125.12,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern orientation."
+      },
+      {
+        "id": "nitinat",
+        "name": "Nitinat Narrows ferry",
+        "lat": 48.67,
+        "lng": -124.85,
+        "kind": "water",
+        "mile": 22,
+        "note": "Mandatory ferry. Crab shack in season."
+      },
+      {
+        "id": "gordon",
+        "name": "Gordon River",
+        "lat": 48.54,
+        "lng": -124.48,
+        "kind": "highlight",
+        "mile": 47,
+        "note": "Southern finish near Port Renfrew."
+      }
+    ]
+  },
+  {
+    "trailId": "east-coast-trail",
+    "synopsis": "The East Coast Trail Association publishes official path notes from Topsail to Cappahayden on Newfoundland’s Avalon.",
+    "bestSeason": "June to October",
+    "typicalDuration": "2 to 4 weeks for the full path",
+    "sourceName": "East Coast Trail Association",
+    "sourceUrl": "https://www.eastcoasttrail.com/",
+    "stops": [
+      {
+        "id": "topsail",
+        "name": "Topsail Beach",
+        "lat": 47.54,
+        "lng": -52.92,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Northern urban start near St. John’s."
+      },
+      {
+        "id": "bay-bulls",
+        "name": "Bay Bulls",
+        "lat": 47.32,
+        "lng": -52.81,
+        "kind": "resupply",
+        "mile": 40,
+        "note": "Harbour town."
+      },
+      {
+        "id": "cappahayden",
+        "name": "Cappahayden",
+        "lat": 46.87,
+        "lng": -52.95,
+        "kind": "highlight",
+        "mile": 190,
+        "note": "Southern finish."
+      }
+    ]
+  },
+  {
+    "trailId": "island-walk",
+    "synopsis": "Tourism PEI publishes the Island Walk, a 445 km circuit of Prince Edward Island using Confederation Trail and coastal roads.",
+    "bestSeason": "June to October",
+    "typicalDuration": "20 to 32 days",
+    "sourceName": "The Island Walk, PEI",
+    "sourceUrl": "https://www.theislandwalk.ca/",
+    "stops": [
+      {
+        "id": "charlottetown",
+        "name": "Charlottetown",
+        "lat": 46.24,
+        "lng": -63.13,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Official start/finish."
+      },
+      {
+        "id": "summerside",
+        "name": "Summerside",
+        "lat": 46.39,
+        "lng": -63.79,
+        "kind": "resupply",
+        "mile": 80,
+        "note": "West-end town."
+      },
+      {
+        "id": "north-cape",
+        "name": "North Cape area",
+        "lat": 47.06,
+        "lng": -64,
+        "kind": "highlight",
+        "mile": 200,
+        "note": "Northwestern tip of the walk."
+      }
+    ]
+  },
+  {
+    "trailId": "chilkoot",
+    "synopsis": "Parks Canada and the U.S. National Park Service jointly publish the Chilkoot Trail from Dyea, Alaska, to Bennett, B.C.",
+    "bestSeason": "June to early September",
+    "typicalDuration": "3 to 5 days",
+    "sourceName": "Parks Canada Chilkoot Trail",
+    "sourceUrl": "https://parks.canada.ca/lhn-nhs/yt/chilkoot",
+    "stops": [
+      {
+        "id": "dyea",
+        "name": "Dyea, AK",
+        "lat": 59.5,
+        "lng": -135.35,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Permit start. Taiya River."
+      },
+      {
+        "id": "scales",
+        "name": "The Scales / Chilkoot Pass",
+        "lat": 59.7,
+        "lng": -135.24,
+        "kind": "water",
+        "mile": 16,
+        "note": "Steep pass. Snow possible."
+      },
+      {
+        "id": "bennett",
+        "name": "Lake Bennett, BC",
+        "lat": 59.9,
+        "lng": -135,
+        "kind": "highlight",
+        "mile": 33,
+        "note": "Finish. Train or hike out to Carcross."
+      }
+    ]
+  },
+  {
+    "trailId": "sunshine-coast",
+    "synopsis": "The Sunshine Coast Trail is documented by the Powell River Parks and Wilderness Society from Sarah Point to Saltery Bay, with free huts.",
+    "bestSeason": "April to October",
+    "typicalDuration": "8 to 12 days",
+    "sourceName": "Sunshine Coast Trail (PRPAWS)",
+    "sourceUrl": "https://sunshinecoast-trail.com/",
+    "stops": [
+      {
+        "id": "sarah",
+        "name": "Sarah Point",
+        "lat": 50.07,
+        "lng": -124.8,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Water taxi in."
+      },
+      {
+        "id": "powell",
+        "name": "Powell River",
+        "lat": 49.84,
+        "lng": -124.52,
+        "kind": "resupply",
+        "mile": 50,
+        "note": "Only full grocery on trail."
+      },
+      {
+        "id": "saltery",
+        "name": "Saltery Bay",
+        "lat": 49.78,
+        "lng": -124.18,
+        "kind": "highlight",
+        "mile": 112,
+        "note": "Southern ferry finish."
+      }
+    ]
+  },
+  {
+    "trailId": "fundy",
+    "synopsis": "The Fundy Footpath is a Fundy UNESCO / SENTIER NB trail from Fundy National Park toward Big Salmon River.",
+    "bestSeason": "June to October",
+    "typicalDuration": "4 to 5 days",
+    "sourceName": "Fundy Footpath",
+    "sourceUrl": "https://www.sentiernbtrail.com/fundy-footpath",
+    "stops": [
+      {
+        "id": "fundy-np",
+        "name": "Fundy National Park",
+        "lat": 45.6,
+        "lng": -65.03,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Eastern park start. Orientation."
+      },
+      {
+        "id": "big-salmon",
+        "name": "Big Salmon River",
+        "lat": 45.42,
+        "lng": -65.4,
+        "kind": "highlight",
+        "mile": 41,
+        "note": "Western finish near St. Martins."
+      }
+    ]
+  },
+  {
+    "trailId": "bigfoot",
+    "synopsis": "The Bigfoot Trail Alliance publishes maps from the Yolla Bolly wilderness to the Pacific near Crescent City.",
+    "bestSeason": "July to September",
+    "typicalDuration": "3 to 5 weeks",
+    "sourceName": "Bigfoot Trail Alliance",
+    "sourceUrl": "https://www.bigfoottrail.org/",
+    "stops": [
+      {
+        "id": "yolla",
+        "name": "Yolla Bolly-Middle Eel",
+        "lat": 40.1,
+        "lng": -122.95,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Southern Klamath start."
+      },
+      {
+        "id": "etna",
+        "name": "Etna, CA",
+        "lat": 41.46,
+        "lng": -122.89,
+        "kind": "resupply",
+        "mile": 180,
+        "note": "Scott Valley grocery."
+      },
+      {
+        "id": "crescent-bft",
+        "name": "Crescent City, CA",
+        "lat": 41.76,
+        "lng": -124.2,
+        "kind": "highlight",
+        "mile": 360,
+        "note": "Pacific finish."
+      }
+    ]
+  },
+  {
+    "trailId": "oregon-desert",
+    "synopsis": "The Oregon Desert Trail is documented by the Oregon Natural Desert Association from Bend-area badlands to the Owyhee.",
+    "bestSeason": "April to June, September to October",
+    "typicalDuration": "6 to 8 weeks",
+    "sourceName": "Oregon Natural Desert Association",
+    "sourceUrl": "https://onda.org/odt/",
+    "stops": [
+      {
+        "id": "badlands",
+        "name": "Oregon Badlands, Bend",
+        "lat": 44,
+        "lng": -121.05,
+        "kind": "highlight",
+        "mile": 0,
+        "note": "Western start. Cache water immediately."
+      },
+      {
+        "id": "burns",
+        "name": "Burns / Hines, OR",
+        "lat": 43.59,
+        "lng": -119.05,
+        "kind": "resupply",
+        "mile": 200,
+        "note": "High-desert grocery."
+      },
+      {
+        "id": "owyhee",
+        "name": "Lake Owyhee",
+        "lat": 43.25,
+        "lng": -117.3,
+        "kind": "highlight",
+        "mile": 750,
+        "note": "Eastern canyon finish."
+      }
+    ]
+  }
+]

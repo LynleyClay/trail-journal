@@ -12,8 +12,9 @@ import MyCurrentRoutes from '@/components/active/MyCurrentRoutesLoader';
 import { ShowMapMenuButton } from '@/components/map/ShowMapMenuButton';
 import { TramilyHikerList, type TramilyHiker, type TramilyMap } from '@/components/profile/TramilyHikerList';
 import type { CompletedTrailPath } from '@/lib/completed-trails';
+import { TrailsDirectory } from '@/components/map/TrailsDirectory';
 
-type MapTab = 'journal' | 'friends' | 'planner' | 'active';
+type MapTab = 'journal' | 'trails' | 'friends' | 'planner' | 'active';
 
 type MapPageTabsProps = {
   myPosts: Post[];
@@ -34,6 +35,10 @@ const TAB_COPY: Record<MapTab, { label: string; description: string }> = {
     label: 'My Trails',
     description: 'Trails I\'ve hiked. Add any long trail, or draw one you walked yourself.',
   },
+  trails: {
+    label: 'Trails',
+    description: 'Browse long trails as a list. Open one for the summary, difficulty, and guide.',
+  },
   friends: {
     label: 'Tramily',
     description: 'Add tramily members to follow along on their journeys.',
@@ -50,6 +55,7 @@ const TAB_COPY: Record<MapTab, { label: string; description: string }> = {
 
 function tabFromParam(tab: string | null): MapTab {
   if (tab === 'friends' || tab === 'tramily') return 'friends';
+  if (tab === 'trails') return 'trails';
   if (tab === 'planner') return 'planner';
   if (tab === 'active') return 'active';
   return 'journal';
@@ -72,11 +78,16 @@ function GuestPrompt({ returnTo, children }: { returnTo: string; children: React
   );
 }
 
-function tabUrl(tab: MapTab, routeId?: string): string {
+function tabUrl(tab: MapTab, extra?: { routeId?: string; trailId?: string }): string {
   if (tab === 'journal') return '/map';
   if (tab === 'friends') return '/map?tab=tramily';
+  if (tab === 'trails') {
+    return extra?.trailId
+      ? `/map?tab=trails&trail=${encodeURIComponent(extra.trailId)}`
+      : '/map?tab=trails';
+  }
   if (tab === 'planner') return '/map?tab=planner';
-  return routeId ? `/map?tab=active&route=${routeId}` : '/map?tab=active';
+  return extra?.routeId ? `/map?tab=active&route=${extra.routeId}` : '/map?tab=active';
 }
 
 export default function MapPageTabs({
@@ -96,6 +107,7 @@ export default function MapPageTabs({
   const searchParams = useSearchParams();
   const tabParam = searchParams.get('tab');
   const routeParam = searchParams.get('route');
+  const trailParam = searchParams.get('trail');
   const [activeTab, setActiveTab] = useState<MapTab>(() => tabFromParam(tabParam));
   const firstTramily = hikers.find((hiker) => hiker.inTramily)?.username ?? null;
   const [selectedTramily, setSelectedTramily] = useState<string | null>(firstTramily);
@@ -121,16 +133,16 @@ export default function MapPageTabs({
   }, [activeTab]);
 
   const switchTab = useCallback(
-    (tab: MapTab, routeId?: string) => {
+    (tab: MapTab, extra?: { routeId?: string; trailId?: string }) => {
       setActiveTab(tab);
-      router.replace(tabUrl(tab, routeId), { scroll: false });
+      router.replace(tabUrl(tab, extra), { scroll: false });
     },
     [router],
   );
 
   const handleRouteApproved = useCallback(
     (routeId: string) => {
-      switchTab('active', routeId);
+      switchTab('active', { routeId });
     },
     [switchTab],
   );
@@ -268,6 +280,12 @@ export default function MapPageTabs({
               </div>
             )}
           </>
+        )}
+        {activeTab === 'trails' && (
+          <TrailsDirectory
+            initialTrailId={trailParam}
+            onSelectTrail={(id) => switchTab('trails', { trailId: id ?? undefined })}
+          />
         )}
         {activeTab === 'planner' &&
           (isLoggedIn ? (

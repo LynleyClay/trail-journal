@@ -4,6 +4,8 @@
     "synopsis": "Full northbound resupply plan for the Appalachian Trail (~2,190 mi), aligned with common thru-hiker guides (AWOL / Guthook / The Trek resupply surveys). These are the towns and trail-side stops hikers plan between, not every place near the corridor.",
     "bestSeason": "March–October (northbound spring start most common)",
     "typicalDuration": "5–7 months thru-hike",
+    "sourceName": "Appalachian Trail Conservancy",
+    "sourceUrl": "https://appalachiantrail.org/explore/hike-the-a-t/",
     "stops": [
       {
         "id": "springer",
@@ -318,6 +320,8 @@
     "synopsis": "Full resupply plan for the Pacific Crest Trail (~2,650 mi), based on Yogi’s PCT Handbook, Guthook, and Halfway Anywhere resupply survey patterns. Includes desert caches, Sierra exits, and Cascades stops hikers actually use.",
     "bestSeason": "April–September (desert start, Sierra by June)",
     "typicalDuration": "4–6 months thru-hike",
+    "sourceName": "Pacific Crest Trail Association",
+    "sourceUrl": "https://www.pcta.org/discover-the-trail/",
     "stops": [
       {
         "id": "campo",
@@ -596,6 +600,8 @@
     "synopsis": "Full resupply plan for the Continental Divide Trail (~3,100 mi), based on Yogi’s CDT Handbook and common thru-hiker mail-drop patterns. Spaced for typical 4–7 day carries in remote country.",
     "bestSeason": "April–September (southbound or northbound, snow-dependent)",
     "typicalDuration": "5–6 months thru-hike",
+    "sourceName": "Continental Divide Trail Coalition",
+    "sourceUrl": "https://continentaldividetrail.org/",
     "stops": [
       {
         "id": "crazy-cook",
