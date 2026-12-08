@@ -134,7 +134,7 @@ async function networkFirstWithCache(request, cacheName) {
       return (
         (await cache.match(OFFLINE_HOME)) ||
         (await cache.match('/map')) ||
-        new Response('Offline — download a route on WiFi first.', {
+        new Response('Offline. Download a route on WiFi first.', {
           status: 503,
           headers: { 'Content-Type': 'text/plain' },
         })

@@ -230,7 +230,7 @@
     setStatus(
       navigator.onLine
         ? `${routes.length} downloaded route(s) ready.`
-        : `Offline — ${routes.length} downloaded route(s).`,
+        : `Offline. ${routes.length} downloaded route(s).`,
     );
     selectedId = routes[0].id;
     renderRouteList();

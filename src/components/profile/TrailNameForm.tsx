@@ -59,7 +59,7 @@ export function TrailNameForm({ initialTrailName }: TrailNameFormProps) {
           {saving ? 'Saving…' : 'Update'}
         </button>
       </div>
-      <p className="text-xs text-stone-500">Emoji is welcome — like Bovi 🐄. Sign-in uses the letters: bovi.</p>
+      <p className="text-xs text-stone-500">Emoji is welcome, like Bovi 🐄. Sign-in uses the letters: bovi.</p>
       {error && <p className="text-sm text-red-600">{error}</p>}
     </form>
   );

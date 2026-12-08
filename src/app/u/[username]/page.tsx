@@ -24,7 +24,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const user = await getUserByUsername(username);
   if (!user) return { title: 'Profile not found' };
   return {
-    title: `${user.displayName} — Trail Journal`,
+    title: `${user.displayName} · Trail Journal`,
     description: `${user.displayName}'s hikes and journal entries`,
   };
 }

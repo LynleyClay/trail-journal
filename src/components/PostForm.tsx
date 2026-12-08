@@ -557,7 +557,7 @@ export function PostForm({ mode, slug, initialData, localDraftId, initialView = 
       setSubmitting(true);
       await persistDraft({ force: true });
       setSubmitting(false);
-      setSaveNotice('No service right now. Draft saved on this device — publish when you are back online.');
+      setSaveNotice('No service right now. Draft saved on this device. Publish when you are back online.');
       return;
     }
 
@@ -619,7 +619,7 @@ export function PostForm({ mode, slug, initialData, localDraftId, initialView = 
     } catch {
       if (mode === 'create') {
         await persistDraft({ force: true });
-        setSaveNotice('No service right now. Draft saved on this device — publish when you are back online.');
+        setSaveNotice('No service right now. Draft saved on this device. Publish when you are back online.');
       } else {
         setErrors({ title: 'Network error. Please try again.' });
       }
@@ -781,7 +781,7 @@ export function PostForm({ mode, slug, initialData, localDraftId, initialView = 
       )}
       {mode === 'create' && !online && composeView === 'write' && (
         <p className="text-sm rounded-md border border-amber-200 bg-amber-50 text-amber-900 px-3 py-2">
-          No service — photos and writing stay on this device. Publish when you have a connection.
+          No service. Photos and writing stay on this device. Publish when you have a connection.
         </p>
       )}
       {mode === 'create' && composeView === 'drafts' && (
@@ -998,7 +998,7 @@ export function PostForm({ mode, slug, initialData, localDraftId, initialView = 
         <p className="block text-sm font-medium text-stone-700 mb-2">GPS Track (optional)</p>
         {route && route.length > 0 ? (
           <div className="flex items-center gap-3 text-sm text-stone-600">
-            <span>Track loaded — {route.length} points.</span>
+            <span>Track loaded: {route.length} points.</span>
             <button
               type="button"
               onClick={() => setRoute(undefined)}

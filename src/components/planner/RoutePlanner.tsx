@@ -134,7 +134,7 @@ export default function RoutePlanner({
             setSidebarTab('route');
             setStatus(
               kind === 'segment'
-                ? `Using ${destTrail.abbrev} between your pins — not the full ${destTrail.miles.toLocaleString()} mi trail.`
+                ? `Using ${destTrail.abbrev} between your pins, not the full ${destTrail.miles.toLocaleString()} mi trail.`
                 : `Pinned ${destTrail.abbrev}. Double-tap or hold further along it to take only that stretch.`,
             );
             return next;
@@ -181,13 +181,13 @@ export default function RoutePlanner({
           } else if (destTrail) {
             setStatus(
               last
-                ? `Pinned ${destTrail.abbrev}. No walkable path found — straight line from your last pin.`
+                ? `Pinned ${destTrail.abbrev}. No walkable path found. Straight line from your last pin.`
                 : `Pinned ${destTrail.abbrev}. Double-tap or hold further along it to take only that stretch.`,
             );
           } else {
             setStatus(
               last && path.length === 0 && shouldTryWalkPath(last, destPoint)
-                ? 'No walkable path found — dropped a straight-line pin.'
+                ? 'No walkable path found. Dropped a straight-line pin.'
                 : opts?.name
                   ? `Added ${opts.name} to your route.`
                   : 'Pinned a custom waypoint.',
@@ -525,7 +525,7 @@ export default function RoutePlanner({
             {lookingForPath
               ? 'Looking for a walkable path…'
               : highlightedTrailId
-                ? `${getTrailById(highlightedTrailId)?.abbrev ?? ''} — double-tap or hold to pin, again for a stretch`
+                ? `${getTrailById(highlightedTrailId)?.abbrev ?? ''}: double-tap or hold to pin, again for a stretch`
                 : 'Double-tap or hold to pin · drag to move the map'}
           </div>
         </section>

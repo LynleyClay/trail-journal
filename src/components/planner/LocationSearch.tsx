@@ -123,7 +123,7 @@ export function LocationSearch({ onSelect, disabled }: LocationSearchProps) {
       )}
       {open && !loading && query.trim().length >= 2 && results.length === 0 && !error && (
         <p className="absolute z-[2000] mt-1 w-full rounded-lg border border-stone-200 bg-white px-3 py-2 text-xs text-stone-500 shadow">
-          No places found — try a town or trail name.
+          No places found. Try a town or trail name.
         </p>
       )}
     </div>

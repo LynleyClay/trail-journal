@@ -1,7 +1,7 @@
 [
   {
     "trailId": "at",
-    "synopsis": "Full northbound resupply plan for the Appalachian Trail (~2,190 mi), aligned with common thru-hiker guides (AWOL / Guthook / The Trek resupply surveys). These are the towns and trail-side stops hikers plan between—not every place near the corridor.",
+    "synopsis": "Full northbound resupply plan for the Appalachian Trail (~2,190 mi), aligned with common thru-hiker guides (AWOL / Guthook / The Trek resupply surveys). These are the towns and trail-side stops hikers plan between, not every place near the corridor.",
     "bestSeason": "March–October (northbound spring start most common)",
     "typicalDuration": "5–7 months thru-hike",
     "stops": [
@@ -21,7 +21,7 @@
         "lng": -83.9381,
         "kind": "resupply",
         "mile": 31,
-        "note": "Mountain Crossings—first outfitter, shakedown, and hot food."
+        "note": "Mountain Crossings: first outfitter, shakedown, and hot food."
       },
       {
         "id": "hiawassee",
@@ -39,7 +39,7 @@
         "lng": -83.381,
         "kind": "resupply",
         "mile": 109,
-        "note": "Outfitters, grocery, and lodging—standard early stop."
+        "note": "Outfitters, grocery, and lodging: standard early stop."
       },
       {
         "id": "noc",
@@ -48,7 +48,7 @@
         "lng": -83.585,
         "kind": "resupply",
         "mile": 137,
-        "note": "River gorge rest stop—restaurant, outfitter, and mail drops."
+        "note": "River gorge rest stop: restaurant, outfitter, and mail drops."
       },
       {
         "id": "hot-springs",
@@ -57,7 +57,7 @@
         "lng": -82.831,
         "kind": "resupply",
         "mile": 274,
-        "note": "Trail runs Main Street—hostels, restaurants, hot springs."
+        "note": "Trail runs Main Street: hostels, restaurants, hot springs."
       },
       {
         "id": "erwin",
@@ -66,7 +66,7 @@
         "lng": -82.416,
         "kind": "resupply",
         "mile": 350,
-        "note": "Post-Smokies resupply—grocery, motels, Nolichucky area."
+        "note": "Post-Smokies resupply: grocery, motels, Nolichucky area."
       },
       {
         "id": "hampton",
@@ -84,7 +84,7 @@
         "lng": -81.784,
         "kind": "resupply",
         "mile": 469,
-        "note": "Trail Town USA—Trail Days, hostels, and social hub."
+        "note": "Trail Town USA: Trail Days, hostels, and social hub."
       },
       {
         "id": "marion",
@@ -102,7 +102,7 @@
         "lng": -81.423,
         "kind": "resupply",
         "mile": 598,
-        "note": "Trail-side store and diner—popular short stop."
+        "note": "Trail-side store and diner: popular short stop."
       },
       {
         "id": "pearisburg",
@@ -111,7 +111,7 @@
         "lng": -80.735,
         "kind": "resupply",
         "mile": 635,
-        "note": "Grocery, pizza, and motels—common Virginia resupply."
+        "note": "Grocery, pizza, and motels: common Virginia resupply."
       },
       {
         "id": "bland",
@@ -129,7 +129,7 @@
         "lng": -79.912,
         "kind": "resupply",
         "mile": 726,
-        "note": "Mall, grocery, and motels—easy resupply before Roanoke area."
+        "note": "Mall, grocery, and motels: easy resupply before Roanoke area."
       },
       {
         "id": "waynesboro",
@@ -138,7 +138,7 @@
         "lng": -78.889,
         "kind": "resupply",
         "mile": 863,
-        "note": "Shenandoah gateway—full town services and outfitter."
+        "note": "Shenandoah gateway: full town services and outfitter."
       },
       {
         "id": "front-royal",
@@ -147,7 +147,7 @@
         "lng": -78.194,
         "kind": "resupply",
         "mile": 978,
-        "note": "North end of Shenandoah—grocery, motels, and shuttles."
+        "note": "North end of Shenandoah: grocery, motels, and shuttles."
       },
       {
         "id": "harpers-ferry",
@@ -156,7 +156,7 @@
         "lng": -77.739,
         "kind": "resupply",
         "mile": 1013,
-        "note": "Psychological halfway—ATC visitor center and mail drops."
+        "note": "Psychological halfway: ATC visitor center and mail drops."
       },
       {
         "id": "boiling-springs",
@@ -174,7 +174,7 @@
         "lng": -77.031,
         "kind": "resupply",
         "mile": 1147,
-        "note": "Susquehanna crossing—grocery, pizza, and motels."
+        "note": "Susquehanna crossing: grocery, pizza, and motels."
       },
       {
         "id": "port-clinton",
@@ -201,7 +201,7 @@
         "lng": -75.143,
         "kind": "resupply",
         "mile": 1320,
-        "note": "End of Pennsylvania—hostels and restaurants."
+        "note": "End of Pennsylvania: hostels and restaurants."
       },
       {
         "id": "kent",
@@ -219,7 +219,7 @@
         "lng": -73.362,
         "kind": "resupply",
         "mile": 1540,
-        "note": "Berkshires resupply—grocery and outfitter."
+        "note": "Berkshires resupply: grocery and outfitter."
       },
       {
         "id": "hanover-nh",
@@ -228,7 +228,7 @@
         "lng": -72.289,
         "kind": "resupply",
         "mile": 1740,
-        "note": "Dartmouth college town—grocery, outfitter, and zero days."
+        "note": "Dartmouth college town: grocery, outfitter, and zero days."
       },
       {
         "id": "gorham",
@@ -237,7 +237,7 @@
         "lng": -71.18,
         "kind": "resupply",
         "mile": 1820,
-        "note": "White Mountains gateway—motels and full grocery."
+        "note": "White Mountains gateway: motels and full grocery."
       },
       {
         "id": "lincoln",
@@ -246,7 +246,7 @@
         "lng": -71.67,
         "kind": "resupply",
         "mile": 1850,
-        "note": "Franconia Notch area—outfitter and resupply."
+        "note": "Franconia Notch area: outfitter and resupply."
       },
       {
         "id": "pinkham",
@@ -255,7 +255,7 @@
         "lng": -71.253,
         "kind": "resupply",
         "mile": 1880,
-        "note": "AMC visitor center—meals and supplies in the Whites."
+        "note": "AMC visitor center: meals and supplies in the Whites."
       },
       {
         "id": "andover",
@@ -282,7 +282,7 @@
         "lng": -69.954,
         "kind": "resupply",
         "mile": 2045,
-        "note": "Kennet & Wynn's—river crossing and hiker services."
+        "note": "Kennet & Wynn's: river crossing and hiker services."
       },
       {
         "id": "monson",
@@ -291,7 +291,7 @@
         "lng": -69.384,
         "kind": "resupply",
         "mile": 2078,
-        "note": "Last town before the 100-Mile Wilderness—Shaw's Lodging."
+        "note": "Last town before the 100-Mile Wilderness: Shaw's Lodging."
       },
       {
         "id": "millinocket",
@@ -300,7 +300,7 @@
         "lng": -68.709,
         "kind": "resupply",
         "mile": 2190,
-        "note": "Katahdin gateway—motels, grocery, and Baxter shuttles."
+        "note": "Katahdin gateway: motels, grocery, and Baxter shuttles."
       },
       {
         "id": "katahdin",
@@ -309,7 +309,7 @@
         "lng": -68.9213,
         "kind": "highlight",
         "mile": 2190,
-        "note": "Northern terminus—Baxter State Park permit required."
+        "note": "Northern terminus: Baxter State Park permit required."
       }
     ]
   },
@@ -326,7 +326,7 @@
         "lng": -116.467,
         "kind": "highlight",
         "mile": 0,
-        "note": "Mexico border monument—traditional start."
+        "note": "Mexico border monument: traditional start."
       },
       {
         "id": "mount-laguna",
@@ -335,7 +335,7 @@
         "lng": -116.601,
         "kind": "resupply",
         "mile": 43,
-        "note": "Early desert resupply—Julian pie and Mount Laguna store."
+        "note": "Early desert resupply: Julian pie and Mount Laguna store."
       },
       {
         "id": "warner-springs",
@@ -344,7 +344,7 @@
         "lng": -116.634,
         "kind": "resupply",
         "mile": 110,
-        "note": "First major resupply—community center and trail angels."
+        "note": "First major resupply: community center and trail angels."
       },
       {
         "id": "idyllwild",
@@ -353,7 +353,7 @@
         "lng": -116.718,
         "kind": "resupply",
         "mile": 179,
-        "note": "San Jacinto detour—outfitter, restaurants, zero days."
+        "note": "San Jacinto detour: outfitter, restaurants, zero days."
       },
       {
         "id": "big-bear",
@@ -380,7 +380,7 @@
         "lng": -118.326,
         "kind": "resupply",
         "mile": 454,
-        "note": "Desert oasis—trail angel stops and mail drops."
+        "note": "Desert oasis: trail angel stops and mail drops."
       },
       {
         "id": "tehachapi",
@@ -389,7 +389,7 @@
         "lng": -118.449,
         "kind": "resupply",
         "mile": 548,
-        "note": "Wind farm section resupply—grocery and motels."
+        "note": "Wind farm section resupply: grocery and motels."
       },
       {
         "id": "kennedy-meadows-desert",
@@ -398,7 +398,7 @@
         "lng": -118.138,
         "kind": "resupply",
         "mile": 702,
-        "note": "Sierra gateway—bear canister, ice axe, and Sierra prep."
+        "note": "Sierra gateway: bear canister, ice axe, and Sierra prep."
       },
       {
         "id": "lone-pine",
@@ -416,7 +416,7 @@
         "lng": -119.032,
         "kind": "resupply",
         "mile": 903,
-        "note": "Reds Meadow shuttle access—major Sierra resupply."
+        "note": "Reds Meadow shuttle access: major Sierra resupply."
       },
       {
         "id": "tuolumne",
@@ -425,7 +425,7 @@
         "lng": -119.353,
         "kind": "resupply",
         "mile": 942,
-        "note": "Yosemite high country store—check seasonal hours."
+        "note": "Yosemite high country store: check seasonal hours."
       },
       {
         "id": "south-lake-tahoe",
@@ -434,7 +434,7 @@
         "lng": -119.977,
         "kind": "resupply",
         "mile": 1093,
-        "note": "Post-Sierra resupply—grocery, lodging, trail angels."
+        "note": "Post-Sierra resupply: grocery, lodging, trail angels."
       },
       {
         "id": "truckee",
@@ -479,7 +479,7 @@
         "lng": -121.663,
         "kind": "resupply",
         "mile": 1420,
-        "note": "Falls-side resupply—grocery and trail magic."
+        "note": "Falls-side resupply: grocery and trail magic."
       },
       {
         "id": "castella",
@@ -506,7 +506,7 @@
         "lng": -123.228,
         "kind": "resupply",
         "mile": 1700,
-        "note": "CA/OR border area—store and pancake challenge."
+        "note": "CA/OR border area: store and pancake challenge."
       },
       {
         "id": "ashland",
@@ -515,7 +515,7 @@
         "lng": -122.715,
         "kind": "resupply",
         "mile": 1720,
-        "note": "Oregon entry—full town services and Shakespeare town."
+        "note": "Oregon entry: full town services and Shakespeare town."
       },
       {
         "id": "crater-lake",
@@ -524,7 +524,7 @@
         "lng": -122.168,
         "kind": "resupply",
         "mile": 1828,
-        "note": "Store and camp—side trail to the lake."
+        "note": "Store and camp: side trail to the lake."
       },
       {
         "id": "cascade-locks",
@@ -533,7 +533,7 @@
         "lng": -121.891,
         "kind": "resupply",
         "mile": 2145,
-        "note": "Bridge of the Gods—Washington entry and brew pub."
+        "note": "Bridge of the Gods: Washington entry and brew pub."
       },
       {
         "id": "white-pass",
@@ -542,7 +542,7 @@
         "lng": -121.39,
         "kind": "resupply",
         "mile": 2300,
-        "note": "Pass store and restaurant—Washington resupply."
+        "note": "Pass store and restaurant: Washington resupply."
       },
       {
         "id": "snoqualmie",
@@ -560,7 +560,7 @@
         "lng": -120.655,
         "kind": "resupply",
         "mile": 2580,
-        "note": "Boat-in town—bakery and resupply; plan ferry schedule."
+        "note": "Boat-in town: bakery and resupply; plan ferry schedule."
       },
       {
         "id": "canada-terminus",
@@ -578,7 +578,7 @@
         "lng": -116.465,
         "kind": "water",
         "mile": 77,
-        "note": "Critical desert cache—long carry to Warner Springs."
+        "note": "Critical desert cache: long carry to Warner Springs."
       },
       {
         "id": "crabtree",
@@ -604,7 +604,7 @@
         "lng": -108.2,
         "kind": "highlight",
         "mile": 0,
-        "note": "Southern terminus—shuttles from Lordsburg."
+        "note": "Southern terminus: shuttles from Lordsburg."
       },
       {
         "id": "lordsburg",
@@ -613,7 +613,7 @@
         "lng": -108.709,
         "kind": "resupply",
         "mile": 85,
-        "note": "Bootheel shuttle hub—motels and grocery."
+        "note": "Bootheel shuttle hub: motels and grocery."
       },
       {
         "id": "silver-city",
@@ -640,7 +640,7 @@
         "lng": -108.131,
         "kind": "resupply",
         "mile": 340,
-        "note": "Legendary pie cafe—CDT culture stop."
+        "note": "Legendary pie cafe: CDT culture stop."
       },
       {
         "id": "grants",
@@ -667,7 +667,7 @@
         "lng": -107.01,
         "kind": "resupply",
         "mile": 600,
-        "note": "Hot springs town—resupply after San Juans."
+        "note": "Hot springs town: resupply after San Juans."
       },
       {
         "id": "salida",
@@ -685,7 +685,7 @@
         "lng": -106.292,
         "kind": "resupply",
         "mile": 850,
-        "note": "Highest city in the U.S.—full resupply."
+        "note": "Highest city in the U.S.: full resupply."
       },
       {
         "id": "twin-lakes",
@@ -703,7 +703,7 @@
         "lng": -106.152,
         "kind": "resupply",
         "mile": 950,
-        "note": "Summit County resupply—grocery and outfitter."
+        "note": "Summit County resupply: grocery and outfitter."
       },
       {
         "id": "steamboat",
@@ -721,7 +721,7 @@
         "lng": -107.239,
         "kind": "resupply",
         "mile": 1200,
-        "note": "Great Divide Basin gateway—long water carries ahead."
+        "note": "Great Divide Basin gateway: long water carries ahead."
       },
       {
         "id": "south-pass",
@@ -730,7 +730,7 @@
         "lng": -108.899,
         "kind": "resupply",
         "mile": 1250,
-        "note": "Basin exit resupply—Lander has full services."
+        "note": "Basin exit resupply: Lander has full services."
       },
       {
         "id": "pinedale",
@@ -748,7 +748,7 @@
         "lng": -110.828,
         "kind": "resupply",
         "mile": 1400,
-        "note": "In-park store—plan for NP miles and regulations."
+        "note": "In-park store: plan for NP miles and regulations."
       },
       {
         "id": "helena",
@@ -757,7 +757,7 @@
         "lng": -112.039,
         "kind": "resupply",
         "mile": 1600,
-        "note": "Montana capital—full resupply and outfitter."
+        "note": "Montana capital: full resupply and outfitter."
       },
       {
         "id": "butte",
@@ -766,7 +766,7 @@
         "lng": -112.535,
         "kind": "resupply",
         "mile": 1700,
-        "note": "Historic mining town—grocery and motels."
+        "note": "Historic mining town: grocery and motels."
       },
       {
         "id": "anaconda",
@@ -793,7 +793,7 @@
         "lng": -113.229,
         "kind": "resupply",
         "mile": 2100,
-        "note": "Glacier NP gateway—last major resupply."
+        "note": "Glacier NP gateway: last major resupply."
       },
       {
         "id": "waterton",
@@ -811,7 +811,7 @@
         "lng": -108.45,
         "kind": "water",
         "mile": 45,
-        "note": "Dry bootheel—check CDT water report and trail angels."
+        "note": "Dry bootheel: check CDT water report and trail angels."
       }
     ]
   }

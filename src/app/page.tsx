@@ -27,7 +27,7 @@ export default async function HomePage() {
       </div>
 
       {posts.length === 0 ? (
-        <p className="text-stone-500 text-center py-20">No trips yet — check back soon.</p>
+        <p className="text-stone-500 text-center py-20">No trips yet. Check back soon.</p>
       ) : (
         <div className="grid gap-8">
           {posts.map((post) => (

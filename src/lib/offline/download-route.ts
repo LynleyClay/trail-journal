@@ -48,7 +48,7 @@ export async function downloadRouteForOffline(
   if (tiles.length > MAX_OFFLINE_TILES) {
     return {
       ok: false,
-      error: `This route needs ${tiles.length} map tiles — too large for offline download. Try a shorter segment.`,
+      error: `This route needs ${tiles.length} map tiles, too large for offline download. Try a shorter segment.`,
     };
   }
 

@@ -348,7 +348,7 @@ export default function MyCurrentRoutes({
       }
       setOfflineReadyIds((prev) => new Set(prev).add(route.id));
       if (result.failed > 0) {
-        setError(`Downloaded with ${result.failed} missing tiles — map may have small gaps offline.`);
+        setError(`Downloaded with ${result.failed} missing tiles. Map may have small gaps offline.`);
       }
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Offline download failed');
@@ -428,7 +428,7 @@ export default function MyCurrentRoutes({
       >
         {isOffline && (
           <p className="text-xs rounded-md border border-amber-200 bg-amber-50 text-amber-900 px-3 py-2">
-            Offline mode — showing downloaded routes and cached map tiles.
+            Offline mode. Showing downloaded routes and cached map tiles.
           </p>
         )}
 
@@ -488,7 +488,7 @@ export default function MyCurrentRoutes({
             <div className="rounded-lg border border-emerald-200 bg-emerald-50/60 p-2 space-y-2">
               <p className="text-xs text-emerald-900 font-medium">Use without cell service</p>
               <p className="text-xs text-emerald-800">
-                Download on WiFi — the app saves itself so you can open Trail Journal in airplane
+                Download on WiFi. The app saves itself so you can open Trail Journal in airplane
                 mode, use My Current Routes with GPS, and write journal drafts with photos.
               </p>
               {isLoggedIn && (
@@ -503,7 +503,7 @@ export default function MyCurrentRoutes({
               {selectedOfflineReady ? (
                 <div className="space-y-2">
                   <p className="text-xs text-emerald-800 font-medium">
-                    Ready — open the app normally on trail (add to home screen recommended).
+                    Ready. Open the app normally on trail (add to home screen recommended).
                   </p>
                   {!isOffline && (
                     <button
@@ -643,7 +643,7 @@ export default function MyCurrentRoutes({
                   {completing ? 'Adding to trail map…' : 'Add to my trail map'}
                 </button>
                 <p className="text-xs text-stone-500">
-                  When this hike is done, move it onto My Trails. It stays your path — not the whole
+                  When this hike is done, move it onto My Trails. It stays your path, not the whole
                   long trail.
                 </p>
                 <button
