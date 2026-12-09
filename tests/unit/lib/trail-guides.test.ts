@@ -86,4 +86,37 @@ describe('trail guides', () => {
     expect(east?.mile).toBeGreaterThan(2800);
     expect(lists.resupply.some((s) => /Yogi|FarOut/i.test(s.note))).toBe(false);
   });
+
+  it('keeps NCT resupply, water, and camping as separate lists from NCTA sources', () => {
+    const nct = getTrailGuide('nct');
+    expect(nct).toBeTruthy();
+    expect(nct!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|cache:/i);
+    const lists = guideListStops(nct!.stops);
+    expect(lists.resupply.length).toBe(49);
+    expect(lists.water.length).toBe(530);
+    expect(lists.camping.length).toBe(544);
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    expect(lists.resupply.some((s) => s.name === 'Ely')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'Lowell')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'North Creek')).toBe(true);
+    expect(lists.water.some((s) => /livestock/i.test(s.name))).toBe(false);
+    expect(lists.camping.some((s) => /no overnight/i.test(s.name))).toBe(false);
+    expect(lists.water.some((s) => s.name === 'Western terminus')).toBe(false);
+    const ely = lists.resupply.find((s) => s.name === 'Ely');
+    const solon = lists.resupply.find((s) => s.name === 'Solon Springs');
+    const defiance = lists.resupply.find((s) => s.name === 'Defiance');
+    const napoleon = lists.resupply.find((s) => s.name === 'Napoleon');
+    const milford = lists.resupply.find((s) => s.name === 'Milford');
+    const springs = lists.resupply.find((s) => s.name === 'Yellow Springs');
+    expect(ely?.mile).toBeLessThan(solon?.mile ?? 0);
+    expect(defiance?.mile).toBeLessThan(napoleon?.mile ?? 0);
+    expect(milford?.mile).toBeLessThan(springs?.mile ?? 0);
+    expect(lists.resupply.find((s) => s.name === 'Lowell')?.note).toMatch(/headquarters/);
+    expect(lists.resupply.find((s) => s.name === 'Dayton')?.note).toMatch(/both/);
+    expect(lists.camping.find((s) => s.name === "Mac's Kayak Camp")?.note).toMatch(/419-266-5885/);
+  });
 });

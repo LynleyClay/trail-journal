@@ -1,0 +1,445 @@
+{
+  "places": [
+    {
+      "id": "lisbon-nd",
+      "gazId": 1029920,
+      "gazName": "Lisbon",
+      "state": "ND",
+      "county": "Ransom",
+      "lat": 46.44164226642335,
+      "lng": -97.68121880914178
+    },
+    {
+      "id": "abercrombie",
+      "gazId": 1027647,
+      "gazName": "Abercrombie",
+      "state": "ND",
+      "county": "Richland",
+      "lat": 46.447746341723295,
+      "lng": -96.73036464833208
+    },
+    {
+      "id": "fergus-falls",
+      "gazId": 643602,
+      "gazName": "Fergus Falls",
+      "state": "MN",
+      "county": "Otter Tail",
+      "lat": 46.283023170442526,
+      "lng": -96.07756683923188
+    },
+    {
+      "id": "frazee",
+      "gazId": 643899,
+      "gazName": "Frazee",
+      "state": "MN",
+      "county": "Becker",
+      "lat": 46.728022658220375,
+      "lng": -95.70088630556083
+    },
+    {
+      "id": "walker",
+      "gazId": 658881,
+      "gazName": "Walker",
+      "state": "MN",
+      "county": "Cass",
+      "lat": 47.10135439302482,
+      "lng": -94.5872246492187
+    },
+    {
+      "id": "cohasset",
+      "gazId": 655774,
+      "gazName": "Cohasset",
+      "state": "MN",
+      "county": "Itasca",
+      "lat": 47.263564687674034,
+      "lng": -93.62022349395916
+    },
+    {
+      "id": "grand-rapids",
+      "gazId": 656428,
+      "gazName": "Grand Rapids",
+      "state": "MN",
+      "county": "Itasca",
+      "lat": 47.237174091037204,
+      "lng": -93.53022236451987
+    },
+    {
+      "id": "ely",
+      "gazId": 661205,
+      "gazName": "Ely",
+      "state": "MN",
+      "county": "St. Louis",
+      "lat": 47.90324570356089,
+      "lng": -91.86709508123207
+    },
+    {
+      "id": "solon-springs",
+      "gazId": 1574366,
+      "gazName": "Solon Springs",
+      "state": "WI",
+      "county": "Douglas",
+      "lat": 46.35328259217449,
+      "lng": -91.82241882854208
+    },
+    {
+      "id": "mellen",
+      "gazId": 1579857,
+      "gazName": "Mellen",
+      "state": "WI",
+      "county": "Ashland",
+      "lat": 46.32551436874152,
+      "lng": -90.66102368040859
+    },
+    {
+      "id": "marquette",
+      "gazId": 631600,
+      "gazName": "Marquette",
+      "state": "MI",
+      "county": "Marquette",
+      "lat": 46.543552816542125,
+      "lng": -87.39542321898456
+    },
+    {
+      "id": "grand-marais",
+      "gazId": 627096,
+      "gazName": "Grand Marais",
+      "state": "MI",
+      "county": "Alger",
+      "lat": 46.67082132415218,
+      "lng": -85.98517119769625
+    },
+    {
+      "id": "st-ignace",
+      "gazId": 1621477,
+      "gazName": "Saint Ignace",
+      "state": "MI",
+      "county": "Mackinac",
+      "lat": 45.86863247524619,
+      "lng": -84.7278334035455
+    },
+    {
+      "id": "mackinaw-city",
+      "gazId": 1620662,
+      "gazName": "Mackinaw City",
+      "state": "MI",
+      "county": "Cheboygan",
+      "lat": 45.783909662252604,
+      "lng": -84.72783279358941
+    },
+    {
+      "id": "petoskey",
+      "gazId": 634731,
+      "gazName": "Petoskey",
+      "state": "MI",
+      "county": "Emmet",
+      "lat": 45.373351383592855,
+      "lng": -84.95533501642146
+    },
+    {
+      "id": "kalkaska",
+      "gazId": 629450,
+      "gazName": "Kalkaska",
+      "state": "MI",
+      "county": "Kalkaska",
+      "lat": 44.73418136865979,
+      "lng": -85.17589261172698
+    },
+    {
+      "id": "fife-lake",
+      "gazId": 625937,
+      "gazName": "Fife Lake",
+      "state": "MI",
+      "county": "Grand Traverse",
+      "lat": 44.5769580330229,
+      "lng": -85.35061894816091
+    },
+    {
+      "id": "white-cloud",
+      "gazId": 1622135,
+      "gazName": "White Cloud",
+      "state": "MI",
+      "county": "Newaygo",
+      "lat": 43.5503056401267,
+      "lng": -85.77200246568987
+    },
+    {
+      "id": "lowell",
+      "gazId": 631155,
+      "gazName": "Lowell",
+      "state": "MI",
+      "county": "Kent",
+      "lat": 42.933650760078216,
+      "lng": -85.3419660717137
+    },
+    {
+      "id": "middleville",
+      "gazId": 632281,
+      "gazName": "Middleville",
+      "state": "MI",
+      "county": "Barry",
+      "lat": 42.71309701594929,
+      "lng": -85.4619650854067
+    },
+    {
+      "id": "augusta",
+      "gazId": 620342,
+      "gazName": "Augusta",
+      "state": "MI",
+      "county": "Kalamazoo",
+      "lat": 42.336437456579915,
+      "lng": -85.35222701606281
+    },
+    {
+      "id": "battle-creek",
+      "gazId": 620755,
+      "gazName": "Battle Creek",
+      "state": "MI",
+      "county": "Calhoun",
+      "lat": 42.321160263333326,
+      "lng": -85.17971926236079
+    },
+    {
+      "id": "marshall",
+      "gazId": 631630,
+      "gazName": "Marshall",
+      "state": "MI",
+      "county": "Calhoun",
+      "lat": 42.272272166438285,
+      "lng": -84.96331979243567
+    },
+    {
+      "id": "albion",
+      "gazId": 619906,
+      "gazName": "Albion",
+      "state": "MI",
+      "county": "Calhoun",
+      "lat": 42.2431050721828,
+      "lng": -84.75303532532945
+    },
+    {
+      "id": "litchfield",
+      "gazId": 630540,
+      "gazName": "Litchfield",
+      "state": "MI",
+      "county": "Hillsdale",
+      "lat": 42.043942536793324,
+      "lng": -84.75746970781252
+    },
+    {
+      "id": "napoleon",
+      "gazId": 1043773,
+      "gazName": "Napoleon",
+      "state": "OH",
+      "county": "Henry",
+      "lat": 41.3922805532497,
+      "lng": -84.1252289573522
+    },
+    {
+      "id": "defiance",
+      "gazId": 1064519,
+      "gazName": "Defiance",
+      "state": "OH",
+      "county": "Defiance",
+      "lat": 41.28450122333704,
+      "lng": -84.35578491765266
+    },
+    {
+      "id": "delphos",
+      "gazId": 1056973,
+      "gazName": "Delphos",
+      "state": "OH",
+      "county": "Allen",
+      "lat": 40.84339094321745,
+      "lng": -84.34162267536458
+    },
+    {
+      "id": "spencerville",
+      "gazId": 1065366,
+      "gazName": "Spencerville",
+      "state": "OH",
+      "county": "Allen",
+      "lat": 40.70894581834532,
+      "lng": -84.35356866694721
+    },
+    {
+      "id": "st-marys",
+      "gazId": 1070921,
+      "gazName": "Saint Marys",
+      "state": "OH",
+      "county": "Auglaize",
+      "lat": 40.54227748622385,
+      "lng": -84.38940086373123
+    },
+    {
+      "id": "fort-loramie",
+      "gazId": 1064665,
+      "gazName": "Fort Loramie",
+      "state": "OH",
+      "county": "Shelby",
+      "lat": 40.351444551750724,
+      "lng": -84.3738432431595
+    },
+    {
+      "id": "piqua",
+      "gazId": 1061544,
+      "gazName": "Piqua",
+      "state": "OH",
+      "county": "Miami",
+      "lat": 40.144780919409015,
+      "lng": -84.24244948815962
+    },
+    {
+      "id": "troy",
+      "gazId": 1049252,
+      "gazName": "Troy",
+      "state": "OH",
+      "county": "Miami",
+      "lat": 40.039505902307695,
+      "lng": -84.20328126641401
+    },
+    {
+      "id": "dayton",
+      "gazId": 1064514,
+      "gazName": "Dayton",
+      "state": "OH",
+      "county": "Montgomery",
+      "lat": 39.758955450341965,
+      "lng": -84.19161144030592
+    },
+    {
+      "id": "yellow-springs",
+      "gazId": 1061807,
+      "gazName": "Yellow Springs",
+      "state": "OH",
+      "county": "Greene",
+      "lat": 39.806456273637366,
+      "lng": -83.88687845277369
+    },
+    {
+      "id": "xenia",
+      "gazId": 1061805,
+      "gazName": "Xenia",
+      "state": "OH",
+      "county": "Greene",
+      "lat": 39.68478984888095,
+      "lng": -83.9296570566468
+    },
+    {
+      "id": "spring-valley",
+      "gazId": 1061657,
+      "gazName": "Spring Valley",
+      "state": "OH",
+      "county": "Greene",
+      "lat": 39.60895673084898,
+      "lng": -84.00771497389091
+    },
+    {
+      "id": "loveland",
+      "gazId": 1085672,
+      "gazName": "Loveland",
+      "state": "OH",
+      "county": "Clermont",
+      "lat": 39.26895515555519,
+      "lng": -84.26383052379894
+    },
+    {
+      "id": "milford",
+      "gazId": 1061523,
+      "gazName": "Milford",
+      "state": "OH",
+      "county": "Clermont",
+      "lat": 39.175345235580274,
+      "lng": -84.2943866256618
+    },
+    {
+      "id": "peebles",
+      "gazId": 1044358,
+      "gazName": "Peebles",
+      "state": "OH",
+      "county": "Adams",
+      "lat": 38.948966832794966,
+      "lng": -83.40575004373828
+    },
+    {
+      "id": "shawnee",
+      "gazId": 1076869,
+      "gazName": "Shawnee",
+      "state": "OH",
+      "county": "Perry",
+      "lat": 39.60479921258392,
+      "lng": -82.21154073184991
+    },
+    {
+      "id": "deersville",
+      "gazId": 1039654,
+      "gazName": "Deersville",
+      "state": "OH",
+      "county": "Harrison",
+      "lat": 40.307574491824035,
+      "lng": -81.18649697368265
+    },
+    {
+      "id": "zoar",
+      "gazId": 1049362,
+      "gazName": "Zoar",
+      "state": "OH",
+      "county": "Tuscarawas",
+      "lat": 40.61423653918686,
+      "lng": -81.42234126934834
+    },
+    {
+      "id": "lisbon-oh",
+      "gazId": 1065006,
+      "gazName": "Lisbon",
+      "state": "OH",
+      "county": "Columbiana",
+      "lat": 40.772012398361625,
+      "lng": -80.7681371809085
+    },
+    {
+      "id": "darlington",
+      "gazId": 1213618,
+      "gazName": "Darlington",
+      "state": "PA",
+      "county": "Beaver",
+      "lat": 40.80951582029107,
+      "lng": -80.42256907665406
+    },
+    {
+      "id": "wampum",
+      "gazId": 1190573,
+      "gazName": "Wampum",
+      "state": "PA",
+      "county": "Lawrence",
+      "lat": 40.888126439013504,
+      "lng": -80.33812295645524
+    },
+    {
+      "id": "parker",
+      "gazId": 1183311,
+      "gazName": "Parker",
+      "state": "PA",
+      "county": "Armstrong",
+      "lat": 41.0959038064963,
+      "lng": -79.68255216934553
+    },
+    {
+      "id": "canastota",
+      "gazId": 945755,
+      "gazName": "Canastota",
+      "state": "NY",
+      "county": "Madison",
+      "lat": 43.079520739248785,
+      "lng": -75.7507434691709
+    },
+    {
+      "id": "north-creek",
+      "gazId": 958763,
+      "gazName": "North Creek",
+      "state": "NY",
+      "county": "Warren",
+      "lat": 43.69785151983525,
+      "lng": -73.98596743848617
+    }
+  ]
+}

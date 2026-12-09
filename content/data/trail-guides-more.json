@@ -1,101 +1,29 @@
 [
   {
     "trailId": "nct",
-    "synopsis": "The North Country Trail Association maps the ~4,800 mi National Scenic Trail and lists official Trail Towns for resupply, water, and lodging from North Dakota to Vermont.",
+    "synopsis": "North Country Trail Association Trail Towns for resupply, plus campsites, shelters, and water from the NCTA public map. Buckeye Trail Association Trail Towns on the shared Ohio route are included, and each note says whether the town is NCTA, Buckeye, or both. Dayton and Zoar are both. Cohasset and Grand Rapids are one NCTA Trail Town. A Trail Town welcomes hikers, but what is open varies, so confirm before you ship a box. Livestock water on the NCTA map is not listed as drinking water. Treat water. NCTA says some mapped sources are seasonal, and flow is not checked. A mapped cache can be empty. Camping on this list is the shelters and camps NCTA maps. Some sites need a fee, a permit, or a reservation, and the note says which. Points NCTA marks as no camping, parking, or a waterfall are left off. Most other nights are dispersed and are not listed. Miles are west-to-east estimates snapped to this app's NCT corridor (4,800 mi), not the NCTA mileage index. The western terminus at Lake Sakakawea State Park falls near mile 107 because the corridor starts west of the park. Maine Junction, the eastern terminus near Killington, Vermont, falls near mile 4,785. Ely is about 77 miles north of this corridor and still comes before Solon Springs. Ohio is more than 1,000 trail miles, including a dip south toward the Ohio River, and this corridor cuts across northern Ohio. Those towns are compressed and some fall out of trail order. Defiance comes before Napoleon. Napoleon falls between St. Marys and Fort Loramie. Loveland and Milford fall beside Dayton, and Yellow Springs falls after Milford. Zoar falls just before Deersville. Peebles is about 160 miles south of the line.",
     "bestSeason": "May to October",
     "typicalDuration": "6 to 8 months thru-hike, or section by state",
     "sourceName": "North Country Trail Association",
     "sourceUrl": "https://northcountrytrail.org/the-trail/hike-resources/",
     "stops": [
       {
-        "id": "sakakawea",
-        "name": "Lake Sakakawea, ND",
-        "lat": 47.59,
-        "lng": -102.33,
+        "id": "western-terminus",
+        "name": "Western terminus",
+        "lat": 47.51963,
+        "lng": -101.45348,
         "kind": "highlight",
-        "mile": 0,
-        "note": "Western terminus at Lake Sakakawea State Park."
+        "mile": 107,
+        "note": "Sakakawea State Park in North Dakota, at the western end. This pin is the visitor center NCTA maps in the park. On this corridor it is about mile 107, because the line starts west of the park."
       },
       {
-        "id": "lisbon-nd",
-        "name": "Lisbon, ND",
-        "lat": 46.44,
-        "lng": -97.68,
-        "kind": "resupply",
-        "mile": 220,
-        "note": "Official NCTA Trail Town with grocery and lodging."
-      },
-      {
-        "id": "fergus-falls",
-        "name": "Fergus Falls, MN",
-        "lat": 46.28,
-        "lng": -96.08,
-        "kind": "resupply",
-        "mile": 480,
-        "note": "Trail Town services after the prairie sections."
-      },
-      {
-        "id": "grand-rapids-mn",
-        "name": "Grand Rapids, MN",
-        "lat": 47.24,
-        "lng": -93.53,
-        "kind": "resupply",
-        "mile": 780,
-        "note": "Trail runs downtown. Full grocery and post office."
-      },
-      {
-        "id": "marquette",
-        "name": "Marquette, MI",
-        "lat": 46.54,
-        "lng": -87.4,
-        "kind": "resupply",
-        "mile": 1600,
-        "note": "Upper Peninsula hub. Outfitter and Lake Superior access."
-      },
-      {
-        "id": "mackinaw",
-        "name": "Mackinaw City, MI",
-        "lat": 45.78,
-        "lng": -84.73,
-        "kind": "resupply",
-        "mile": 2100,
-        "note": "Straits crossing and Trail Town services."
-      },
-      {
-        "id": "lowell",
-        "name": "Lowell, MI",
-        "lat": 42.93,
-        "lng": -85.34,
-        "kind": "resupply",
-        "mile": 2800,
-        "note": "NCTA headquarters town. Full resupply on trail."
-      },
-      {
-        "id": "dayton",
-        "name": "Dayton, OH",
-        "lat": 39.76,
-        "lng": -84.19,
-        "kind": "resupply",
-        "mile": 3400,
-        "note": "Official Trail Town on the Ohio segments."
-      },
-      {
-        "id": "canastota",
-        "name": "Canastota, NY",
-        "lat": 43.08,
-        "lng": -75.75,
-        "kind": "resupply",
-        "mile": 4300,
-        "note": "New York Trail Town before the Adirondack country."
-      },
-      {
-        "id": "vt-end",
-        "name": "Green Mountain NF, VT",
-        "lat": 43.9,
-        "lng": -72.9,
+        "id": "maine-junction",
+        "name": "Maine Junction",
+        "lat": 43.67477,
+        "lng": -72.83922,
         "kind": "highlight",
-        "mile": 4800,
-        "note": "Eastern terminus in Vermont, shared with the Long Trail corridor."
+        "mile": 4785,
+        "note": "Eastern terminus near Killington, Vermont. The trail meets the Appalachian Trail and the Long Trail here. NCTA and partners dedicated a monument in September 2026. On this corridor it is about mile 4,785."
       }
     ]
   },

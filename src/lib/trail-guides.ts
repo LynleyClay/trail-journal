@@ -4,6 +4,7 @@ import moreGuides from '../../content/data/trail-guides-more.json';
 import atNpsShelters from '../../content/data/at-nps-shelters.json';
 import pctFieldStops from '../../content/data/pct-field-stops.json';
 import cdtFieldStops from '../../content/data/cdt-field-stops.json';
+import nctFieldStops from '../../content/data/nct-field-stops.json';
 
 export type TrailStopKind = 'highlight' | 'resupply' | 'water' | 'camping';
 export type TrailGuideListKind = 'resupply' | 'water' | 'camping';
@@ -40,8 +41,10 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
       stops: [...guide.stops, ...byMile(field.camping), ...byMile(field.water)],
     };
   }
-  if (guide.trailId === 'pct' || guide.trailId === 'cdt') {
-    const field = (guide.trailId === 'pct' ? pctFieldStops : cdtFieldStops) as {
+  if (guide.trailId === 'pct' || guide.trailId === 'cdt' || guide.trailId === 'nct') {
+    const field = (
+      guide.trailId === 'pct' ? pctFieldStops : guide.trailId === 'cdt' ? cdtFieldStops : nctFieldStops
+    ) as {
       resupply: TrailStop[];
       camping: TrailStop[];
       water: TrailStop[];
