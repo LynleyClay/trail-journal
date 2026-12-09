@@ -1,0 +1,4252 @@
+[
+  {
+    "OBJECTID": 1,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.67636745667632,
+    "lng": -88.11805408509706
+  },
+  {
+    "OBJECTID": 2,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.6562312390221,
+    "lng": -88.14430562597622
+  },
+  {
+    "OBJECTID": 3,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Camp Twentysix Creek",
+    "Comment": null,
+    "lat": 45.30197990780418,
+    "lng": -89.89480653879507
+  },
+  {
+    "OBJECTID": 4,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.30696727837095,
+    "lng": -89.90046425179183
+  },
+  {
+    "OBJECTID": 5,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Averill Creek",
+    "Comment": null,
+    "lat": 45.293594230265,
+    "lng": -89.87096161913333
+  },
+  {
+    "OBJECTID": 6,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.42492082173352,
+    "lng": -92.64146216035097
+  },
+  {
+    "OBJECTID": 7,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.438724385415696,
+    "lng": -92.64433137146843
+  },
+  {
+    "OBJECTID": 8,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.439129817250326,
+    "lng": -92.64448537622555
+  },
+  {
+    "OBJECTID": 9,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.43932326884296,
+    "lng": -92.64446445246583
+  },
+  {
+    "OBJECTID": 10,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.44099553223618,
+    "lng": -92.645205930315
+  },
+  {
+    "OBJECTID": 11,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.44713991105076,
+    "lng": -92.64715493433782
+  },
+  {
+    "OBJECTID": 12,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.6658217152424,
+    "lng": -92.21330253668984
+  },
+  {
+    "OBJECTID": 13,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.599315516276285,
+    "lng": -92.29716163498495
+  },
+  {
+    "OBJECTID": 14,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.07503140990391,
+    "lng": -88.35660979160087
+  },
+  {
+    "OBJECTID": 15,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.67553657833842,
+    "lng": -92.26026073710169
+  },
+  {
+    "OBJECTID": 16,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Parfrey's Glen Creek",
+    "Comment": null,
+    "lat": 43.39694346824699,
+    "lng": -89.66365406066411
+  },
+  {
+    "OBJECTID": 17,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.41734307367733,
+    "lng": -89.69413702111332
+  },
+  {
+    "OBJECTID": 18,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.42362751776301,
+    "lng": -89.67671884117446
+  },
+  {
+    "OBJECTID": 19,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.31073162841867,
+    "lng": -89.7873147301361
+  },
+  {
+    "OBJECTID": 20,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.51268303523154,
+    "lng": -91.4328371578568
+  },
+  {
+    "OBJECTID": 21,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.32947827729662,
+    "lng": -90.02500644978065
+  },
+  {
+    "OBJECTID": 22,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Beaver Creek",
+    "Comment": null,
+    "lat": 45.165605027869944,
+    "lng": -90.63511789002332
+  },
+  {
+    "OBJECTID": 23,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 44.427566482609656,
+    "lng": -89.2098645782499
+  },
+  {
+    "OBJECTID": 24,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.3627573652241,
+    "lng": -90.14118813536277
+  },
+  {
+    "OBJECTID": 25,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.600608479198726,
+    "lng": -91.56830413906415
+  },
+  {
+    "OBJECTID": 26,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.58626944650041,
+    "lng": -91.5468206114799
+  },
+  {
+    "OBJECTID": 27,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.202366930533245,
+    "lng": -91.26052413694497
+  },
+  {
+    "OBJECTID": 28,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.203253579198126,
+    "lng": -91.24502287101616
+  },
+  {
+    "OBJECTID": 29,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.677350608235834,
+    "lng": -92.25296928508573
+  },
+  {
+    "OBJECTID": 30,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.67646763932519,
+    "lng": -92.24740984756724
+  },
+  {
+    "OBJECTID": 31,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.67201139531414,
+    "lng": -92.1920817359539
+  },
+  {
+    "OBJECTID": 32,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.54822095348038,
+    "lng": -91.47430812541333
+  },
+  {
+    "OBJECTID": 33,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.54844944901768,
+    "lng": -91.47042823189247
+  },
+  {
+    "OBJECTID": 34,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.548638194855656,
+    "lng": -91.4694008768335
+  },
+  {
+    "OBJECTID": 35,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Wisconsin River",
+    "Comment": null,
+    "lat": 43.365784127179495,
+    "lng": -89.62117289119978
+  },
+  {
+    "OBJECTID": 36,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Kelly Creek",
+    "Comment": null,
+    "lat": 45.308221396321635,
+    "lng": -89.83350902922551
+  },
+  {
+    "OBJECTID": 37,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Plover River",
+    "Comment": null,
+    "lat": 45.02405944935818,
+    "lng": -89.24615826541543
+  },
+  {
+    "OBJECTID": 38,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "French Creek",
+    "Comment": null,
+    "lat": 43.633736875864464,
+    "lng": -89.4240953797394
+  },
+  {
+    "OBJECTID": 39,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Lake LaGrange outlet",
+    "Comment": "Steel Brook",
+    "lat": 42.81655439513681,
+    "lng": -88.64637246082592
+  },
+  {
+    "OBJECTID": 40,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Tisch Mills Creek",
+    "Comment": "ford",
+    "lat": 44.324620980617276,
+    "lng": -87.63654624476874
+  },
+  {
+    "OBJECTID": 41,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.33642887114632,
+    "lng": -90.03773332075544
+  },
+  {
+    "OBJECTID": 42,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.31603486946752,
+    "lng": -90.0268146600999
+  },
+  {
+    "OBJECTID": 43,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.31955991775751,
+    "lng": -90.02411492420923
+  },
+  {
+    "OBJECTID": 44,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.32324073222535,
+    "lng": -90.02336387587242
+  },
+  {
+    "OBJECTID": 45,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.329847170689156,
+    "lng": -90.03320958612368
+  },
+  {
+    "OBJECTID": 46,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.47740799171009,
+    "lng": -91.45716581313795
+  },
+  {
+    "OBJECTID": 47,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.474811288502735,
+    "lng": -91.45827004228335
+  },
+  {
+    "OBJECTID": 48,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.47450131375765,
+    "lng": -91.458370118042
+  },
+  {
+    "OBJECTID": 49,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.467847472752446,
+    "lng": -91.46621035065975
+  },
+  {
+    "OBJECTID": 50,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Moose Ear Creek (southern crossing)",
+    "Comment": null,
+    "lat": 45.4673663813549,
+    "lng": -91.46776107100233
+  },
+  {
+    "OBJECTID": 51,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "outlet/small stream from unnamed lake",
+    "Comment": null,
+    "lat": 45.44126469671912,
+    "lng": -91.47036259731628
+  },
+  {
+    "OBJECTID": 52,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.43994606110466,
+    "lng": -91.47192797868853
+  },
+  {
+    "OBJECTID": 53,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.43643473050347,
+    "lng": -91.47265431359229
+  },
+  {
+    "OBJECTID": 54,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Thornapple Creek",
+    "Comment": null,
+    "lat": 44.9756492578685,
+    "lng": -89.35748995462538
+  },
+  {
+    "OBJECTID": 55,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.62161128894761,
+    "lng": -91.8558937681697
+  },
+  {
+    "OBJECTID": 56,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.50275435328313,
+    "lng": -91.44065745142646
+  },
+  {
+    "OBJECTID": 57,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.50940701097094,
+    "lng": -91.43979340342733
+  },
+  {
+    "OBJECTID": 58,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.51592162777969,
+    "lng": -91.4337497910115
+  },
+  {
+    "OBJECTID": 59,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.51928830770956,
+    "lng": -91.43703746395742
+  },
+  {
+    "OBJECTID": 60,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.5345569598909,
+    "lng": -91.43946849016974
+  },
+  {
+    "OBJECTID": 61,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Slinger Community Park",
+    "Comment": "water, toilet",
+    "lat": 43.33501669279478,
+    "lng": -88.28343441526472
+  },
+  {
+    "OBJECTID": 62,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Picnic area at Tony McGovern Park",
+    "Comment": "exact location unknown",
+    "lat": 45.60817710544602,
+    "lng": -91.77513093081545
+  },
+  {
+    "OBJECTID": 63,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Brunet Island State Park",
+    "Comment": "multiple water locations throughout park",
+    "lat": 45.174922322575995,
+    "lng": -91.16862271594565
+  },
+  {
+    "OBJECTID": 64,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Mauthe Lake Campground",
+    "Comment": "Northern Unit Kettle Moraine State Forest",
+    "lat": 43.60148637905684,
+    "lng": -88.17286901269189
+  },
+  {
+    "OBJECTID": 65,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Cushing Memorial Park",
+    "Comment": null,
+    "lat": 43.06151995360893,
+    "lng": -88.41466895577746
+  },
+  {
+    "OBJECTID": 66,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Dells of the Eau Claire County Park",
+    "Comment": null,
+    "lat": 45.00400395463779,
+    "lng": -89.33298244250126
+  },
+  {
+    "OBJECTID": 67,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "ATV Shelter",
+    "Comment": null,
+    "lat": 45.41094994220024,
+    "lng": -89.36285566848716
+  },
+  {
+    "OBJECTID": 68,
+    "Potability": 9,
+    "Feature_Type": 5,
+    "Reliability": 9,
+    "Description": "artesian well",
+    "Comment": "Kiwanis International Wayside Park",
+    "lat": 42.784529252242685,
+    "lng": -88.71477781480553
+  },
+  {
+    "OBJECTID": 69,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.05613184413335,
+    "lng": -88.37490760578964
+  },
+  {
+    "OBJECTID": 70,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Evergreen Lodge, Lapham Peak Unit Kettle Moraine S",
+    "Comment": "available mid-April to mid-Oct",
+    "lat": 43.04021229231225,
+    "lng": -88.40336560738503
+  },
+  {
+    "OBJECTID": 71,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Scuppernong Hiking and Ski Trail parking",
+    "Comment": "availble year-roud",
+    "lat": 42.940635026492004,
+    "lng": -88.4612940366519
+  },
+  {
+    "OBJECTID": 72,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground North",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.86493997361941,
+    "lng": -87.41327082356456
+  },
+  {
+    "OBJECTID": 73,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground North",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.86554008393627,
+    "lng": -87.4138612840635
+  },
+  {
+    "OBJECTID": 74,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground South",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.863603423362036,
+    "lng": -87.4135698979778
+  },
+  {
+    "OBJECTID": 75,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground South",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.86284469602658,
+    "lng": -87.41306838192551
+  },
+  {
+    "OBJECTID": 76,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Potawatomi State Park",
+    "Comment": "by shelter",
+    "lat": 44.86364904672509,
+    "lng": -87.41205814298415
+  },
+  {
+    "OBJECTID": 77,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.40832364525312,
+    "lng": -89.72784134879113
+  },
+  {
+    "OBJECTID": 78,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Pike Lake Campground",
+    "Comment": "Kettle Moraine State Forest",
+    "lat": 43.317286360598416,
+    "lng": -88.30731574544417
+  },
+  {
+    "OBJECTID": 79,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Rocky Arbor State Park Campground",
+    "Comment": "additional water pumps in campground",
+    "lat": 43.64488951863439,
+    "lng": -89.80942211951931
+  },
+  {
+    "OBJECTID": 80,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground North",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.86581343554987,
+    "lng": -87.41425054290892
+  },
+  {
+    "OBJECTID": 81,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Daisy Field Campground South",
+    "Comment": "Potawatomi State Park",
+    "lat": 44.861897340699976,
+    "lng": -87.41212625709746
+  },
+  {
+    "OBJECTID": 82,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Pauquette Park",
+    "Comment": "seasonal toilet and water",
+    "lat": 43.53894246333551,
+    "lng": -89.47401455277024
+  },
+  {
+    "OBJECTID": 83,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Ice Age Interpretive Center",
+    "Comment": null,
+    "lat": 45.223487417878495,
+    "lng": -91.4139928849501
+  },
+  {
+    "OBJECTID": 84,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Brunet Island State Park North Camp Area",
+    "Comment": "multiple water locations in camp area",
+    "lat": 45.18190830871047,
+    "lng": -91.17024080235531
+  },
+  {
+    "OBJECTID": 85,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Camp Eight Campground",
+    "Comment": "Taylor County Forest",
+    "lat": 45.31895660875979,
+    "lng": -90.05903254252765
+  },
+  {
+    "OBJECTID": 86,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hickory Woods Group Camp",
+    "Comment": "South Unit Kettle Moraine SF",
+    "lat": 42.79070314444796,
+    "lng": -88.69218677619398
+  },
+  {
+    "OBJECTID": 87,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "KMSF Horserides' Campground",
+    "Comment": null,
+    "lat": 42.868214478543756,
+    "lng": -88.57407479971069
+  },
+  {
+    "OBJECTID": 88,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Henry S. Reuss Ice Age Interpretive Center",
+    "Comment": null,
+    "lat": 43.64266729484226,
+    "lng": -88.18968789233398
+  },
+  {
+    "OBJECTID": 89,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Parnell Tower parking area",
+    "Comment": "wellhead spigot, available year-round",
+    "lat": 43.69747605951159,
+    "lng": -88.08938221832835
+  },
+  {
+    "OBJECTID": 90,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Monticello's Old Train Depot",
+    "Comment": "toilet and water are seasonal",
+    "lat": 42.74284051803664,
+    "lng": -89.57913224640967
+  },
+  {
+    "OBJECTID": 91,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Bruemmer County Park and Zoo",
+    "Comment": "exact water location unknown",
+    "lat": 44.46007368688397,
+    "lng": -87.55018095240969
+  },
+  {
+    "OBJECTID": 92,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Brill baseball field and park",
+    "Comment": "seasonal water and toilet",
+    "lat": 45.60291300459028,
+    "lng": -91.6740178047869
+  },
+  {
+    "OBJECTID": 93,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Riverside Park north pavilion",
+    "Comment": null,
+    "lat": 42.71712716084184,
+    "lng": -89.0416181231004
+  },
+  {
+    "OBJECTID": 94,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Pinewoods Group Camp, Southern Unit Kettle Moraine",
+    "Comment": "availble mid-April to mid-October",
+    "lat": 42.961337591696505,
+    "lng": -88.45397009907846
+  },
+  {
+    "OBJECTID": 95,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Pinewoods Campground",
+    "Comment": "exact water location unknown, Southern Unit Kettle Moraine SF",
+    "lat": 42.96113362255207,
+    "lng": -88.4439963230696
+  },
+  {
+    "OBJECTID": 96,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Ottawa Lake Campground",
+    "Comment": "Southern Unit Kettle Moraine SF",
+    "lat": 42.93936130858069,
+    "lng": -88.47626218737926
+  },
+  {
+    "OBJECTID": 97,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Eastwood Campground",
+    "Comment": null,
+    "lat": 45.33185010798698,
+    "lng": -90.4467146068845
+  },
+  {
+    "OBJECTID": 98,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Spearhead Point Campground",
+    "Comment": null,
+    "lat": 45.32765911459917,
+    "lng": -90.44565697440237
+  },
+  {
+    "OBJECTID": 99,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Westpoint Campground",
+    "Comment": null,
+    "lat": 45.31787266682951,
+    "lng": -90.43829865638665
+  },
+  {
+    "OBJECTID": 100,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Chelsea Lake County Park",
+    "Comment": null,
+    "lat": 45.3008259192324,
+    "lng": -90.31176349366608
+  },
+  {
+    "OBJECTID": 101,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park",
+    "Comment": "various locations of drinking water",
+    "lat": 44.324082942811614,
+    "lng": -89.22002369522194
+  },
+  {
+    "OBJECTID": 102,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park",
+    "Comment": "multiple water locations throughout park",
+    "lat": 44.32386012443258,
+    "lng": -89.20940888304398
+  },
+  {
+    "OBJECTID": 103,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park beach area",
+    "Comment": "multiple water locations throughout park",
+    "lat": 44.32453015524804,
+    "lng": -89.20358071929465
+  },
+  {
+    "OBJECTID": 104,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park - Whispering Pines area",
+    "Comment": "multiple water locations throughout park",
+    "lat": 44.32528224953956,
+    "lng": -89.18933352940996
+  },
+  {
+    "OBJECTID": 105,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park Group Campground",
+    "Comment": null,
+    "lat": 44.32075865388165,
+    "lng": -89.227692153939
+  },
+  {
+    "OBJECTID": 106,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Roche-A-Cri State Park Campground",
+    "Comment": "Roch-A-Cri SP",
+    "lat": 44.00284609925649,
+    "lng": -89.81602426057229
+  },
+  {
+    "OBJECTID": 107,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Point Beach State Forest Outdoor Group Camp",
+    "Comment": "Point Beach SF",
+    "lat": 44.219256290567074,
+    "lng": -87.51438631801742
+  },
+  {
+    "OBJECTID": 108,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Baraboo Hills Campground",
+    "Comment": "private campground",
+    "lat": 43.49460440417131,
+    "lng": -89.79627551471354
+  },
+  {
+    "OBJECTID": 109,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "River Bay Camping Resort & Marina",
+    "Comment": "private campground",
+    "lat": 43.68562239985632,
+    "lng": -89.83195218162112
+  },
+  {
+    "OBJECTID": 110,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Interstate State Park North campground",
+    "Comment": "Interstate SP",
+    "lat": 45.40340192887644,
+    "lng": -92.6484994406235
+  },
+  {
+    "OBJECTID": 111,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "S. Kettle Moraine SF Whitewater Lake east loop",
+    "Comment": "exact water location unknown",
+    "lat": 42.78359305761989,
+    "lng": -88.69359680061058
+  },
+  {
+    "OBJECTID": 112,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "S. Kettle Moraine SF Whitewater Lake west loop",
+    "Comment": "exact water location unknown",
+    "lat": 42.78361960968109,
+    "lng": -88.69621023202808
+  },
+  {
+    "OBJECTID": 113,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Devils Lake State Park Group Camp",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.41022570572354,
+    "lng": -89.71156314154707
+  },
+  {
+    "OBJECTID": 114,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Devil's Lake State Park Group Camp",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.410518058603806,
+    "lng": -89.71024255154865
+  },
+  {
+    "OBJECTID": 115,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Quartzite Campground",
+    "Comment": "Devil's Lake SP, additional water locations in campground",
+    "lat": 43.431031661461724,
+    "lng": -89.73461446429508
+  },
+  {
+    "OBJECTID": 116,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Upper Ice Age Campground",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.43253315985021,
+    "lng": -89.71916336062871
+  },
+  {
+    "OBJECTID": 117,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Lower Ice Age Campground",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.43400610169968,
+    "lng": -89.72450214163658
+  },
+  {
+    "OBJECTID": 118,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Point Beach State Forest",
+    "Comment": "exact water location unknown",
+    "lat": 44.22009559808905,
+    "lng": -87.50811519345659
+  },
+  {
+    "OBJECTID": 119,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Mauthe Lake picnic area",
+    "Comment": "Northern Kettle Moraine State Forest",
+    "lat": 43.59977352444212,
+    "lng": -88.1792153238922
+  },
+  {
+    "OBJECTID": 120,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Long Lake Rec Area campground",
+    "Comment": "Northern Kettle Moraine State Forest",
+    "lat": 43.6584483021658,
+    "lng": -88.16648442113075
+  },
+  {
+    "OBJECTID": 121,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Long Lake South Beachhouse",
+    "Comment": "Northern Kettle Moraine State Forest",
+    "lat": 43.66537455705013,
+    "lng": -88.1686851615662
+  },
+  {
+    "OBJECTID": 122,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park Campground",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.06419661562697,
+    "lng": -88.37739958501452
+  },
+  {
+    "OBJECTID": 123,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.05619265637842,
+    "lng": -88.37502968269338
+  },
+  {
+    "OBJECTID": 124,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Dells of the Eau Claire County Park",
+    "Comment": null,
+    "lat": 45.00536640174969,
+    "lng": -89.33780491225203
+  },
+  {
+    "OBJECTID": 125,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Dells of the Eau Claire County Park Campground",
+    "Comment": null,
+    "lat": 45.00645843387547,
+    "lng": -89.33537319697365
+  },
+  {
+    "OBJECTID": 126,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Festge County Park",
+    "Comment": "exact water location unknown",
+    "lat": 43.12200208074495,
+    "lng": -89.68480121865817
+  },
+  {
+    "OBJECTID": 127,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 1,
+    "Description": "public restroom",
+    "Comment": null,
+    "lat": 43.37235457523891,
+    "lng": -89.62701026037509
+  },
+  {
+    "OBJECTID": 128,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Badger Prairie County Park Picnic Area",
+    "Comment": null,
+    "lat": 42.99973637087157,
+    "lng": -89.52711622553555
+  },
+  {
+    "OBJECTID": 129,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Rotary Botanical Gardens",
+    "Comment": null,
+    "lat": 42.67077261284194,
+    "lng": -89.00550040855774
+  },
+  {
+    "OBJECTID": 130,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Blackhawk Golf Course",
+    "Comment": null,
+    "lat": 42.67372397108585,
+    "lng": -88.99559954616778
+  },
+  {
+    "OBJECTID": 131,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Lapham Peak tower parking area",
+    "Comment": "available mid-April to mid-oct",
+    "lat": 43.03364036364761,
+    "lng": -88.3927694979957
+  },
+  {
+    "OBJECTID": 132,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Pike Lake Unit swim area",
+    "Comment": "Kettle Moraine State Forest",
+    "lat": 43.30843389072415,
+    "lng": -88.32291137346937
+  },
+  {
+    "OBJECTID": 133,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Old Plank Road Trail parking area",
+    "Comment": null,
+    "lat": 43.77651148960203,
+    "lng": -88.06713739934548
+  },
+  {
+    "OBJECTID": 134,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Southern Unit Kettle Moraine SF Headquarters",
+    "Comment": null,
+    "lat": 42.87618314575959,
+    "lng": -88.52496159929896
+  },
+  {
+    "OBJECTID": 135,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.06013720686143,
+    "lng": -88.37259653210052
+  },
+  {
+    "OBJECTID": 136,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Greenbush group camp",
+    "Comment": "Northern Kettle Moraine State Forest",
+    "lat": 43.75107429735847,
+    "lng": -88.1030146871778
+  },
+  {
+    "OBJECTID": 137,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Rice Lake Nature Trail",
+    "Comment": null,
+    "lat": 42.77899473769457,
+    "lng": -88.69276545455865
+  },
+  {
+    "OBJECTID": 138,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 1,
+    "Description": "S. Kettle Moraine SF DNR contact station",
+    "Comment": "available year-round, on outside of building, right of door.",
+    "lat": 42.7817932425646,
+    "lng": -88.69106861750899
+  },
+  {
+    "OBJECTID": 139,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Mauthe Lake Entrance Station - wellhead spigot",
+    "Comment": "available year-round",
+    "lat": 43.59346616386995,
+    "lng": -88.17576734424726
+  },
+  {
+    "OBJECTID": 140,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Hartbrook Park",
+    "Comment": "4/15-10/15",
+    "lat": 43.11129172232827,
+    "lng": -88.34218115877688
+  },
+  {
+    "OBJECTID": 141,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Nixon Park",
+    "Comment": "4/15 - 10/15",
+    "lat": 43.101523148195504,
+    "lng": -88.34676081929892
+  },
+  {
+    "OBJECTID": 142,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.41133339929047,
+    "lng": -89.72537843825681
+  },
+  {
+    "OBJECTID": 143,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Ice Age Interpretive Center",
+    "Comment": null,
+    "lat": 45.39598005559257,
+    "lng": -92.64418899908257
+  },
+  {
+    "OBJECTID": 144,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Mondeaux Dam Lodge",
+    "Comment": null,
+    "lat": 45.33304969496629,
+    "lng": -90.45127985499089
+  },
+  {
+    "OBJECTID": 145,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "STH-13 wayside",
+    "Comment": "seasonal water and toilet",
+    "lat": 45.32087387129767,
+    "lng": -90.29039631425374
+  },
+  {
+    "OBJECTID": 146,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Wood Lake County Park Campground",
+    "Comment": null,
+    "lat": 45.33656316744333,
+    "lng": -90.0857870009287
+  },
+  {
+    "OBJECTID": 147,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Veterans Memorial Park campground",
+    "Comment": null,
+    "lat": 45.32731664517037,
+    "lng": -89.1000576980649
+  },
+  {
+    "OBJECTID": 148,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "I-39 Southbound Rest Area",
+    "Comment": null,
+    "lat": 43.9768026762658,
+    "lng": -89.50011786466328
+  },
+  {
+    "OBJECTID": 149,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Neshotah Park",
+    "Comment": null,
+    "lat": 44.15161243181084,
+    "lng": -87.55435052513161
+  },
+  {
+    "OBJECTID": 150,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Zander Park",
+    "Comment": null,
+    "lat": 44.1464643377923,
+    "lng": -87.58784779869072
+  },
+  {
+    "OBJECTID": 151,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Spirit of the Rivers wayside",
+    "Comment": "Mariners Trail",
+    "lat": 44.123395510889075,
+    "lng": -87.61973547077943
+  },
+  {
+    "OBJECTID": 152,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Murphy Flowage Recreation Picnic Area",
+    "Comment": null,
+    "lat": 45.57427624043317,
+    "lng": -91.51247406846231
+  },
+  {
+    "OBJECTID": 153,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Murphy Flowage Campground and Park",
+    "Comment": null,
+    "lat": 45.57544833882035,
+    "lng": -91.51054182811862
+  },
+  {
+    "OBJECTID": 154,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "UW-Platteville Baraboo Sauk County",
+    "Comment": "when buildings are open",
+    "lat": 43.48316148845111,
+    "lng": -89.76252092452093
+  },
+  {
+    "OBJECTID": 155,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Rusch Preserve water pump",
+    "Comment": null,
+    "lat": 45.36209762109025,
+    "lng": -90.1694427702402
+  },
+  {
+    "OBJECTID": 156,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Underdown Recreation Area",
+    "Comment": null,
+    "lat": 45.32883639246405,
+    "lng": -89.58553591341352
+  },
+  {
+    "OBJECTID": 157,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "High Lake Wilderness Camping Area",
+    "Comment": "Langlade County Forest",
+    "lat": 45.313073868064755,
+    "lng": -89.111372746995
+  },
+  {
+    "OBJECTID": 158,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Big Lake Campground",
+    "Comment": "private campground",
+    "lat": 44.59048282077297,
+    "lng": -87.44886276398333
+  },
+  {
+    "OBJECTID": 159,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Potawatomi State Park Group Campground",
+    "Comment": null,
+    "lat": 44.85250937388185,
+    "lng": -87.41178029364116
+  },
+  {
+    "OBJECTID": 160,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Water pump",
+    "Comment": "available year-round",
+    "lat": 43.50033775571176,
+    "lng": -88.19073420777397
+  },
+  {
+    "OBJECTID": 161,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Ridge Run Park south area",
+    "Comment": null,
+    "lat": 43.4146437038463,
+    "lng": -88.2185676237123
+  },
+  {
+    "OBJECTID": 162,
+    "Potability": 1,
+    "Feature_Type": 5,
+    "Reliability": 9,
+    "Description": "artesian well",
+    "Comment": null,
+    "lat": 43.413844040546394,
+    "lng": -88.21923721239658
+  },
+  {
+    "OBJECTID": 163,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Ridge Run Park north area",
+    "Comment": null,
+    "lat": 43.41942402101525,
+    "lng": -88.21737416838074
+  },
+  {
+    "OBJECTID": 164,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "New Fane Trails Area",
+    "Comment": null,
+    "lat": 43.54391908887298,
+    "lng": -88.17538025386769
+  },
+  {
+    "OBJECTID": 165,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Manitowoc Chamber of Commerce",
+    "Comment": null,
+    "lat": 44.119618397588724,
+    "lng": -87.62665857032829
+  },
+  {
+    "OBJECTID": 166,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Schuette Park",
+    "Comment": null,
+    "lat": 44.096198327868066,
+    "lng": -87.69302748938951
+  },
+  {
+    "OBJECTID": 167,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Emma Carlin Trails parking area",
+    "Comment": "availble mid-April to mid-Oct",
+    "lat": 42.87050192112673,
+    "lng": -88.54417122858173
+  },
+  {
+    "OBJECTID": 168,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Brunet Island SP South Camp Area",
+    "Comment": "multiple water locations in camp area",
+    "lat": 45.17644337847676,
+    "lng": -91.1717114829093
+  },
+  {
+    "OBJECTID": 169,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Father Marquette Memorial Park",
+    "Comment": null,
+    "lat": 44.46487407524329,
+    "lng": -87.49637530976604
+  },
+  {
+    "OBJECTID": 170,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Briar Crest Park",
+    "Comment": null,
+    "lat": 42.72132673309988,
+    "lng": -88.98185396449351
+  },
+  {
+    "OBJECTID": 171,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Cherry Blossom Park",
+    "Comment": null,
+    "lat": 44.81830324198084,
+    "lng": -87.38768684723377
+  },
+  {
+    "OBJECTID": 172,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Merton Fireman's Park",
+    "Comment": null,
+    "lat": 43.14904928538985,
+    "lng": -88.30936817615476
+  },
+  {
+    "OBJECTID": 173,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.0587145920876,
+    "lng": -88.37702623144227
+  },
+  {
+    "OBJECTID": 174,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Naga-Waukee County Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.061277318603125,
+    "lng": -88.37534353408437
+  },
+  {
+    "OBJECTID": 175,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "South Goodrich Park",
+    "Comment": "Milton",
+    "lat": 42.773295128844715,
+    "lng": -88.93832325588905
+  },
+  {
+    "OBJECTID": 176,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Arboretum Outdoor Educational Lab area",
+    "Comment": "seasonal water",
+    "lat": 42.70784754614861,
+    "lng": -89.0718392869416
+  },
+  {
+    "OBJECTID": 177,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Polk County Visitor Information Center",
+    "Comment": null,
+    "lat": 45.40163294425329,
+    "lng": -92.63625458310158
+  },
+  {
+    "OBJECTID": 178,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Gandy Dancer State Trail trailhead",
+    "Comment": "Centuria",
+    "lat": 45.45139797648304,
+    "lng": -92.55622348820172
+  },
+  {
+    "OBJECTID": 179,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Hatley village library",
+    "Comment": "outdoor seasonal drinking fountain, toilets inside library",
+    "lat": 44.88846031525748,
+    "lng": -89.33802819309476
+  },
+  {
+    "OBJECTID": 180,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Lake Helen County Park",
+    "Comment": "Portage County",
+    "lat": 44.6202923211267,
+    "lng": -89.23810428926267
+  },
+  {
+    "OBJECTID": 181,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Sunset Beach County Park",
+    "Comment": "Portage County",
+    "lat": 44.545915024936335,
+    "lng": -89.27223998711939
+  },
+  {
+    "OBJECTID": 182,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Indian Agency House",
+    "Comment": "toilet & water available when open",
+    "lat": 43.56053216213549,
+    "lng": -89.43543089681717
+  },
+  {
+    "OBJECTID": 183,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "University Ridge Golf Course Clubhouse",
+    "Comment": "seasonal",
+    "lat": 43.02370880271645,
+    "lng": -89.54501208848562
+  },
+  {
+    "OBJECTID": 184,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Hometown Junction Park",
+    "Comment": "seasonal water and toilet",
+    "lat": 42.987465949023026,
+    "lng": -89.53370789379571
+  },
+  {
+    "OBJECTID": 185,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Ceniti Park baseball complex",
+    "Comment": "seasonal water and toilet",
+    "lat": 42.9927164454302,
+    "lng": -89.51951065994712
+  },
+  {
+    "OBJECTID": 186,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Verona Public Library",
+    "Comment": "open M - Sat",
+    "lat": 42.99734355372279,
+    "lng": -89.52799529628705
+  },
+  {
+    "OBJECTID": 187,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Reddan Soccer Park",
+    "Comment": "seasonal water and toilet",
+    "lat": 43.004903961623505,
+    "lng": -89.52388690975117
+  },
+  {
+    "OBJECTID": 188,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Holy Hill Basilica Visitor Center",
+    "Comment": null,
+    "lat": 43.24417392700744,
+    "lng": -88.32870866568214
+  },
+  {
+    "OBJECTID": 189,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Butler Lake Trail area",
+    "Comment": "available year-round",
+    "lat": 43.66342963902889,
+    "lng": -88.13639943693265
+  },
+  {
+    "OBJECTID": 190,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Point Beach State Forest entrance station",
+    "Comment": null,
+    "lat": 44.211389948883564,
+    "lng": -87.51015630387776
+  },
+  {
+    "OBJECTID": 191,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Iola Winter Sports Club lodge",
+    "Comment": "winter only",
+    "lat": 44.537653111548195,
+    "lng": -89.20890597157101
+  },
+  {
+    "OBJECTID": 192,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "concession/boat rental building",
+    "Comment": null,
+    "lat": 43.409642639361685,
+    "lng": -89.7262769850368
+  },
+  {
+    "OBJECTID": 193,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Lions Park",
+    "Comment": null,
+    "lat": 45.427559663176936,
+    "lng": -92.64620935875045
+  },
+  {
+    "OBJECTID": 194,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Trade River",
+    "Comment": null,
+    "lat": 45.63045294178673,
+    "lng": -92.44197787132218
+  },
+  {
+    "OBJECTID": 195,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.61930398224449,
+    "lng": -92.43383142061843
+  },
+  {
+    "OBJECTID": 196,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.587470108811495,
+    "lng": -92.36711441220189
+  },
+  {
+    "OBJECTID": 197,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "McKenzie Creek",
+    "Comment": null,
+    "lat": 45.61573551902683,
+    "lng": -92.3040714759358
+  },
+  {
+    "OBJECTID": 198,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "tributary of McKenzie Creek",
+    "Comment": null,
+    "lat": 45.662860663893724,
+    "lng": -92.28669035726152
+  },
+  {
+    "OBJECTID": 199,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Clam River",
+    "Comment": null,
+    "lat": 45.67276161019309,
+    "lng": -92.28315731490017
+  },
+  {
+    "OBJECTID": 200,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.67084609977378,
+    "lng": -92.19832777689078
+  },
+  {
+    "OBJECTID": 201,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Sand Creek tributary",
+    "Comment": null,
+    "lat": 45.66778463350402,
+    "lng": -92.16401504312516
+  },
+  {
+    "OBJECTID": 202,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Sand Creek ",
+    "Comment": null,
+    "lat": 45.661506494730325,
+    "lng": -92.15296980202625
+  },
+  {
+    "OBJECTID": 203,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "South Fork Clam River",
+    "Comment": null,
+    "lat": 45.66446376886573,
+    "lng": -92.05187087632649
+  },
+  {
+    "OBJECTID": 204,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Pigeon Creek",
+    "Comment": null,
+    "lat": 45.61063432379597,
+    "lng": -91.56680367181234
+  },
+  {
+    "OBJECTID": 205,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.57451390594788,
+    "lng": -91.53257068107067
+  },
+  {
+    "OBJECTID": 206,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Hemlock Creek",
+    "Comment": null,
+    "lat": 45.574163645360464,
+    "lng": -91.51306356557947
+  },
+  {
+    "OBJECTID": 207,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.51945961112557,
+    "lng": -91.43866823214329
+  },
+  {
+    "OBJECTID": 208,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.51906539120494,
+    "lng": -91.43453668013166
+  },
+  {
+    "OBJECTID": 209,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Devil's Creek",
+    "Comment": null,
+    "lat": 45.50251398580354,
+    "lng": -91.44075371080042
+  },
+  {
+    "OBJECTID": 210,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.47349385722728,
+    "lng": -91.45902891280173
+  },
+  {
+    "OBJECTID": 211,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.20581797028486,
+    "lng": -91.262799944196
+  },
+  {
+    "OBJECTID": 212,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.2054111114762,
+    "lng": -91.26240177383671
+  },
+  {
+    "OBJECTID": 213,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.20223903912625,
+    "lng": -91.21875710571801
+  },
+  {
+    "OBJECTID": 214,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "North Fork of Yellow River",
+    "Comment": null,
+    "lat": 45.29409837968818,
+    "lng": -90.49838872908133
+  },
+  {
+    "OBJECTID": 215,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.333323239363295,
+    "lng": -90.45252753021688
+  },
+  {
+    "OBJECTID": 216,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.32717152417928,
+    "lng": -90.24078169495935
+  },
+  {
+    "OBJECTID": 217,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "St. Claire Creek",
+    "Comment": null,
+    "lat": 45.35952129132969,
+    "lng": -90.1655208514942
+  },
+  {
+    "OBJECTID": 218,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.35706949410864,
+    "lng": -90.06835289189324
+  },
+  {
+    "OBJECTID": 219,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.33952998172723,
+    "lng": -90.08170434179343
+  },
+  {
+    "OBJECTID": 220,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Wood Lake County Park",
+    "Comment": "park area",
+    "lat": 45.33750368167749,
+    "lng": -90.08307265720373
+  },
+  {
+    "OBJECTID": 221,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.337250044542685,
+    "lng": -90.08372040740358
+  },
+  {
+    "OBJECTID": 222,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Wood Creek",
+    "Comment": null,
+    "lat": 45.332613015029985,
+    "lng": -90.07843292080548
+  },
+  {
+    "OBJECTID": 223,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "North Fork of Copper River",
+    "Comment": null,
+    "lat": 45.30318164236229,
+    "lng": -89.9975039418963
+  },
+  {
+    "OBJECTID": 224,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "New Wood River",
+    "Comment": "ford",
+    "lat": 45.2935553816338,
+    "lng": -89.87191235368772
+  },
+  {
+    "OBJECTID": 225,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.31847225294883,
+    "lng": -89.79953668581369
+  },
+  {
+    "OBJECTID": 226,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Prairie River",
+    "Comment": null,
+    "lat": 45.42295893013303,
+    "lng": -89.38922636940798
+  },
+  {
+    "OBJECTID": 227,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "West Branch Eau Claire River",
+    "Comment": null,
+    "lat": 45.35098048069002,
+    "lng": -89.29401790555985
+  },
+  {
+    "OBJECTID": 228,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Plover River",
+    "Comment": null,
+    "lat": 44.88918915669123,
+    "lng": -89.34271670436804
+  },
+  {
+    "OBJECTID": 229,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hartman Creek State Park Family Campground",
+    "Comment": null,
+    "lat": 44.324331824840186,
+    "lng": -89.22280065425844
+  },
+  {
+    "OBJECTID": 230,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Emmons Creek",
+    "Comment": null,
+    "lat": 44.296354878824246,
+    "lng": -89.24378031574632
+  },
+  {
+    "OBJECTID": 231,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "South Branch Wedde Creek",
+    "Comment": null,
+    "lat": 44.001955800825435,
+    "lng": -89.45823888404124
+  },
+  {
+    "OBJECTID": 232,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Chaffee Creek",
+    "Comment": null,
+    "lat": 43.98175747246695,
+    "lng": -89.49626872298147
+  },
+  {
+    "OBJECTID": 233,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Chaffee Creek",
+    "Comment": null,
+    "lat": 43.981747886900116,
+    "lng": -89.49747297541354
+  },
+  {
+    "OBJECTID": 234,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Chaffee Creek",
+    "Comment": null,
+    "lat": 43.98173484819906,
+    "lng": -89.50010748461204
+  },
+  {
+    "OBJECTID": 235,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Ennis Lake inlet",
+    "Comment": null,
+    "lat": 43.68895444687245,
+    "lng": -89.38852994235387
+  },
+  {
+    "OBJECTID": 236,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.68901930408719,
+    "lng": -89.39639142586157
+  },
+  {
+    "OBJECTID": 237,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Lower Ice Age Campground",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.433901033881924,
+    "lng": -89.72282606722219
+  },
+  {
+    "OBJECTID": 238,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Northern Lights Campground",
+    "Comment": "Devil's Lake SP, additional water locations in campground",
+    "lat": 43.4314969486723,
+    "lng": -89.72660391668316
+  },
+  {
+    "OBJECTID": 239,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.428480395709535,
+    "lng": -89.72775105350432
+  },
+  {
+    "OBJECTID": 240,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.428431611865264,
+    "lng": -89.7286547213098
+  },
+  {
+    "OBJECTID": 241,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.427518961039766,
+    "lng": -89.72766115813657
+  },
+  {
+    "OBJECTID": 242,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "winter water - Devil's Lake SP Group Camp",
+    "Comment": "Devil's Lake SP",
+    "lat": 43.41086906893695,
+    "lng": -89.71008564966472
+  },
+  {
+    "OBJECTID": 243,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Roche-A-Cri State Park Campground",
+    "Comment": null,
+    "lat": 44.001299908563944,
+    "lng": -89.81487098515429
+  },
+  {
+    "OBJECTID": 244,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Roche-A-Cri State Park",
+    "Comment": null,
+    "lat": 44.00015028394311,
+    "lng": -89.81363801816943
+  },
+  {
+    "OBJECTID": 245,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Rocky Arbor State Park",
+    "Comment": null,
+    "lat": 43.641181168853464,
+    "lng": -89.80295175188726
+  },
+  {
+    "OBJECTID": 246,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Rocky Arbor State Park",
+    "Comment": null,
+    "lat": 43.641181168853464,
+    "lng": -89.80295175188726
+  },
+  {
+    "OBJECTID": 247,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Ochsner Park",
+    "Comment": "exact water location unknown",
+    "lat": 43.47362866711216,
+    "lng": -89.7553590439394
+  },
+  {
+    "OBJECTID": 248,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Attridge Park",
+    "Comment": "exact water location unknown",
+    "lat": 43.469671687840695,
+    "lng": -89.75656569234006
+  },
+  {
+    "OBJECTID": 249,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Mary Roundtree Park",
+    "Comment": "exact water location unknown",
+    "lat": 43.4682904023395,
+    "lng": -89.75236467344418
+  },
+  {
+    "OBJECTID": 250,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Statz Park",
+    "Comment": "exact water location unknown",
+    "lat": 43.4675135401764,
+    "lng": -89.74576042026379
+  },
+  {
+    "OBJECTID": 251,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "stream",
+    "Comment": null,
+    "lat": 43.404283689234084,
+    "lng": -89.67320020666351
+  },
+  {
+    "OBJECTID": 252,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "STH-113 Ferry Wayside",
+    "Comment": null,
+    "lat": 43.36554142505855,
+    "lng": -89.62040292267399
+  },
+  {
+    "OBJECTID": 253,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Spring Creek",
+    "Comment": null,
+    "lat": 43.31153749203303,
+    "lng": -89.52577304634839
+  },
+  {
+    "OBJECTID": 254,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.218795131332094,
+    "lng": -89.61386002706182
+  },
+  {
+    "OBJECTID": 255,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Cross Plains public pool",
+    "Comment": null,
+    "lat": 43.11436495377404,
+    "lng": -89.64577498389073
+  },
+  {
+    "OBJECTID": 256,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Rosemary Garfoot Public Library",
+    "Comment": "open M - Sa",
+    "lat": 43.113726666305666,
+    "lng": -89.6464290846335
+  },
+  {
+    "OBJECTID": 257,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "IATA Headquarters",
+    "Comment": "open Mon - Fri, 8am-5pm",
+    "lat": 43.112659261638676,
+    "lng": -89.64796775207533
+  },
+  {
+    "OBJECTID": 258,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Black Earth Creek",
+    "Comment": null,
+    "lat": 43.11208090959223,
+    "lng": -89.64801412238691
+  },
+  {
+    "OBJECTID": 259,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Little Sugar River ",
+    "Comment": null,
+    "lat": 42.75630484090987,
+    "lng": -89.57912379954938
+  },
+  {
+    "OBJECTID": 260,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "West Branch Little Sugar River",
+    "Comment": null,
+    "lat": 42.73806222638094,
+    "lng": -89.57581322239503
+  },
+  {
+    "OBJECTID": 261,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Little Sugar River",
+    "Comment": null,
+    "lat": 42.73025741143823,
+    "lng": -89.47067615043636
+  },
+  {
+    "OBJECTID": 262,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Marsh Creek",
+    "Comment": null,
+    "lat": 42.71708982093073,
+    "lng": -89.07079228532676
+  },
+  {
+    "OBJECTID": 263,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Riverside Park South Pavilion",
+    "Comment": null,
+    "lat": 42.70646915013193,
+    "lng": -89.03634076060867
+  },
+  {
+    "OBJECTID": 264,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "JTS Transfer Center",
+    "Comment": null,
+    "lat": 42.68007073821412,
+    "lng": -89.02262337313873
+  },
+  {
+    "OBJECTID": 265,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Rock River",
+    "Comment": null,
+    "lat": 42.67100533486756,
+    "lng": -89.01660778118935
+  },
+  {
+    "OBJECTID": 266,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Rock River",
+    "Comment": null,
+    "lat": 42.67011227253308,
+    "lng": -89.0166606068452
+  },
+  {
+    "OBJECTID": 267,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.6682688115925,
+    "lng": -89.01397784676317
+  },
+  {
+    "OBJECTID": 268,
+    "Potability": 1,
+    "Feature_Type": 99,
+    "Reliability": 2,
+    "Description": "Blackhawk Golf Course",
+    "Comment": null,
+    "lat": 42.67365448239715,
+    "lng": -88.99697319242834
+  },
+  {
+    "OBJECTID": 269,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Spring Brook",
+    "Comment": null,
+    "lat": 42.78794426833091,
+    "lng": -88.76504166806937
+  },
+  {
+    "OBJECTID": 270,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Whitewater Creek",
+    "Comment": null,
+    "lat": 42.7809496746266,
+    "lng": -88.70288615059823
+  },
+  {
+    "OBJECTID": 271,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.87551917395225,
+    "lng": -88.53543534637464
+  },
+  {
+    "OBJECTID": 272,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Small stream from Paradise Springs",
+    "Comment": null,
+    "lat": 42.8867951130187,
+    "lng": -88.50308197340131
+  },
+  {
+    "OBJECTID": 273,
+    "Potability": 2,
+    "Feature_Type": 3,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.91189098258459,
+    "lng": -88.47861605918284
+  },
+  {
+    "OBJECTID": 274,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.912727120103824,
+    "lng": -88.47884205004853
+  },
+  {
+    "OBJECTID": 275,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.97879288132064,
+    "lng": -88.45157671319802
+  },
+  {
+    "OBJECTID": 276,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.98053244783925,
+    "lng": -88.4500337177282
+  },
+  {
+    "OBJECTID": 277,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.983293781931785,
+    "lng": -88.44813914433652
+  },
+  {
+    "OBJECTID": 278,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Scuppernong Creek",
+    "Comment": null,
+    "lat": 43.015973435332796,
+    "lng": -88.40834275494868
+  },
+  {
+    "OBJECTID": 279,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Scuppernong Creek",
+    "Comment": null,
+    "lat": 43.013744471178335,
+    "lng": -88.4020614181658
+  },
+  {
+    "OBJECTID": 280,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Bark River",
+    "Comment": null,
+    "lat": 43.102703671872156,
+    "lng": -88.34703338722606
+  },
+  {
+    "OBJECTID": 281,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Bark River",
+    "Comment": null,
+    "lat": 43.10386547233296,
+    "lng": -88.34664445856775
+  },
+  {
+    "OBJECTID": 282,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Bark River",
+    "Comment": null,
+    "lat": 43.105128696451466,
+    "lng": -88.34641184045323
+  },
+  {
+    "OBJECTID": 283,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Bark River Park",
+    "Comment": "4/15-10/15",
+    "lat": 43.10888742050413,
+    "lng": -88.3434247753248
+  },
+  {
+    "OBJECTID": 284,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Bark River",
+    "Comment": null,
+    "lat": 43.10928980828154,
+    "lng": -88.34365741914095
+  },
+  {
+    "OBJECTID": 285,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Bark River",
+    "Comment": null,
+    "lat": 43.11248428234948,
+    "lng": -88.34193350533523
+  },
+  {
+    "OBJECTID": 286,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Oconomowoc River",
+    "Comment": null,
+    "lat": 43.215674646770445,
+    "lng": -88.31600419857014
+  },
+  {
+    "OBJECTID": 287,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": "intermittent stream",
+    "Comment": null,
+    "lat": 43.25645229872519,
+    "lng": -88.3328634153667
+  },
+  {
+    "OBJECTID": 288,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Silver Creek",
+    "Comment": null,
+    "lat": 43.402446092650194,
+    "lng": -88.21782609218725
+  },
+  {
+    "OBJECTID": 289,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Milwaukee River",
+    "Comment": null,
+    "lat": 43.49784586707981,
+    "lng": -88.19454673885421
+  },
+  {
+    "OBJECTID": 290,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.59158324153962,
+    "lng": -88.17573358817299
+  },
+  {
+    "OBJECTID": 291,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.59816021224617,
+    "lng": -88.17489833572424
+  },
+  {
+    "OBJECTID": 292,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.601598439786194,
+    "lng": -88.16226505468389
+  },
+  {
+    "OBJECTID": 293,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.6030237694251,
+    "lng": -88.15757532185442
+  },
+  {
+    "OBJECTID": 294,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.666037063270934,
+    "lng": -88.13342821630049
+  },
+  {
+    "OBJECTID": 295,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "LaBudde Creek",
+    "Comment": null,
+    "lat": 43.84051140951905,
+    "lng": -87.97823111596637
+  },
+  {
+    "OBJECTID": 296,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 44.03711802249797,
+    "lng": -87.89786075201647
+  },
+  {
+    "OBJECTID": 297,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Valders Memorial Park",
+    "Comment": "exact water location unknown",
+    "lat": 44.06983793169859,
+    "lng": -87.88364226967097
+  },
+  {
+    "OBJECTID": 298,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Molash Creek",
+    "Comment": null,
+    "lat": 44.18054537278323,
+    "lng": -87.53374026736672
+  },
+  {
+    "OBJECTID": 299,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Lake Michigan",
+    "Comment": null,
+    "lat": 44.15749511480998,
+    "lng": -87.54190703761226
+  },
+  {
+    "OBJECTID": 300,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Lake Michigan",
+    "Comment": null,
+    "lat": 44.178472422094586,
+    "lng": -87.51992422794405
+  },
+  {
+    "OBJECTID": 301,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.236859890332475,
+    "lng": -87.6384563004654
+  },
+  {
+    "OBJECTID": 302,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.23872239200188,
+    "lng": -87.64184421623655
+  },
+  {
+    "OBJECTID": 303,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.26068720651348,
+    "lng": -87.66037782735498
+  },
+  {
+    "OBJECTID": 304,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.276819587564844,
+    "lng": -87.66523293637152
+  },
+  {
+    "OBJECTID": 305,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.2982794891979,
+    "lng": -87.65062023810903
+  },
+  {
+    "OBJECTID": 306,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.307681309054,
+    "lng": -87.64438017042022
+  },
+  {
+    "OBJECTID": 307,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.33199282051907,
+    "lng": -87.61933868181441
+  },
+  {
+    "OBJECTID": 308,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.33459581164538,
+    "lng": -87.6168587746169
+  },
+  {
+    "OBJECTID": 309,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Tisch Mills Creek",
+    "Comment": null,
+    "lat": 44.34929392210421,
+    "lng": -87.65473373934724
+  },
+  {
+    "OBJECTID": 310,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Scarboro Creek",
+    "Comment": null,
+    "lat": 44.502072287648105,
+    "lng": -87.68419358547533
+  },
+  {
+    "OBJECTID": 311,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Kewaunee River",
+    "Comment": null,
+    "lat": 44.51549691126439,
+    "lng": -87.61746217076406
+  },
+  {
+    "OBJECTID": 312,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Ahnapee River",
+    "Comment": null,
+    "lat": 44.662534452114365,
+    "lng": -87.4769909946752
+  },
+  {
+    "OBJECTID": 313,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Forestville Flowage",
+    "Comment": "Ahnapee River",
+    "lat": 44.693510384625874,
+    "lng": -87.49054632658292
+  },
+  {
+    "OBJECTID": 314,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Stony Creek",
+    "Comment": null,
+    "lat": 44.75417725564076,
+    "lng": -87.46644279799094
+  },
+  {
+    "OBJECTID": 315,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Otumba Park",
+    "Comment": null,
+    "lat": 44.83049988390022,
+    "lng": -87.38912296306074
+  },
+  {
+    "OBJECTID": 316,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Pike Lake Campground",
+    "Comment": "Kettle Moraine State Forest",
+    "lat": 43.316243543901116,
+    "lng": -88.306578417849
+  },
+  {
+    "OBJECTID": 317,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Pike Lake Campground",
+    "Comment": "Kettle Moraine State Forest",
+    "lat": 43.31624974313357,
+    "lng": -88.30730684119574
+  },
+  {
+    "OBJECTID": 318,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Beaver Creek",
+    "Comment": null,
+    "lat": 45.160190542698814,
+    "lng": -90.66345412540187
+  },
+  {
+    "OBJECTID": 319,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Intermittent stream",
+    "Comment": "stream",
+    "lat": 45.14568994599669,
+    "lng": -90.68932330635951
+  },
+  {
+    "OBJECTID": 320,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.153749205821626,
+    "lng": -90.67198022612179
+  },
+  {
+    "OBJECTID": 321,
+    "Potability": 2,
+    "Feature_Type": 3,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.1706955012896,
+    "lng": -90.62237155455534
+  },
+  {
+    "OBJECTID": 322,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "lake",
+    "Comment": "40 ft north of Trail",
+    "lat": 45.17624785326507,
+    "lng": -90.61112997851977
+  },
+  {
+    "OBJECTID": 323,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "McKenzie Creek",
+    "Comment": "rock crossing",
+    "lat": 45.17527123194631,
+    "lng": -90.60404238393055
+  },
+  {
+    "OBJECTID": 324,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Lake Eleven",
+    "Comment": null,
+    "lat": 45.17865671705195,
+    "lng": -90.58612553398571
+  },
+  {
+    "OBJECTID": 325,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": "under road  6 ft wide",
+    "lat": 45.180903456383156,
+    "lng": -90.57695947023177
+  },
+  {
+    "OBJECTID": 326,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.188114632142224,
+    "lng": -90.57272536242247
+  },
+  {
+    "OBJECTID": 327,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": "25 ft wide over trail",
+    "lat": 45.198935372859594,
+    "lng": -90.56580583498622
+  },
+  {
+    "OBJECTID": 328,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.215864891018086,
+    "lng": -90.57699174034549
+  },
+  {
+    "OBJECTID": 329,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Allen Creek",
+    "Comment": null,
+    "lat": 42.74491609801283,
+    "lng": -89.32263362593815
+  },
+  {
+    "OBJECTID": 330,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Marsh Creek",
+    "Comment": null,
+    "lat": 42.73290111809938,
+    "lng": -89.17081008618443
+  },
+  {
+    "OBJECTID": 331,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": "Magnolia Bluff County Park",
+    "lat": 42.73089653430193,
+    "lng": -89.35264491192306
+  },
+  {
+    "OBJECTID": 332,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": "Magnolia Bluff County Park",
+    "lat": 42.73049400969964,
+    "lng": -89.35732578649932
+  },
+  {
+    "OBJECTID": 333,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Sugar River",
+    "Comment": null,
+    "lat": 42.730044829264,
+    "lng": -89.44643773031183
+  },
+  {
+    "OBJECTID": 334,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Sugar River State Trail parking area - Albany",
+    "Comment": "seasonal water and toilets",
+    "lat": 42.70964101916239,
+    "lng": -89.42991165754503
+  },
+  {
+    "OBJECTID": 335,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "small stream",
+    "Comment": null,
+    "lat": 45.24037442538697,
+    "lng": -90.5829859309371
+  },
+  {
+    "OBJECTID": 336,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "South Fork of the Yellow River",
+    "Comment": null,
+    "lat": 45.2499499050945,
+    "lng": -90.58071830113406
+  },
+  {
+    "OBJECTID": 337,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "South Fork Yellow River",
+    "Comment": null,
+    "lat": 45.253861386215284,
+    "lng": -90.58730510338582
+  },
+  {
+    "OBJECTID": 338,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.25534128830605,
+    "lng": -90.58868782776406
+  },
+  {
+    "OBJECTID": 339,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "East Twin River",
+    "Comment": null,
+    "lat": 44.26400887976984,
+    "lng": -87.66166910241303
+  },
+  {
+    "OBJECTID": 340,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": "20 feet wide bridge might be needed",
+    "lat": 45.265441302093244,
+    "lng": -90.57438579034972
+  },
+  {
+    "OBJECTID": 341,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.26653315385628,
+    "lng": -90.57307174487092
+  },
+  {
+    "OBJECTID": 342,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": "missing 2 step stones",
+    "lat": 45.27058427712574,
+    "lng": -90.56838044963453
+  },
+  {
+    "OBJECTID": 343,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.26859338749411,
+    "lng": -90.55373099059217
+  },
+  {
+    "OBJECTID": 344,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.26665307121483,
+    "lng": -90.54685421361464
+  },
+  {
+    "OBJECTID": 345,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.27169501707722,
+    "lng": -90.54432638391127
+  },
+  {
+    "OBJECTID": 346,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Gus Johnson Creek",
+    "Comment": "stones on each side of creek to assist with crossing",
+    "lat": 45.360456259878646,
+    "lng": -90.09316126154627
+  },
+  {
+    "OBJECTID": 347,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.30283265034492,
+    "lng": -90.46530872809124
+  },
+  {
+    "OBJECTID": 348,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.29967632092756,
+    "lng": -90.47385990545071
+  },
+  {
+    "OBJECTID": 349,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Union Park",
+    "Comment": "exact location unknown",
+    "lat": 44.09765864340486,
+    "lng": -87.65558838160163
+  },
+  {
+    "OBJECTID": 350,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Mondeaux dam",
+    "Comment": null,
+    "lat": 45.33329250039177,
+    "lng": -90.45056923058779
+  },
+  {
+    "OBJECTID": 351,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.31878852846932,
+    "lng": -90.43416322669975
+  },
+  {
+    "OBJECTID": 352,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.32937271829788,
+    "lng": -90.44288418237564
+  },
+  {
+    "OBJECTID": 353,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.306992729739264,
+    "lng": -90.43105825968587
+  },
+  {
+    "OBJECTID": 354,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "culvert present from old road",
+    "Comment": null,
+    "lat": 45.30765393692037,
+    "lng": -90.38480768569816
+  },
+  {
+    "OBJECTID": 355,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.308282374972705,
+    "lng": -90.38984021339574
+  },
+  {
+    "OBJECTID": 356,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.30590791867074,
+    "lng": -90.3988859489892
+  },
+  {
+    "OBJECTID": 357,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": "small creek",
+    "Comment": null,
+    "lat": 45.17836120910315,
+    "lng": -91.1836054876456
+  },
+  {
+    "OBJECTID": 358,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Picnic Lake",
+    "Comment": null,
+    "lat": 45.20636716613206,
+    "lng": -91.28035469368166
+  },
+  {
+    "OBJECTID": 359,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.204427187839954,
+    "lng": -91.27841136530749
+  },
+  {
+    "OBJECTID": 360,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.30821320589117,
+    "lng": -89.69767994289018
+  },
+  {
+    "OBJECTID": 361,
+    "Potability": 1,
+    "Feature_Type": 5,
+    "Reliability": 9,
+    "Description": "Pioneer Park artesian well",
+    "Comment": null,
+    "lat": 43.889771745490485,
+    "lng": -89.4859856823228
+  },
+  {
+    "OBJECTID": 362,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Vermont Creek",
+    "Comment": "small stream",
+    "lat": 45.42713262524894,
+    "lng": -92.62786738915057
+  },
+  {
+    "OBJECTID": 363,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Vermont Creek",
+    "Comment": "small stream",
+    "lat": 45.42645547602005,
+    "lng": -92.6273747202484
+  },
+  {
+    "OBJECTID": 364,
+    "Potability": 2,
+    "Feature_Type": 2,
+    "Reliability": 1,
+    "Description": "Lake Michigan",
+    "Comment": null,
+    "lat": 44.200937079439676,
+    "lng": -87.50907943276516
+  },
+  {
+    "OBJECTID": 365,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "water at Lions Camp",
+    "Comment": "water available for IAT hikers in summer, exact location unknown",
+    "lat": 44.64444262659001,
+    "lng": -89.28643241154649
+  },
+  {
+    "OBJECTID": 366,
+    "Potability": 1,
+    "Feature_Type": 99,
+    "Reliability": 9,
+    "Description": "Paoli",
+    "Comment": "exact location and feature unknown",
+    "lat": 42.9289162530103,
+    "lng": -89.526727562473
+  },
+  {
+    "OBJECTID": 367,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 0,
+    "Description": "Lublin Community Park",
+    "Comment": null,
+    "lat": 45.07456786535923,
+    "lng": -90.72858361512236
+  },
+  {
+    "OBJECTID": 368,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Diamond Lake County Park",
+    "Comment": null,
+    "lat": 45.10698767575021,
+    "lng": -90.68172003010599
+  },
+  {
+    "OBJECTID": 369,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "John Frederick Memorial Park",
+    "Comment": null,
+    "lat": 42.85954967907432,
+    "lng": -89.5338679180156
+  },
+  {
+    "OBJECTID": 370,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Sugar River Park",
+    "Comment": null,
+    "lat": 42.85783631204113,
+    "lng": -89.52597530828997
+  },
+  {
+    "OBJECTID": 371,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Centennial Park",
+    "Comment": "(4/15 - 10/15)",
+    "lat": 43.11877100428854,
+    "lng": -88.33461920603335
+  },
+  {
+    "OBJECTID": 372,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "stream",
+    "Comment": "strong flow late Aug 2016",
+    "lat": 45.30341724806058,
+    "lng": -89.97538650078714
+  },
+  {
+    "OBJECTID": 373,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Pat Liston Dog Park",
+    "Comment": null,
+    "lat": 43.4591223667648,
+    "lng": -89.73146699196893
+  },
+  {
+    "OBJECTID": 374,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Cambrian Overlook - Dells of WI River SNA",
+    "Comment": null,
+    "lat": 43.67218254086848,
+    "lng": -89.80231097331982
+  },
+  {
+    "OBJECTID": 375,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Friendship Town Park",
+    "Comment": null,
+    "lat": 43.97575643999661,
+    "lng": -89.81829862265523
+  },
+  {
+    "OBJECTID": 376,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Leonard-Leota Park",
+    "Comment": "exact location unknown",
+    "lat": 42.786645090841,
+    "lng": -89.30132613473103
+  },
+  {
+    "OBJECTID": 377,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Harbor Park drinking fountain",
+    "Comment": "exact location unknown",
+    "lat": 44.4595353622251,
+    "lng": -87.50180400931994
+  },
+  {
+    "OBJECTID": 378,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "Otter Lake County Park",
+    "Comment": "Open May - mid-Sept",
+    "lat": 45.08769854245501,
+    "lng": -90.95637888137632
+  },
+  {
+    "OBJECTID": 379,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Mission Lake Co Park",
+    "Comment": "exact location unknown",
+    "lat": 44.77869018617502,
+    "lng": -89.35552616191715
+  },
+  {
+    "OBJECTID": 380,
+    "Potability": 0,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Badger Prairie County Park drinking fountain",
+    "Comment": null,
+    "lat": 42.998149616613865,
+    "lng": -89.51966203935578
+  },
+  {
+    "OBJECTID": 381,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Coast Guard Park",
+    "Comment": null,
+    "lat": 44.1467024341914,
+    "lng": -87.56373818661547
+  },
+  {
+    "OBJECTID": 382,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.326292394856985,
+    "lng": -89.1009781806639
+  },
+  {
+    "OBJECTID": 383,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.32787788673267,
+    "lng": -89.10282269613148
+  },
+  {
+    "OBJECTID": 384,
+    "Potability": 0,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Central Park",
+    "Comment": "Milton",
+    "lat": 42.77725995167628,
+    "lng": -88.95386107736229
+  },
+  {
+    "OBJECTID": 385,
+    "Potability": 0,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Veterans Park",
+    "Comment": "Milton",
+    "lat": 42.773352514012956,
+    "lng": -88.95188395765211
+  },
+  {
+    "OBJECTID": 386,
+    "Potability": 0,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "North Goodrich Park",
+    "Comment": "Milton",
+    "lat": 42.776167507383576,
+    "lng": -88.93763542781755
+  },
+  {
+    "OBJECTID": 387,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Round Lake County Park",
+    "Comment": null,
+    "lat": 45.25882294240253,
+    "lng": -91.4423785499262
+  },
+  {
+    "OBJECTID": 388,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Sailor Creek",
+    "Comment": null,
+    "lat": 45.273452632277625,
+    "lng": -90.56308750558357
+  },
+  {
+    "OBJECTID": 389,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Exeter Park",
+    "Comment": "exact location unknown",
+    "lat": 42.825616997510416,
+    "lng": -89.51003244899964
+  },
+  {
+    "OBJECTID": 390,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Hand water pump",
+    "Comment": null,
+    "lat": 42.853997854341465,
+    "lng": -89.49752927418974
+  },
+  {
+    "OBJECTID": 391,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Allen Creek",
+    "Comment": null,
+    "lat": 44.34236974180239,
+    "lng": -89.2236432591894
+  },
+  {
+    "OBJECTID": 392,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Copper Creek",
+    "Comment": null,
+    "lat": 45.36326728807198,
+    "lng": -90.17054921474359
+  },
+  {
+    "OBJECTID": 393,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "LaBudde Creek",
+    "Comment": null,
+    "lat": 43.856969785386276,
+    "lng": -87.97511249071941
+  },
+  {
+    "OBJECTID": 394,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Hartland Publick Library",
+    "Comment": null,
+    "lat": 43.103485306035445,
+    "lng": -88.34702694703797
+  },
+  {
+    "OBJECTID": 395,
+    "Potability": 1,
+    "Feature_Type": 99,
+    "Reliability": 2,
+    "Description": "Lighthouse Park",
+    "Comment": "building with water and restrooms",
+    "lat": 44.10141172572533,
+    "lng": -87.64895531981043
+  },
+  {
+    "OBJECTID": 396,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Big Rock Creek",
+    "Comment": null,
+    "lat": 45.44198230006589,
+    "lng": -92.64491854591337
+  },
+  {
+    "OBJECTID": 397,
+    "Potability": 0,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Zillmer Trails - wellhead spigot",
+    "Comment": "available year-round",
+    "lat": 43.618849387609295,
+    "lng": -88.19607969368374
+  },
+  {
+    "OBJECTID": 398,
+    "Potability": 0,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Kettle Moraine SF - Southern Unit HQ",
+    "Comment": "available year-round, access trail near parking lot",
+    "lat": 42.876290359141606,
+    "lng": -88.52539213795428
+  },
+  {
+    "OBJECTID": 399,
+    "Potability": 0,
+    "Feature_Type": 10,
+    "Reliability": 2,
+    "Description": "DJ Mackie Picnic Area, Kettle Moraine SF Southern ",
+    "Comment": "available mid-April to mid-Oct",
+    "lat": 42.943953728955314,
+    "lng": -88.45248511673336
+  },
+  {
+    "OBJECTID": 400,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.294536476382625,
+    "lng": -89.92985086801238
+  },
+  {
+    "OBJECTID": 401,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": "crossing on beaver dam",
+    "lat": 45.2043813200408,
+    "lng": -91.2425357743032
+  },
+  {
+    "OBJECTID": 402,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.20705838739656,
+    "lng": -91.22803966340739
+  },
+  {
+    "OBJECTID": 403,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": "Sheep Ranch Creek",
+    "Comment": null,
+    "lat": 45.34199849674456,
+    "lng": -90.20920400523627
+  },
+  {
+    "OBJECTID": 404,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": "Camp New Wood County Park",
+    "Comment": null,
+    "lat": 45.28785838697231,
+    "lng": -89.79200027414785
+  },
+  {
+    "OBJECTID": 405,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.78527638248531,
+    "lng": -89.17941474331339
+  },
+  {
+    "OBJECTID": 406,
+    "Potability": 2,
+    "Feature_Type": 3,
+    "Reliability": 9,
+    "Description": "Nemahbin Spring",
+    "Comment": null,
+    "lat": 43.05293126767372,
+    "lng": -88.40722372998272
+  },
+  {
+    "OBJECTID": 407,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Scuppernong Creek",
+    "Comment": null,
+    "lat": 43.01527170182711,
+    "lng": -88.39424839672424
+  },
+  {
+    "OBJECTID": 408,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 42.68152666287852,
+    "lng": -89.0234911135458
+  },
+  {
+    "OBJECTID": 409,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 44.85729333592917,
+    "lng": -87.40488909988026
+  },
+  {
+    "OBJECTID": 410,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.2161950789559,
+    "lng": -91.31284231682858
+  },
+  {
+    "OBJECTID": 411,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": null,
+    "Comment": null,
+    "lat": 45.21004057372035,
+    "lng": -91.30631182289322
+  },
+  {
+    "OBJECTID": 412,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Mill Yard Park",
+    "Comment": "unsure if water is at pavilion or visitor center",
+    "lat": 45.166704833040306,
+    "lng": -91.15508245008992
+  },
+  {
+    "OBJECTID": 413,
+    "Potability": 1,
+    "Feature_Type": 10,
+    "Reliability": 1,
+    "Description": "Greenbush Trails water pump",
+    "Comment": "available year-round",
+    "lat": 43.7381537424712,
+    "lng": -88.10115100121254
+  },
+  {
+    "OBJECTID": 414,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.45944869736678,
+    "lng": -88.22055599364174
+  },
+  {
+    "OBJECTID": 415,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": null,
+    "Comment": null,
+    "lat": 43.45944919181706,
+    "lng": -88.22055264665102
+  },
+  {
+    "OBJECTID": 416,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Ridge Run Park north area",
+    "Comment": null,
+    "lat": 43.4194258947544,
+    "lng": -88.21736342583836
+  },
+  {
+    "OBJECTID": 417,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 2,
+    "Description": "Drinking fountain with bottle filler",
+    "Comment": null,
+    "lat": 43.69065413877764,
+    "lng": -89.39522368579959
+  },
+  {
+    "OBJECTID": 418,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Badger Mill Creek",
+    "Comment": null,
+    "lat": 42.98671817330478,
+    "lng": -89.52297640711348
+  },
+  {
+    "OBJECTID": 419,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "Badger Mill Creek",
+    "Comment": null,
+    "lat": 42.987060617638875,
+    "lng": -89.52235121770941
+  },
+  {
+    "OBJECTID": 420,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 9,
+    "Description": "cascading brook",
+    "Comment": "Running in Nov",
+    "lat": 43.1659154982668,
+    "lng": -88.34917516637533
+  },
+  {
+    "OBJECTID": 421,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Oconomowoc River",
+    "Comment": "appears permanent ",
+    "lat": 43.17683903273434,
+    "lng": -88.35113375476487
+  },
+  {
+    "OBJECTID": 422,
+    "Potability": 1,
+    "Feature_Type": 99,
+    "Reliability": 1,
+    "Description": "Hiker Oasis",
+    "Comment": "drinkable water available from sink",
+    "lat": 43.06373605686823,
+    "lng": -88.40375961196864
+  },
+  {
+    "OBJECTID": 423,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 1,
+    "Description": "Moose Ear Creek",
+    "Comment": null,
+    "lat": 45.461196504422745,
+    "lng": -91.4886398859467
+  },
+  {
+    "OBJECTID": 424,
+    "Potability": 2,
+    "Feature_Type": 1,
+    "Reliability": 2,
+    "Description": "Stream crossing",
+    "Comment": null,
+    "lat": 45.55760994452747,
+    "lng": -91.52578406950141
+  },
+  {
+    "OBJECTID": 425,
+    "Potability": 1,
+    "Feature_Type": 11,
+    "Reliability": 9,
+    "Description": "Drinking fountain on bathroom building",
+    "Comment": null,
+    "lat": 43.190424538185304,
+    "lng": -89.62068180006027
+  }
+]

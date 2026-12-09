@@ -1,0 +1,42 @@
+[
+  {
+    "OBJECTID": 1,
+    "Name": "Alliance Headquarters",
+    "Address": "2110 Main Street, Cross Plains, WI 53528",
+    "Website": "https://www.iceagetrail.org",
+    "Phone": "608-798-4453",
+    "Facility_Type": "Headquarters",
+    "lat": 43.11266496335197,
+    "lng": -89.64798671659167
+  },
+  {
+    "OBJECTID": 2,
+    "Name": "Henry S. Reuss Ice Age Visitor Center",
+    "Address": "N2875 WI-67, Campbellsport, WI 53010",
+    "Website": "https://dnr.wisconsin.gov/topic/parks/kmn/naturecenter",
+    "Phone": "920-533-8322",
+    "Facility_Type": "Interpretive Center",
+    "lat": 43.64260396241285,
+    "lng": -88.19006327690764
+  },
+  {
+    "OBJECTID": 3,
+    "Name": "David R. Obey Ice Age Interpretive Center",
+    "Address": "13394 County Highway M, New Auburn, WI 54757",
+    "Website": "https://dnr.wisconsin.gov/topic/parks/chipmoraine/naturecenter",
+    "Phone": "715-967-2800",
+    "Facility_Type": "Interpretive Center",
+    "lat": 45.22349729679649,
+    "lng": -91.41396695935477
+  },
+  {
+    "OBJECTID": 4,
+    "Name": "Interstate Park Ice Age Interpretive Center",
+    "Address": "1275 Hwy 35, St. Croix Falls, WI 54024",
+    "Website": "https://dnr.wisconsin.gov/topic/parks/interstate/naturecenter",
+    "Phone": "715-483-3747",
+    "Facility_Type": "Interpretive Center",
+    "lat": 45.39588893832845,
+    "lng": -92.64425405960135
+  }
+]

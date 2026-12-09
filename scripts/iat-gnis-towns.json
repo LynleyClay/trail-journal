@@ -1,0 +1,59 @@
+{
+  "source": "USGS GNIS populated places for Ice Age Trail Communities that the Alliance maps as one pin for two towns.",
+  "places": [
+    {
+      "id": "manitowoc",
+      "pair": "Manitowoc and Two Rivers",
+      "gazName": "Manitowoc",
+      "gazId": 1568942,
+      "county": "Manitowoc",
+      "lat": 44.08861,
+      "lng": -87.65759
+    },
+    {
+      "id": "two-rivers",
+      "pair": "Manitowoc and Two Rivers",
+      "gazName": "Two Rivers",
+      "gazId": 1575831,
+      "county": "Manitowoc",
+      "lat": 44.15389,
+      "lng": -87.56925
+    },
+    {
+      "id": "iola",
+      "pair": "Iola and Scandinavia",
+      "gazName": "Iola",
+      "gazId": 1566947,
+      "county": "Waupaca",
+      "lat": 44.50804,
+      "lng": -89.13067
+    },
+    {
+      "id": "scandinavia",
+      "pair": "Iola and Scandinavia",
+      "gazName": "Scandinavia",
+      "gazId": 1573767,
+      "county": "Waupaca",
+      "lat": 44.46165,
+      "lng": -89.14928
+    },
+    {
+      "id": "cumberland",
+      "pair": "Cumberland and Barronett",
+      "gazName": "Cumberland",
+      "gazId": 1563618,
+      "county": "Barron",
+      "lat": 45.53218,
+      "lng": -92.01935
+    },
+    {
+      "id": "barronett",
+      "pair": "Cumberland and Barronett",
+      "gazName": "Barronett",
+      "gazId": 1561205,
+      "county": "Barron",
+      "lat": 45.6369,
+      "lng": -91.99296
+    }
+  ]
+}
