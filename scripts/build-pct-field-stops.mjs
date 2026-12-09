@@ -3,9 +3,11 @@
  *
  * Resupply: every point in the PCTA public layer
  *   Trail_Town_Resupply_Public (services5.arcgis.com, org ZldHa25efPFpMmfB).
- * Camping and water: only sites named by NPS, USFS, or PCTA.
- * Backcountry springs are not invented. The crowdsourced PCT Water Report
- * is not used; PCTA says it does not verify that document.
+ * Camping: only sites named by NPS, USFS, or PCTA.
+ * Water: those developed sources, plus named USGS GNIS springs whose mapped
+ * point is within 0.3 miles of the PCTA centerline (scripts/pct-gnis-springs.json).
+ * Springs named poison, geyser, hot, or warm are left off. They are not
+ * drinking water. The crowdsourced PCT Water Report is not used.
  *
  * Input snapshot: scripts/pct-pcta-towns.geojson (that feature query).
  */
@@ -390,17 +392,69 @@ const water = [
   },
 ];
 
+const NOT_DRINKING_SPRING = /poison|geyser|hot spring|warm spring/i;
+
+function springNote(spring) {
+  const place =
+    spring.offMi < 0.05
+      ? 'The mapped point is on the PCTA centerline.'
+      : `The mapped point is about ${(Math.round(spring.offMi * 10) / 10).toFixed(1)} mi from the PCTA centerline.`;
+  const extras = [];
+  if (spring.name === 'Soda Springs') {
+    extras.push('It is a mineral spring, so confirm you can drink it.');
+  }
+  if (spring.name === 'Sulphur Spring') {
+    extras.push('The name means it may taste of sulphur.');
+  }
+  if (spring.name === 'Waterhole Mine Spring') {
+    extras.push('The name places it at a mine, so skip it if the water looks or smells off.');
+  }
+  if (spring.name === 'Red Cone Spring') {
+    extras.push('NPS has closed the Red Cone backcountry camp. This pin is the spring only.');
+  }
+  if (spring.name === 'Domingo Spring') {
+    extras.push('It is the spring at the Forest Service Domingo Springs Campground.');
+  }
+  if (spring.name === 'Strawberry Cienaga') {
+    extras.push('A cienaga is a spring-fed marsh, so it can be muddy and seasonal.');
+  }
+  const extra = extras.length ? ` ${extras.join(' ')}` : '';
+  return `USGS GNIS named spring in ${spring.county} County, ${spring.state}. ${place} Flow is not checked and the spring can be dry. Treat.${extra}`;
+}
+
+function springsFromGnis(snapshot) {
+  const kept = [];
+  const skipped = [];
+  for (const spring of snapshot.springs) {
+    if (NOT_DRINKING_SPRING.test(spring.name)) {
+      skipped.push(spring.name);
+      continue;
+    }
+    kept.push({
+      id: `gnis-${spring.id}`,
+      name: spring.name,
+      lat: spring.lat,
+      lng: spring.lng,
+      kind: 'water',
+      note: springNote(spring),
+    });
+  }
+  console.log(`GNIS springs kept ${kept.length}, left off: ${skipped.join(', ')}`);
+  return kept;
+}
+
 const geo = JSON.parse(readFileSync(new URL('./pct-pcta-towns.geojson', import.meta.url), 'utf8'));
+const gnis = JSON.parse(readFileSync(new URL('./pct-gnis-springs.json', import.meta.url), 'utf8'));
 const resupply = withMiles(resupplyFromTowns(geo)).map(({ offCorridorMi, ...stop }) => stop);
 const campingOut = withMiles(camping);
-const waterOut = withMiles(water);
+const waterOut = withMiles([...water, ...springsFromGnis(gnis)]);
 
 const data = {
   source:
-    'PCTA Trail Towns and Resupply Locations feature layer. Camping and water from NPS (North Cascades, Crater Lake, Yosemite, Stehekin), USFS recreation sites (Kennedy Meadows, Domingo Springs, Olallie Lake, White Pass Lake), and PCTA water guidance. Not the PCT Water Report, and not FarOut or Halfmile waypoints.',
+    'PCTA Trail Towns and Resupply Locations feature layer. Camping from NPS (North Cascades, Crater Lake, Yosemite, Stehekin) and USFS recreation sites. Water adds USGS GNIS named springs within 0.3 miles of the PCTA centerline. Not the PCT Water Report, and not FarOut or Halfmile waypoints.',
   mileNote: MILE_NOTE,
   coverage:
-    'Resupply is the full PCTA town layer. Camping is developed campgrounds and designated sites those agencies name. Most of the PCT is dispersed camping and is not listed. Sequoia, Kings Canyon, Yosemite backcountry, and Lassen have at-large camping, not a shelter inventory. Water is developed water, Lightning Springs, and two dry stretches PCTA or the Forest Service describe. Backcountry springs are omitted on purpose.',
+    'Resupply is the full PCTA town layer. Camping is developed campgrounds and designated sites those agencies name. Most of the PCT is dispersed camping and is not listed. Sequoia, Kings Canyon, Yosemite backcountry, and Lassen have at-large camping, not a shelter inventory. Water is developed water, two dry stretches PCTA or the Forest Service describe, and named GNIS springs within 0.3 miles of the PCTA centerline. Flow is not checked. Springs named poison, geyser, hot, or warm are left off, including Deep Creek Hot Springs. Creek crossings in the Sierra and Washington are not listed.',
   resupply,
   camping: campingOut.map(({ offCorridorMi, ...stop }) => stop),
   water: waterOut.map(({ offCorridorMi, ...stop }) => stop),

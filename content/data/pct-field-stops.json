@@ -1,7 +1,7 @@
 {
-  "source": "PCTA Trail Towns and Resupply Locations feature layer. Camping and water from NPS (North Cascades, Crater Lake, Yosemite, Stehekin), USFS recreation sites (Kennedy Meadows, Domingo Springs, Olallie Lake, White Pass Lake), and PCTA water guidance. Not the PCT Water Report, and not FarOut or Halfmile waypoints.",
+  "source": "PCTA Trail Towns and Resupply Locations feature layer. Camping from NPS (North Cascades, Crater Lake, Yosemite, Stehekin) and USFS recreation sites. Water adds USGS GNIS named springs within 0.3 miles of the PCTA centerline. Not the PCT Water Report, and not FarOut or Halfmile waypoints.",
   "mileNote": "Miles are northbound estimates snapped to this app's PCT corridor (2,650 mi), not PCTA centerline miles.",
-  "coverage": "Resupply is the full PCTA town layer. Camping is developed campgrounds and designated sites those agencies name. Most of the PCT is dispersed camping and is not listed. Sequoia, Kings Canyon, Yosemite backcountry, and Lassen have at-large camping, not a shelter inventory. Water is developed water, Lightning Springs, and two dry stretches PCTA or the Forest Service describe. Backcountry springs are omitted on purpose.",
+  "coverage": "Resupply is the full PCTA town layer. Camping is developed campgrounds and designated sites those agencies name. Most of the PCT is dispersed camping and is not listed. Sequoia, Kings Canyon, Yosemite backcountry, and Lassen have at-large camping, not a shelter inventory. Water is developed water, two dry stretches PCTA or the Forest Service describe, and named GNIS springs within 0.3 miles of the PCTA centerline. Flow is not checked. Springs named poison, geyser, hot, or warm are left off, including Deep Creek Hot Springs. Creek crossings in the Sierra and Washington are not listed.",
   "resupply": [
     {
       "id": "campo",
@@ -427,21 +427,21 @@
       "mile": 1008
     },
     {
-      "id": "echo-lake",
-      "name": "Echo Lake",
-      "lat": 38.8338,
-      "lng": -120.04234,
-      "kind": "resupply",
-      "note": "PCTA resupply town in CA.",
-      "mile": 1027
-    },
-    {
       "id": "strawberry",
       "name": "Strawberry",
       "lat": 38.796,
       "lng": -120.14716,
       "kind": "resupply",
       "note": "PCTA business stop in CA.",
+      "mile": 1027
+    },
+    {
+      "id": "echo-lake",
+      "name": "Echo Lake",
+      "lat": 38.8338,
+      "lng": -120.04234,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
       "mile": 1027
     },
     {
@@ -1178,6 +1178,15 @@
       "mile": 15
     },
     {
+      "id": "gnis-272763",
+      "name": "Oasis Spring",
+      "lat": 32.90474,
+      "lng": -116.45415,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Diego County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 42
+    },
+    {
       "id": "socal-dry",
       "name": "Southern California dry stretch",
       "lat": 33.09637,
@@ -1185,6 +1194,339 @@
       "kind": "water",
       "note": "Not a water source. Point is on the PCTA centerline near their mile 77. PCTA: Southern California has long dry stretches, sometimes about 30 miles between water. Faucets and tanks run dry. Do not rely on caches. The PCT Water Report is crowdsourced and PCTA does not verify it. Treat anything you find.",
       "mile": 69
+    },
+    {
+      "id": "gnis-239000",
+      "name": "Barrel Spring",
+      "lat": 33.21539,
+      "lng": -116.58781,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Diego County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 91
+    },
+    {
+      "id": "gnis-250678",
+      "name": "Tule Spring",
+      "lat": 33.45893,
+      "lng": -116.59725,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 124
+    },
+    {
+      "id": "gnis-274229",
+      "name": "Tunnel Spring",
+      "lat": 33.62229,
+      "lng": -116.56723,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 135
+    },
+    {
+      "id": "gnis-241722",
+      "name": "Eagle Spring",
+      "lat": 33.66975,
+      "lng": -116.58114,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 142
+    },
+    {
+      "id": "gnis-244890",
+      "name": "Lion Spring",
+      "lat": 33.67621,
+      "lng": -116.58138,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 143
+    },
+    {
+      "id": "gnis-242855",
+      "name": "Gooseberry Spring",
+      "lat": 33.70092,
+      "lng": -116.61091,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 148
+    },
+    {
+      "id": "gnis-238664",
+      "name": "Apache Spring",
+      "lat": 33.71967,
+      "lng": -116.62054,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 151
+    },
+    {
+      "id": "gnis-247755",
+      "name": "Powderbox Spring",
+      "lat": 33.77412,
+      "lng": -116.67664,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 162
+    },
+    {
+      "id": "gnis-245880",
+      "name": "Middle Spring",
+      "lat": 33.77617,
+      "lng": -116.67893,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 162
+    },
+    {
+      "id": "gnis-249981",
+      "name": "Strawberry Cienaga",
+      "lat": 33.78558,
+      "lng": -116.6892,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat. A cienaga is a spring-fed marsh, so it can be muddy and seasonal.",
+      "mile": 164
+    },
+    {
+      "id": "gnis-241381",
+      "name": "Deer Springs",
+      "lat": 33.80141,
+      "lng": -116.7017,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Riverside County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 167
+    },
+    {
+      "id": "gnis-271177",
+      "name": "Forks Springs",
+      "lat": 34.10407,
+      "lng": -116.68074,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 202
+    },
+    {
+      "id": "gnis-272499",
+      "name": "Missed Spring",
+      "lat": 34.20513,
+      "lng": -116.73027,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 218
+    },
+    {
+      "id": "gnis-270813",
+      "name": "Deer Spring",
+      "lat": 34.21467,
+      "lng": -116.74017,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 220
+    },
+    {
+      "id": "gnis-270289",
+      "name": "Canyon Spring",
+      "lat": 34.28841,
+      "lng": -116.7935,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 233
+    },
+    {
+      "id": "gnis-1667147",
+      "name": "Saragossa Spring",
+      "lat": 34.29834,
+      "lng": -116.85393,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 238
+    },
+    {
+      "id": "gnis-272071",
+      "name": "Little Bear Spring",
+      "lat": 34.29695,
+      "lng": -116.97477,
+      "kind": "water",
+      "note": "USGS GNIS named spring in San Bernardino County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 246
+    },
+    {
+      "id": "gnis-244798",
+      "name": "Lily Spring",
+      "lat": 34.34528,
+      "lng": -117.80952,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 307
+    },
+    {
+      "id": "gnis-276774",
+      "name": "White Fir Spring",
+      "lat": 34.34528,
+      "lng": -117.8198,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 307
+    },
+    {
+      "id": "gnis-244919",
+      "name": "Little Jimmy Spring",
+      "lat": 34.34528,
+      "lng": -117.82924,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 308
+    },
+    {
+      "id": "gnis-251723",
+      "name": "Windy Spring",
+      "lat": 34.34834,
+      "lng": -117.83563,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 308
+    },
+    {
+      "id": "gnis-244556",
+      "name": "Lamel Spring",
+      "lat": 34.3679,
+      "lng": -117.75724,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 308
+    },
+    {
+      "id": "gnis-1669836",
+      "name": "Cedar Spring",
+      "lat": 34.35084,
+      "lng": -117.88563,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 310
+    },
+    {
+      "id": "gnis-240949",
+      "name": "Cortelyou Spring",
+      "lat": 34.35612,
+      "lng": -117.84369,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 310
+    },
+    {
+      "id": "gnis-251731",
+      "name": "Winston Spring",
+      "lat": 34.34723,
+      "lng": -117.95008,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 312
+    },
+    {
+      "id": "gnis-248006",
+      "name": "Rattlesnake Spring",
+      "lat": 34.35973,
+      "lng": -117.8873,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 312
+    },
+    {
+      "id": "gnis-250046",
+      "name": "Sulphur Spring",
+      "lat": 34.36667,
+      "lng": -117.98647,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat. The name means it may taste of sulphur.",
+      "mile": 316
+    },
+    {
+      "id": "gnis-271186",
+      "name": "Fountainhead Spring",
+      "lat": 34.37973,
+      "lng": -118.02841,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 320
+    },
+    {
+      "id": "gnis-1665731",
+      "name": "Sheep Camp Spring",
+      "lat": 34.38584,
+      "lng": -118.03703,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 321
+    },
+    {
+      "id": "gnis-241376",
+      "name": "Deer Spring",
+      "lat": 34.37584,
+      "lng": -118.18203,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 325
+    },
+    {
+      "id": "gnis-239107",
+      "name": "Bear Spring",
+      "lat": 34.57028,
+      "lng": -118.31628,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Los Angeles County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 357
+    },
+    {
+      "id": "gnis-243735",
+      "name": "Hungry Spring",
+      "lat": 35.20386,
+      "lng": -118.22453,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 443
+    },
+    {
+      "id": "gnis-242823",
+      "name": "Golden Oaks Spring",
+      "lat": 35.22552,
+      "lng": -118.23481,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 447
+    },
+    {
+      "id": "gnis-274397",
+      "name": "Waterhole Mine Spring",
+      "lat": 35.43841,
+      "lng": -118.31205,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat. The name places it at a mine, so skip it if the water looks or smells off.",
+      "mile": 480
+    },
+    {
+      "id": "gnis-271500",
+      "name": "Harris Grade Spring",
+      "lat": 35.45988,
+      "lng": -118.27103,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 481
+    },
+    {
+      "id": "gnis-1655228",
+      "name": "Horse Spring",
+      "lat": 35.59357,
+      "lng": -118.1237,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 495
+    },
+    {
+      "id": "gnis-272404",
+      "name": "McIvers Spring",
+      "lat": 35.62176,
+      "lng": -118.07324,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Kern County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 497
     },
     {
       "id": "kennedy-meadows-water",
@@ -1196,6 +1538,15 @@
       "mile": 560
     },
     {
+      "id": "gnis-1702739",
+      "name": "Soda Springs",
+      "lat": 37.62754,
+      "lng": -119.08565,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Madera County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat. It is a mineral spring, so confirm you can drink it.",
+      "mile": 814
+    },
+    {
       "id": "tuolumne-water",
       "name": "Tuolumne Meadows water",
       "lat": 37.87215,
@@ -1203,6 +1554,51 @@
       "kind": "water",
       "note": "Yosemite developed water when the campground and store are open. Seasonal. Treat water once you are in the backcountry.",
       "mile": 865
+    },
+    {
+      "id": "gnis-253909",
+      "name": "Soda Springs",
+      "lat": 37.87881,
+      "lng": -119.36658,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Tuolumne County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat. It is a mineral spring, so confirm you can drink it.",
+      "mile": 867
+    },
+    {
+      "id": "gnis-259142",
+      "name": "Deadman Spring",
+      "lat": 39.80903,
+      "lng": -121.05706,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Plumas County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1214
+    },
+    {
+      "id": "gnis-258568",
+      "name": "Cold Springs",
+      "lat": 40.10206,
+      "lng": -121.38624,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Butte County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1272
+    },
+    {
+      "id": "gnis-1666196",
+      "name": "Stover Spring",
+      "lat": 40.29933,
+      "lng": -121.34193,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Plumas County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1291
+    },
+    {
+      "id": "gnis-222483",
+      "name": "Domingo Spring",
+      "lat": 40.36072,
+      "lng": -121.34748,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Plumas County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat. It is the spring at the Forest Service Domingo Springs Campground.",
+      "mile": 1298
     },
     {
       "id": "hat-creek-rim",
@@ -1223,6 +1619,168 @@
       "mile": 1394
     },
     {
+      "id": "gnis-259007",
+      "name": "Dad Lofton Spring",
+      "lat": 41.14338,
+      "lng": -121.98106,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Shasta County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1446
+    },
+    {
+      "id": "gnis-259250",
+      "name": "Deer Springs",
+      "lat": 41.18104,
+      "lng": -121.88114,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Shasta County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1448
+    },
+    {
+      "id": "gnis-1661852",
+      "name": "Popcorn Spring",
+      "lat": 41.17508,
+      "lng": -122.36864,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Shasta County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1463
+    },
+    {
+      "id": "gnis-258552",
+      "name": "Cold Spring",
+      "lat": 41.54023,
+      "lng": -123.15883,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1540
+    },
+    {
+      "id": "gnis-267376",
+      "name": "Soft Water Spring",
+      "lat": 41.5436,
+      "lng": -123.17816,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1542
+    },
+    {
+      "id": "gnis-257627",
+      "name": "Buckhorn Spring",
+      "lat": 41.67022,
+      "lng": -123.25194,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1562
+    },
+    {
+      "id": "gnis-1657610",
+      "name": "Fern Spring",
+      "lat": 41.84836,
+      "lng": -123.20998,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-261867",
+      "name": "Jackass Spring",
+      "lat": 41.89464,
+      "lng": -123.20516,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-1657637",
+      "name": "Kangaroo Spring",
+      "lat": 41.91487,
+      "lng": -123.19364,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-257611",
+      "name": "Buckhorn Spring",
+      "lat": 41.93078,
+      "lng": -122.96831,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-265363",
+      "name": "Reeves Ranch Springs",
+      "lat": 41.93174,
+      "lng": -123.0111,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-263944",
+      "name": "Mud Spring",
+      "lat": 41.95776,
+      "lng": -122.95557,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-218915",
+      "name": "Bearground Spring",
+      "lat": 41.96966,
+      "lng": -122.92855,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Siskiyou County, CA. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-1149309",
+      "name": "Sheep Camp Spring",
+      "lat": 42.03277,
+      "lng": -122.87371,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Jackson County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1588
+    },
+    {
+      "id": "gnis-1132780",
+      "name": "McAllister Spring",
+      "lat": 42.05694,
+      "lng": -122.59554,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Jackson County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1596
+    },
+    {
+      "id": "gnis-1132782",
+      "name": "Powder Springs",
+      "lat": 42.06383,
+      "lng": -122.59442,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Jackson County, OR. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1597
+    },
+    {
+      "id": "gnis-1138078",
+      "name": "Big Springs",
+      "lat": 42.24459,
+      "lng": -122.3077,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Jackson County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1631
+    },
+    {
+      "id": "gnis-1135021",
+      "name": "Christis Spring",
+      "lat": 42.50879,
+      "lng": -122.25084,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Klamath County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1671
+    },
+    {
       "id": "mazama-water",
       "name": "Mazama Village water",
       "lat": 42.86527,
@@ -1241,6 +1799,78 @@
       "mile": 1733
     },
     {
+      "id": "gnis-1148286",
+      "name": "Red Cone Spring",
+      "lat": 42.99404,
+      "lng": -122.18618,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Klamath County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat. NPS has closed the Red Cone backcountry camp. This pin is the spring only.",
+      "mile": 1742
+    },
+    {
+      "id": "gnis-1152662",
+      "name": "Wright Spring",
+      "lat": 43.94068,
+      "lng": -121.88616,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Lane County, OR. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1886
+    },
+    {
+      "id": "gnis-1154154",
+      "name": "Mesa Springs",
+      "lat": 44.07568,
+      "lng": -121.82533,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Lane County, OR. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1906
+    },
+    {
+      "id": "gnis-1145058",
+      "name": "Linton Spring",
+      "lat": 44.13346,
+      "lng": -121.82728,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Lane County, OR. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1915
+    },
+    {
+      "id": "gnis-1149547",
+      "name": "Sister Spring",
+      "lat": 44.16846,
+      "lng": -121.81589,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Lane County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1920
+    },
+    {
+      "id": "gnis-1146338",
+      "name": "Minnie Scott Spring",
+      "lat": 44.19623,
+      "lng": -121.79173,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Lane County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1925
+    },
+    {
+      "id": "gnis-1139973",
+      "name": "Coldwater Spring",
+      "lat": 44.34512,
+      "lng": -121.86785,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Linn County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1946
+    },
+    {
+      "id": "gnis-1141214",
+      "name": "Douthit Spring",
+      "lat": 44.42624,
+      "lng": -121.84313,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Jefferson County, OR. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 1958
+    },
+    {
       "id": "timberline-water",
       "name": "Timberline Lodge water",
       "lat": 45.33132,
@@ -1250,6 +1880,69 @@
       "mile": 2093
     },
     {
+      "id": "gnis-2125495",
+      "name": "Salvation Spring",
+      "lat": 45.47001,
+      "lng": -121.83001,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2113
+    },
+    {
+      "id": "gnis-1144080",
+      "name": "Indian Springs",
+      "lat": 45.5571,
+      "lng": -121.82725,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2126
+    },
+    {
+      "id": "gnis-1157096",
+      "name": "Smokey Spring",
+      "lat": 45.61484,
+      "lng": -121.84306,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2135
+    },
+    {
+      "id": "gnis-2125516",
+      "name": "Teakettle Spring",
+      "lat": 45.65766,
+      "lng": -121.84102,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2141
+    },
+    {
+      "id": "gnis-1140517",
+      "name": "Crystal Spring",
+      "lat": 45.66179,
+      "lng": -121.89259,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2142
+    },
+    {
+      "id": "gnis-1153273",
+      "name": "Government Spring",
+      "lat": 45.66262,
+      "lng": -121.89287,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is about 0.1 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2142
+    },
+    {
+      "id": "gnis-1153271",
+      "name": "Moody Spring",
+      "lat": 45.66318,
+      "lng": -121.89537,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is on the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2142
+    },
+    {
       "id": "cascade-locks-water",
       "name": "Cascade Locks water",
       "lat": 45.67014,
@@ -1257,6 +1950,33 @@
       "kind": "water",
       "note": "The trail meets Cascade Locks. Town water, not a backcountry source.",
       "mile": 2143
+    },
+    {
+      "id": "gnis-1153277",
+      "name": "Minott Spring",
+      "lat": 45.67262,
+      "lng": -121.86315,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Hood River County, OR. The mapped point is about 0.3 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2143
+    },
+    {
+      "id": "gnis-1517931",
+      "name": "Cold Spring",
+      "lat": 46.12683,
+      "lng": -121.73208,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Skamania County, WA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2211
+    },
+    {
+      "id": "gnis-1520763",
+      "name": "Hidden Spring",
+      "lat": 46.57533,
+      "lng": -121.39369,
+      "kind": "water",
+      "note": "USGS GNIS named spring in Yakima County, WA. The mapped point is about 0.2 mi from the PCTA centerline. Flow is not checked and the spring can be dry. Treat.",
+      "mile": 2277
     },
     {
       "id": "white-pass-water",

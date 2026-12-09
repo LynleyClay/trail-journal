@@ -80,7 +80,7 @@ export function withMiles(stops) {
       const { mile, offCorridorMi } = mileAlongPct(stop);
       return { ...stop, mile, offCorridorMi };
     })
-    .sort((a, b) => a.mile - b.mile || a.name.localeCompare(b.name));
+    .sort((a, b) => a.mile - b.mile || a.lat - b.lat || a.name.localeCompare(b.name));
 }
 
 const isMain = process.argv[1]?.endsWith('add-pct-stop-miles.mjs');

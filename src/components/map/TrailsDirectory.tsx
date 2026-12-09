@@ -50,7 +50,7 @@ function GuideStops({
     );
   }
   const sorted = [...stops].sort((a, b) => {
-    if (a.mile != null && b.mile != null) return a.mile - b.mile;
+    if (a.mile != null && b.mile != null) return a.mile - b.mile || a.lat - b.lat;
     if (a.mile != null) return -1;
     if (b.mile != null) return 1;
     return a.lat - b.lat;

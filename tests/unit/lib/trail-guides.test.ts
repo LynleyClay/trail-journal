@@ -41,14 +41,20 @@ describe('trail guides', () => {
       expect(new Set(ids).size).toBe(ids.length);
     }
     expect(lists.camping.length).toBeGreaterThanOrEqual(20);
-    expect(lists.water.length).toBeGreaterThanOrEqual(10);
+    expect(lists.water.length).toBeGreaterThanOrEqual(80);
     expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
     expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
     expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
     expect(lists.resupply.some((s) => s.name === 'Kennedy Meadows South')).toBe(true);
     expect(lists.camping.some((s) => s.name === 'Six Mile Camp')).toBe(true);
     expect(lists.water.some((s) => /Hat Creek Rim/i.test(s.name))).toBe(true);
+    expect(lists.water.some((s) => s.name === 'Barrel Spring')).toBe(true);
+    const barrel = lists.water.find((s) => s.name === 'Barrel Spring');
+    expect(barrel?.mile).toBeGreaterThan(40);
+    expect(barrel?.mile).toBeLessThan(200);
+    expect(lists.water.some((s) => /Poison Spring|Terminal Geyser|Hot Spring|Warm Spring/i.test(s.name))).toBe(false);
     expect(lists.water.some((s) => /Scissors|Crabtree|cache/i.test(s.name))).toBe(false);
+    expect(lists.water.filter((s) => /USGS GNIS/.test(s.note)).every((s) => /Treat/.test(s.note))).toBe(true);
     const miles = lists.resupply.map((s) => s.mile ?? 0);
     expect(Math.min(...miles)).toBeLessThan(30);
     expect(Math.max(...miles)).toBeGreaterThan(2500);

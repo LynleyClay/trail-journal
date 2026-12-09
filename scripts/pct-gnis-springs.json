@@ -1,0 +1,762 @@
+{
+  "source": "USGS Geographic Names Information System springs (National Map geonames, feature class Spring) within 0.3 miles of the PCTA centerline. Not the PCT Water Report.",
+  "bufferMiles": 0.3,
+  "springs": [
+    {
+      "id": 272763,
+      "name": "Oasis Spring",
+      "state": "CA",
+      "county": "San Diego",
+      "lat": 32.90474,
+      "lng": -116.45415,
+      "offMi": 0.069
+    },
+    {
+      "id": 239000,
+      "name": "Barrel Spring",
+      "state": "CA",
+      "county": "San Diego",
+      "lat": 33.21539,
+      "lng": -116.58781,
+      "offMi": 0.012
+    },
+    {
+      "id": 250678,
+      "name": "Tule Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.45893,
+      "lng": -116.59725,
+      "offMi": 0.154
+    },
+    {
+      "id": 274229,
+      "name": "Tunnel Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.62229,
+      "lng": -116.56723,
+      "offMi": 0.145
+    },
+    {
+      "id": 241722,
+      "name": "Eagle Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.66975,
+      "lng": -116.58114,
+      "offMi": 0.093
+    },
+    {
+      "id": 244890,
+      "name": "Lion Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.67621,
+      "lng": -116.58138,
+      "offMi": 0.186
+    },
+    {
+      "id": 242855,
+      "name": "Gooseberry Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.70092,
+      "lng": -116.61091,
+      "offMi": 0.279
+    },
+    {
+      "id": 238664,
+      "name": "Apache Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.71967,
+      "lng": -116.62054,
+      "offMi": 0.159
+    },
+    {
+      "id": 247755,
+      "name": "Powderbox Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.77412,
+      "lng": -116.67664,
+      "offMi": 0.189
+    },
+    {
+      "id": 245880,
+      "name": "Middle Spring",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.77617,
+      "lng": -116.67893,
+      "offMi": 0.285
+    },
+    {
+      "id": 249981,
+      "name": "Strawberry Cienaga",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.78558,
+      "lng": -116.6892,
+      "offMi": 0.039
+    },
+    {
+      "id": 241381,
+      "name": "Deer Springs",
+      "state": "CA",
+      "county": "Riverside",
+      "lat": 33.80141,
+      "lng": -116.7017,
+      "offMi": 0.037
+    },
+    {
+      "id": 271177,
+      "name": "Forks Springs",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.10407,
+      "lng": -116.68074,
+      "offMi": 0.028
+    },
+    {
+      "id": 272499,
+      "name": "Missed Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.20513,
+      "lng": -116.73027,
+      "offMi": 0.137
+    },
+    {
+      "id": 270813,
+      "name": "Deer Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.21467,
+      "lng": -116.74017,
+      "offMi": 0.006
+    },
+    {
+      "id": 270289,
+      "name": "Canyon Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.28841,
+      "lng": -116.7935,
+      "offMi": 0.084
+    },
+    {
+      "id": 272071,
+      "name": "Little Bear Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.29695,
+      "lng": -116.97477,
+      "offMi": 0.079
+    },
+    {
+      "id": 1667147,
+      "name": "Saragossa Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.29834,
+      "lng": -116.85393,
+      "offMi": 0.294
+    },
+    {
+      "id": 271664,
+      "name": "Hot Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.3392,
+      "lng": -117.17676,
+      "offMi": 0.01
+    },
+    {
+      "id": 274381,
+      "name": "Warm Spring",
+      "state": "CA",
+      "county": "San Bernardino",
+      "lat": 34.34085,
+      "lng": -117.16965,
+      "offMi": 0.105
+    },
+    {
+      "id": 244919,
+      "name": "Little Jimmy Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.34528,
+      "lng": -117.82924,
+      "offMi": 0.022
+    },
+    {
+      "id": 276774,
+      "name": "White Fir Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.34528,
+      "lng": -117.8198,
+      "offMi": 0.268
+    },
+    {
+      "id": 244798,
+      "name": "Lily Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.34528,
+      "lng": -117.80952,
+      "offMi": 0.232
+    },
+    {
+      "id": 251731,
+      "name": "Winston Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.34723,
+      "lng": -117.95008,
+      "offMi": 0.065
+    },
+    {
+      "id": 251723,
+      "name": "Windy Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.34834,
+      "lng": -117.83563,
+      "offMi": 0.039
+    },
+    {
+      "id": 1669836,
+      "name": "Cedar Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.35084,
+      "lng": -117.88563,
+      "offMi": 0.177
+    },
+    {
+      "id": 240949,
+      "name": "Cortelyou Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.35612,
+      "lng": -117.84369,
+      "offMi": 0.11
+    },
+    {
+      "id": 248006,
+      "name": "Rattlesnake Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.35973,
+      "lng": -117.8873,
+      "offMi": 0.011
+    },
+    {
+      "id": 250046,
+      "name": "Sulphur Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.36667,
+      "lng": -117.98647,
+      "offMi": 0.205
+    },
+    {
+      "id": 244556,
+      "name": "Lamel Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.3679,
+      "lng": -117.75724,
+      "offMi": 0.054
+    },
+    {
+      "id": 241376,
+      "name": "Deer Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.37584,
+      "lng": -118.18203,
+      "offMi": 0.236
+    },
+    {
+      "id": 271186,
+      "name": "Fountainhead Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.37973,
+      "lng": -118.02841,
+      "offMi": 0.097
+    },
+    {
+      "id": 1665731,
+      "name": "Sheep Camp Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.38584,
+      "lng": -118.03703,
+      "offMi": 0.117
+    },
+    {
+      "id": 239107,
+      "name": "Bear Spring",
+      "state": "CA",
+      "county": "Los Angeles",
+      "lat": 34.57028,
+      "lng": -118.31628,
+      "offMi": 0.011
+    },
+    {
+      "id": 243735,
+      "name": "Hungry Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.20386,
+      "lng": -118.22453,
+      "offMi": 0.29
+    },
+    {
+      "id": 242823,
+      "name": "Golden Oaks Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.22552,
+      "lng": -118.23481,
+      "offMi": 0.022
+    },
+    {
+      "id": 274397,
+      "name": "Waterhole Mine Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.43841,
+      "lng": -118.31205,
+      "offMi": 0.069
+    },
+    {
+      "id": 271500,
+      "name": "Harris Grade Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.45988,
+      "lng": -118.27103,
+      "offMi": 0.249
+    },
+    {
+      "id": 1655228,
+      "name": "Horse Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.59357,
+      "lng": -118.1237,
+      "offMi": 0.257
+    },
+    {
+      "id": 272404,
+      "name": "McIvers Spring",
+      "state": "CA",
+      "county": "Kern",
+      "lat": 35.62176,
+      "lng": -118.07324,
+      "offMi": 0.206
+    },
+    {
+      "id": 1702739,
+      "name": "Soda Springs",
+      "state": "CA",
+      "county": "Madera",
+      "lat": 37.62754,
+      "lng": -119.08565,
+      "offMi": 0.116
+    },
+    {
+      "id": 253909,
+      "name": "Soda Springs",
+      "state": "CA",
+      "county": "Tuolumne",
+      "lat": 37.87881,
+      "lng": -119.36658,
+      "offMi": 0.024
+    },
+    {
+      "id": 259142,
+      "name": "Deadman Spring",
+      "state": "CA",
+      "county": "Plumas",
+      "lat": 39.80903,
+      "lng": -121.05706,
+      "offMi": 0.01
+    },
+    {
+      "id": 264898,
+      "name": "Poison Spring",
+      "state": "CA",
+      "county": "Plumas",
+      "lat": 40.046,
+      "lng": -121.39387,
+      "offMi": 0.032
+    },
+    {
+      "id": 258568,
+      "name": "Cold Springs",
+      "state": "CA",
+      "county": "Butte",
+      "lat": 40.10206,
+      "lng": -121.38624,
+      "offMi": 0.006
+    },
+    {
+      "id": 1666196,
+      "name": "Stover Spring",
+      "state": "CA",
+      "county": "Plumas",
+      "lat": 40.29933,
+      "lng": -121.34193,
+      "offMi": 0.002
+    },
+    {
+      "id": 222483,
+      "name": "Domingo Spring",
+      "state": "CA",
+      "county": "Plumas",
+      "lat": 40.36072,
+      "lng": -121.34748,
+      "offMi": 0.255
+    },
+    {
+      "id": 268155,
+      "name": "Terminal Geyser",
+      "state": "CA",
+      "county": "Plumas",
+      "lat": 40.42128,
+      "lng": -121.37721,
+      "offMi": 0.135
+    },
+    {
+      "id": 259007,
+      "name": "Dad Lofton Spring",
+      "state": "CA",
+      "county": "Shasta",
+      "lat": 41.14338,
+      "lng": -121.98106,
+      "offMi": 0.222
+    },
+    {
+      "id": 1661852,
+      "name": "Popcorn Spring",
+      "state": "CA",
+      "county": "Shasta",
+      "lat": 41.17508,
+      "lng": -122.36864,
+      "offMi": 0.033
+    },
+    {
+      "id": 259250,
+      "name": "Deer Springs",
+      "state": "CA",
+      "county": "Shasta",
+      "lat": 41.18104,
+      "lng": -121.88114,
+      "offMi": 0.292
+    },
+    {
+      "id": 258552,
+      "name": "Cold Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.54023,
+      "lng": -123.15883,
+      "offMi": 0.195
+    },
+    {
+      "id": 267376,
+      "name": "Soft Water Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.5436,
+      "lng": -123.17816,
+      "offMi": 0.003
+    },
+    {
+      "id": 257627,
+      "name": "Buckhorn Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.67022,
+      "lng": -123.25194,
+      "offMi": 0.012
+    },
+    {
+      "id": 1657610,
+      "name": "Fern Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.84836,
+      "lng": -123.20998,
+      "offMi": 0.049
+    },
+    {
+      "id": 261867,
+      "name": "Jackass Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.89464,
+      "lng": -123.20516,
+      "offMi": 0.088
+    },
+    {
+      "id": 1657637,
+      "name": "Kangaroo Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.91487,
+      "lng": -123.19364,
+      "offMi": 0.132
+    },
+    {
+      "id": 257611,
+      "name": "Buckhorn Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.93078,
+      "lng": -122.96831,
+      "offMi": 0.114
+    },
+    {
+      "id": 265363,
+      "name": "Reeves Ranch Springs",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.93174,
+      "lng": -123.0111,
+      "offMi": 0.27
+    },
+    {
+      "id": 263944,
+      "name": "Mud Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.95776,
+      "lng": -122.95557,
+      "offMi": 0.132
+    },
+    {
+      "id": 218915,
+      "name": "Bearground Spring",
+      "state": "CA",
+      "county": "Siskiyou",
+      "lat": 41.96966,
+      "lng": -122.92855,
+      "offMi": 0.017
+    },
+    {
+      "id": 1149309,
+      "name": "Sheep Camp Spring",
+      "state": "OR",
+      "county": "Jackson",
+      "lat": 42.03277,
+      "lng": -122.87371,
+      "offMi": 0.002
+    },
+    {
+      "id": 1132780,
+      "name": "McAllister Spring",
+      "state": "OR",
+      "county": "Jackson",
+      "lat": 42.05694,
+      "lng": -122.59554,
+      "offMi": 0.108
+    },
+    {
+      "id": 1132782,
+      "name": "Powder Springs",
+      "state": "OR",
+      "county": "Jackson",
+      "lat": 42.06383,
+      "lng": -122.59442,
+      "offMi": 0.258
+    },
+    {
+      "id": 1138078,
+      "name": "Big Springs",
+      "state": "OR",
+      "county": "Jackson",
+      "lat": 42.24459,
+      "lng": -122.3077,
+      "offMi": 0.112
+    },
+    {
+      "id": 1135021,
+      "name": "Christis Spring",
+      "state": "OR",
+      "county": "Klamath",
+      "lat": 42.50879,
+      "lng": -122.25084,
+      "offMi": 0.084
+    },
+    {
+      "id": 1148286,
+      "name": "Red Cone Spring",
+      "state": "OR",
+      "county": "Klamath",
+      "lat": 42.99404,
+      "lng": -122.18618,
+      "offMi": 0.059
+    },
+    {
+      "id": 1152662,
+      "name": "Wright Spring",
+      "state": "OR",
+      "county": "Lane",
+      "lat": 43.94068,
+      "lng": -121.88616,
+      "offMi": 0.215
+    },
+    {
+      "id": 1154154,
+      "name": "Mesa Springs",
+      "state": "OR",
+      "county": "Lane",
+      "lat": 44.07568,
+      "lng": -121.82533,
+      "offMi": 0.208
+    },
+    {
+      "id": 1145058,
+      "name": "Linton Spring",
+      "state": "OR",
+      "county": "Lane",
+      "lat": 44.13346,
+      "lng": -121.82728,
+      "offMi": 0.166
+    },
+    {
+      "id": 1149547,
+      "name": "Sister Spring",
+      "state": "OR",
+      "county": "Lane",
+      "lat": 44.16846,
+      "lng": -121.81589,
+      "offMi": 0.015
+    },
+    {
+      "id": 1146338,
+      "name": "Minnie Scott Spring",
+      "state": "OR",
+      "county": "Lane",
+      "lat": 44.19623,
+      "lng": -121.79173,
+      "offMi": 0.035
+    },
+    {
+      "id": 1139973,
+      "name": "Coldwater Spring",
+      "state": "OR",
+      "county": "Linn",
+      "lat": 44.34512,
+      "lng": -121.86785,
+      "offMi": 0.012
+    },
+    {
+      "id": 1141214,
+      "name": "Douthit Spring",
+      "state": "OR",
+      "county": "Jefferson",
+      "lat": 44.42624,
+      "lng": -121.84313,
+      "offMi": 0.175
+    },
+    {
+      "id": 2125495,
+      "name": "Salvation Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.47001,
+      "lng": -121.83001,
+      "offMi": 0.012
+    },
+    {
+      "id": 1144080,
+      "name": "Indian Springs",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.5571,
+      "lng": -121.82725,
+      "offMi": 0.023
+    },
+    {
+      "id": 1157096,
+      "name": "Smokey Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.61484,
+      "lng": -121.84306,
+      "offMi": 0.057
+    },
+    {
+      "id": 2125516,
+      "name": "Teakettle Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.65766,
+      "lng": -121.84102,
+      "offMi": 0.012
+    },
+    {
+      "id": 1140517,
+      "name": "Crystal Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.66179,
+      "lng": -121.89259,
+      "offMi": 0.018
+    },
+    {
+      "id": 1153273,
+      "name": "Government Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.66262,
+      "lng": -121.89287,
+      "offMi": 0.068
+    },
+    {
+      "id": 1153271,
+      "name": "Moody Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.66318,
+      "lng": -121.89537,
+      "offMi": 0.024
+    },
+    {
+      "id": 1153277,
+      "name": "Minott Spring",
+      "state": "OR",
+      "county": "Hood River",
+      "lat": 45.67262,
+      "lng": -121.86315,
+      "offMi": 0.286
+    },
+    {
+      "id": 1517931,
+      "name": "Cold Spring",
+      "state": "WA",
+      "county": "Skamania",
+      "lat": 46.12683,
+      "lng": -121.73208,
+      "offMi": 0.23
+    },
+    {
+      "id": 1520763,
+      "name": "Hidden Spring",
+      "state": "WA",
+      "county": "Yakima",
+      "lat": 46.57533,
+      "lng": -121.39369,
+      "offMi": 0.178
+    }
+  ]
+}
