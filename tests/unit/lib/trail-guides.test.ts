@@ -59,4 +59,31 @@ describe('trail guides', () => {
     expect(Math.min(...miles)).toBeLessThan(30);
     expect(Math.max(...miles)).toBeGreaterThan(2500);
   });
+
+  it('keeps CDT resupply, water, and camping as separate lists from CDTC sources', () => {
+    const cdt = getTrailGuide('cdt');
+    expect(cdt).toBeTruthy();
+    expect(cdt!.synopsis).not.toMatch(/[—–]|Yogi|Guthook|FarOut|cache:/i);
+    const lists = guideListStops(cdt!.stops);
+    expect(lists.resupply.length).toBe(37);
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    expect(lists.water.length).toBe(7);
+    expect(lists.camping.length).toBeGreaterThan(40);
+    expect(lists.resupply.some((s) => s.name === 'Lordsburg')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'Pie Town')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'East Glacier Village')).toBe(true);
+    expect(lists.water.some((s) => s.name === 'Sheridan Canyon Cache Box')).toBe(true);
+    expect(lists.water.some((s) => s.name === 'Bridger Pass Road Cache Box')).toBe(true);
+    expect(lists.camping.some((s) => s.name === 'Goat Haunt Shelters')).toBe(true);
+    const lordsburg = lists.resupply.find((s) => s.name === 'Lordsburg');
+    const east = lists.resupply.find((s) => s.name === 'East Glacier Village');
+    expect(lordsburg?.mile).toBeGreaterThan(50);
+    expect(lordsburg?.mile).toBeLessThan(250);
+    expect(east?.mile).toBeGreaterThan(2800);
+    expect(lists.resupply.some((s) => /Yogi|FarOut/i.test(s.note))).toBe(false);
+  });
 });

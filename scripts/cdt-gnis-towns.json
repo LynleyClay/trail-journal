@@ -1,0 +1,17 @@
+{
+  "source": "USGS Geographic Names Information System populated places, used where the CDTC gateway layer has no town point or CDTC marked the gateway point as approximate.",
+  "places": [
+    { "name": "Lordsburg", "state": "NM", "lat": 32.35037, "lng": -108.70868 },
+    { "name": "Pie Town", "state": "NM", "lat": 34.29839, "lng": -108.13479 },
+    { "name": "Breckenridge", "state": "CO", "lat": 39.48166, "lng": -106.03836 },
+    { "name": "Frisco", "state": "CO", "lat": 39.57444, "lng": -106.09753 },
+    { "name": "Dubois", "state": "WY", "lat": 43.53357, "lng": -109.63045 },
+    { "name": "Leadore", "state": "ID", "lat": 44.68021, "lng": -113.3581 },
+    { "name": "Darby", "state": "MT", "lat": 46.0227, "lng": -114.17816 },
+    { "name": "Augusta", "state": "MT", "lat": 47.49273, "lng": -112.39226 },
+    { "name": "East Glacier Park", "state": "MT", "lat": 48.44136, "lng": -113.21816 },
+    { "name": "Island Park", "state": "ID", "lat": 44.42437, "lng": -111.37108 },
+    { "name": "South Pass City", "state": "WY", "lat": 42.46829, "lng": -108.79985 },
+    { "name": "Gila Hot Springs", "state": "NM", "lat": 33.19591, "lng": -108.207 }
+  ]
+}

@@ -1,0 +1,470 @@
+{
+  "source": "CDTC NPS campsite layers for Glacier, Yellowstone, and Rocky Mountain, kept when within 1.5 miles of the CDTC centerline.",
+  "bufferMiles": 1.5,
+  "camps": [
+    {
+      "name": "Summerland Park Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.2602,
+      "lng": -105.79428,
+      "offMi": 0.071
+    },
+    {
+      "name": "Pine Marten Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.27785,
+      "lng": -105.71948,
+      "offMi": 0.192
+    },
+    {
+      "name": "North Inlet Falls Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.27849,
+      "lng": -105.72096,
+      "offMi": 0.182
+    },
+    {
+      "name": "North Inlet Junction Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.28046,
+      "lng": -105.72048,
+      "offMi": 0.046
+    },
+    {
+      "name": "Porcupine Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.28331,
+      "lng": -105.73007,
+      "offMi": 0.059
+    },
+    {
+      "name": "Big Pool Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.28548,
+      "lng": -105.75971,
+      "offMi": 0.031
+    },
+    {
+      "name": "North Inlet Campsite (Group/Stock)",
+      "park": "Rocky Mountain",
+      "type": "S",
+      "lat": 40.28561,
+      "lng": -105.73554,
+      "offMi": 0.056
+    },
+    {
+      "name": "Grouseberry Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.28603,
+      "lng": -105.73833,
+      "offMi": 0.026
+    },
+    {
+      "name": "Big Meadows Campsite (Group)",
+      "park": "Rocky Mountain",
+      "type": "G",
+      "lat": 40.31069,
+      "lng": -105.80776,
+      "offMi": 0.151
+    },
+    {
+      "name": "Granite Falls Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.32002,
+      "lng": -105.77123,
+      "offMi": 0.02
+    },
+    {
+      "name": "Sunset Campsite (Group)",
+      "park": "Rocky Mountain",
+      "type": "G",
+      "lat": 40.32082,
+      "lng": -105.79834,
+      "offMi": 0.025
+    },
+    {
+      "name": "Sunrise Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.32304,
+      "lng": -105.7913,
+      "offMi": 0.034
+    },
+    {
+      "name": "Tonahutu Meadows Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.32521,
+      "lng": -105.75751,
+      "offMi": 0.063
+    },
+    {
+      "name": "Haynach Campsite",
+      "park": "Rocky Mountain",
+      "type": "I",
+      "lat": 40.33522,
+      "lng": -105.75431,
+      "offMi": 0.354
+    },
+    {
+      "name": "Timberline Campsite (Group)",
+      "park": "Rocky Mountain",
+      "type": "G",
+      "lat": 40.33737,
+      "lng": -105.74946,
+      "offMi": 0.129
+    },
+    {
+      "name": "Fox Creek Campsite 6M7",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.1347,
+      "lng": -110.29746,
+      "offMi": 0.178
+    },
+    {
+      "name": "Crooked Creek Campsite 8C9",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.15731,
+      "lng": -110.33595,
+      "offMi": 0.034
+    },
+    {
+      "name": "Snake Heart Confluence Campsite 8C5",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.21493,
+      "lng": -110.46141,
+      "offMi": 0.172
+    },
+    {
+      "name": "Heart River Campsite 8J4",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.24792,
+      "lng": -110.44556,
+      "offMi": 0.02
+    },
+    {
+      "name": "East Shore Campsite 8J6",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.25087,
+      "lng": -110.44983,
+      "offMi": 0.281
+    },
+    {
+      "name": "Surprise Creek Campsite 8J3",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.25223,
+      "lng": -110.43962,
+      "offMi": 0.173
+    },
+    {
+      "name": "Beaver Creek Campsite 8J1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.27703,
+      "lng": -110.47455,
+      "offMi": 0.363
+    },
+    {
+      "name": "West Shore Campsite 8H4",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.27798,
+      "lng": -110.50256,
+      "offMi": 0.568
+    },
+    {
+      "name": "Beaver Creek Meadow Campsite 8J2",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.27856,
+      "lng": -110.46701,
+      "offMi": 0.216
+    },
+    {
+      "name": "Sheridan Trail Campsite 8H5",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.27997,
+      "lng": -110.50192,
+      "offMi": 0.431
+    },
+    {
+      "name": "Rustic Campsite 8H6",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.28077,
+      "lng": -110.50241,
+      "offMi": 0.398
+    },
+    {
+      "name": "Moose Creek Meadow Campsite 8M2",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.32868,
+      "lng": -110.73688,
+      "offMi": 0.046
+    },
+    {
+      "name": "Hillside Campsite 8T3",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.33861,
+      "lng": -110.76196,
+      "offMi": 0.63
+    },
+    {
+      "name": "Basin Beach Campsite 8T1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.34222,
+      "lng": -110.78684,
+      "offMi": 0.012
+    },
+    {
+      "name": "Moose Creek Campsite 8M1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.34511,
+      "lng": -110.70381,
+      "offMi": 0.036
+    },
+    {
+      "name": "Basin Bay Point Campsite 8R5",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.35583,
+      "lng": -110.78763,
+      "offMi": 0.39
+    },
+    {
+      "name": "Moose Creek Outlet Campsite 8Q6",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.35873,
+      "lng": -110.69334,
+      "offMi": 0.65
+    },
+    {
+      "name": "Moose Creek Beach Campsite 8Q7",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.35921,
+      "lng": -110.68612,
+      "offMi": 0.478
+    },
+    {
+      "name": "Outlet Campsite 8S1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.35986,
+      "lng": -110.66262,
+      "offMi": 0.046
+    },
+    {
+      "name": "Channel Campsite 8Q9",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.36065,
+      "lng": -110.67282,
+      "offMi": 0.473
+    },
+    {
+      "name": "Shoshone Meadows Campsite 8G1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.37364,
+      "lng": -110.81722,
+      "offMi": 0.012
+    },
+    {
+      "name": "Firehole Springs Campsite OA3",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.40468,
+      "lng": -110.82702,
+      "offMi": 0.03
+    },
+    {
+      "name": "Upper Firehole Campsite OA2",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.41392,
+      "lng": -110.81923,
+      "offMi": 0.048
+    },
+    {
+      "name": "Summit Lake Campsite OE1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.41551,
+      "lng": -110.93724,
+      "offMi": 0.016
+    },
+    {
+      "name": "Lone Star Campsite OA1",
+      "park": "Yellowstone",
+      "type": "Backcountry Campsite",
+      "lat": 44.41793,
+      "lng": -110.81292,
+      "offMi": 0.013
+    },
+    {
+      "name": "TWC Two Medicine Temporary Wilderness Campground",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.48395,
+      "lng": -113.35411,
+      "offMi": 0.034
+    },
+    {
+      "name": "Two Medicine Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.49211,
+      "lng": -113.36407,
+      "offMi": 0.029
+    },
+    {
+      "name": "Two Medicine Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.49211,
+      "lng": -113.36407,
+      "offMi": 0.029
+    },
+    {
+      "name": "Oldman Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.51209,
+      "lng": -113.45645,
+      "offMi": 0.136
+    },
+    {
+      "name": "Morning Star Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.54076,
+      "lng": -113.45801,
+      "offMi": 0.009
+    },
+    {
+      "name": "Atlantic Creek Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.57546,
+      "lng": -113.45365,
+      "offMi": 0.017
+    },
+    {
+      "name": "Head Red Eagle Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.64591,
+      "lng": -113.51022,
+      "offMi": 0.026
+    },
+    {
+      "name": "Foot Red Eagle Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.65493,
+      "lng": -113.50143,
+      "offMi": 0
+    },
+    {
+      "name": "Reynolds Creek Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.66686,
+      "lng": -113.63522,
+      "offMi": 0.034
+    },
+    {
+      "name": "Granite Park Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.77167,
+      "lng": -113.77788,
+      "offMi": 0.19
+    },
+    {
+      "name": "Many Glacier Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.79596,
+      "lng": -113.6759,
+      "offMi": 0.104
+    },
+    {
+      "name": "Poia Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.85002,
+      "lng": -113.60643,
+      "offMi": 0.013
+    },
+    {
+      "name": "Fifty Mountain Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.85251,
+      "lng": -113.8615,
+      "offMi": 0.012
+    },
+    {
+      "name": "Foot Elizabeth Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.89184,
+      "lng": -113.72535,
+      "offMi": 0.017
+    },
+    {
+      "name": "Kootenai Lake Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.92632,
+      "lng": -113.90204,
+      "offMi": 0.232
+    },
+    {
+      "name": "Gable Creek Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.93476,
+      "lng": -113.71307,
+      "offMi": 0.066
+    },
+    {
+      "name": "Waterton River Campsite",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.95646,
+      "lng": -113.89765,
+      "offMi": 0.048
+    },
+    {
+      "name": "Goat Haunt Shelters",
+      "park": "Glacier",
+      "type": "",
+      "lat": 48.95936,
+      "lng": -113.88819,
+      "offMi": 0.229
+    }
+  ]
+}

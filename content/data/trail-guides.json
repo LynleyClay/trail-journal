@@ -345,11 +345,11 @@
   },
   {
     "trailId": "cdt",
-    "synopsis": "Full resupply plan for the Continental Divide Trail (~3,100 mi), based on Yogi’s CDT Handbook and common thru-hiker mail-drop patterns. Spaced for typical 4–7 day carries in remote country.",
-    "bestSeason": "April–September (southbound or northbound, snow-dependent)",
-    "typicalDuration": "5–6 months thru-hike",
+    "synopsis": "Continental Divide Trail Coalition resupply towns from their February 2024 chart. Gateway communities are marked in the notes. Some towns are on an alternate or a hitch from a pass, and the note says which. Camping is the national park sites CDTC shows for Glacier, Yellowstone, and Rocky Mountain, within 1.5 miles of the CDTC centerline. A park permit is required there. Most other nights are dispersed camping and are not listed. Water is the seven CDTC cache boxes in the New Mexico bootheel and the Great Divide Basin. A cache can be empty. CDTC does not publish a spring list. Basin water is sparse and alkaline. Treat water you find. Miles are northbound estimates snapped to this app's CDT corridor (3,100 mi), not CDTC centerline miles.",
+    "bestSeason": "April to September (snow-dependent)",
+    "typicalDuration": "5 to 6 months thru-hike",
     "sourceName": "Continental Divide Trail Coalition",
-    "sourceUrl": "https://continentaldividetrail.org/",
+    "sourceUrl": "https://cdtcoalition.org/explore-the-trail/maps-and-data/",
     "stops": [
       {
         "id": "crazy-cook",
@@ -358,214 +358,16 @@
         "lng": -108.2,
         "kind": "highlight",
         "mile": 0,
-        "note": "Southern terminus: shuttles from Lordsburg."
+        "note": "Southern terminus monument. CDTC says clearance is required for the southern 1.1 miles because of the New Mexico National Defense Area. Book the terminus shuttle ahead."
       },
       {
-        "id": "lordsburg",
-        "name": "Lordsburg, NM",
-        "lat": 32.35,
-        "lng": -108.709,
-        "kind": "resupply",
-        "mile": 85,
-        "note": "Bootheel shuttle hub: motels and grocery."
-      },
-      {
-        "id": "silver-city",
-        "name": "Silver City, NM",
-        "lat": 32.77,
-        "lng": -108.274,
-        "kind": "resupply",
-        "mile": 175,
-        "note": "Major early resupply before/after Gila alternates."
-      },
-      {
-        "id": "reserve",
-        "name": "Reserve, NM",
-        "lat": 33.713,
-        "lng": -108.759,
-        "kind": "resupply",
-        "mile": 250,
-        "note": "Catron County resupply after Gila section."
-      },
-      {
-        "id": "pie-town",
-        "name": "Pie Town, NM",
-        "lat": 34.471,
-        "lng": -108.131,
-        "kind": "resupply",
-        "mile": 340,
-        "note": "Legendary pie cafe: CDT culture stop."
-      },
-      {
-        "id": "grants",
-        "name": "Grants, NM",
-        "lat": 35.147,
-        "lng": -107.852,
-        "kind": "resupply",
-        "mile": 450,
-        "note": "Full grocery and motels on I-40 corridor."
-      },
-      {
-        "id": "chama",
-        "name": "Chama, NM",
-        "lat": 36.903,
-        "lng": -106.579,
-        "kind": "resupply",
-        "mile": 520,
-        "note": "Colorado border town before San Juan Mountains."
-      },
-      {
-        "id": "pagosa",
-        "name": "Pagosa Springs, CO",
-        "lat": 37.269,
-        "lng": -107.01,
-        "kind": "resupply",
-        "mile": 600,
-        "note": "Hot springs town: resupply after San Juans."
-      },
-      {
-        "id": "salida",
-        "name": "Salida, CO",
-        "lat": 38.535,
-        "lng": -105.992,
-        "kind": "resupply",
-        "mile": 800,
-        "note": "Arkansas River resupply and outfitter."
-      },
-      {
-        "id": "leadville",
-        "name": "Leadville, CO",
-        "lat": 39.251,
-        "lng": -106.292,
-        "kind": "resupply",
-        "mile": 850,
-        "note": "Highest city in the U.S.: full resupply."
-      },
-      {
-        "id": "twin-lakes",
-        "name": "Twin Lakes, CO",
-        "lat": 39.082,
-        "lng": -106.382,
-        "kind": "resupply",
-        "mile": 900,
-        "note": "Resupply store before Collegiate Peaks."
-      },
-      {
-        "id": "copper-mountain",
-        "name": "Copper Mountain / Frisco",
-        "lat": 39.502,
-        "lng": -106.152,
-        "kind": "resupply",
-        "mile": 950,
-        "note": "Summit County resupply: grocery and outfitter."
-      },
-      {
-        "id": "steamboat",
-        "name": "Steamboat Springs, CO",
-        "lat": 40.485,
-        "lng": -106.832,
-        "kind": "resupply",
-        "mile": 1050,
-        "note": "Ski town resupply in northern Colorado."
-      },
-      {
-        "id": "rawlins",
-        "name": "Rawlins, WY",
-        "lat": 41.791,
-        "lng": -107.239,
-        "kind": "resupply",
-        "mile": 1200,
-        "note": "Great Divide Basin gateway: long water carries ahead."
-      },
-      {
-        "id": "south-pass",
-        "name": "South Pass City / Lander",
-        "lat": 42.487,
-        "lng": -108.899,
-        "kind": "resupply",
-        "mile": 1250,
-        "note": "Basin exit resupply: Lander has full services."
-      },
-      {
-        "id": "pinedale",
-        "name": "Pinedale, WY",
-        "lat": 42.867,
-        "lng": -109.861,
-        "kind": "resupply",
-        "mile": 1300,
-        "note": "Wind River Range resupply and outfitter."
-      },
-      {
-        "id": "yellowstone",
-        "name": "Yellowstone NP (Old Faithful)",
-        "lat": 44.46,
-        "lng": -110.828,
-        "kind": "resupply",
-        "mile": 1400,
-        "note": "In-park store: plan for NP miles and regulations."
-      },
-      {
-        "id": "helena",
-        "name": "Helena, MT",
-        "lat": 46.589,
-        "lng": -112.039,
-        "kind": "resupply",
-        "mile": 1600,
-        "note": "Montana capital: full resupply and outfitter."
-      },
-      {
-        "id": "butte",
-        "name": "Butte, MT",
-        "lat": 46.004,
-        "lng": -112.535,
-        "kind": "resupply",
-        "mile": 1700,
-        "note": "Historic mining town: grocery and motels."
-      },
-      {
-        "id": "anaconda",
-        "name": "Anaconda, MT",
-        "lat": 46.128,
-        "lng": -112.947,
-        "kind": "resupply",
-        "mile": 1800,
-        "note": "Resupply before Bob Marshall / Glacier approach."
-      },
-      {
-        "id": "lincoln",
-        "name": "Lincoln, MT",
-        "lat": 47.062,
-        "lng": -112.681,
-        "kind": "resupply",
-        "mile": 1900,
-        "note": "Scenic resupply town in western Montana."
-      },
-      {
-        "id": "east-glacier",
-        "name": "East Glacier, MT",
-        "lat": 48.443,
-        "lng": -113.229,
-        "kind": "resupply",
-        "mile": 2100,
-        "note": "Glacier NP gateway: last major resupply."
-      },
-      {
-        "id": "waterton",
-        "name": "Waterton–Glacier terminus",
-        "lat": 49.0,
+        "id": "northern-terminus",
+        "name": "Northern terminus",
+        "lat": 49,
         "lng": -113.9,
         "kind": "highlight",
         "mile": 3100,
-        "note": "Northern terminus at Canada border."
-      },
-      {
-        "id": "bootheel-cache",
-        "name": "Bootheel water caches",
-        "lat": 31.72,
-        "lng": -108.45,
-        "kind": "water",
-        "mile": 45,
-        "note": "Dry bootheel: check CDT water report and trail angels."
+        "note": "Northern end of this app's CDT corridor at the Canada border near Waterton. Confirm the current border crossing before you plan to enter Canada."
       }
     ]
   }

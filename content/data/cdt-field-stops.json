@@ -1,0 +1,920 @@
+{
+  "source": "CDTC resupply chart (February 14, 2024), CDTC Gateway Communities layer, CDTC water cache layer, and CDTC NPS campsite layers for Glacier, Yellowstone, and Rocky Mountain. Town points without a gateway location use USGS GNIS. Not Yogi, and not FarOut.",
+  "mileNote": "Miles are northbound estimates snapped to this app's CDT corridor (3,100 mi), not CDTC centerline miles.",
+  "coverage": "Resupply is the public CDTC chart, including alternates the chart names. Camping is designated park sites on that CDTC map within 1.5 miles of the centerline. Most of the CDT is dispersed camping and is not listed. Water is the seven CDTC cache boxes. CDTC does not publish a spring layer. Basin water is sparse and alkaline.",
+  "resupply": [
+    {
+      "id": "lordsburg",
+      "name": "Lordsburg",
+      "lat": 32.35037,
+      "lng": -108.70868,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Hidalgo County is the gateway. The trail passes through Lordsburg.",
+      "kind": "resupply",
+      "mile": 127
+    },
+    {
+      "id": "silver-city",
+      "name": "Silver City",
+      "lat": 32.77831,
+      "lng": -108.26986,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Full services before the Gila.",
+      "kind": "resupply",
+      "mile": 200
+    },
+    {
+      "id": "doc-campbells",
+      "name": "Doc Campbell's Post",
+      "lat": 33.19591,
+      "lng": -108.207,
+      "note": "On the CDTC resupply chart (February 2024). Store at Gila Hot Springs on the Gila River alternate, not the official CDT. Call before you ship a box.",
+      "kind": "resupply",
+      "mile": 257
+    },
+    {
+      "id": "pie-town",
+      "name": "Pie Town",
+      "lat": 34.29839,
+      "lng": -108.13479,
+      "note": "On the CDTC resupply chart (February 2024). Small town. Services are limited. Not a designated gateway community.",
+      "kind": "resupply",
+      "mile": 423
+    },
+    {
+      "id": "grants",
+      "name": "Grants",
+      "lat": 35.15384,
+      "lng": -107.83346,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community.",
+      "kind": "resupply",
+      "mile": 561
+    },
+    {
+      "id": "cuba",
+      "name": "Cuba",
+      "lat": 36.01459,
+      "lng": -106.96802,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community.",
+      "kind": "resupply",
+      "mile": 722
+    },
+    {
+      "id": "chama",
+      "name": "Chama",
+      "lat": 36.89313,
+      "lng": -106.58433,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Side trip from Cumbres Pass.",
+      "kind": "resupply",
+      "mile": 874
+    },
+    {
+      "id": "pagosa-springs",
+      "name": "Pagosa Springs",
+      "lat": 37.26498,
+      "lng": -107.00827,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Pagosa Springs and South Fork together, via Wolf Creek Pass.",
+      "kind": "resupply",
+      "mile": 942
+    },
+    {
+      "id": "south-fork",
+      "name": "South Fork",
+      "lat": 37.67118,
+      "lng": -106.63043,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists this with Pagosa Springs, via Wolf Creek Pass.",
+      "kind": "resupply",
+      "mile": 1003
+    },
+    {
+      "id": "lake-city",
+      "name": "Lake City",
+      "lat": 38.03014,
+      "lng": -107.31061,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Side trip from Spring Creek Pass.",
+      "kind": "resupply",
+      "mile": 1024
+    },
+    {
+      "id": "salida",
+      "name": "Salida",
+      "lat": 38.53314,
+      "lng": -105.99828,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Side trip from Monarch Pass.",
+      "kind": "resupply",
+      "mile": 1153
+    },
+    {
+      "id": "twin-lakes",
+      "name": "Twin Lakes",
+      "lat": 39.08251,
+      "lng": -106.38213,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Twin Lakes with Leadville.",
+      "kind": "resupply",
+      "mile": 1222
+    },
+    {
+      "id": "leadville",
+      "name": "Leadville",
+      "lat": 39.24755,
+      "lng": -106.29143,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Leadville with Twin Lakes.",
+      "kind": "resupply",
+      "mile": 1249
+    },
+    {
+      "id": "breckenridge",
+      "name": "Breckenridge",
+      "lat": 39.48166,
+      "lng": -106.03836,
+      "note": "On the CDTC resupply chart (February 2024). CDTC lists Breckenridge and Frisco together.",
+      "kind": "resupply",
+      "mile": 1292
+    },
+    {
+      "id": "frisco",
+      "name": "Frisco",
+      "lat": 39.57444,
+      "lng": -106.09753,
+      "note": "On the CDTC resupply chart (February 2024). CDTC lists Frisco and Breckenridge together. The trail meets the I-70 corridor here.",
+      "kind": "resupply",
+      "mile": 1304
+    },
+    {
+      "id": "winter-park",
+      "name": "Winter Park",
+      "lat": 39.89128,
+      "lng": -105.76054,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Winter Park and Fraser together.",
+      "kind": "resupply",
+      "mile": 1352
+    },
+    {
+      "id": "fraser",
+      "name": "Fraser",
+      "lat": 39.94426,
+      "lng": -105.81228,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Fraser with Winter Park.",
+      "kind": "resupply",
+      "mile": 1362
+    },
+    {
+      "id": "grand-lake",
+      "name": "Grand Lake",
+      "lat": 40.25302,
+      "lng": -105.83266,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. The CDT passes through town. Rocky Mountain National Park is next, and a park permit is required there.",
+      "kind": "resupply",
+      "mile": 1408
+    },
+    {
+      "id": "steamboat-springs",
+      "name": "Steamboat Springs",
+      "lat": 40.48362,
+      "lng": -106.83029,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Side trip from Rabbit Ears Pass.",
+      "kind": "resupply",
+      "mile": 1479
+    },
+    {
+      "id": "encampment",
+      "name": "Encampment",
+      "lat": 41.20876,
+      "lng": -106.79483,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Encampment and Riverside together, via Battle Pass.",
+      "kind": "resupply",
+      "mile": 1589
+    },
+    {
+      "id": "riverside",
+      "name": "Riverside",
+      "lat": 41.21542,
+      "lng": -106.78135,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Riverside with Encampment, via Battle Pass.",
+      "kind": "resupply",
+      "mile": 1589
+    },
+    {
+      "id": "rawlins",
+      "name": "Rawlins",
+      "lat": 41.78438,
+      "lng": -107.22939,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. South edge of the Great Divide Basin. CDTC says water there is sparse and alkaline.",
+      "kind": "resupply",
+      "mile": 1689
+    },
+    {
+      "id": "south-pass-city",
+      "name": "South Pass City",
+      "lat": 42.46829,
+      "lng": -108.79985,
+      "note": "On the CDTC resupply chart (February 2024). Historic site near the trail. USGS place location. CDTC lists it with Lander. The gateway map point for this town is only approximate, so it is not used.",
+      "kind": "resupply",
+      "mile": 1890
+    },
+    {
+      "id": "lander",
+      "name": "Lander",
+      "lat": 42.83238,
+      "lng": -108.72743,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Lander with South Pass City. Full services. The town is a side trip from the trail.",
+      "kind": "resupply",
+      "mile": 1925
+    },
+    {
+      "id": "pinedale",
+      "name": "Pinedale",
+      "lat": 42.86708,
+      "lng": -109.86066,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. Wind River Range resupply. Side trip from the trail.",
+      "kind": "resupply",
+      "mile": 1993
+    },
+    {
+      "id": "dubois",
+      "name": "Dubois",
+      "lat": 43.53357,
+      "lng": -109.63045,
+      "note": "On the CDTC resupply chart (February 2024). On the old CDT alternate via Togwotee Pass, not the official line.",
+      "kind": "resupply",
+      "mile": 2070
+    },
+    {
+      "id": "old-faithful",
+      "name": "Old Faithful Village",
+      "lat": 44.46056,
+      "lng": -110.82806,
+      "note": "On the CDTC resupply chart (February 2024). Developed village in Yellowstone. A park permit is still required once you leave the developed area.",
+      "kind": "resupply",
+      "mile": 2296
+    },
+    {
+      "id": "island-park",
+      "name": "Island Park",
+      "lat": 44.42437,
+      "lng": -111.37108,
+      "note": "On the CDTC resupply chart (February 2024). On the Mack's Inn alternate, not the official CDT. CDTC lists Island Park and Mack's Inn together.",
+      "kind": "resupply",
+      "mile": 2346
+    },
+    {
+      "id": "lima",
+      "name": "Lima",
+      "lat": 44.63829,
+      "lng": -112.59425,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC places the town about 15 miles from Monida Pass.",
+      "kind": "resupply",
+      "mile": 2479
+    },
+    {
+      "id": "leadore",
+      "name": "Leadore",
+      "lat": 44.68021,
+      "lng": -113.3581,
+      "note": "On the CDTC resupply chart (February 2024). Lemhi County is the gateway. This pin is the USGS place for Leadore, via Bannock Pass. The county point on the gateway map is not the town.",
+      "kind": "resupply",
+      "mile": 2535
+    },
+    {
+      "id": "butte",
+      "name": "Butte",
+      "lat": 45.99836,
+      "lng": -112.53386,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Butte and Helena as a choice for the same stretch, not as two stops in a row.",
+      "kind": "resupply",
+      "mile": 2612
+    },
+    {
+      "id": "anaconda",
+      "name": "Anaconda",
+      "lat": 46.1293,
+      "lng": -112.95294,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Anaconda on the cutoff, not on the official line.",
+      "kind": "resupply",
+      "mile": 2638
+    },
+    {
+      "id": "darby",
+      "name": "Darby",
+      "lat": 46.0227,
+      "lng": -114.17816,
+      "note": "On the CDTC resupply chart (February 2024). Side trip from Chief Joseph Pass.",
+      "kind": "resupply",
+      "mile": 2640
+    },
+    {
+      "id": "helena",
+      "name": "Helena",
+      "lat": 46.5964,
+      "lng": -112.02008,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community. CDTC lists Helena and Butte as a choice for the same stretch, not as two stops in a row.",
+      "kind": "resupply",
+      "mile": 2695
+    },
+    {
+      "id": "lincoln",
+      "name": "Lincoln",
+      "lat": 46.95509,
+      "lng": -112.6897,
+      "note": "On the CDTC resupply chart (February 2024). CDTC gateway community.",
+      "kind": "resupply",
+      "mile": 2761
+    },
+    {
+      "id": "augusta",
+      "name": "Augusta",
+      "lat": 47.49273,
+      "lng": -112.39226,
+      "note": "On the CDTC resupply chart (February 2024). Small town east of the Bob Marshall. Not a designated gateway community.",
+      "kind": "resupply",
+      "mile": 2829
+    },
+    {
+      "id": "east-glacier",
+      "name": "East Glacier Village",
+      "lat": 48.44136,
+      "lng": -113.21816,
+      "note": "On the CDTC resupply chart (February 2024). Last town on the chart before Glacier National Park. A park permit is required inside the park.",
+      "kind": "resupply",
+      "mile": 2995
+    }
+  ],
+  "camping": [
+    {
+      "id": "rocky-mountain-pine-marten-campsite",
+      "name": "Pine Marten Campsite",
+      "lat": 40.27785,
+      "lng": -105.71948,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1407
+    },
+    {
+      "id": "rocky-mountain-summerland-park-campsite",
+      "name": "Summerland Park Campsite",
+      "lat": 40.2602,
+      "lng": -105.79428,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1408
+    },
+    {
+      "id": "rocky-mountain-north-inlet-falls-campsite",
+      "name": "North Inlet Falls Campsite",
+      "lat": 40.27849,
+      "lng": -105.72096,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1408
+    },
+    {
+      "id": "rocky-mountain-north-inlet-junction-campsite",
+      "name": "North Inlet Junction Campsite",
+      "lat": 40.28046,
+      "lng": -105.72048,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1408
+    },
+    {
+      "id": "rocky-mountain-porcupine-campsite",
+      "name": "Porcupine Campsite",
+      "lat": 40.28331,
+      "lng": -105.73007,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1409
+    },
+    {
+      "id": "rocky-mountain-north-inlet-campsite-group-stock",
+      "name": "North Inlet Campsite (Group/Stock)",
+      "lat": 40.28561,
+      "lng": -105.73554,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. This record is a group and stock site. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1409
+    },
+    {
+      "id": "rocky-mountain-grouseberry-campsite",
+      "name": "Grouseberry Campsite",
+      "lat": 40.28603,
+      "lng": -105.73833,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1409
+    },
+    {
+      "id": "rocky-mountain-big-pool-campsite",
+      "name": "Big Pool Campsite",
+      "lat": 40.28548,
+      "lng": -105.75971,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1410
+    },
+    {
+      "id": "rocky-mountain-big-meadows-campsite-group",
+      "name": "Big Meadows Campsite (Group)",
+      "lat": 40.31069,
+      "lng": -105.80776,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. This record is a group site. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1416
+    },
+    {
+      "id": "rocky-mountain-granite-falls-campsite",
+      "name": "Granite Falls Campsite",
+      "lat": 40.32002,
+      "lng": -105.77123,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1416
+    },
+    {
+      "id": "rocky-mountain-tonahutu-meadows-campsite",
+      "name": "Tonahutu Meadows Campsite",
+      "lat": 40.32521,
+      "lng": -105.75751,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1416
+    },
+    {
+      "id": "rocky-mountain-sunset-campsite-group",
+      "name": "Sunset Campsite (Group)",
+      "lat": 40.32082,
+      "lng": -105.79834,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. This record is a group site. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1417
+    },
+    {
+      "id": "rocky-mountain-sunrise-campsite",
+      "name": "Sunrise Campsite",
+      "lat": 40.32304,
+      "lng": -105.7913,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1417
+    },
+    {
+      "id": "rocky-mountain-haynach-campsite",
+      "name": "Haynach Campsite",
+      "lat": 40.33522,
+      "lng": -105.75431,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.4 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1417
+    },
+    {
+      "id": "rocky-mountain-timberline-campsite-group",
+      "name": "Timberline Campsite (Group)",
+      "lat": 40.33737,
+      "lng": -105.74946,
+      "kind": "camping",
+      "note": "NPS Rocky Mountain site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. This record is a group site. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 1417
+    },
+    {
+      "id": "yellowstone-fox-creek-campsite-6m7",
+      "name": "Fox Creek Campsite 6M7",
+      "lat": 44.1347,
+      "lng": -110.29746,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2187
+    },
+    {
+      "id": "yellowstone-crooked-creek-campsite-8c9",
+      "name": "Crooked Creek Campsite 8C9",
+      "lat": 44.15731,
+      "lng": -110.33595,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2193
+    },
+    {
+      "id": "yellowstone-snake-heart-confluence-campsite-8c5",
+      "name": "Snake Heart Confluence Campsite 8C5",
+      "lat": 44.21493,
+      "lng": -110.46141,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2243
+    },
+    {
+      "id": "yellowstone-heart-river-campsite-8j4",
+      "name": "Heart River Campsite 8J4",
+      "lat": 44.24792,
+      "lng": -110.44556,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2244
+    },
+    {
+      "id": "yellowstone-east-shore-campsite-8j6",
+      "name": "East Shore Campsite 8J6",
+      "lat": 44.25087,
+      "lng": -110.44983,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.3 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2244
+    },
+    {
+      "id": "yellowstone-surprise-creek-campsite-8j3",
+      "name": "Surprise Creek Campsite 8J3",
+      "lat": 44.25223,
+      "lng": -110.43962,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2244
+    },
+    {
+      "id": "yellowstone-beaver-creek-meadow-campsite-8j2",
+      "name": "Beaver Creek Meadow Campsite 8J2",
+      "lat": 44.27856,
+      "lng": -110.46701,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2248
+    },
+    {
+      "id": "yellowstone-beaver-creek-campsite-8j1",
+      "name": "Beaver Creek Campsite 8J1",
+      "lat": 44.27703,
+      "lng": -110.47455,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.4 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2249
+    },
+    {
+      "id": "yellowstone-west-shore-campsite-8h4",
+      "name": "West Shore Campsite 8H4",
+      "lat": 44.27798,
+      "lng": -110.50256,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.6 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2252
+    },
+    {
+      "id": "yellowstone-sheridan-trail-campsite-8h5",
+      "name": "Sheridan Trail Campsite 8H5",
+      "lat": 44.27997,
+      "lng": -110.50192,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.4 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2252
+    },
+    {
+      "id": "yellowstone-rustic-campsite-8h6",
+      "name": "Rustic Campsite 8H6",
+      "lat": 44.28077,
+      "lng": -110.50241,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.4 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2252
+    },
+    {
+      "id": "yellowstone-outlet-campsite-8s1",
+      "name": "Outlet Campsite 8S1",
+      "lat": 44.35986,
+      "lng": -110.66262,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2273
+    },
+    {
+      "id": "yellowstone-channel-campsite-8q9",
+      "name": "Channel Campsite 8Q9",
+      "lat": 44.36065,
+      "lng": -110.67282,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.5 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2274
+    },
+    {
+      "id": "yellowstone-moose-creek-beach-campsite-8q7",
+      "name": "Moose Creek Beach Campsite 8Q7",
+      "lat": 44.35921,
+      "lng": -110.68612,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.5 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2275
+    },
+    {
+      "id": "yellowstone-moose-creek-campsite-8m1",
+      "name": "Moose Creek Campsite 8M1",
+      "lat": 44.34511,
+      "lng": -110.70381,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2276
+    },
+    {
+      "id": "yellowstone-moose-creek-outlet-campsite-8q6",
+      "name": "Moose Creek Outlet Campsite 8Q6",
+      "lat": 44.35873,
+      "lng": -110.69334,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.7 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2276
+    },
+    {
+      "id": "yellowstone-moose-creek-meadow-campsite-8m2",
+      "name": "Moose Creek Meadow Campsite 8M2",
+      "lat": 44.32868,
+      "lng": -110.73688,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2278
+    },
+    {
+      "id": "yellowstone-hillside-campsite-8t3",
+      "name": "Hillside Campsite 8T3",
+      "lat": 44.33861,
+      "lng": -110.76196,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.6 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2281
+    },
+    {
+      "id": "yellowstone-basin-beach-campsite-8t1",
+      "name": "Basin Beach Campsite 8T1",
+      "lat": 44.34222,
+      "lng": -110.78684,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2284
+    },
+    {
+      "id": "yellowstone-basin-bay-point-campsite-8r5",
+      "name": "Basin Bay Point Campsite 8R5",
+      "lat": 44.35583,
+      "lng": -110.78763,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is about 0.4 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2285
+    },
+    {
+      "id": "yellowstone-shoshone-meadows-campsite-8g1",
+      "name": "Shoshone Meadows Campsite 8G1",
+      "lat": 44.37364,
+      "lng": -110.81722,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2289
+    },
+    {
+      "id": "yellowstone-firehole-springs-campsite-oa3",
+      "name": "Firehole Springs Campsite OA3",
+      "lat": 44.40468,
+      "lng": -110.82702,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2292
+    },
+    {
+      "id": "yellowstone-upper-firehole-campsite-oa2",
+      "name": "Upper Firehole Campsite OA2",
+      "lat": 44.41392,
+      "lng": -110.81923,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2292
+    },
+    {
+      "id": "yellowstone-lone-star-campsite-oa1",
+      "name": "Lone Star Campsite OA1",
+      "lat": 44.41793,
+      "lng": -110.81292,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2292
+    },
+    {
+      "id": "yellowstone-summit-lake-campsite-oe1",
+      "name": "Summit Lake Campsite OE1",
+      "lat": 44.41551,
+      "lng": -110.93724,
+      "kind": "camping",
+      "note": "NPS Yellowstone site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 2303
+    },
+    {
+      "id": "glacier-twc-two-medicine-temporary-wilderness-campground",
+      "name": "TWC Two Medicine Temporary Wilderness Campground",
+      "lat": 48.48395,
+      "lng": -113.35411,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3005
+    },
+    {
+      "id": "glacier-two-medicine-campsite",
+      "name": "Two Medicine Campsite",
+      "lat": 48.49211,
+      "lng": -113.36407,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3007
+    },
+    {
+      "id": "glacier-oldman-lake-campsite",
+      "name": "Oldman Lake Campsite",
+      "lat": 48.51209,
+      "lng": -113.45645,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3012
+    },
+    {
+      "id": "glacier-morning-star-lake-campsite",
+      "name": "Morning Star Lake Campsite",
+      "lat": 48.54076,
+      "lng": -113.45801,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3016
+    },
+    {
+      "id": "glacier-atlantic-creek-campsite",
+      "name": "Atlantic Creek Campsite",
+      "lat": 48.57546,
+      "lng": -113.45365,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3021
+    },
+    {
+      "id": "glacier-head-red-eagle-lake-campsite",
+      "name": "Head Red Eagle Lake Campsite",
+      "lat": 48.64591,
+      "lng": -113.51022,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3033
+    },
+    {
+      "id": "glacier-foot-red-eagle-lake-campsite",
+      "name": "Foot Red Eagle Lake Campsite",
+      "lat": 48.65493,
+      "lng": -113.50143,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3034
+    },
+    {
+      "id": "glacier-reynolds-creek-campsite",
+      "name": "Reynolds Creek Campsite",
+      "lat": 48.66686,
+      "lng": -113.63522,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3042
+    },
+    {
+      "id": "glacier-many-glacier-campsite",
+      "name": "Many Glacier Campsite",
+      "lat": 48.79596,
+      "lng": -113.6759,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3061
+    },
+    {
+      "id": "glacier-granite-park-campsite",
+      "name": "Granite Park Campsite",
+      "lat": 48.77167,
+      "lng": -113.77788,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3063
+    },
+    {
+      "id": "glacier-poia-lake-campsite",
+      "name": "Poia Lake Campsite",
+      "lat": 48.85002,
+      "lng": -113.60643,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3065
+    },
+    {
+      "id": "glacier-foot-elizabeth-lake-campsite",
+      "name": "Foot Elizabeth Lake Campsite",
+      "lat": 48.89184,
+      "lng": -113.72535,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3077
+    },
+    {
+      "id": "glacier-fifty-mountain-campsite",
+      "name": "Fifty Mountain Campsite",
+      "lat": 48.85251,
+      "lng": -113.8615,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3078
+    },
+    {
+      "id": "glacier-gable-creek-campsite",
+      "name": "Gable Creek Campsite",
+      "lat": 48.93476,
+      "lng": -113.71307,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.1 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3082
+    },
+    {
+      "id": "glacier-kootenai-lake-campsite",
+      "name": "Kootenai Lake Campsite",
+      "lat": 48.92632,
+      "lng": -113.90204,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3090
+    },
+    {
+      "id": "glacier-waterton-river-campsite",
+      "name": "Waterton River Campsite",
+      "lat": 48.95646,
+      "lng": -113.89765,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is on the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3094
+    },
+    {
+      "id": "glacier-goat-haunt-shelters",
+      "name": "Goat Haunt Shelters",
+      "lat": 48.95936,
+      "lng": -113.88819,
+      "kind": "camping",
+      "note": "NPS Glacier site on the CDTC map. The mapped point is about 0.2 mi from the CDTC centerline. A park backcountry permit is required. Most nights outside these parks are dispersed camping and are not listed.",
+      "mile": 3094
+    }
+  ],
+  "water": [
+    {
+      "id": "sheridan-canyon-cache-box",
+      "name": "Sheridan Canyon Cache Box",
+      "lat": 31.6124,
+      "lng": -108.31332,
+      "kind": "water",
+      "note": "CDTC water cache box between the southern terminus and Lordsburg. A cache can be empty. Label your containers and pack them out. Do not take water left for someone else. This is not a spring.",
+      "mile": 20
+    },
+    {
+      "id": "highway-81-cache-box",
+      "name": "Highway 81 Cache Box",
+      "lat": 31.73388,
+      "lng": -108.41075,
+      "kind": "water",
+      "note": "CDTC water cache box between the southern terminus and Lordsburg. A cache can be empty. Label your containers and pack them out. Do not take water left for someone else. This is not a spring.",
+      "mile": 37
+    },
+    {
+      "id": "highway-9-cache-box",
+      "name": "Highway 9 Cache Box",
+      "lat": 31.96518,
+      "lng": -108.43988,
+      "kind": "water",
+      "note": "CDTC water cache box between the southern terminus and Lordsburg. A cache can be empty. Label your containers and pack them out. Do not take water left for someone else. This is not a spring.",
+      "mile": 72
+    },
+    {
+      "id": "highway-113-cache-box",
+      "name": "Highway 113 Cache Box",
+      "lat": 32.08053,
+      "lng": -108.55637,
+      "kind": "water",
+      "note": "CDTC water cache box between the southern terminus and Lordsburg. A cache can be empty. Label your containers and pack them out. Do not take water left for someone else. This is not a spring.",
+      "mile": 88
+    },
+    {
+      "id": "animas-rd-water-cache-box",
+      "name": "Animas Rd Water Cache Box",
+      "lat": 32.26283,
+      "lng": -108.74166,
+      "kind": "water",
+      "note": "CDTC water cache box between the southern terminus and Lordsburg. A cache can be empty. Label your containers and pack them out. Do not take water left for someone else. This is not a spring.",
+      "mile": 113
+    },
+    {
+      "id": "bridger-pass-road-cache-box",
+      "name": "Bridger Pass Road Cache Box",
+      "lat": 41.61469,
+      "lng": -107.27868,
+      "kind": "water",
+      "note": "CDTC water cache box in the Great Divide Basin. CDTC says basin water is sparse and alkaline. A cache can be empty. This is not a spring.",
+      "mile": 1673
+    },
+    {
+      "id": "min-x-road-cache-box",
+      "name": "Min X Road Cache Box",
+      "lat": 42.01278,
+      "lng": -107.42973,
+      "kind": "water",
+      "note": "CDTC water cache box in the Great Divide Basin. CDTC says basin water is sparse and alkaline. A cache can be empty. This is not a spring.",
+      "mile": 1730
+    }
+  ]
+}
