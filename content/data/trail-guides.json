@@ -317,11 +317,11 @@
   },
   {
     "trailId": "pct",
-    "synopsis": "Full resupply plan for the Pacific Crest Trail (~2,650 mi), based on Yogi’s PCT Handbook, Guthook, and Halfway Anywhere resupply survey patterns. Includes desert caches, Sierra exits, and Cascades stops hikers actually use.",
-    "bestSeason": "April–September (desert start, Sierra by June)",
-    "typicalDuration": "4–6 months thru-hike",
+    "synopsis": "Pacific Crest Trail Association resupply towns from the PCTA public GIS layer, plus camping and water only where the Park Service, Forest Service, or PCTA names the site. The PCT has no shelter system. Most nights are dispersed camping and are not listed. North Cascades National Park allows camping only at designated sites. Crater Lake lists Lightning Springs and Grouse Hill. Dutton Creek and Red Cone camps are closed. PCTA does not publish a verified spring list and says not to rely on water caches. Southern California can be about 30 miles between water, and the Hat Creek Rim is about 30 miles dry. Treat backcountry water. Miles are northbound estimates snapped to this app's PCT corridor (2,650 mi), not PCTA centerline miles (about 2,656).",
+    "bestSeason": "April to September (desert start, Sierra by June)",
+    "typicalDuration": "4 to 6 months thru-hike",
     "sourceName": "Pacific Crest Trail Association",
-    "sourceUrl": "https://www.pcta.org/discover-the-trail/",
+    "sourceUrl": "https://www.pcta.org/discover-the-trail/thru-hiking-long-distance-hiking/resupply/pct-resupply-towns-locations/",
     "stops": [
       {
         "id": "campo",
@@ -330,268 +330,16 @@
         "lng": -116.467,
         "kind": "highlight",
         "mile": 0,
-        "note": "Mexico border monument: traditional start."
-      },
-      {
-        "id": "mount-laguna",
-        "name": "Mount Laguna / Julian area",
-        "lat": 33.079,
-        "lng": -116.601,
-        "kind": "resupply",
-        "mile": 43,
-        "note": "Early desert resupply: Julian pie and Mount Laguna store."
-      },
-      {
-        "id": "warner-springs",
-        "name": "Warner Springs",
-        "lat": 33.282,
-        "lng": -116.634,
-        "kind": "resupply",
-        "mile": 110,
-        "note": "First major resupply: community center and trail angels."
-      },
-      {
-        "id": "idyllwild",
-        "name": "Idyllwild",
-        "lat": 33.74,
-        "lng": -116.718,
-        "kind": "resupply",
-        "mile": 179,
-        "note": "San Jacinto detour: outfitter, restaurants, zero days."
-      },
-      {
-        "id": "big-bear",
-        "name": "Big Bear Lake",
-        "lat": 34.244,
-        "lng": -116.911,
-        "kind": "resupply",
-        "mile": 266,
-        "note": "Full-service town after desert transition."
-      },
-      {
-        "id": "wrightwood",
-        "name": "Wrightwood",
-        "lat": 34.361,
-        "lng": -117.633,
-        "kind": "resupply",
-        "mile": 369,
-        "note": "Mountain town resupply before the Mojave."
-      },
-      {
-        "id": "agua-dulce",
-        "name": "Agua Dulce / Hikertown",
-        "lat": 34.496,
-        "lng": -118.326,
-        "kind": "resupply",
-        "mile": 454,
-        "note": "Desert oasis: trail angel stops and mail drops."
-      },
-      {
-        "id": "tehachapi",
-        "name": "Tehachapi",
-        "lat": 35.132,
-        "lng": -118.449,
-        "kind": "resupply",
-        "mile": 548,
-        "note": "Wind farm section resupply: grocery and motels."
-      },
-      {
-        "id": "kennedy-meadows-desert",
-        "name": "Kennedy Meadows (desert)",
-        "lat": 35.973,
-        "lng": -118.138,
-        "kind": "resupply",
-        "mile": 702,
-        "note": "Sierra gateway: bear canister, ice axe, and Sierra prep."
-      },
-      {
-        "id": "lone-pine",
-        "name": "Lone Pine / Independence",
-        "lat": 36.604,
-        "lng": -118.063,
-        "kind": "resupply",
-        "mile": 755,
-        "note": "Sierra exit for snow years or resupply before re-entry."
-      },
-      {
-        "id": "mammoth",
-        "name": "Mammoth Lakes",
-        "lat": 37.631,
-        "lng": -119.032,
-        "kind": "resupply",
-        "mile": 903,
-        "note": "Reds Meadow shuttle access: major Sierra resupply."
-      },
-      {
-        "id": "tuolumne",
-        "name": "Tuolumne Meadows",
-        "lat": 37.873,
-        "lng": -119.353,
-        "kind": "resupply",
-        "mile": 942,
-        "note": "Yosemite high country store: check seasonal hours."
-      },
-      {
-        "id": "south-lake-tahoe",
-        "name": "South Lake Tahoe",
-        "lat": 38.94,
-        "lng": -119.977,
-        "kind": "resupply",
-        "mile": 1093,
-        "note": "Post-Sierra resupply: grocery, lodging, trail angels."
-      },
-      {
-        "id": "truckee",
-        "name": "Truckee",
-        "lat": 39.328,
-        "lng": -120.183,
-        "kind": "resupply",
-        "mile": 1150,
-        "note": "Northern Sierra resupply and outfitter."
-      },
-      {
-        "id": "sierra-city",
-        "name": "Sierra City",
-        "lat": 39.573,
-        "lng": -120.636,
-        "kind": "resupply",
-        "mile": 1190,
-        "note": "Small town resupply before Northern California."
-      },
-      {
-        "id": "belden",
-        "name": "Belden Town",
-        "lat": 40.006,
-        "lng": -121.249,
-        "kind": "resupply",
-        "mile": 1280,
-        "note": "River resort resupply in the North Cascades approach."
-      },
-      {
-        "id": "chester",
-        "name": "Chester",
-        "lat": 40.306,
-        "lng": -121.233,
-        "kind": "resupply",
-        "mile": 1320,
-        "note": "Lake Almanor area grocery and motels."
-      },
-      {
-        "id": "burney",
-        "name": "Burney / Burney Falls",
-        "lat": 41.002,
-        "lng": -121.663,
-        "kind": "resupply",
-        "mile": 1420,
-        "note": "Falls-side resupply: grocery and trail magic."
-      },
-      {
-        "id": "castella",
-        "name": "Castella / Dunsmuir",
-        "lat": 41.211,
-        "lng": -122.272,
-        "kind": "resupply",
-        "mile": 1620,
-        "note": "I-5 corridor resupply in Shasta country."
-      },
-      {
-        "id": "etna",
-        "name": "Etna",
-        "lat": 41.457,
-        "lng": -122.898,
-        "kind": "resupply",
-        "mile": 1630,
-        "note": "Small-town resupply before Marble Mountains."
-      },
-      {
-        "id": "seiad",
-        "name": "Seiad Valley",
-        "lat": 41.842,
-        "lng": -123.228,
-        "kind": "resupply",
-        "mile": 1700,
-        "note": "CA/OR border area: store and pancake challenge."
-      },
-      {
-        "id": "ashland",
-        "name": "Ashland, OR",
-        "lat": 42.197,
-        "lng": -122.715,
-        "kind": "resupply",
-        "mile": 1720,
-        "note": "Oregon entry: full town services and Shakespeare town."
-      },
-      {
-        "id": "crater-lake",
-        "name": "Crater Lake / Mazama Village",
-        "lat": 42.868,
-        "lng": -122.168,
-        "kind": "resupply",
-        "mile": 1828,
-        "note": "Store and camp: side trail to the lake."
-      },
-      {
-        "id": "cascade-locks",
-        "name": "Cascade Locks",
-        "lat": 45.676,
-        "lng": -121.891,
-        "kind": "resupply",
-        "mile": 2145,
-        "note": "Bridge of the Gods: Washington entry and brew pub."
-      },
-      {
-        "id": "white-pass",
-        "name": "White Pass",
-        "lat": 46.637,
-        "lng": -121.39,
-        "kind": "resupply",
-        "mile": 2300,
-        "note": "Pass store and restaurant: Washington resupply."
-      },
-      {
-        "id": "snoqualmie",
-        "name": "Snoqualmie Pass",
-        "lat": 47.421,
-        "lng": -121.413,
-        "kind": "resupply",
-        "mile": 2400,
-        "note": "Pass-area store before North Cascades."
-      },
-      {
-        "id": "stehekin",
-        "name": "Stehekin",
-        "lat": 48.309,
-        "lng": -120.655,
-        "kind": "resupply",
-        "mile": 2580,
-        "note": "Boat-in town: bakery and resupply; plan ferry schedule."
+        "note": "Southern terminus at the Mexican border. PCTA lists Campo as a resupply town."
       },
       {
         "id": "canada-terminus",
         "name": "Northern terminus (Canada)",
-        "lat": 49.0,
+        "lat": 49,
         "lng": -120.8,
         "kind": "highlight",
         "mile": 2650,
-        "note": "Finish at the Canadian border."
-      },
-      {
-        "id": "scissors-crossing",
-        "name": "Scissors Crossing",
-        "lat": 33.067,
-        "lng": -116.465,
-        "kind": "water",
-        "mile": 77,
-        "note": "Critical desert cache: long carry to Warner Springs."
-      },
-      {
-        "id": "crabtree",
-        "name": "Crabtree Meadows",
-        "lat": 36.308,
-        "lng": -118.278,
-        "kind": "water",
-        "mile": 768,
-        "note": "Last easy water before high Sierra."
+        "note": "Northern terminus at the border. The 2025 PCTA centerline update removed the Manning Park connecting trail because entry to Canada was not permitted. Confirm current border rules before planning a crossing."
       }
     ]
   },

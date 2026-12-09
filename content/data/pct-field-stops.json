@@ -1,0 +1,1289 @@
+{
+  "source": "PCTA Trail Towns and Resupply Locations feature layer. Camping and water from NPS (North Cascades, Crater Lake, Yosemite, Stehekin), USFS recreation sites (Kennedy Meadows, Domingo Springs, Olallie Lake, White Pass Lake), and PCTA water guidance. Not the PCT Water Report, and not FarOut or Halfmile waypoints.",
+  "mileNote": "Miles are northbound estimates snapped to this app's PCT corridor (2,650 mi), not PCTA centerline miles.",
+  "coverage": "Resupply is the full PCTA town layer. Camping is developed campgrounds and designated sites those agencies name. Most of the PCT is dispersed camping and is not listed. Sequoia, Kings Canyon, Yosemite backcountry, and Lassen have at-large camping, not a shelter inventory. Water is developed water, Lightning Springs, and two dry stretches PCTA or the Forest Service describe. Backcountry springs are omitted on purpose.",
+  "resupply": [
+    {
+      "id": "campo",
+      "name": "Campo",
+      "lat": 32.60805,
+      "lng": -116.4696,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 3
+    },
+    {
+      "id": "lake-morena-village",
+      "name": "Lake Morena Village",
+      "lat": 32.6808,
+      "lng": -116.50506,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 14
+    },
+    {
+      "id": "mount-laguna",
+      "name": "Mount Laguna",
+      "lat": 32.86858,
+      "lng": -116.41869,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 35
+    },
+    {
+      "id": "shelter-valley",
+      "name": "Shelter Valley",
+      "lat": 33.06115,
+      "lng": -116.42491,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 61
+    },
+    {
+      "id": "banner",
+      "name": "Banner",
+      "lat": 33.0684,
+      "lng": -116.54739,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 69
+    },
+    {
+      "id": "julian",
+      "name": "Julian",
+      "lat": 33.07828,
+      "lng": -116.60108,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 73
+    },
+    {
+      "id": "warner-springs",
+      "name": "Warner Springs",
+      "lat": 33.27506,
+      "lng": -116.64518,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 102
+    },
+    {
+      "id": "holcomb-village",
+      "name": "Holcomb Village",
+      "lat": 33.35162,
+      "lng": -116.74055,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 117
+    },
+    {
+      "id": "paradise-valley-cafe",
+      "name": "Paradise Valley Café",
+      "lat": 33.56933,
+      "lng": -116.59131,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 131
+    },
+    {
+      "id": "anza",
+      "name": "Anza",
+      "lat": 33.5604,
+      "lng": -116.67399,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 135
+    },
+    {
+      "id": "idyllwild",
+      "name": "Idyllwild",
+      "lat": 33.74523,
+      "lng": -116.71387,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. PCTA notes that reaching town depends on which San Jacinto side trail you take.",
+      "mile": 161
+    },
+    {
+      "id": "cabazon",
+      "name": "Cabazon",
+      "lat": 33.91068,
+      "lng": -116.7817,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 186
+    },
+    {
+      "id": "banning",
+      "name": "Banning",
+      "lat": 33.92571,
+      "lng": -116.87371,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 194
+    },
+    {
+      "id": "big-bear-city",
+      "name": "Big Bear City",
+      "lat": 34.26125,
+      "lng": -116.84549,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 233
+    },
+    {
+      "id": "big-bear-lake",
+      "name": "Big Bear Lake",
+      "lat": 34.24293,
+      "lng": -116.91363,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 235
+    },
+    {
+      "id": "fawnskin",
+      "name": "Fawnskin",
+      "lat": 34.26966,
+      "lng": -116.94732,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 241
+    },
+    {
+      "id": "lake-arrowhead",
+      "name": "Lake Arrowhead",
+      "lat": 34.25075,
+      "lng": -117.19174,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 256
+    },
+    {
+      "id": "cajon-junction",
+      "name": "Cajon Junction",
+      "lat": 34.31289,
+      "lng": -117.47509,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 283
+    },
+    {
+      "id": "wrightwood",
+      "name": "Wrightwood",
+      "lat": 34.36095,
+      "lng": -117.63312,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 300
+    },
+    {
+      "id": "crystal-lake",
+      "name": "Crystal Lake",
+      "lat": 34.32419,
+      "lng": -117.83545,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 305
+    },
+    {
+      "id": "soledad-canyon",
+      "name": "Soledad Canyon",
+      "lat": 34.43782,
+      "lng": -118.26583,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 337
+    },
+    {
+      "id": "acton",
+      "name": "Acton",
+      "lat": 34.46723,
+      "lng": -118.1967,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 338
+    },
+    {
+      "id": "agua-dulce",
+      "name": "Agua Dulce",
+      "lat": 34.49638,
+      "lng": -118.32516,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 347
+    },
+    {
+      "id": "green-valley",
+      "name": "Green Valley",
+      "lat": 34.62167,
+      "lng": -118.41403,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 368
+    },
+    {
+      "id": "lake-hughes",
+      "name": "Lake Hughes",
+      "lat": 34.6773,
+      "lng": -118.45148,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 377
+    },
+    {
+      "id": "neenach",
+      "name": "Neenach",
+      "lat": 34.78041,
+      "lng": -118.5972,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 397
+    },
+    {
+      "id": "mojave",
+      "name": "Mojave",
+      "lat": 35.05217,
+      "lng": -118.17385,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 420
+    },
+    {
+      "id": "tehachapi",
+      "name": "Tehachapi",
+      "lat": 35.13352,
+      "lng": -118.44487,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 442
+    },
+    {
+      "id": "ridgecrest",
+      "name": "Ridgecrest",
+      "lat": 35.6236,
+      "lng": -117.67553,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 482
+    },
+    {
+      "id": "inyokern",
+      "name": "Inyokern",
+      "lat": 35.64672,
+      "lng": -117.80753,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 491
+    },
+    {
+      "id": "lake-isabella",
+      "name": "Lake Isabella",
+      "lat": 35.61806,
+      "lng": -118.47499,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 511
+    },
+    {
+      "id": "kernville",
+      "name": "Kernville",
+      "lat": 35.75583,
+      "lng": -118.42056,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 529
+    },
+    {
+      "id": "kennedy-meadows-south",
+      "name": "Kennedy Meadows South",
+      "lat": 36.01923,
+      "lng": -118.12385,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Last store before the High Sierra. Yosemite, Sequoia, and Kings Canyon require a wilderness permit and an approved bear canister.",
+      "mile": 555
+    },
+    {
+      "id": "lone-pine",
+      "name": "Lone Pine",
+      "lat": 36.60708,
+      "lng": -118.06269,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Eastern Sierra town. PCTA lists it as a side trail, not a point the PCT walks through.",
+      "mile": 622
+    },
+    {
+      "id": "independence",
+      "name": "Independence",
+      "lat": 36.80233,
+      "lng": -118.19982,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Eastern Sierra town. Side trip, often over Kearsarge Pass.",
+      "mile": 655
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop",
+      "lat": 37.362,
+      "lng": -118.39757,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Eastern Sierra town. PCTA lists it as a side trail.",
+      "mile": 739
+    },
+    {
+      "id": "muir-trail-ranch",
+      "name": "Muir Trail Ranch",
+      "lat": 37.23829,
+      "lng": -118.88256,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA. Seasonal Sierra ranch and mail drop. Confirm they are open before you ship a bucket.",
+      "mile": 752
+    },
+    {
+      "id": "vermillion-valley-resort",
+      "name": "Vermilion Valley Resort",
+      "lat": 37.37635,
+      "lng": -119.01127,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA. Edison Lake resort. Seasonal ferry, or a long walk. Confirm the ferry before you count on it.",
+      "mile": 777
+    },
+    {
+      "id": "mammoth-lakes",
+      "name": "Mammoth Lakes",
+      "lat": 37.6494,
+      "lng": -118.97367,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Full town. Side trip from Red's Meadow.",
+      "mile": 810
+    },
+    {
+      "id": "red-s-meadow",
+      "name": "Red's Meadow",
+      "lat": 37.61983,
+      "lng": -119.07653,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA. Seasonal store and cafe. A shuttle runs to Mammoth Lakes when the road is open.",
+      "mile": 812
+    },
+    {
+      "id": "yosemite-valley",
+      "name": "Yosemite Valley",
+      "lat": 37.74641,
+      "lng": -119.59384,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Valley services are a side trip off the PCT. The trail stays in the high country at Tuolumne Meadows.",
+      "mile": 858
+    },
+    {
+      "id": "tuolumne-meadows",
+      "name": "Tuolumne Meadows",
+      "lat": 37.87423,
+      "lng": -119.35699,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA. Seasonal store and campground in Yosemite. Nights beyond the campground need a wilderness permit.",
+      "mile": 865
+    },
+    {
+      "id": "lee-vining",
+      "name": "Lee Vining",
+      "lat": 37.95749,
+      "lng": -119.12042,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 866
+    },
+    {
+      "id": "bridgeport",
+      "name": "Bridgeport",
+      "lat": 38.25545,
+      "lng": -119.23067,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 912
+    },
+    {
+      "id": "kennedy-meadows-north",
+      "name": "Kennedy Meadows North",
+      "lat": 38.31274,
+      "lng": -119.74956,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 943
+    },
+    {
+      "id": "markleeville",
+      "name": "Markleeville",
+      "lat": 38.69357,
+      "lng": -119.77942,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 997
+    },
+    {
+      "id": "kirkwood",
+      "name": "Kirkwood",
+      "lat": 38.68503,
+      "lng": -120.06552,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1008
+    },
+    {
+      "id": "echo-lake",
+      "name": "Echo Lake",
+      "lat": 38.8338,
+      "lng": -120.04234,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1027
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "lat": 38.796,
+      "lng": -120.14716,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1027
+    },
+    {
+      "id": "meyers",
+      "name": "Meyers",
+      "lat": 38.85568,
+      "lng": -120.01312,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1029
+    },
+    {
+      "id": "south-lake-tahoe",
+      "name": "South Lake Tahoe",
+      "lat": 38.91345,
+      "lng": -120.00482,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1037
+    },
+    {
+      "id": "tahoe-city",
+      "name": "Tahoe City",
+      "lat": 39.16815,
+      "lng": -120.14432,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1078
+    },
+    {
+      "id": "olympic-village",
+      "name": "Olympic Village",
+      "lat": 39.19695,
+      "lng": -120.23689,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1086
+    },
+    {
+      "id": "donner-summit",
+      "name": "Donner Summit",
+      "lat": 39.31791,
+      "lng": -120.33,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1105
+    },
+    {
+      "id": "truckee",
+      "name": "Truckee",
+      "lat": 39.32611,
+      "lng": -120.20885,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1105
+    },
+    {
+      "id": "soda-springs",
+      "name": "Soda Springs",
+      "lat": 39.3247,
+      "lng": -120.38632,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1110
+    },
+    {
+      "id": "sierra-city",
+      "name": "Sierra City",
+      "lat": 39.56638,
+      "lng": -120.63437,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1156
+    },
+    {
+      "id": "graeagle",
+      "name": "Graeagle",
+      "lat": 39.76645,
+      "lng": -120.61893,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1177
+    },
+    {
+      "id": "la-porte",
+      "name": "La Porte",
+      "lat": 39.68301,
+      "lng": -120.98365,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1195
+    },
+    {
+      "id": "quincy",
+      "name": "Quincy",
+      "lat": 39.93692,
+      "lng": -120.94754,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1221
+    },
+    {
+      "id": "bucks-lake",
+      "name": "Bucks Lake",
+      "lat": 39.86764,
+      "lng": -121.17421,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1230
+    },
+    {
+      "id": "belden",
+      "name": "Belden",
+      "lat": 40.00606,
+      "lng": -121.24976,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1251
+    },
+    {
+      "id": "chester",
+      "name": "Chester",
+      "lat": 40.30642,
+      "lng": -121.23213,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1283
+    },
+    {
+      "id": "st-bernard-lodge",
+      "name": "St. Bernard Lodge",
+      "lat": 40.25968,
+      "lng": -121.37312,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1288
+    },
+    {
+      "id": "old-station",
+      "name": "Old Station",
+      "lat": 40.67532,
+      "lng": -121.43086,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA. Small services before the Hat Creek Rim. PCTA calls that rim about 30 miles between reliable water.",
+      "mile": 1340
+    },
+    {
+      "id": "cassel",
+      "name": "Cassel",
+      "lat": 40.91897,
+      "lng": -121.55513,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1376
+    },
+    {
+      "id": "fall-river-mills",
+      "name": "Fall River Mills",
+      "lat": 41.00582,
+      "lng": -121.43706,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1377
+    },
+    {
+      "id": "burney",
+      "name": "Burney",
+      "lat": 40.88245,
+      "lng": -121.66121,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1380
+    },
+    {
+      "id": "burney-mountain-guest-ranch",
+      "name": "Burney Mountain Guest Ranch",
+      "lat": 40.95418,
+      "lng": -121.55978,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1381
+    },
+    {
+      "id": "mcarthur-burney-falls-memorial-state-park",
+      "name": "McArthur-Burney Falls Memorial State Park",
+      "lat": 41.01205,
+      "lng": -121.65026,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA. State park campground and small store. The PCT passes the park.",
+      "mile": 1394
+    },
+    {
+      "id": "castella",
+      "name": "Castella",
+      "lat": 41.13855,
+      "lng": -122.3177,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1456
+    },
+    {
+      "id": "dunsmuir",
+      "name": "Dunsmuir",
+      "lat": 41.2084,
+      "lng": -122.27278,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1465
+    },
+    {
+      "id": "mount-shasta",
+      "name": "Mount Shasta",
+      "lat": 41.31038,
+      "lng": -122.31123,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1480
+    },
+    {
+      "id": "callahan",
+      "name": "Callahan",
+      "lat": 41.3091,
+      "lng": -122.80065,
+      "kind": "resupply",
+      "note": "PCTA business stop in CA.",
+      "mile": 1496
+    },
+    {
+      "id": "etna",
+      "name": "Etna",
+      "lat": 41.4574,
+      "lng": -122.8952,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1520
+    },
+    {
+      "id": "seiad-valley",
+      "name": "Seiad Valley",
+      "lat": 41.84037,
+      "lng": -123.19294,
+      "kind": "resupply",
+      "note": "PCTA resupply town in CA.",
+      "mile": 1588
+    },
+    {
+      "id": "callahan-s-lodge",
+      "name": "Callahan's Lodge",
+      "lat": 42.07362,
+      "lng": -122.60199,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1598
+    },
+    {
+      "id": "green-springs-inn",
+      "name": "Green Springs Inn",
+      "lat": 42.12294,
+      "lng": -122.4636,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1609
+    },
+    {
+      "id": "ashland",
+      "name": "Ashland",
+      "lat": 42.19486,
+      "lng": -122.71017,
+      "kind": "resupply",
+      "note": "PCTA resupply town in OR.",
+      "mile": 1612
+    },
+    {
+      "id": "hyatt-lake",
+      "name": "Hyatt Lake",
+      "lat": 42.18052,
+      "lng": -122.46595,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1617
+    },
+    {
+      "id": "fish-lake",
+      "name": "Fish Lake",
+      "lat": 42.39423,
+      "lng": -122.31439,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1653
+    },
+    {
+      "id": "lake-of-the-woods",
+      "name": "Lake of the Woods",
+      "lat": 42.37886,
+      "lng": -122.21162,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1654
+    },
+    {
+      "id": "mazama-village",
+      "name": "Mazama Village",
+      "lat": 42.8676,
+      "lng": -122.16647,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR. Crater Lake store and campground. NPS says backcountry water in the park is scarce.",
+      "mile": 1724
+    },
+    {
+      "id": "diamond-lake",
+      "name": "Diamond Lake",
+      "lat": 43.17752,
+      "lng": -122.13814,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1769
+    },
+    {
+      "id": "shelter-cove",
+      "name": "Shelter Cove",
+      "lat": 43.58168,
+      "lng": -122.03994,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1831
+    },
+    {
+      "id": "elk-lake",
+      "name": "Elk Lake",
+      "lat": 43.98014,
+      "lng": -121.80655,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 1893
+    },
+    {
+      "id": "bend",
+      "name": "Bend",
+      "lat": 44.05863,
+      "lng": -121.31739,
+      "kind": "resupply",
+      "note": "PCTA resupply town in OR.",
+      "mile": 1910
+    },
+    {
+      "id": "sisters",
+      "name": "Sisters",
+      "lat": 44.2909,
+      "lng": -121.54953,
+      "kind": "resupply",
+      "note": "PCTA resupply town in OR.",
+      "mile": 1942
+    },
+    {
+      "id": "big-lake-youth-camp",
+      "name": "Big Lake Youth Camp",
+      "lat": 44.37173,
+      "lng": -121.86423,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR. Private camp, not a public campground. Confirm whether they are accepting hiker packages.",
+      "mile": 1949
+    },
+    {
+      "id": "olallie-lake",
+      "name": "Olallie Lake",
+      "lat": 44.81396,
+      "lng": -121.7881,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 2016
+    },
+    {
+      "id": "government-camp",
+      "name": "Government Camp",
+      "lat": 45.30406,
+      "lng": -121.75438,
+      "kind": "resupply",
+      "note": "PCTA resupply town in OR.",
+      "mile": 2089
+    },
+    {
+      "id": "timberline-lodge",
+      "name": "Timberline Lodge",
+      "lat": 45.33132,
+      "lng": -121.71059,
+      "kind": "resupply",
+      "note": "PCTA business stop in OR.",
+      "mile": 2093
+    },
+    {
+      "id": "cascade-locks",
+      "name": "Cascade Locks",
+      "lat": 45.67014,
+      "lng": -121.89177,
+      "kind": "resupply",
+      "note": "PCTA resupply town in OR.",
+      "mile": 2143
+    },
+    {
+      "id": "stevenson",
+      "name": "Stevenson",
+      "lat": 45.69568,
+      "lng": -121.8849,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2147
+    },
+    {
+      "id": "trout-lake",
+      "name": "Trout Lake",
+      "lat": 45.99756,
+      "lng": -121.52988,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2192
+    },
+    {
+      "id": "packwood",
+      "name": "Packwood",
+      "lat": 46.60647,
+      "lng": -121.67,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2282
+    },
+    {
+      "id": "white-pass",
+      "name": "White Pass",
+      "lat": 46.6389,
+      "lng": -121.3891,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2287
+    },
+    {
+      "id": "crystal-mountain",
+      "name": "Crystal Mountain",
+      "lat": 46.93917,
+      "lng": -121.47215,
+      "kind": "resupply",
+      "note": "PCTA business stop in WA.",
+      "mile": 2338
+    },
+    {
+      "id": "snoqualmie-pass",
+      "name": "Snoqualmie Pass",
+      "lat": 47.42019,
+      "lng": -121.41185,
+      "kind": "resupply",
+      "note": "PCTA business stop in WA.",
+      "mile": 2407
+    },
+    {
+      "id": "skykomish",
+      "name": "Skykomish",
+      "lat": 47.70935,
+      "lng": -121.36009,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2449
+    },
+    {
+      "id": "leavenworth",
+      "name": "Leavenworth",
+      "lat": 47.59687,
+      "lng": -120.66102,
+      "kind": "resupply",
+      "note": "PCTA business stop in WA.",
+      "mile": 2457
+    },
+    {
+      "id": "stevens-pass",
+      "name": "Stevens Pass",
+      "lat": 47.74651,
+      "lng": -121.08658,
+      "kind": "resupply",
+      "note": "PCTA business stop in WA.",
+      "mile": 2464
+    },
+    {
+      "id": "stehekin",
+      "name": "Stehekin",
+      "lat": 48.30926,
+      "lng": -120.65623,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA. No through road. NPS says use the shuttle or boat, and send mail by USPS only.",
+      "mile": 2552
+    },
+    {
+      "id": "winthrop",
+      "name": "Winthrop",
+      "lat": 48.47397,
+      "lng": -120.1771,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2585
+    },
+    {
+      "id": "mazama",
+      "name": "Mazama",
+      "lat": 48.59245,
+      "lng": -120.40506,
+      "kind": "resupply",
+      "note": "PCTA resupply town in WA.",
+      "mile": 2598
+    },
+    {
+      "id": "manning-park-resort",
+      "name": "Manning Park Resort, BC",
+      "lat": 49.06465,
+      "lng": -120.78109,
+      "kind": "resupply",
+      "note": "PCTA resupply town in BC. In British Columbia, north of the border. The 2025 PCTA centerline update removed the connecting trail because entry to Canada was not permitted. Confirm current border rules. The northern terminus in this app is the border.",
+      "mile": 2650
+    }
+  ],
+  "camping": [
+    {
+      "id": "lake-morena-campground",
+      "name": "Lake Morena County Park Campground",
+      "lat": 32.68439,
+      "lng": -116.51783,
+      "kind": "camping",
+      "note": "San Diego County campground where the PCT passes the lake. PCTA also requires a permit for dispersed camping on nearby Cleveland National Forest miles.",
+      "mile": 15
+    },
+    {
+      "id": "burnt-rancheria",
+      "name": "Burnt Rancheria Campground",
+      "lat": 32.86142,
+      "lng": -116.41724,
+      "kind": "camping",
+      "note": "Developed campground at Mount Laguna. PCTA: dispersed camping is prohibited in the Laguna Mountain Recreation Area. Confirm the campground is open.",
+      "mile": 34
+    },
+    {
+      "id": "kennedy-meadows-campground",
+      "name": "Kennedy Meadows Campground",
+      "lat": 36.0518,
+      "lng": -118.13047,
+      "kind": "camping",
+      "note": "Inyo National Forest campground at the south end of the Sierra. The Forest Service lists it with no fee. The general store nearby is the resupply. North of here, most Sierra camping is at-large with a wilderness permit, so individual sites are not listed.",
+      "mile": 560
+    },
+    {
+      "id": "tuolumne-campground",
+      "name": "Tuolumne Meadows Campground",
+      "lat": 37.87215,
+      "lng": -119.35592,
+      "kind": "camping",
+      "note": "Yosemite developed campground on the PCT. Seasonal. A wilderness permit is required once you leave the campground. Bear canister required in the park.",
+      "mile": 865
+    },
+    {
+      "id": "domingo-springs",
+      "name": "Domingo Springs Campground",
+      "lat": 40.36035,
+      "lng": -121.34514,
+      "kind": "camping",
+      "note": "Lassen National Forest campground listed with Pacific Crest Trail recreation, south of Lassen Volcanic National Park. The park allows backcountry camping and has no designated backcountry sites.",
+      "mile": 1298
+    },
+    {
+      "id": "burney-falls-campground",
+      "name": "McArthur-Burney Falls Memorial State Park",
+      "lat": 41.01205,
+      "lng": -121.65026,
+      "kind": "camping",
+      "note": "California state park campground. The PCT passes the park. Summer sites are usually by reservation.",
+      "mile": 1394
+    },
+    {
+      "id": "hyatt-lake-camp",
+      "name": "Hyatt Lake Recreation Area",
+      "lat": 42.16888,
+      "lng": -122.46397,
+      "kind": "camping",
+      "note": "Developed campground at Hyatt Lake. PCTA lists the lake as a business stop. Confirm sites and water.",
+      "mile": 1616
+    },
+    {
+      "id": "fish-lake-camp",
+      "name": "Fish Lake",
+      "lat": 42.39423,
+      "lng": -122.31439,
+      "kind": "camping",
+      "note": "PCTA lists Fish Lake as a business stop. It is a developed lake resort used for camping and resupply. Confirm sites and water.",
+      "mile": 1653
+    },
+    {
+      "id": "lake-of-the-woods-camp",
+      "name": "Lake of the Woods",
+      "lat": 42.37886,
+      "lng": -122.21162,
+      "kind": "camping",
+      "note": "PCTA lists Lake of the Woods as a business stop. Developed resort and campground. Confirm sites and water.",
+      "mile": 1654
+    },
+    {
+      "id": "mazama-campground",
+      "name": "Mazama Campground",
+      "lat": 42.86527,
+      "lng": -122.16288,
+      "kind": "camping",
+      "note": "Crater Lake developed campground at Mazama Village. Separate from the backcountry sites. NPS: Dutton Creek and Red Cone camps are closed. No camping on the rim alternate.",
+      "mile": 1724
+    },
+    {
+      "id": "lightning-springs-camp",
+      "name": "Lightning Springs",
+      "lat": 42.93372,
+      "lng": -122.1805,
+      "kind": "camping",
+      "note": "NPS designated backcountry camp in Crater Lake National Park. Two sites, reliable water, often crowded. A backcountry permit is required except where a PCTA long-distance permit and the trail register cover the PCT corridor itself.",
+      "mile": 1733
+    },
+    {
+      "id": "grouse-hill-camp",
+      "name": "Grouse Hill",
+      "lat": 42.99106,
+      "lng": -122.13023,
+      "kind": "camping",
+      "note": "NPS designated backcountry camp reserved for PCT hikers. Three sites. No reliable water. Campfires are not allowed in the Crater Lake backcountry.",
+      "mile": 1743
+    },
+    {
+      "id": "diamond-lake-camp",
+      "name": "Diamond Lake",
+      "lat": 43.17752,
+      "lng": -122.13815,
+      "kind": "camping",
+      "note": "PCTA lists Diamond Lake as a business stop off the immediate tread. Developed resort and campground. Confirm sites and water.",
+      "mile": 1769
+    },
+    {
+      "id": "shelter-cove-camp",
+      "name": "Shelter Cove",
+      "lat": 43.58168,
+      "lng": -122.03994,
+      "kind": "camping",
+      "note": "PCTA lists Shelter Cove as a business stop on Odell Lake. Developed resort and campground. Confirm sites and water.",
+      "mile": 1831
+    },
+    {
+      "id": "elk-lake-camp",
+      "name": "Elk Lake Resort",
+      "lat": 43.98014,
+      "lng": -121.80655,
+      "kind": "camping",
+      "note": "PCTA lists Elk Lake as a business stop. Developed resort. Confirm sites and water.",
+      "mile": 1893
+    },
+    {
+      "id": "olallie-lake-camp",
+      "name": "Olallie Lake campgrounds",
+      "lat": 44.8138,
+      "lng": -121.78896,
+      "kind": "camping",
+      "note": "Mt. Hood National Forest lists Camp Ten, Horseshoe Lake, Lower Lake, Paul Dennis, and Peninsula campgrounds at Olallie Lake, plus the resort. PCTA lists Olallie Lake as a business stop.",
+      "mile": 2016
+    },
+    {
+      "id": "white-pass-lake-camp",
+      "name": "White Pass Lake Campground",
+      "lat": 46.64497,
+      "lng": -121.38421,
+      "kind": "camping",
+      "note": "Okanogan-Wenatchee National Forest campground at White Pass (also called Leech Lake). The PCTA resupply point is the pass.",
+      "mile": 2288
+    },
+    {
+      "id": "lakeview-campground",
+      "name": "Lakeview Campground",
+      "lat": 48.30761,
+      "lng": -120.65343,
+      "kind": "camping",
+      "note": "Stehekin Valley campground near the landing. NPS: reserve it in peak season (late May to mid-September). The backpacker group camp is one night, the day before or after a backcountry trip.",
+      "mile": 2552
+    },
+    {
+      "id": "purple-point-campground",
+      "name": "Purple Point Campground",
+      "lat": 48.31291,
+      "lng": -120.65769,
+      "kind": "camping",
+      "note": "Stehekin Valley campground. NPS: reservations are required in peak season. Bear boxes are provided in the valley camps.",
+      "mile": 2553
+    },
+    {
+      "id": "harlequin-campground",
+      "name": "Harlequin Campground",
+      "lat": 48.34795,
+      "lng": -120.71448,
+      "kind": "camping",
+      "note": "Stehekin Valley campground up the valley road. NPS: reservations are required in peak season. From mid-September to late May the valley campgrounds are first come, first served with limited services.",
+      "mile": 2557
+    },
+    {
+      "id": "bridge-creek-camp",
+      "name": "Bridge Creek Camp",
+      "lat": 48.43035,
+      "lng": -120.86702,
+      "kind": "camping",
+      "note": "NPS designated camp on the PCT in North Cascades National Park. No dispersed camping in the park. PCTA long-distance permit holders may use this site without a separate park permit.",
+      "mile": 2566
+    },
+    {
+      "id": "north-fork-camp",
+      "name": "North Fork Camp",
+      "lat": 48.45645,
+      "lng": -120.84391,
+      "kind": "camping",
+      "note": "NPS designated camp on the Pacific Crest Trail in North Cascades National Park. Bear box. A park backcountry permit is required. A PCTA long-distance permit alone does not cover this site.",
+      "mile": 2570
+    },
+    {
+      "id": "six-mile-camp",
+      "name": "Six Mile Camp",
+      "lat": 48.46319,
+      "lng": -120.7829,
+      "kind": "camping",
+      "note": "NPS designated camp on the PCT in North Cascades National Park. Bear box. No dispersed camping in the park. PCTA long-distance permit holders may use this site without a separate park permit. Other hikers need a park backcountry permit. Fireweed, Hideaway, and South Fork are also designated on this stretch and are not pinned here.",
+      "mile": 2572
+    }
+  ],
+  "water": [
+    {
+      "id": "lake-morena-water",
+      "name": "Lake Morena campground water",
+      "lat": 32.68439,
+      "lng": -116.51783,
+      "kind": "water",
+      "note": "San Diego County park. Developed water when the campground is open. Do not count on caches farther north in the desert.",
+      "mile": 15
+    },
+    {
+      "id": "socal-dry",
+      "name": "Southern California dry stretch",
+      "lat": 33.09637,
+      "lng": -116.47259,
+      "kind": "water",
+      "note": "Not a water source. Point is on the PCTA centerline near their mile 77. PCTA: Southern California has long dry stretches, sometimes about 30 miles between water. Faucets and tanks run dry. Do not rely on caches. The PCT Water Report is crowdsourced and PCTA does not verify it. Treat anything you find.",
+      "mile": 69
+    },
+    {
+      "id": "kennedy-meadows-water",
+      "name": "Kennedy Meadows water",
+      "lat": 36.0518,
+      "lng": -118.13047,
+      "kind": "water",
+      "note": "Inyo National Forest campground and the nearby general store. Confirm what is open. PCTA: north of here, spring creek crossings in the Sierra can be dangerous. Treat backcountry water. This is not a catalog of Sierra springs.",
+      "mile": 560
+    },
+    {
+      "id": "tuolumne-water",
+      "name": "Tuolumne Meadows water",
+      "lat": 37.87215,
+      "lng": -119.35592,
+      "kind": "water",
+      "note": "Yosemite developed water when the campground and store are open. Seasonal. Treat water once you are in the backcountry.",
+      "mile": 865
+    },
+    {
+      "id": "hat-creek-rim",
+      "name": "Hat Creek Rim (dry stretch)",
+      "lat": 40.76767,
+      "lng": -121.39369,
+      "kind": "water",
+      "note": "Not a water source. Point is on the PCTA centerline near their mile 1389. PCTA: the Hat Creek Rim is one of the longest dry sections, about 30 miles between reliable sources. Lassen National Forest says there is often no water for about 26 miles on this rim.",
+      "mile": 1347
+    },
+    {
+      "id": "burney-falls-water",
+      "name": "Burney Falls park water",
+      "lat": 41.01205,
+      "lng": -121.65026,
+      "kind": "water",
+      "note": "State park water at McArthur-Burney Falls, where the PCT passes the campground. Confirm the spigots are on.",
+      "mile": 1394
+    },
+    {
+      "id": "mazama-water",
+      "name": "Mazama Village water",
+      "lat": 42.86527,
+      "lng": -122.16288,
+      "kind": "water",
+      "note": "Crater Lake developed water when Mazama Village is open. NPS: backcountry water is scarce and many sources are dry by late July. Carry at least a gallon per person. Treat creek water.",
+      "mile": 1724
+    },
+    {
+      "id": "lightning-springs-water",
+      "name": "Lightning Springs",
+      "lat": 42.93372,
+      "lng": -122.1805,
+      "kind": "water",
+      "note": "NPS lists Lightning Springs as reliable water at the designated camp. Often crowded. The park says to treat creek water. Grouse Hill camp has no reliable water.",
+      "mile": 1733
+    },
+    {
+      "id": "timberline-water",
+      "name": "Timberline Lodge water",
+      "lat": 45.33132,
+      "lng": -121.71059,
+      "kind": "water",
+      "note": "Timberline Lodge sits on the PCT at Mount Hood. Potable water inside when the lodge is open.",
+      "mile": 2093
+    },
+    {
+      "id": "cascade-locks-water",
+      "name": "Cascade Locks water",
+      "lat": 45.67014,
+      "lng": -121.89177,
+      "kind": "water",
+      "note": "The trail meets Cascade Locks. Town water, not a backcountry source.",
+      "mile": 2143
+    },
+    {
+      "id": "white-pass-water",
+      "name": "White Pass water",
+      "lat": 46.64497,
+      "lng": -121.38421,
+      "kind": "water",
+      "note": "White Pass store and the Forest Service campground at White Pass Lake. Confirm what is open. Not a backcountry spring.",
+      "mile": 2288
+    },
+    {
+      "id": "snoqualmie-water",
+      "name": "Snoqualmie Pass water",
+      "lat": 47.42019,
+      "lng": -121.41185,
+      "kind": "water",
+      "note": "Snoqualmie Pass services on the trail. Town water when businesses are open. Not a backcountry spring.",
+      "mile": 2407
+    },
+    {
+      "id": "stehekin-water",
+      "name": "Stehekin water",
+      "lat": 48.30926,
+      "lng": -120.65623,
+      "kind": "water",
+      "note": "Treated water in the Stehekin valley. NPS: reach the landing by shuttle or boat.",
+      "mile": 2552
+    }
+  ]
+}

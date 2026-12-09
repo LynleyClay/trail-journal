@@ -29,4 +29,28 @@ describe('trail guides', () => {
     expect(lists.water.every((s) => !resupplyIds.has(s.id))).toBe(true);
     expect(lists.camping.every((s) => s.kind !== 'resupply')).toBe(true);
   });
+
+  it('keeps PCT resupply, water, and camping as separate lists from official sources', () => {
+    const pct = getTrailGuide('pct');
+    expect(pct).toBeTruthy();
+    expect(pct!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|cache:/i);
+    const lists = guideListStops(pct!.stops);
+    expect(lists.resupply.length).toBe(106);
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+    }
+    expect(lists.camping.length).toBeGreaterThanOrEqual(20);
+    expect(lists.water.length).toBeGreaterThanOrEqual(10);
+    expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'Kennedy Meadows South')).toBe(true);
+    expect(lists.camping.some((s) => s.name === 'Six Mile Camp')).toBe(true);
+    expect(lists.water.some((s) => /Hat Creek Rim/i.test(s.name))).toBe(true);
+    expect(lists.water.some((s) => /Scissors|Crabtree|cache/i.test(s.name))).toBe(false);
+    const miles = lists.resupply.map((s) => s.mile ?? 0);
+    expect(Math.min(...miles)).toBeLessThan(30);
+    expect(Math.max(...miles)).toBeGreaterThan(2500);
+  });
 });
