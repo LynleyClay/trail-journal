@@ -1,8 +1,10 @@
 import { getTrailById } from '@/lib/long-trails';
 import coreGuides from '../../content/data/trail-guides.json';
 import moreGuides from '../../content/data/trail-guides-more.json';
+import atNpsShelters from '../../content/data/at-nps-shelters.json';
 
-export type TrailStopKind = 'highlight' | 'resupply' | 'water';
+export type TrailStopKind = 'highlight' | 'resupply' | 'water' | 'camping';
+export type TrailGuideListKind = 'resupply' | 'water' | 'camping';
 
 export type TrailStop = {
   id: string;
@@ -24,7 +26,23 @@ export type TrailGuide = {
   stops: TrailStop[];
 };
 
-const TRAIL_GUIDES: TrailGuide[] = [...(coreGuides as TrailGuide[]), ...(moreGuides as TrailGuide[])];
+function byMile(stops: TrailStop[]): TrailStop[] {
+  return [...stops].sort((a, b) => (a.mile ?? a.lat) - (b.mile ?? b.lat));
+}
+
+function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
+  if (guide.trailId !== 'at') return guide;
+  const field = atNpsShelters as { camping: TrailStop[]; water: TrailStop[] };
+  return {
+    ...guide,
+    stops: [...guide.stops, ...byMile(field.camping), ...byMile(field.water)],
+  };
+}
+
+const TRAIL_GUIDES: TrailGuide[] = [
+  ...(coreGuides as TrailGuide[]),
+  ...(moreGuides as TrailGuide[]),
+].map(attachOfficialFieldStops);
 
 export function getAllTrailGuides(): TrailGuide[] {
   return TRAIL_GUIDES;
@@ -65,22 +83,27 @@ export function getGuideStopsForTrails(trailIds: string[]): TrailStop[] {
       const key = stopKey(stop);
       if (seen.has(key)) continue;
       seen.add(key);
-      stops.push({ ...stop, id: `${trailId}-${stop.id}` });
+      const category = guideListCategory(stop);
+      stops.push({
+        ...stop,
+        id: `${trailId}-${stop.id}`,
+        kind: category ?? stop.kind,
+      });
     }
   }
   return dedupeStops(stops);
 }
 
 export function getGuideStopCounts(trailIds: string[]): {
-  highlights: number;
   resupply: number;
   water: number;
+  camping: number;
 } {
-  const stops = getGuideStopsForTrails(trailIds);
+  const lists = guideListStops(getGuideStopsForTrails(trailIds));
   return {
-    highlights: stops.filter((s) => s.kind === 'highlight').length,
-    resupply: stops.filter((s) => s.kind === 'resupply').length,
-    water: stops.filter((s) => s.kind === 'water').length,
+    resupply: lists.resupply.length,
+    water: lists.water.length,
+    camping: lists.camping.length,
   };
 }
 
@@ -95,4 +118,41 @@ export function getTrailDisplayMeta(trailId: string) {
 
 export function stopsByKind(stops: TrailStop[], kind: TrailStopKind): TrailStop[] {
   return stops.filter((s) => s.kind === kind);
+}
+
+const WATER_IN_GUIDE =
+  /\b(water|springs?|creek|river|lake|cache|spigot|hydrant|cistern|tank|well|potable|oasis)\b/i;
+const CAMPING_IN_GUIDE =
+  /\b(camp(?:s|ing|site|ground)?|shelter|lean-?to|huts?|refuge|refugio|bothy|bivouac|tent(?:ing)?|overnight)\b/i;
+
+function isCampingText(stop: TrailStop): boolean {
+  return CAMPING_IN_GUIDE.test(`${stop.name} ${stop.note}`);
+}
+
+function isWaterText(stop: TrailStop): boolean {
+  return WATER_IN_GUIDE.test(`${stop.name} ${stop.note}`);
+}
+
+/** One list per daily need. Towns stay resupply; creeks and caches stay water; nights stay camping. */
+export function guideListCategory(stop: TrailStop): TrailGuideListKind | null {
+  if (stop.kind === 'resupply') return 'resupply';
+  if (stop.kind === 'water') return 'water';
+  if (stop.kind === 'camping') return 'camping';
+  if (isCampingText(stop)) return 'camping';
+  if (isWaterText(stop)) return 'water';
+  return null;
+}
+
+export function guideListStops(stops: TrailStop[]): Record<TrailGuideListKind, TrailStop[]> {
+  const lists: Record<TrailGuideListKind, TrailStop[]> = {
+    resupply: [],
+    water: [],
+    camping: [],
+  };
+  for (const stop of stops) {
+    const category = guideListCategory(stop);
+    if (!category) continue;
+    lists[category].push(stop);
+  }
+  return lists;
 }

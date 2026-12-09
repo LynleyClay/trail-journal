@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import { LONG_TRAILS, TRAIL_REGIONS, getTrailById, type LongTrail } from '@/lib/long-trails';
-import { getTrailGuide, stopsByKind, type TrailGuide, type TrailStop } from '@/lib/trail-guides';
+import { getTrailGuide, guideListStops, type TrailGuide, type TrailStop } from '@/lib/trail-guides';
 import {
   DIFFICULTY_HINT,
   DIFFICULTY_LABEL,
@@ -29,9 +29,32 @@ function DifficultyBadge({ trailId }: { trailId: string }) {
   );
 }
 
-function GuideStops({ title, stops }: { title: string; stops: TrailStop[] }) {
-  if (stops.length === 0) return null;
-  const sorted = [...stops].sort((a, b) => (a.mile ?? 0) - (b.mile ?? 0));
+function GuideStops({
+  title,
+  stops,
+  emptyHint,
+}: {
+  title: string;
+  stops: TrailStop[];
+  emptyHint?: string;
+}) {
+  if (stops.length === 0) {
+    if (!emptyHint) return null;
+    return (
+      <section>
+        <h3 className="text-xs font-semibold uppercase tracking-wide text-stone-500 mb-2">
+          {title}
+        </h3>
+        <p className="text-sm text-stone-600">{emptyHint}</p>
+      </section>
+    );
+  }
+  const sorted = [...stops].sort((a, b) => {
+    if (a.mile != null && b.mile != null) return a.mile - b.mile;
+    if (a.mile != null) return -1;
+    if (b.mile != null) return 1;
+    return a.lat - b.lat;
+  });
   return (
     <section>
       <h3 className="text-xs font-semibold uppercase tracking-wide text-stone-500 mb-2">
@@ -64,6 +87,7 @@ function TrailDetail({
   onBack: () => void;
 }) {
   const difficulty = getTrailDifficulty(trail.id);
+  const lists = guide ? guideListStops(guide.stops) : null;
   return (
     <div className="mx-auto w-full max-w-3xl px-4 py-6 space-y-5">
       <button
@@ -107,9 +131,21 @@ function TrailDetail({
               </a>
             </p>
           )}
-          <GuideStops title="Highlights" stops={stopsByKind(guide.stops, 'highlight')} />
-          <GuideStops title="Resupply" stops={stopsByKind(guide.stops, 'resupply')} />
-          <GuideStops title="Water" stops={stopsByKind(guide.stops, 'water')} />
+          <GuideStops
+            title="Resupply"
+            stops={lists?.resupply ?? []}
+            emptyHint="No town stops in this guide yet. Open the official guide for the full resupply notes."
+          />
+          <GuideStops
+            title="Water"
+            stops={lists?.water ?? []}
+            emptyHint="No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town."
+          />
+          <GuideStops
+            title="Camping"
+            stops={lists?.camping ?? []}
+            emptyHint="No shelters, huts, or campsites in this guide yet. Open the official guide for overnight sites."
+          />
         </div>
       ) : (
         <p className="text-stone-600">No written guide for this trail yet.</p>

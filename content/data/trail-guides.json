@@ -1,11 +1,11 @@
 [
   {
     "trailId": "at",
-    "synopsis": "Full northbound resupply plan for the Appalachian Trail (~2,190 mi), aligned with common thru-hiker guides (AWOL / Guthook / The Trek resupply surveys). These are the towns and trail-side stops hikers plan between, not every place near the corridor.",
-    "bestSeason": "March–October (northbound spring start most common)",
-    "typicalDuration": "5–7 months thru-hike",
+    "synopsis": "Appalachian Trail Conservancy guide: towns for resupply, plus A.T. shelters from the public NPS/ATC GIS layer. ATC counts more than 250 shelters, about 8 miles apart on average, and most have a spring or creek nearby. Treat all water. This GIS extract covers named shelters from southern Virginia through Massachusetts. Georgia, the Smokies, New Hampshire, and Maine are not in this layer; use the ATC interactive map for the full corridor. Shelter miles are NOBO estimates on this app's AT corridor, not FarOut or AWOL databook miles.",
+    "bestSeason": "March to October (northbound spring start most common)",
+    "typicalDuration": "5 to 7 months thru-hike",
     "sourceName": "Appalachian Trail Conservancy",
-    "sourceUrl": "https://appalachiantrail.org/explore/hike-the-a-t/",
+    "sourceUrl": "https://appalachiantrail.org/experience/hike-the-trail/essential-skills/camping-shelters/",
     "stops": [
       {
         "id": "springer",

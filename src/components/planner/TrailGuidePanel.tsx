@@ -1,11 +1,7 @@
 'use client';
 
 import type { LongTrail } from '@/lib/long-trails';
-import {
-  stopsByKind,
-  type TrailGuide,
-  type TrailStop,
-} from '@/lib/trail-guides';
+import { guideListStops, type TrailGuide, type TrailStop } from '@/lib/trail-guides';
 import { distanceToRouteMiles } from '@/lib/route-proximity';
 import type { Waypoint } from '@/lib/routes';
 
@@ -78,9 +74,7 @@ export function TrailGuidePanel({
   onToggleShowStops,
 }: TrailGuidePanelProps) {
   const isConnected = connectedOrder !== null;
-  const highlights = guide ? stopsByKind(guide.stops, 'highlight') : [];
-  const resupply = guide ? stopsByKind(guide.stops, 'resupply') : [];
-  const water = guide ? stopsByKind(guide.stops, 'water') : [];
+  const lists = guide ? guideListStops(guide.stops) : null;
 
   return (
     <div className="flex flex-col gap-3 pb-2">
@@ -167,25 +161,25 @@ export function TrailGuidePanel({
           : 'Prefer a section? Tap two points on this trail on the map instead of adding the whole thing.'}
       </p>
 
-      {guide && (
+      {guide && lists && (
         <div className="space-y-2">
           <StopList
-            title="Popular points"
-            stops={highlights}
-            routeWaypoints={routeWaypoints}
-            iconClass="poi-marker__badge--highlight"
-          />
-          <StopList
-            title="Thru-hike resupply stops"
-            stops={resupply}
+            title="Resupply"
+            stops={lists.resupply}
             routeWaypoints={routeWaypoints}
             iconClass="poi-marker__badge--town"
           />
           <StopList
             title="Water"
-            stops={water}
+            stops={lists.water}
             routeWaypoints={routeWaypoints}
             iconClass="poi-marker__badge--water"
+          />
+          <StopList
+            title="Camping"
+            stops={lists.camping}
+            routeWaypoints={routeWaypoints}
+            iconClass="poi-marker__badge--camping"
           />
         </div>
       )}

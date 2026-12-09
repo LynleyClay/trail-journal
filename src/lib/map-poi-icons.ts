@@ -32,6 +32,22 @@ export function waterPoiIcon() {
   });
 }
 
+export function campingPoiIcon() {
+  // eslint-disable-next-line @typescript-eslint/no-require-imports
+  const L = require('leaflet') as typeof import('leaflet');
+  return L.divIcon({
+    className: 'poi-marker',
+    html: `<span class="poi-marker__badge poi-marker__badge--camping" title="Camping">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+        <path fill="currentColor" d="M12 3 3 21h18L12 3zm0 4.2 6.2 12.3H5.8L12 7.2z"/>
+      </svg>
+    </span>`,
+    iconSize: [40, 40],
+    iconAnchor: [20, 36],
+    popupAnchor: [0, -32],
+  });
+}
+
 export function highlightPoiIcon() {
   // eslint-disable-next-line @typescript-eslint/no-require-imports
   const L = require('leaflet') as typeof import('leaflet');
@@ -48,8 +64,9 @@ export function highlightPoiIcon() {
   });
 }
 
-export function guideStopIcon(kind: 'highlight' | 'resupply' | 'water') {
+export function guideStopIcon(kind: 'highlight' | 'resupply' | 'water' | 'camping') {
   if (kind === 'water') return waterPoiIcon();
   if (kind === 'resupply') return townPoiIcon();
+  if (kind === 'camping') return campingPoiIcon();
   return highlightPoiIcon();
 }

@@ -401,7 +401,9 @@ export function TrailMap({
           key={stop.id}
           position={[stop.lat, stop.lng]}
           icon={guideStopIcon(stop.kind)}
-          zIndexOffset={stop.kind === 'highlight' ? 1300 : stop.kind === 'resupply' ? 1200 : 1100}
+          zIndexOffset={
+            stop.kind === 'resupply' ? 1300 : stop.kind === 'water' ? 1200 : stop.kind === 'camping' ? 1150 : 1100
+          }
         >
           <Popup>
             <div className="min-w-[160px]">

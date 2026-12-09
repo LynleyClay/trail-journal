@@ -137,3 +137,14 @@ html[data-phone-preview] body {
 .poi-marker__badge--highlight svg {
   transform: none;
 }
+
+.poi-marker__badge--camping {
+  background: #57534e;
+  color: #fff;
+  border-radius: 50%;
+  transform: none;
+}
+
+.poi-marker__badge--camping svg {
+  transform: none;
+}

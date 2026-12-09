@@ -1,0 +1,2069 @@
+{
+  "camping": [
+    {
+      "id": "lost-mountain-shelter",
+      "name": "Lost Mountain Shelter",
+      "lat": 36.64406,
+      "lng": -81.65629,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 385
+    },
+    {
+      "id": "thomas-knob-shelter",
+      "name": "Thomas Knob Shelter",
+      "lat": 36.65657,
+      "lng": -81.53536,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 10. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 397
+    },
+    {
+      "id": "wise-shelter",
+      "name": "Wise Shelter",
+      "lat": 36.65393,
+      "lng": -81.49859,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 400
+    },
+    {
+      "id": "old-orchard-shelter",
+      "name": "Old Orchard Shelter",
+      "lat": 36.68322,
+      "lng": -81.51123,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 401
+    },
+    {
+      "id": "racoon-branch-shelter",
+      "name": "Racoon Branch Shelter",
+      "lat": 36.73093,
+      "lng": -81.47199,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 407
+    },
+    {
+      "id": "trimpi-shelter",
+      "name": "Trimpi Shelter",
+      "lat": 36.74919,
+      "lng": -81.48061,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 408
+    },
+    {
+      "id": "partnership-shelter",
+      "name": "Partnership Shelter",
+      "lat": 36.80941,
+      "lng": -81.42259,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 16. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 417
+    },
+    {
+      "id": "chatfield-shelter",
+      "name": "Chatfield Shelter",
+      "lat": 36.84991,
+      "lng": -81.36331,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 425
+    },
+    {
+      "id": "davis-path-shelter",
+      "name": "Davis Path Shelter",
+      "lat": 36.91444,
+      "lng": -81.37691,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 12. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 429
+    },
+    {
+      "id": "knot-maul-branch-shelter",
+      "name": "Knot Maul Branch Shelter",
+      "lat": 37.00067,
+      "lng": -81.40456,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 433
+    },
+    {
+      "id": "chestnut-knob-shelter",
+      "name": "Chestnut Knob Shelter",
+      "lat": 37.0577,
+      "lng": -81.39951,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 437
+    },
+    {
+      "id": "jenkins-shelter",
+      "name": "Jenkins Shelter",
+      "lat": 37.0934,
+      "lng": -81.2478,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 453
+    },
+    {
+      "id": "helveys-mill-shelter",
+      "name": "Helveys Mill Shelter",
+      "lat": 37.13263,
+      "lng": -81.10442,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 468
+    },
+    {
+      "id": "jenny-knob-shelter",
+      "name": "Jenny Knob Shelter",
+      "lat": 37.15499,
+      "lng": -80.98028,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 481
+    },
+    {
+      "id": "wapiti-shelter",
+      "name": "Wapiti Shelter",
+      "lat": 37.22395,
+      "lng": -80.82414,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 499
+    },
+    {
+      "id": "doc-s-knob-shelter",
+      "name": "Doc's Knob Shelter",
+      "lat": 37.27021,
+      "lng": -80.83642,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 501
+    },
+    {
+      "id": "rice-field-shelter",
+      "name": "Rice Field Shelter",
+      "lat": 37.3748,
+      "lng": -80.75856,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 7. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 516
+    },
+    {
+      "id": "pine-swamp-branch-shelter",
+      "name": "Pine Swamp Branch Shelter",
+      "lat": 37.4221,
+      "lng": -80.60876,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 532
+    },
+    {
+      "id": "bailey-gap-shelter",
+      "name": "Bailey Gap Shelter",
+      "lat": 37.40087,
+      "lng": -80.57724,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 533
+    },
+    {
+      "id": "war-spur-shelter",
+      "name": "War Spur Shelter",
+      "lat": 37.39755,
+      "lng": -80.47405,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 542
+    },
+    {
+      "id": "laurel-creek-shelter",
+      "name": "Laurel Creek Shelter",
+      "lat": 37.35892,
+      "lng": -80.42119,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 544
+    },
+    {
+      "id": "saver-hollow-shelter",
+      "name": "Saver Hollow Shelter",
+      "lat": 37.35539,
+      "lng": -80.33541,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 551
+    },
+    {
+      "id": "niday-shelter",
+      "name": "Niday Shelter",
+      "lat": 37.38749,
+      "lng": -80.26443,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 560
+    },
+    {
+      "id": "pickle-branch-shelter",
+      "name": "Pickle Branch Shelter",
+      "lat": 37.38805,
+      "lng": -80.19133,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 566
+    },
+    {
+      "id": "boy-scout-shelter",
+      "name": "Boy Scout Shelter",
+      "lat": 37.38532,
+      "lng": -80.07413,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 10. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 576
+    },
+    {
+      "id": "catawba-mountain-shelter",
+      "name": "Catawba Mountain Shelter",
+      "lat": 37.3882,
+      "lng": -80.05742,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 582
+    },
+    {
+      "id": "campbell-shelter",
+      "name": "Campbell Shelter",
+      "lat": 37.3908,
+      "lng": -80.02951,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 584
+    },
+    {
+      "id": "lamberts-meadow-shelter",
+      "name": "Lamberts Meadow Shelter",
+      "lat": 37.43457,
+      "lng": -79.98779,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 591
+    },
+    {
+      "id": "fullhardt-knob-shelter",
+      "name": "Fullhardt Knob Shelter",
+      "lat": 37.39847,
+      "lng": -79.85394,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 597
+    },
+    {
+      "id": "wilson-creek-shelter",
+      "name": "Wilson Creek Shelter",
+      "lat": 37.41927,
+      "lng": -79.78574,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 604
+    },
+    {
+      "id": "bobblets-gap-shelter",
+      "name": "Bobblets Gap Shelter",
+      "lat": 37.4672,
+      "lng": -79.70144,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 615
+    },
+    {
+      "id": "cove-mountain-shelter",
+      "name": "Cove Mountain Shelter",
+      "lat": 37.51171,
+      "lng": -79.65106,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 622
+    },
+    {
+      "id": "cornelius-creek-shelter",
+      "name": "Cornelius Creek Shelter",
+      "lat": 37.49392,
+      "lng": -79.54721,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 628
+    },
+    {
+      "id": "bryant-ridge-shelter",
+      "name": "Bryant Ridge Shelter",
+      "lat": 37.53005,
+      "lng": -79.58556,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 20. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 629
+    },
+    {
+      "id": "thunder-hill-shelter",
+      "name": "Thunder Hill Shelter",
+      "lat": 37.52738,
+      "lng": -79.50419,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 635
+    },
+    {
+      "id": "matts-creek-shelter",
+      "name": "Matts Creek Shelter",
+      "lat": 37.59946,
+      "lng": -79.41347,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 648
+    },
+    {
+      "id": "johns-hollow-shelter",
+      "name": "Johns Hollow Shelter",
+      "lat": 37.61301,
+      "lng": -79.39209,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 651
+    },
+    {
+      "id": "punchbowl-shelter",
+      "name": "Punchbowl Shelter",
+      "lat": 37.67776,
+      "lng": -79.33876,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 660
+    },
+    {
+      "id": "brown-mountain-creek-shelter",
+      "name": "Brown Mountain Creek Shelter",
+      "lat": 37.71023,
+      "lng": -79.26818,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 669
+    },
+    {
+      "id": "cow-camp-shelter",
+      "name": "Cow Camp Shelter",
+      "lat": 37.74663,
+      "lng": -79.21331,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 676
+    },
+    {
+      "id": "seeley-woodworth-shelter",
+      "name": "Seeley-Woodworth Shelter",
+      "lat": 37.81894,
+      "lng": -79.15514,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 687
+    },
+    {
+      "id": "the-priest-shelter",
+      "name": "The Priest Shelter",
+      "lat": 37.81776,
+      "lng": -79.0706,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 693
+    },
+    {
+      "id": "harpers-creek-shelter",
+      "name": "Harpers Creek Shelter",
+      "lat": 37.85642,
+      "lng": -79.00123,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 701
+    },
+    {
+      "id": "maupin-field-shelter",
+      "name": "Maupin Field Shelter",
+      "lat": 37.88489,
+      "lng": -78.99385,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 705
+    },
+    {
+      "id": "paul-c-wolfe-shelter",
+      "name": "Paul C. Wolfe Shelter",
+      "lat": 37.98564,
+      "lng": -78.88391,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 10. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 722
+    },
+    {
+      "id": "calf-mountain-shelter",
+      "name": "Calf Mountain Shelter",
+      "lat": 38.08553,
+      "lng": -78.78683,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 738
+    },
+    {
+      "id": "blackrock-hut",
+      "name": "Blackrock Hut",
+      "lat": 38.21409,
+      "lng": -78.74266,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 753
+    },
+    {
+      "id": "pinefield-hut",
+      "name": "Pinefield Hut",
+      "lat": 38.29056,
+      "lng": -78.646,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 767
+    },
+    {
+      "id": "hightop-hut",
+      "name": "Hightop Hut",
+      "lat": 38.33305,
+      "lng": -78.55864,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 777
+    },
+    {
+      "id": "bearfence-mountain-hut",
+      "name": "Bearfence Mountain Hut",
+      "lat": 38.44409,
+      "lng": -78.47071,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 794
+    },
+    {
+      "id": "rock-spring-hut",
+      "name": "Rock Spring Hut",
+      "lat": 38.55308,
+      "lng": -78.40859,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 808
+    },
+    {
+      "id": "pass-mountain-hut",
+      "name": "Pass Mountain Hut",
+      "lat": 38.67658,
+      "lng": -78.31919,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 828
+    },
+    {
+      "id": "gravel-springs-hut",
+      "name": "Gravel Springs Hut",
+      "lat": 38.76348,
+      "lng": -78.2345,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 842
+    },
+    {
+      "id": "tom-floyd-wayside-shelter",
+      "name": "Tom Floyd Wayside Shelter",
+      "lat": 38.8504,
+      "lng": -78.16393,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 856
+    },
+    {
+      "id": "jim-molly-denton-shelter",
+      "name": "Jim & Molly Denton Shelter",
+      "lat": 38.88997,
+      "lng": -78.08334,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 7. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 864
+    },
+    {
+      "id": "manassas-gap-shelter",
+      "name": "Manassas Gap Shelter",
+      "lat": 38.9306,
+      "lng": -78.03307,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 872
+    },
+    {
+      "id": "dick-s-dome-shelter",
+      "name": "Dick's Dome Shelter",
+      "lat": 38.96992,
+      "lng": -77.99703,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 4. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 878
+    },
+    {
+      "id": "rod-hollow-shelter",
+      "name": "Rod Hollow Shelter",
+      "lat": 39.04783,
+      "lng": -77.94438,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 7. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 889
+    },
+    {
+      "id": "sam-moore-shelter",
+      "name": "Sam Moore Shelter",
+      "lat": 39.09065,
+      "lng": -77.88658,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 897
+    },
+    {
+      "id": "bears-den-hostel",
+      "name": "Bears Den Hostel",
+      "lat": 39.11096,
+      "lng": -77.85444,
+      "kind": "resupply",
+      "note": "Official A.T. hostel from the NPS/ATC public GIS layer (Virginia). Off-trail lodging. Not a backcountry water source.",
+      "mile": 901
+    },
+    {
+      "id": "blackburn-trail-center",
+      "name": "Blackburn Trail Center",
+      "lat": 39.18787,
+      "lng": -77.79768,
+      "kind": "resupply",
+      "note": "Official A.T. hostel from the NPS/ATC public GIS layer (Virginia). Listed capacity 8. Off-trail lodging. Not a backcountry water source.",
+      "mile": 912
+    },
+    {
+      "id": "david-lesser-shelter",
+      "name": "David Lesser Shelter",
+      "lat": 39.22719,
+      "lng": -77.77955,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Virginia). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 918
+    },
+    {
+      "id": "ed-garvey-shelter",
+      "name": "Ed Garvey Shelter",
+      "lat": 39.35643,
+      "lng": -77.66456,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). Listed capacity 14. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 939
+    },
+    {
+      "id": "crampton-gap-shelter",
+      "name": "Crampton Gap Shelter",
+      "lat": 39.41254,
+      "lng": -77.63765,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 946
+    },
+    {
+      "id": "rocky-run-shelter",
+      "name": "Rocky Run Shelter",
+      "lat": 39.46082,
+      "lng": -77.63135,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). Listed capacity 5. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 951
+    },
+    {
+      "id": "pine-knob-shelter",
+      "name": "Pine Knob Shelter",
+      "lat": 39.54251,
+      "lng": -77.6024,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). Listed capacity 5. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 961
+    },
+    {
+      "id": "ensign-cowall-shelter",
+      "name": "Ensign Cowall Shelter",
+      "lat": 39.62772,
+      "lng": -77.55793,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 972
+    },
+    {
+      "id": "devils-racecourse-shelter",
+      "name": "Devils Racecourse Shelter",
+      "lat": 39.67204,
+      "lng": -77.52464,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Maryland). Listed capacity 7. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 979
+    },
+    {
+      "id": "deer-lick-shelters",
+      "name": "Deer Lick Shelters",
+      "lat": 39.76619,
+      "lng": -77.4852,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 990
+    },
+    {
+      "id": "antietam-shelter",
+      "name": "Antietam Shelter",
+      "lat": 39.79381,
+      "lng": -77.48296,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 993
+    },
+    {
+      "id": "tumbling-run-shelters",
+      "name": "Tumbling Run Shelters",
+      "lat": 39.80501,
+      "lng": -77.47825,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 995
+    },
+    {
+      "id": "rocky-mountain-shelters",
+      "name": "Rocky Mountain Shelters",
+      "lat": 39.86857,
+      "lng": -77.50089,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 999
+    },
+    {
+      "id": "quarry-gap-shelters",
+      "name": "Quarry Gap Shelters",
+      "lat": 39.93196,
+      "lng": -77.48673,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1006
+    },
+    {
+      "id": "birch-run-shelters",
+      "name": "Birch Run Shelters",
+      "lat": 39.9846,
+      "lng": -77.42074,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1016
+    },
+    {
+      "id": "toms-run-shelters",
+      "name": "Toms Run Shelters",
+      "lat": 40.0343,
+      "lng": -77.35731,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1025
+    },
+    {
+      "id": "james-fry-shelter",
+      "name": "James Fry Shelter",
+      "lat": 40.06298,
+      "lng": -77.20639,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1038
+    },
+    {
+      "id": "alec-kennedy-shelter",
+      "name": "Alec Kennedy Shelter",
+      "lat": 40.11193,
+      "lng": -77.10426,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1049
+    },
+    {
+      "id": "darlington-shelter",
+      "name": "Darlington Shelter",
+      "lat": 40.30199,
+      "lng": -77.08735,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1069
+    },
+    {
+      "id": "cove-mountain-shelter",
+      "name": "Cove Mountain Shelter",
+      "lat": 40.36347,
+      "lng": -77.06784,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1076
+    },
+    {
+      "id": "clarks-ferry-shelter",
+      "name": "Clarks Ferry Shelter",
+      "lat": 40.39223,
+      "lng": -76.99403,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1084
+    },
+    {
+      "id": "peters-mountain-shelter",
+      "name": "Peters Mountain Shelter",
+      "lat": 40.4258,
+      "lng": -76.87969,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1095
+    },
+    {
+      "id": "rausch-gap-shelter",
+      "name": "Rausch Gap Shelter",
+      "lat": 40.49853,
+      "lng": -76.60052,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1120
+    },
+    {
+      "id": "william-penn-shelter",
+      "name": "William Penn Shelter",
+      "lat": 40.49561,
+      "lng": -76.41435,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1132
+    },
+    {
+      "id": "501-shelter",
+      "name": "501 Shelter",
+      "lat": 40.51251,
+      "lng": -76.34689,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). Listed capacity 12. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1139
+    },
+    {
+      "id": "eagles-nest-shelter",
+      "name": "Eagles Nest Shelter",
+      "lat": 40.5493,
+      "lng": -76.15268,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1158
+    },
+    {
+      "id": "windsor-furnace-shelter",
+      "name": "Windsor Furnace Shelter",
+      "lat": 40.5903,
+      "lng": -75.94231,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1179
+    },
+    {
+      "id": "eckville-shelter",
+      "name": "Eckville Shelter",
+      "lat": 40.63285,
+      "lng": -75.9588,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1180
+    },
+    {
+      "id": "allentown-shelter",
+      "name": "Allentown Shelter",
+      "lat": 40.68307,
+      "lng": -75.87437,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1190
+    },
+    {
+      "id": "bake-oven-knob-shelter",
+      "name": "Bake Oven Knob Shelter",
+      "lat": 40.75413,
+      "lng": -75.7274,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1208
+    },
+    {
+      "id": "george-w-outerbridge-shelter",
+      "name": "George W. Outerbridge Shelter",
+      "lat": 40.7825,
+      "lng": -75.61832,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1219
+    },
+    {
+      "id": "leroy-a-smith-shelter",
+      "name": "Leroy A. Smith Shelter",
+      "lat": 40.83936,
+      "lng": -75.35981,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1245
+    },
+    {
+      "id": "kirkridge-shelter",
+      "name": "Kirkridge Shelter",
+      "lat": 40.93671,
+      "lng": -75.18686,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Pennsylvania). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1266
+    },
+    {
+      "id": "brink-road-shelter",
+      "name": "Brink Road Shelter",
+      "lat": 41.15321,
+      "lng": -74.83817,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 5. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1310
+    },
+    {
+      "id": "gren-anderson-shelter",
+      "name": "Gren Anderson Shelter",
+      "lat": 41.1994,
+      "lng": -74.75307,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1320
+    },
+    {
+      "id": "mashipacong-shelter",
+      "name": "Mashipacong Shelter",
+      "lat": 41.25213,
+      "lng": -74.68682,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1329
+    },
+    {
+      "id": "wawayanda-shelter",
+      "name": "Wawayanda Shelter",
+      "lat": 41.2022,
+      "lng": -74.39848,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1334
+    },
+    {
+      "id": "rutherford-shelter",
+      "name": "Rutherford Shelter",
+      "lat": 41.27748,
+      "lng": -74.67845,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1335
+    },
+    {
+      "id": "pochuck-mountain-shelter",
+      "name": "Pochuck Mountain Shelter",
+      "lat": 41.27168,
+      "lng": -74.51626,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1339
+    },
+    {
+      "id": "high-point-shelter",
+      "name": "High Point Shelter",
+      "lat": 41.32776,
+      "lng": -74.64375,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New Jersey). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1342
+    },
+    {
+      "id": "wildcat-shelter",
+      "name": "Wildcat Shelter",
+      "lat": 41.26836,
+      "lng": -74.26827,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1346
+    },
+    {
+      "id": "fingerboard-shelter",
+      "name": "Fingerboard Shelter",
+      "lat": 41.26329,
+      "lng": -74.10443,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1350
+    },
+    {
+      "id": "william-brien-memorial-shelter",
+      "name": "William Brien Memorial Shelter",
+      "lat": 41.27971,
+      "lng": -74.05987,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 8. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1353
+    },
+    {
+      "id": "west-mountain-shelter",
+      "name": "West Mountain Shelter",
+      "lat": 41.28411,
+      "lng": -74.0111,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1355
+    },
+    {
+      "id": "rph-shelter",
+      "name": "RPH Shelter",
+      "lat": 41.51439,
+      "lng": -73.79292,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1390
+    },
+    {
+      "id": "morgan-stewart-memorial-shelter",
+      "name": "Morgan Stewart Memorial Shelter",
+      "lat": 41.56456,
+      "lng": -73.69214,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1399
+    },
+    {
+      "id": "telephone-pioneers-shelter",
+      "name": "Telephone Pioneers Shelter",
+      "lat": 41.60428,
+      "lng": -73.61932,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1407
+    },
+    {
+      "id": "wiley-shelter",
+      "name": "Wiley Shelter",
+      "lat": 41.63776,
+      "lng": -73.53273,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (New York). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1413
+    },
+    {
+      "id": "ten-mile-river-lean-to",
+      "name": "Ten Mile River Lean-to",
+      "lat": 41.66508,
+      "lng": -73.50993,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1504
+    },
+    {
+      "id": "mt-algo-lean-to",
+      "name": "Mt. Algo Lean-to",
+      "lat": 41.73166,
+      "lng": -73.49665,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1508
+    },
+    {
+      "id": "stewart-hollow-brook-lean-to",
+      "name": "Stewart Hollow Brook Lean-to",
+      "lat": 41.77861,
+      "lng": -73.41978,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1517
+    },
+    {
+      "id": "pine-swamp-brook-lean-to",
+      "name": "Pine Swamp Brook Lean-to",
+      "lat": 41.88164,
+      "lng": -73.3921,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1524
+    },
+    {
+      "id": "riga-lean-to",
+      "name": "Riga Lean-to",
+      "lat": 42.0146,
+      "lng": -73.44817,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1525
+    },
+    {
+      "id": "brassie-brook-lean-to",
+      "name": "Brassie Brook Lean-to",
+      "lat": 42.02833,
+      "lng": -73.4536,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). Listed capacity 6. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1525
+    },
+    {
+      "id": "limestone-spring-lean-to",
+      "name": "Limestone Spring Lean-to",
+      "lat": 41.97514,
+      "lng": -73.3923,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Connecticut). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1528
+    },
+    {
+      "id": "glen-brook-lean-to",
+      "name": "Glen Brook Lean-to",
+      "lat": 42.11116,
+      "lng": -73.42878,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Massachusetts). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1531
+    },
+    {
+      "id": "the-hemlocks-lean-to",
+      "name": "The Hemlocks Lean-to",
+      "lat": 42.10993,
+      "lng": -73.42946,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Massachusetts). ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1531
+    },
+    {
+      "id": "tom-leonard-lean-to",
+      "name": "Tom Leonard Lean-to",
+      "lat": 42.16484,
+      "lng": -73.30624,
+      "kind": "camping",
+      "note": "Official A.T. shelter from the NPS/ATC public GIS layer (Massachusetts). Listed capacity 16. ATC: first-come, first-served except in Great Smoky Mountains National Park. Most shelters have a spring or creek nearby; treat all water.",
+      "mile": 1544
+    }
+  ],
+  "water": [
+    {
+      "id": "lost-mountain-shelter-water",
+      "name": "Lost Mountain Shelter water",
+      "lat": 36.64406,
+      "lng": -81.65629,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 385
+    },
+    {
+      "id": "thomas-knob-shelter-water",
+      "name": "Thomas Knob Shelter water",
+      "lat": 36.65657,
+      "lng": -81.53536,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 397
+    },
+    {
+      "id": "wise-shelter-water",
+      "name": "Wise Shelter water",
+      "lat": 36.65393,
+      "lng": -81.49859,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 400
+    },
+    {
+      "id": "old-orchard-shelter-water",
+      "name": "Old Orchard Shelter water",
+      "lat": 36.68322,
+      "lng": -81.51123,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 401
+    },
+    {
+      "id": "racoon-branch-shelter-water",
+      "name": "Racoon Branch Shelter water",
+      "lat": 36.73093,
+      "lng": -81.47199,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 407
+    },
+    {
+      "id": "trimpi-shelter-water",
+      "name": "Trimpi Shelter water",
+      "lat": 36.74919,
+      "lng": -81.48061,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 408
+    },
+    {
+      "id": "partnership-shelter-water",
+      "name": "Partnership Shelter spring",
+      "lat": 36.80941,
+      "lng": -81.42259,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 417
+    },
+    {
+      "id": "chatfield-shelter-water",
+      "name": "Chatfield Shelter water",
+      "lat": 36.84991,
+      "lng": -81.36331,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 425
+    },
+    {
+      "id": "knot-maul-branch-shelter-water",
+      "name": "Knot Maul Branch Shelter water",
+      "lat": 37.00067,
+      "lng": -81.40456,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 433
+    },
+    {
+      "id": "jenkins-shelter-water",
+      "name": "Jenkins Shelter water",
+      "lat": 37.0934,
+      "lng": -81.2478,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 453
+    },
+    {
+      "id": "helveys-mill-shelter-water",
+      "name": "Helveys Mill Shelter water",
+      "lat": 37.13263,
+      "lng": -81.10442,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 468
+    },
+    {
+      "id": "jenny-knob-shelter-water",
+      "name": "Jenny Knob Shelter water",
+      "lat": 37.15499,
+      "lng": -80.98028,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 481
+    },
+    {
+      "id": "wapiti-shelter-water",
+      "name": "Wapiti Shelter water",
+      "lat": 37.22395,
+      "lng": -80.82414,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 499
+    },
+    {
+      "id": "doc-s-knob-shelter-water",
+      "name": "Doc's Knob Shelter water",
+      "lat": 37.27021,
+      "lng": -80.83642,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 501
+    },
+    {
+      "id": "rice-field-shelter-water",
+      "name": "Rice Field Shelter water",
+      "lat": 37.3748,
+      "lng": -80.75856,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 516
+    },
+    {
+      "id": "pine-swamp-branch-shelter-water",
+      "name": "Pine Swamp Branch Shelter water",
+      "lat": 37.4221,
+      "lng": -80.60876,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 532
+    },
+    {
+      "id": "bailey-gap-shelter-water",
+      "name": "Bailey Gap Shelter water",
+      "lat": 37.40087,
+      "lng": -80.57724,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 533
+    },
+    {
+      "id": "war-spur-shelter-water",
+      "name": "War Spur Shelter water",
+      "lat": 37.39755,
+      "lng": -80.47405,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 542
+    },
+    {
+      "id": "laurel-creek-shelter-water",
+      "name": "Laurel Creek Shelter water",
+      "lat": 37.35892,
+      "lng": -80.42119,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 544
+    },
+    {
+      "id": "saver-hollow-shelter-water",
+      "name": "Saver Hollow Shelter spring",
+      "lat": 37.35539,
+      "lng": -80.33541,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 551
+    },
+    {
+      "id": "niday-shelter-water",
+      "name": "Niday Shelter water",
+      "lat": 37.38749,
+      "lng": -80.26443,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 560
+    },
+    {
+      "id": "pickle-branch-shelter-water",
+      "name": "Pickle Branch Shelter spring",
+      "lat": 37.38805,
+      "lng": -80.19133,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 566
+    },
+    {
+      "id": "boy-scout-shelter-water",
+      "name": "Boy Scout Shelter water",
+      "lat": 37.38532,
+      "lng": -80.07413,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 576
+    },
+    {
+      "id": "catawba-mountain-shelter-water",
+      "name": "Catawba Mountain Shelter water",
+      "lat": 37.3882,
+      "lng": -80.05742,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 582
+    },
+    {
+      "id": "campbell-shelter-water",
+      "name": "Campbell Shelter water",
+      "lat": 37.3908,
+      "lng": -80.02951,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 584
+    },
+    {
+      "id": "lamberts-meadow-shelter-water",
+      "name": "Lamberts Meadow Shelter water",
+      "lat": 37.43457,
+      "lng": -79.98779,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 591
+    },
+    {
+      "id": "fullhardt-knob-shelter-water",
+      "name": "Fullhardt Knob Shelter water",
+      "lat": 37.39847,
+      "lng": -79.85394,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 597
+    },
+    {
+      "id": "wilson-creek-shelter-water",
+      "name": "Wilson Creek Shelter water",
+      "lat": 37.41927,
+      "lng": -79.78574,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 604
+    },
+    {
+      "id": "bobblets-gap-shelter-water",
+      "name": "Bobblets Gap Shelter water",
+      "lat": 37.4672,
+      "lng": -79.70144,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 615
+    },
+    {
+      "id": "cove-mountain-shelter-water",
+      "name": "Cove Mountain Shelter water",
+      "lat": 37.51171,
+      "lng": -79.65106,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 622
+    },
+    {
+      "id": "cornelius-creek-shelter-water",
+      "name": "Cornelius Creek Shelter water",
+      "lat": 37.49392,
+      "lng": -79.54721,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 628
+    },
+    {
+      "id": "bryant-ridge-shelter-water",
+      "name": "Bryant Ridge Shelter water",
+      "lat": 37.53005,
+      "lng": -79.58556,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 629
+    },
+    {
+      "id": "thunder-hill-shelter-water",
+      "name": "Thunder Hill Shelter water",
+      "lat": 37.52738,
+      "lng": -79.50419,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 635
+    },
+    {
+      "id": "matts-creek-shelter-water",
+      "name": "Matts Creek Shelter spring",
+      "lat": 37.59946,
+      "lng": -79.41347,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 648
+    },
+    {
+      "id": "johns-hollow-shelter-water",
+      "name": "Johns Hollow Shelter water",
+      "lat": 37.61301,
+      "lng": -79.39209,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 651
+    },
+    {
+      "id": "punchbowl-shelter-water",
+      "name": "Punchbowl Shelter water",
+      "lat": 37.67776,
+      "lng": -79.33876,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 660
+    },
+    {
+      "id": "brown-mountain-creek-shelter-water",
+      "name": "Brown Mountain Creek Shelter spring",
+      "lat": 37.71023,
+      "lng": -79.26818,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 669
+    },
+    {
+      "id": "cow-camp-shelter-water",
+      "name": "Cow Camp Shelter spring",
+      "lat": 37.74663,
+      "lng": -79.21331,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 676
+    },
+    {
+      "id": "seeley-woodworth-shelter-water",
+      "name": "Seeley-Woodworth Shelter water",
+      "lat": 37.81894,
+      "lng": -79.15514,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 687
+    },
+    {
+      "id": "the-priest-shelter-water",
+      "name": "The Priest Shelter water",
+      "lat": 37.81776,
+      "lng": -79.0706,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 693
+    },
+    {
+      "id": "harpers-creek-shelter-water",
+      "name": "Harpers Creek Shelter water",
+      "lat": 37.85642,
+      "lng": -79.00123,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 701
+    },
+    {
+      "id": "maupin-field-shelter-water",
+      "name": "Maupin Field Shelter water",
+      "lat": 37.88489,
+      "lng": -78.99385,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 705
+    },
+    {
+      "id": "paul-c-wolfe-shelter-water",
+      "name": "Paul C. Wolfe Shelter water",
+      "lat": 37.98564,
+      "lng": -78.88391,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 722
+    },
+    {
+      "id": "calf-mountain-shelter-water",
+      "name": "Calf Mountain Shelter water",
+      "lat": 38.08553,
+      "lng": -78.78683,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 738
+    },
+    {
+      "id": "blackrock-hut-water",
+      "name": "Blackrock Hut spring",
+      "lat": 38.21409,
+      "lng": -78.74266,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 753
+    },
+    {
+      "id": "pinefield-hut-water",
+      "name": "Pinefield Hut water",
+      "lat": 38.29056,
+      "lng": -78.646,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 767
+    },
+    {
+      "id": "hightop-hut-water",
+      "name": "Hightop Hut water",
+      "lat": 38.33305,
+      "lng": -78.55864,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 777
+    },
+    {
+      "id": "bearfence-mountain-hut-water",
+      "name": "Bearfence Mountain Hut water",
+      "lat": 38.44409,
+      "lng": -78.47071,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 794
+    },
+    {
+      "id": "rock-spring-hut-water",
+      "name": "Rock Spring Hut spring",
+      "lat": 38.55308,
+      "lng": -78.40859,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 808
+    },
+    {
+      "id": "pass-mountain-hut-water",
+      "name": "Pass Mountain Hut water",
+      "lat": 38.67658,
+      "lng": -78.31919,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 828
+    },
+    {
+      "id": "gravel-springs-hut-water",
+      "name": "Gravel Springs Hut spring",
+      "lat": 38.76348,
+      "lng": -78.2345,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 842
+    },
+    {
+      "id": "tom-floyd-wayside-shelter-water",
+      "name": "Tom Floyd Wayside Shelter water",
+      "lat": 38.8504,
+      "lng": -78.16393,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 856
+    },
+    {
+      "id": "jim-molly-denton-shelter-water",
+      "name": "Jim & Molly Denton Shelter water",
+      "lat": 38.88997,
+      "lng": -78.08334,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 864
+    },
+    {
+      "id": "manassas-gap-shelter-water",
+      "name": "Manassas Gap Shelter water",
+      "lat": 38.9306,
+      "lng": -78.03307,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 872
+    },
+    {
+      "id": "dick-s-dome-shelter-water",
+      "name": "Dick's Dome Shelter water",
+      "lat": 38.96992,
+      "lng": -77.99703,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 878
+    },
+    {
+      "id": "rod-hollow-shelter-water",
+      "name": "Rod Hollow Shelter water",
+      "lat": 39.04783,
+      "lng": -77.94438,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 889
+    },
+    {
+      "id": "sam-moore-shelter-water",
+      "name": "Sam Moore Shelter spring",
+      "lat": 39.09065,
+      "lng": -77.88658,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 897
+    },
+    {
+      "id": "david-lesser-shelter-water",
+      "name": "David Lesser Shelter water",
+      "lat": 39.22719,
+      "lng": -77.77955,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 918
+    },
+    {
+      "id": "ed-garvey-shelter-water",
+      "name": "Ed Garvey Shelter spring",
+      "lat": 39.35643,
+      "lng": -77.66456,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 939
+    },
+    {
+      "id": "crampton-gap-shelter-water",
+      "name": "Crampton Gap Shelter water",
+      "lat": 39.41254,
+      "lng": -77.63765,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 946
+    },
+    {
+      "id": "rocky-run-shelter-water",
+      "name": "Rocky Run Shelter water",
+      "lat": 39.46082,
+      "lng": -77.63135,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 951
+    },
+    {
+      "id": "pine-knob-shelter-water",
+      "name": "Pine Knob Shelter water",
+      "lat": 39.54251,
+      "lng": -77.6024,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 961
+    },
+    {
+      "id": "ensign-cowall-shelter-water",
+      "name": "Ensign Cowall Shelter spring",
+      "lat": 39.62772,
+      "lng": -77.55793,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 972
+    },
+    {
+      "id": "devils-racecourse-shelter-water",
+      "name": "Devils Racecourse Shelter water",
+      "lat": 39.67204,
+      "lng": -77.52464,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 979
+    },
+    {
+      "id": "deer-lick-shelters-water",
+      "name": "Deer Lick Shelters water",
+      "lat": 39.76619,
+      "lng": -77.4852,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 990
+    },
+    {
+      "id": "antietam-shelter-water",
+      "name": "Antietam Shelter spring",
+      "lat": 39.79381,
+      "lng": -77.48296,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 993
+    },
+    {
+      "id": "tumbling-run-shelters-water",
+      "name": "Tumbling Run Shelters spring",
+      "lat": 39.80501,
+      "lng": -77.47825,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 995
+    },
+    {
+      "id": "rocky-mountain-shelters-water",
+      "name": "Rocky Mountain Shelters spring",
+      "lat": 39.86857,
+      "lng": -77.50089,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 999
+    },
+    {
+      "id": "quarry-gap-shelters-water",
+      "name": "Quarry Gap Shelters water",
+      "lat": 39.93196,
+      "lng": -77.48673,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1006
+    },
+    {
+      "id": "birch-run-shelters-water",
+      "name": "Birch Run Shelters water",
+      "lat": 39.9846,
+      "lng": -77.42074,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1016
+    },
+    {
+      "id": "toms-run-shelters-water",
+      "name": "Toms Run Shelters water",
+      "lat": 40.0343,
+      "lng": -77.35731,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1025
+    },
+    {
+      "id": "james-fry-shelter-water",
+      "name": "James Fry Shelter water",
+      "lat": 40.06298,
+      "lng": -77.20639,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1038
+    },
+    {
+      "id": "alec-kennedy-shelter-water",
+      "name": "Alec Kennedy Shelter water",
+      "lat": 40.11193,
+      "lng": -77.10426,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1049
+    },
+    {
+      "id": "darlington-shelter-water",
+      "name": "Darlington Shelter water",
+      "lat": 40.30199,
+      "lng": -77.08735,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1069
+    },
+    {
+      "id": "cove-mountain-shelter-water",
+      "name": "Cove Mountain Shelter water",
+      "lat": 40.36347,
+      "lng": -77.06784,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1076
+    },
+    {
+      "id": "clarks-ferry-shelter-water",
+      "name": "Clarks Ferry Shelter water",
+      "lat": 40.39223,
+      "lng": -76.99403,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1084
+    },
+    {
+      "id": "peters-mountain-shelter-water",
+      "name": "Peters Mountain Shelter water",
+      "lat": 40.4258,
+      "lng": -76.87969,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1095
+    },
+    {
+      "id": "rausch-gap-shelter-water",
+      "name": "Rausch Gap Shelter water",
+      "lat": 40.49853,
+      "lng": -76.60052,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1120
+    },
+    {
+      "id": "william-penn-shelter-water",
+      "name": "William Penn Shelter spring",
+      "lat": 40.49561,
+      "lng": -76.41435,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1132
+    },
+    {
+      "id": "501-shelter-water",
+      "name": "501 Shelter water",
+      "lat": 40.51251,
+      "lng": -76.34689,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1139
+    },
+    {
+      "id": "eagles-nest-shelter-water",
+      "name": "Eagles Nest Shelter water",
+      "lat": 40.5493,
+      "lng": -76.15268,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1158
+    },
+    {
+      "id": "windsor-furnace-shelter-water",
+      "name": "Windsor Furnace Shelter water",
+      "lat": 40.5903,
+      "lng": -75.94231,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1179
+    },
+    {
+      "id": "eckville-shelter-water",
+      "name": "Eckville Shelter spring",
+      "lat": 40.63285,
+      "lng": -75.9588,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1180
+    },
+    {
+      "id": "allentown-shelter-water",
+      "name": "Allentown Shelter water",
+      "lat": 40.68307,
+      "lng": -75.87437,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1190
+    },
+    {
+      "id": "bake-oven-knob-shelter-water",
+      "name": "Bake Oven Knob Shelter spring",
+      "lat": 40.75413,
+      "lng": -75.7274,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1208
+    },
+    {
+      "id": "george-w-outerbridge-shelter-water",
+      "name": "George W. Outerbridge Shelter water",
+      "lat": 40.7825,
+      "lng": -75.61832,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1219
+    },
+    {
+      "id": "leroy-a-smith-shelter-water",
+      "name": "Leroy A. Smith Shelter spring",
+      "lat": 40.83936,
+      "lng": -75.35981,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1245
+    },
+    {
+      "id": "kirkridge-shelter-water",
+      "name": "Kirkridge Shelter water",
+      "lat": 40.93671,
+      "lng": -75.18686,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1266
+    },
+    {
+      "id": "brink-road-shelter-water",
+      "name": "Brink Road Shelter water",
+      "lat": 41.15321,
+      "lng": -74.83817,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1310
+    },
+    {
+      "id": "gren-anderson-shelter-water",
+      "name": "Gren Anderson Shelter water",
+      "lat": 41.1994,
+      "lng": -74.75307,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1320
+    },
+    {
+      "id": "mashipacong-shelter-water",
+      "name": "Mashipacong Shelter water",
+      "lat": 41.25213,
+      "lng": -74.68682,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1329
+    },
+    {
+      "id": "wawayanda-shelter-water",
+      "name": "Wawayanda Shelter water",
+      "lat": 41.2022,
+      "lng": -74.39848,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1334
+    },
+    {
+      "id": "rutherford-shelter-water",
+      "name": "Rutherford Shelter spring",
+      "lat": 41.27748,
+      "lng": -74.67845,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1335
+    },
+    {
+      "id": "pochuck-mountain-shelter-water",
+      "name": "Pochuck Mountain Shelter water",
+      "lat": 41.27168,
+      "lng": -74.51626,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1339
+    },
+    {
+      "id": "high-point-shelter-water",
+      "name": "High Point Shelter water",
+      "lat": 41.32776,
+      "lng": -74.64375,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1342
+    },
+    {
+      "id": "wildcat-shelter-water",
+      "name": "Wildcat Shelter water",
+      "lat": 41.26836,
+      "lng": -74.26827,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1346
+    },
+    {
+      "id": "william-brien-memorial-shelter-water",
+      "name": "William Brien Memorial Shelter water",
+      "lat": 41.27971,
+      "lng": -74.05987,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1353
+    },
+    {
+      "id": "west-mountain-shelter-water",
+      "name": "West Mountain Shelter spring",
+      "lat": 41.28411,
+      "lng": -74.0111,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1355
+    },
+    {
+      "id": "rph-shelter-water",
+      "name": "RPH Shelter water",
+      "lat": 41.51439,
+      "lng": -73.79292,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1390
+    },
+    {
+      "id": "morgan-stewart-memorial-shelter-water",
+      "name": "Morgan Stewart Memorial Shelter water",
+      "lat": 41.56456,
+      "lng": -73.69214,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1399
+    },
+    {
+      "id": "telephone-pioneers-shelter-water",
+      "name": "Telephone Pioneers Shelter water",
+      "lat": 41.60428,
+      "lng": -73.61932,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1407
+    },
+    {
+      "id": "wiley-shelter-water",
+      "name": "Wiley Shelter water",
+      "lat": 41.63776,
+      "lng": -73.53273,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1413
+    },
+    {
+      "id": "ten-mile-river-lean-to-water",
+      "name": "Ten Mile River Lean-to water",
+      "lat": 41.66508,
+      "lng": -73.50993,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1504
+    },
+    {
+      "id": "mt-algo-lean-to-water",
+      "name": "Mt. Algo Lean-to water",
+      "lat": 41.73166,
+      "lng": -73.49665,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1508
+    },
+    {
+      "id": "stewart-hollow-brook-lean-to-water",
+      "name": "Stewart Hollow Brook Lean-to water",
+      "lat": 41.77861,
+      "lng": -73.41978,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1517
+    },
+    {
+      "id": "pine-swamp-brook-lean-to-water",
+      "name": "Pine Swamp Brook Lean-to water",
+      "lat": 41.88164,
+      "lng": -73.3921,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1524
+    },
+    {
+      "id": "riga-lean-to-water",
+      "name": "Riga Lean-to spring",
+      "lat": 42.0146,
+      "lng": -73.44817,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1525
+    },
+    {
+      "id": "brassie-brook-lean-to-water",
+      "name": "Brassie Brook Lean-to water",
+      "lat": 42.02833,
+      "lng": -73.4536,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1525
+    },
+    {
+      "id": "limestone-spring-lean-to-water",
+      "name": "Limestone Spring Lean-to spring",
+      "lat": 41.97514,
+      "lng": -73.3923,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1528
+    },
+    {
+      "id": "glen-brook-lean-to-water",
+      "name": "Glen Brook Lean-to spring",
+      "lat": 42.11116,
+      "lng": -73.42878,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1531
+    },
+    {
+      "id": "the-hemlocks-lean-to-water",
+      "name": "The Hemlocks Lean-to spring",
+      "lat": 42.10993,
+      "lng": -73.42946,
+      "kind": "water",
+      "note": "ATC: most, but not all, A.T. shelters are near a creek or spring. Treat. Confirm current flow.",
+      "mile": 1531
+    },
+    {
+      "id": "tom-leonard-lean-to-water",
+      "name": "Tom Leonard Lean-to water",
+      "lat": 42.16484,
+      "lng": -73.30624,
+      "kind": "water",
+      "note": "ATC/NPS shelter record notes water at or near this site. Treat. Seasonal sources can dry in late summer.",
+      "mile": 1544
+    }
+  ],
+  "source": "NPS PASDA Appalachian National Scenic Trail Shelter Locations",
+  "mileNote": "Miles are NOBO estimates snapped to the app AT corridor (2,190 mi), not AWOL/FarOut databook miles."
+}
