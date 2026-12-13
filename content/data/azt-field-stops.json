@@ -1,0 +1,2997 @@
+{
+  "source": "Arizona Trail Association gateway pages, the public water-source and waypoint layers on the Association feature service (services3.arcgis.com, Arizona National Scenic Trail Feature Layers view), passage pages, and the permits page. Not the FarOut water report. Town pins are USGS GNIS populated places.",
+  "resupply": [
+    {
+      "id": "sierra-vista",
+      "name": "Sierra Vista",
+      "lat": 31.55454,
+      "lng": -110.3037,
+      "kind": "resupply",
+      "note": "Gateway to the southern terminus. The town has groceries and a post office, and it is spread out. The access note says it is 22.3 miles from Montezuma Pass. Official Arizona Trail gateway. The pin is the USGS populated place in Cochise County. What is open varies, so confirm before you ship a box.",
+      "mile": 17
+    },
+    {
+      "id": "patagonia",
+      "name": "Patagonia",
+      "lat": 31.53954,
+      "lng": -110.75621,
+      "kind": "resupply",
+      "note": "The Patagonia Train Track Trail connects the town to Casa Blanca Canyon. The page lists a grocery and a post office. Official Arizona Trail gateway. The pin is the USGS populated place in Santa Cruz County. What is open varies, so confirm before you ship a box.",
+      "mile": 40
+    },
+    {
+      "id": "sonoita",
+      "name": "Sonoita",
+      "lat": 31.67954,
+      "lng": -110.65537,
+      "kind": "resupply",
+      "note": "The access note says 0.8 miles east on Forest Road 4072, then 10 miles south on Highway 83. The page lists a post office and small groceries. Official Arizona Trail gateway. The pin is the USGS populated place in Santa Cruz County. What is open varies, so confirm before you ship a box.",
+      "mile": 51
+    },
+    {
+      "id": "vail",
+      "name": "Vail",
+      "lat": 32.04786,
+      "lng": -110.71204,
+      "kind": "resupply",
+      "note": "The access note says Vail is 6.3 miles away. Colossal Cave Mountain Park will hold a resupply box for up to 8 weeks. Ship by UPS or FedEx, because the page says the postal service does not deliver to the park. Call the park at 520-647-7275. Official Arizona Trail gateway. The pin is the USGS populated place in Pima County. What is open varies, so confirm before you ship a box.",
+      "mile": 103
+    },
+    {
+      "id": "tucson",
+      "name": "Tucson",
+      "lat": 32.22175,
+      "lng": -110.92649,
+      "kind": "resupply",
+      "note": "All services. The access note says about 12 miles south from the Catalina Highway crossing. The page also says to head into town from Redington Road or Molino Basin. Official Arizona Trail gateway. The pin is the USGS populated place in Pima County. What is open varies, so confirm before you ship a box.",
+      "mile": 127
+    },
+    {
+      "id": "summerhaven",
+      "name": "Summerhaven",
+      "lat": 32.43869,
+      "lng": -110.75983,
+      "kind": "resupply",
+      "note": "The Association says the trail passes through the middle of Summerhaven, one of only three communities where it does that. The general store will hold packages. Official Arizona Trail gateway. The pin is the USGS populated place in Pima County. What is open varies, so confirm before you ship a box.",
+      "mile": 158
+    },
+    {
+      "id": "oracle",
+      "name": "Oracle",
+      "lat": 32.61091,
+      "lng": -110.77095,
+      "kind": "resupply",
+      "note": "The access note says 4 miles west on American Flag Road. The page lists a post office and small groceries. Official Arizona Trail gateway. The pin is the USGS populated place in Pinal County. What is open varies, so confirm before you ship a box.",
+      "mile": 181
+    },
+    {
+      "id": "kearny",
+      "name": "Kearny",
+      "lat": 33.05701,
+      "lng": -110.91068,
+      "kind": "resupply",
+      "note": "The page calls this the Copper Corridor, from Oracle to Superior, and names Kearny as the town with services. It says Dudleyville and Kelvin have no services. The access note says 1.2 miles north on the Florence-Kelvin Highway, then 6 miles south on State Route 177. Official Arizona Trail gateway. The pin is the USGS populated place in Pinal County. What is open varies, so confirm before you ship a box.",
+      "mile": 243
+    },
+    {
+      "id": "superior",
+      "name": "Superior",
+      "lat": 33.29395,
+      "lng": -111.09624,
+      "kind": "resupply",
+      "note": "The access note says 5 miles east on Highway 60, or 5.5 miles east on the Legends of Superior Trail. The page lists a grocery and a post office. Official Arizona Trail gateway. The pin is the USGS populated place in Pinal County. What is open varies, so confirm before you ship a box.",
+      "mile": 279
+    },
+    {
+      "id": "roosevelt",
+      "name": "Roosevelt",
+      "lat": 33.66755,
+      "lng": -111.1343,
+      "kind": "resupply",
+      "note": "The page is Roosevelt and Tonto Basin. The marina and the Forest Service visitor center are just off the trail. Facilities in Roosevelt are limited to those. Official Arizona Trail gateway. The pin is the USGS populated place in Gila County. What is open varies, so confirm before you ship a box.",
+      "mile": 330
+    },
+    {
+      "id": "tonto-basin",
+      "name": "Tonto Basin",
+      "lat": 33.83172,
+      "lng": -111.29459,
+      "kind": "resupply",
+      "note": "The Roosevelt page is Roosevelt and Tonto Basin. The access note says Tonto Basin is 16 miles north on Highway 188. The post office and the grocery on that page are in Tonto Basin. Official Arizona Trail gateway. The pin is the USGS populated place in Gila County. What is open varies, so confirm before you ship a box.",
+      "mile": 357
+    },
+    {
+      "id": "payson",
+      "name": "Payson",
+      "lat": 34.23087,
+      "lng": -111.32515,
+      "kind": "resupply",
+      "note": "The access note says 32 miles north of the Highway 87 crossing, or 15 miles east of the Doll Baby trailhead. The town has groceries and a post office. Official Arizona Trail gateway. The pin is the USGS populated place in Gila County. What is open varies, so confirm before you ship a box.",
+      "mile": 409
+    },
+    {
+      "id": "pine",
+      "name": "Pine",
+      "lat": 34.38448,
+      "lng": -111.45515,
+      "kind": "resupply",
+      "note": "The page is Pine and Strawberry, twin communities under the Mogollon Rim. The list label is Pine. The access note says Pine is 0.1 miles on the access road, then 0.6 miles northwest on Highway 87. That Brewery in Pine accepts hiker boxes. Official Arizona Trail gateway. The pin is the USGS populated place in Gila County. What is open varies, so confirm before you ship a box.",
+      "mile": 434
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry",
+      "lat": 34.40781,
+      "lng": -111.49349,
+      "kind": "resupply",
+      "note": "The Pine page is titled Pine and Strawberry. The list label is Pine. The page gives elevation and population for Strawberry and the access note gives the road distance for Pine. Official Arizona Trail gateway. The pin is the USGS populated place in Gila County. What is open varies, so confirm before you ship a box.",
+      "mile": 438
+    },
+    {
+      "id": "mormon-lake",
+      "name": "Mormon Lake Village",
+      "lat": 34.90836,
+      "lng": -111.46322,
+      "kind": "resupply",
+      "note": "The list says Mormon Lake Village and the page title is Mormon Lake. The access note says it is about 1 mile east. The lodge store has limited supplies. The sign in the village says the population runs from 50 to 5,000 with the season. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 501
+    },
+    {
+      "id": "flagstaff",
+      "name": "Flagstaff",
+      "lat": 35.19807,
+      "lng": -111.65128,
+      "kind": "resupply",
+      "note": "The Association calls Flagstaff one of the main trail towns. Passage 33 is an urban route and passage 32 is a bypass. Groceries and a post office are in town. Buffalo Park has a sign for Dale Shewalter. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 545
+    },
+    {
+      "id": "tusayan",
+      "name": "Tusayan",
+      "lat": 35.9736,
+      "lng": -112.12657,
+      "kind": "resupply",
+      "note": "The South Rim page covers Tusayan and Grand Canyon Village. The access note says Tusayan is 0.2 miles west. The Tusayan post office does not accept general delivery. The page says to send UPS or FedEx to the Grand Canyon National Geographic Visitor Center at 450 Route 64. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 662
+    },
+    {
+      "id": "grand-canyon",
+      "name": "Grand Canyon South Rim",
+      "lat": 36.05443,
+      "lng": -112.13935,
+      "kind": "resupply",
+      "note": "The list name is Grand Canyon South Rim. The access note says the village is 1.2 miles north, and most facilities are 2.5 miles from the South Kaibab trailhead. General delivery goes to the post office at 100 Mather Business Center. Official Arizona Trail gateway. The pin is the USGS populated place named Grand Canyon, in Coconino County. The page calls this Grand Canyon Village. What is open varies, so confirm before you ship a box.",
+      "mile": 670
+    },
+    {
+      "id": "north-rim",
+      "name": "Grand Canyon North Rim",
+      "lat": 36.21054,
+      "lng": -112.06129,
+      "kind": "resupply",
+      "note": "The page covers the North Rim and Jacob Lake. The Association says the North Rim village is temporarily closed year round because of the Dragon Bravo fire in 2025. Before that fire, many services were seasonal from May until October and depended on winter road closures. The access note says the village is about 2 miles southwest on Highway 67. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 693
+    },
+    {
+      "id": "jacob-lake",
+      "name": "Jacob Lake",
+      "lat": 36.71333,
+      "lng": -112.2163,
+      "kind": "resupply",
+      "note": "The North Rim page also covers Jacob Lake. The Association says many services are seasonal from May until October and depend on winter road closures. The access note says Jacob Lake is 2.4 miles southwest. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 761
+    },
+    {
+      "id": "fredonia",
+      "name": "Fredonia",
+      "lat": 36.94555,
+      "lng": -112.5266,
+      "kind": "resupply",
+      "note": "The list label Kanab opens this page, and the page title is Fredonia. The page says Fredonia has few services. The access note says Fredonia is 32 miles west on Winter Road. Official Arizona Trail gateway. The pin is the USGS populated place in Coconino County. What is open varies, so confirm before you ship a box.",
+      "mile": 793
+    },
+    {
+      "id": "kanab",
+      "name": "Kanab",
+      "lat": 37.04749,
+      "lng": -112.52633,
+      "kind": "resupply",
+      "note": "The list label is Kanab, and the page is Fredonia and Kanab. The page says Kanab has the groceries and the outfitter. The access note says Kanab is 10 miles north on House Rock Valley Road, then 39 miles west on Highway 89. Official Arizona Trail gateway. The pin is the USGS populated place in Kane County, Utah. What is open varies, so confirm before you ship a box.",
+      "mile": 800
+    }
+  ],
+  "camping": [
+    {
+      "id": "camp-la-selvilla",
+      "name": "La Selvilla Campground",
+      "lat": 32.06407,
+      "lng": -110.62254,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 8. Colossal Cave Mountain Park charges a fee, and you must stay at La Selvilla or El Bosquecito. This pin is La Selvilla. The Association does not publish a separate point for El Bosquecito. Call 520-647-7275.",
+      "mile": 106
+    },
+    {
+      "id": "camp-grass-shack",
+      "name": "Grass Shack Campground",
+      "lat": 32.18395,
+      "lng": -110.59276,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 9. The waypoint note says 2 track. Saguaro National Park requires a park entrance permit and a camping permit. Camping in the park is only at Grass Shack and Manning Camp. From January 15 to April 30 and from September 15 to November 30, the Arizona Trail thru-hiker permit covers shared sites at either place for up to 14 days. The rest of the year, a wilderness permit is tied to one site. No fires. Dispersed camping in the park is prohibited. Permits are on Recreation.gov.",
+      "mile": 122
+    },
+    {
+      "id": "camp-manning",
+      "name": "Manning Campground",
+      "lat": 32.20743,
+      "lng": -110.55483,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 9. Saguaro National Park requires a park entrance permit and a camping permit. Camping in the park is only at Grass Shack and Manning Camp. From January 15 to April 30 and from September 15 to November 30, the Arizona Trail thru-hiker permit covers shared sites at either place for up to 14 days. The rest of the year, a wilderness permit is tied to one site. No fires. Dispersed camping in the park is prohibited. Permits are on Recreation.gov.",
+      "mile": 125
+    },
+    {
+      "id": "camp-molino",
+      "name": "Molino Basin Campground",
+      "lat": 32.33755,
+      "lng": -110.6911,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 10, on the Catalina Highway.",
+      "mile": 143
+    },
+    {
+      "id": "camp-hirabayashi",
+      "name": "Gordon Hirabayashi Campground",
+      "lat": 32.33917,
+      "lng": -110.71694,
+      "kind": "camping",
+      "note": "Passage 11 lists Gordon Hirabayashi Campground, also called Prison Camp, as the southern vehicle access. The Forest Service season is November through April. This pin is the Forest Service campground point. The passage access coordinate is 32.33581, -110.71972.",
+      "mile": 143
+    },
+    {
+      "id": "camp-hitchcock",
+      "name": "General Hitchcock Campground",
+      "lat": 32.37832,
+      "lng": -110.68406,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 11E, the Pusch Ridge Wilderness bypass. The Forest Service season is May through December 15. A single site is $20 and a double site is $40.",
+      "mile": 148
+    },
+    {
+      "id": "camp-rock-crossing",
+      "name": "Rock Crossing Campground",
+      "lat": 34.56191,
+      "lng": -111.21944,
+      "kind": "camping",
+      "note": "The Association marks Rock Crossing as seasonally open. The waypoint typed as a campground is the trail junction, so this pin is the spigot the water layer maps at the campground.",
+      "mile": 447
+    },
+    {
+      "id": "camp-blue-ridge",
+      "name": "Blue Ridge Campground",
+      "lat": 34.59156,
+      "lng": -111.20056,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 27. The water layer says the faucet also serves Moqui and is open mid May through September.",
+      "mile": 450
+    },
+    {
+      "id": "camp-double-springs",
+      "name": "Double Springs Campground",
+      "lat": 34.94223,
+      "lng": -111.493,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 29. The water layer lists springs and faucets here.",
+      "mile": 506
+    },
+    {
+      "id": "camp-dairy-springs",
+      "name": "Dairy Springs Campground",
+      "lat": 34.95554,
+      "lng": -111.48542,
+      "kind": "camping",
+      "note": "The Association water layer names this campground and lists springs and faucets. The waypoint layer types the nearby point as a trail junction, so this pin is the water-layer point.",
+      "mile": 508
+    },
+    {
+      "id": "camp-pine-grove",
+      "name": "Pine Grove Campground",
+      "lat": 35.03035,
+      "lng": -111.46192,
+      "kind": "camping",
+      "note": "The Association water layer names this campground and says the faucets are open May through Columbus Day.",
+      "mile": 516
+    },
+    {
+      "id": "camp-lakeview",
+      "name": "Lakeview Campground",
+      "lat": 35.06653,
+      "lng": -111.49735,
+      "kind": "camping",
+      "note": "The Association water layer names this campground and says the faucets are open May through Columbus Day.",
+      "mile": 522
+    },
+    {
+      "id": "camp-sandys",
+      "name": "Sandys Canyon Campground",
+      "lat": 35.12475,
+      "lng": -111.59866,
+      "kind": "camping",
+      "note": "The Association water layer names this campground and says the faucet is open May through Columbus Day.",
+      "mile": 533
+    },
+    {
+      "id": "camp-mather",
+      "name": "Mather Campground",
+      "lat": 36.04855,
+      "lng": -112.11664,
+      "kind": "camping",
+      "note": "The Association maps water at this South Rim campground. It is above the rim. A permit to camp below the rim is separate.",
+      "mile": 670
+    },
+    {
+      "id": "camp-bright-angel",
+      "name": "Bright Angel Campground",
+      "lat": 36.1025,
+      "lng": -112.09591,
+      "kind": "camping",
+      "note": "The waypoint layer types this as the trail junction at Bright Angel Campground. The permits page names it as a developed campground. Grand Canyon National Park requires a permit to camp below the rim, and the only developed campgrounds on the trail there are Bright Angel and Cottonwood. A February 17, 2026 Association note says walk-up permits for thru-hikers at Bright Angel start March 15. The stock site holds 6 people for one night. Book it in person at the South Rim Backcountry Information Center, 8 am to noon or 1 pm to 5 pm. Check the permits page, because work on the transcanyon waterline has changed which sites are open.",
+      "mile": 678
+    },
+    {
+      "id": "camp-cottonwood",
+      "name": "Cottonwood Campground",
+      "lat": 36.17,
+      "lng": -112.04102,
+      "kind": "camping",
+      "note": "The Association maps this campground on passage 38. Grand Canyon National Park requires a permit to camp below the rim, and the only developed campgrounds on the trail there are Bright Angel and Cottonwood. A February 17, 2026 Association note says walk-up permits for thru-hikers at Bright Angel start March 15. The stock site holds 6 people for one night. Book it in person at the South Rim Backcountry Information Center, 8 am to noon or 1 pm to 5 pm. Check the permits page, because work on the transcanyon waterline has changed which sites are open.",
+      "mile": 688
+    },
+    {
+      "id": "camp-north-rim",
+      "name": "North Rim Campground",
+      "lat": 36.21041,
+      "lng": -112.06082,
+      "kind": "camping",
+      "note": "The Association maps a spigot at this campground. Passage 38 says North Rim facilities are closed from mid-October to mid-May. The gateway page says the North Rim village is temporarily closed year round because of the Dragon Bravo fire in 2025.",
+      "mile": 693
+    }
+  ],
+  "water": [
+    {
+      "id": "w-01-079-bathtub-spring",
+      "name": "Bathtub Spring",
+      "lat": 31.4068,
+      "lng": -110.30566,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 0
+    },
+    {
+      "id": "w-01-093-bear-spring",
+      "name": "Bear Spring (passage 1)",
+      "lat": 31.40633,
+      "lng": -110.32394,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 1
+    },
+    {
+      "id": "w-01-133-sunnyside-canyon",
+      "name": "Sunnyside Canyon",
+      "lat": 31.42907,
+      "lng": -110.36796,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 6
+    },
+    {
+      "id": "w-01-151-cement-trough",
+      "name": "Cement trough",
+      "lat": 31.44563,
+      "lng": -110.38731,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 9
+    },
+    {
+      "id": "w-02-000-parker-canyon-lake",
+      "name": "Parker Canyon Lake",
+      "lat": 31.42438,
+      "lng": -110.44873,
+      "kind": "water",
+      "note": "Passage 1 says water is at Parker Canyon Lake and the store is seasonal. This pin is the marina the Association mapped. Treat the lake. Flow is not checked, and a source can be seasonal.",
+      "mile": 10
+    },
+    {
+      "id": "w-01-171-windmill-with-solar-panels",
+      "name": "Windmill with solar panels",
+      "lat": 31.44437,
+      "lng": -110.41246,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 10
+    },
+    {
+      "id": "w-01-166-scotia-canyon",
+      "name": "Scotia Canyon",
+      "lat": 31.44555,
+      "lng": -110.40589,
+      "kind": "water",
+      "note": "The Association maps this as Pools on passage 1. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 10
+    },
+    {
+      "id": "w-02-022-parker-canyon-creek",
+      "name": "Parker Canyon Creek",
+      "lat": 31.41965,
+      "lng": -110.47386,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 2. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 11
+    },
+    {
+      "id": "w-02-036-trap-tank",
+      "name": "Trap tank",
+      "lat": 31.43327,
+      "lng": -110.47784,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 2. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 12
+    },
+    {
+      "id": "w-02-095-middle-canyon-tank",
+      "name": "Middle Canyon Tank",
+      "lat": 31.48356,
+      "lng": -110.52902,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 2. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 21
+    },
+    {
+      "id": "w-02-096-middle-canyon",
+      "name": "Middle Canyon",
+      "lat": 31.48482,
+      "lng": -110.52836,
+      "kind": "water",
+      "note": "The Association maps this as pools on passage 2. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 21
+    },
+    {
+      "id": "w-03-000-flower-tank",
+      "name": "Flower Tank",
+      "lat": 31.50594,
+      "lng": -110.55944,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 25
+    },
+    {
+      "id": "w-03-000b-canelo-pass-cache-box",
+      "name": "Canelo Pass cache box",
+      "lat": 31.51288,
+      "lng": -110.55828,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 3. A cache can be empty. It is not a flowing source.",
+      "mile": 26
+    },
+    {
+      "id": "w-03-035-down-under-tank",
+      "name": "Down Under Tank",
+      "lat": 31.51921,
+      "lng": -110.59749,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 29
+    },
+    {
+      "id": "w-03-051-red-rock-canyon",
+      "name": "Red Rock Canyon",
+      "lat": 31.5211,
+      "lng": -110.61884,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 31
+    },
+    {
+      "id": "w-03-051-cott-tank-exclosure",
+      "name": "Cott Tank Exclosure",
+      "lat": 31.5213,
+      "lng": -110.61867,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 31
+    },
+    {
+      "id": "w-03-067-red-bank-well",
+      "name": "Red Bank Well",
+      "lat": 31.52436,
+      "lng": -110.64218,
+      "kind": "water",
+      "note": "The Association maps this as Well on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 32
+    },
+    {
+      "id": "w-03-074-gate-spring",
+      "name": "Gate Spring",
+      "lat": 31.53146,
+      "lng": -110.64963,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 33
+    },
+    {
+      "id": "w-03-101-holding-pasture-trick-tank",
+      "name": "Holding Pasture Trick Tank",
+      "lat": 31.55031,
+      "lng": -110.67539,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 37
+    },
+    {
+      "id": "w-03-111b-red-rock-well",
+      "name": "Red Rock Well",
+      "lat": 31.55752,
+      "lng": -110.6781,
+      "kind": "water",
+      "note": "The Association maps this as well on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 38
+    },
+    {
+      "id": "w-03-120-north-spring",
+      "name": "North Spring",
+      "lat": 31.56517,
+      "lng": -110.68762,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 40
+    },
+    {
+      "id": "w-03-150-spring-seep",
+      "name": "Spring/seep",
+      "lat": 31.58741,
+      "lng": -110.69793,
+      "kind": "water",
+      "note": "The Association maps this as seep on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 43
+    },
+    {
+      "id": "w-03-164-pools",
+      "name": "Pools",
+      "lat": 31.59787,
+      "lng": -110.70649,
+      "kind": "water",
+      "note": "The Association maps this as pools on passage 3. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 45
+    },
+    {
+      "id": "w-04-003b-casa-blanca-trailhead-cache-box",
+      "name": "Casa Blanca trailhead cache box",
+      "lat": 31.60096,
+      "lng": -110.72434,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 4. A cache can be empty. It is not a flowing source.",
+      "mile": 46
+    },
+    {
+      "id": "w-04-018-lower-little-casa-tank",
+      "name": "Lower Little Casa Tank",
+      "lat": 31.6063,
+      "lng": -110.7425,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 47
+    },
+    {
+      "id": "w-04-121-temporal-gulch-trailhead",
+      "name": "Temporal Gulch trailhead",
+      "lat": 31.60345,
+      "lng": -110.78838,
+      "kind": "water",
+      "note": "The Association maps this as Ponds on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 50
+    },
+    {
+      "id": "w-04-120-small-pools",
+      "name": "Small pools",
+      "lat": 31.60429,
+      "lng": -110.787,
+      "kind": "water",
+      "note": "The Association lists this on the water layer on passage 4. The layer does not name a source type. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 50
+    },
+    {
+      "id": "w-04-083-upper-little-casa-tank",
+      "name": "Upper Little Casa Tank",
+      "lat": 31.6304,
+      "lng": -110.77965,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 52
+    },
+    {
+      "id": "w-04-076-ccc-lakes",
+      "name": "CCC Lakes",
+      "lat": 31.64188,
+      "lng": -110.78619,
+      "kind": "water",
+      "note": "The Association maps this as lakes on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 54
+    },
+    {
+      "id": "w-04-089-west-fork-of-casa-blanca-canyon",
+      "name": "West fork of Casa Blanca Canyon",
+      "lat": 31.65058,
+      "lng": -110.77945,
+      "kind": "water",
+      "note": "The Association lists this on the water layer on passage 4. The layer does not name a source type. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 55
+    },
+    {
+      "id": "w-04-130-green-dam",
+      "name": "Green Dam",
+      "lat": 31.65718,
+      "lng": -110.76581,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 55
+    },
+    {
+      "id": "w-04-114-bathtub-water",
+      "name": "Bathtub water",
+      "lat": 31.66225,
+      "lng": -110.78005,
+      "kind": "water",
+      "note": "The Association lists this on the water layer on passage 4. The layer does not name a source type. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 56
+    },
+    {
+      "id": "w-04-119-dammed-cow-tank",
+      "name": "Dammed cow tank",
+      "lat": 31.66688,
+      "lng": -110.77025,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 56
+    },
+    {
+      "id": "w-04-150-el-pilar-tank",
+      "name": "El Pilar Tank",
+      "lat": 31.68173,
+      "lng": -110.76904,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 56
+    },
+    {
+      "id": "w-04-233-hog-tank",
+      "name": "Hog Tank",
+      "lat": 31.69804,
+      "lng": -110.76381,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 56
+    },
+    {
+      "id": "w-04-187-tunnel-spring",
+      "name": "Tunnel Spring",
+      "lat": 31.70204,
+      "lng": -110.79278,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 4. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 57
+    },
+    {
+      "id": "w-05-000-cave-creek",
+      "name": "Cave Creek",
+      "lat": 31.71904,
+      "lng": -110.75662,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 5. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 59
+    },
+    {
+      "id": "w-05-002b-apache-springs-trailhead-cache-box",
+      "name": "Apache Springs trailhead cache box",
+      "lat": 31.72015,
+      "lng": -110.75413,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 5. A cache can be empty. It is not a flowing source.",
+      "mile": 59
+    },
+    {
+      "id": "w-05-037-kentucky-camp",
+      "name": "Kentucky Camp",
+      "lat": 31.74414,
+      "lng": -110.74178,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 5. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 62
+    },
+    {
+      "id": "w-05-070-stock-pond",
+      "name": "Stock pond (passage 5)",
+      "lat": 31.76332,
+      "lng": -110.77714,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 5. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 65
+    },
+    {
+      "id": "w-05-099-bowman-spring",
+      "name": "Bowman Spring",
+      "lat": 31.78451,
+      "lng": -110.76316,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 5. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 68
+    },
+    {
+      "id": "w-05-111a-box-canyon-road-cache-box",
+      "name": "Box Canyon Road cache box",
+      "lat": 31.79224,
+      "lng": -110.7477,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 5. A cache can be empty. It is not a flowing source.",
+      "mile": 69
+    },
+    {
+      "id": "w-06-000-tank",
+      "name": "Tank (passage 6)",
+      "lat": 31.80979,
+      "lng": -110.7159,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 6. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 71
+    },
+    {
+      "id": "w-05-132-metal-cattle-trough",
+      "name": "Metal cattle trough",
+      "lat": 31.81022,
+      "lng": -110.73147,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 5. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 71
+    },
+    {
+      "id": "w-06-016-tank",
+      "name": "Tank (passage 6)",
+      "lat": 31.82755,
+      "lng": -110.72117,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 6. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 74
+    },
+    {
+      "id": "w-06-032b-helvetia-road-cache-box",
+      "name": "Helvetia Road cache box",
+      "lat": 31.84299,
+      "lng": -110.71819,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 6. A cache can be empty. It is not a flowing source.",
+      "mile": 76
+    },
+    {
+      "id": "w-07-002-twin-tanks",
+      "name": "Twin Tanks",
+      "lat": 31.91105,
+      "lng": -110.6678,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 7. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 85
+    },
+    {
+      "id": "w-06-114-the-lake",
+      "name": "The Lake (passage 6)",
+      "lat": 31.91168,
+      "lng": -110.69105,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 6. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 85
+    },
+    {
+      "id": "w-07-066b-sahuarita-road-cache-box",
+      "name": "Sahuarita Road cache box",
+      "lat": 31.96267,
+      "lng": -110.67303,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 7. A cache can be empty. It is not a flowing source.",
+      "mile": 92
+    },
+    {
+      "id": "w-07-074-duck-tank",
+      "name": "Duck Tank",
+      "lat": 31.9731,
+      "lng": -110.67044,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 7. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 93
+    },
+    {
+      "id": "w-08-000b-gabe-zimmerman-trailhead-cache-box",
+      "name": "Gabe Zimmerman trailhead cache box",
+      "lat": 32.01374,
+      "lng": -110.64743,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 8. A cache can be empty. It is not a flowing source.",
+      "mile": 99
+    },
+    {
+      "id": "w-08-004-cienega-creek",
+      "name": "Cienega Creek",
+      "lat": 32.018,
+      "lng": -110.64293,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 8. Treat it. Passage 8 says a permit is required in Cienega Creek Natural Preserve if you leave the trail. On the trail, a permit is not required. Flow is not checked, and a source can be seasonal.",
+      "mile": 99
+    },
+    {
+      "id": "w-08-046-la-posta-quemada-ranch-bathrooms",
+      "name": "La Posta Quemada Ranch bathrooms",
+      "lat": 32.05068,
+      "lng": -110.63707,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 8. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 104
+    },
+    {
+      "id": "w-08-071-la-sevilla-picnic-area-stone-ramada",
+      "name": "La Sevilla Picnic Area stone ramada",
+      "lat": 32.06429,
+      "lng": -110.62221,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 8. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 106
+    },
+    {
+      "id": "w-08-137-rincon-creek",
+      "name": "Rincon Creek",
+      "lat": 32.12823,
+      "lng": -110.64285,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 8. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 114
+    },
+    {
+      "id": "w-09-022-drainage",
+      "name": "Drainage",
+      "lat": 32.14661,
+      "lng": -110.6467,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 117
+    },
+    {
+      "id": "w-09-027-creek-wilderness-boundary",
+      "name": "Creek/wilderness boundary",
+      "lat": 32.14785,
+      "lng": -110.6406,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 117
+    },
+    {
+      "id": "w-09-088-grass-shack-spring",
+      "name": "Grass Shack spring",
+      "lat": 32.18439,
+      "lng": -110.59244,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 122
+    },
+    {
+      "id": "w-09-128-chimenea-creek",
+      "name": "Chimenea Creek",
+      "lat": 32.20294,
+      "lng": -110.55476,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 124
+    },
+    {
+      "id": "w-09-132-manning-camp-c",
+      "name": "Manning Camp C",
+      "lat": 32.20743,
+      "lng": -110.55483,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 125
+    },
+    {
+      "id": "w-09-156-italian-spring",
+      "name": "Italian Spring",
+      "lat": 32.22907,
+      "lng": -110.53589,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 128
+    },
+    {
+      "id": "w-09-193-tanque-verde-canyon",
+      "name": "Tanque Verde Canyon",
+      "lat": 32.25843,
+      "lng": -110.54728,
+      "kind": "water",
+      "note": "The Association maps this as Creek/Pools on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 132
+    },
+    {
+      "id": "w-09-224-italian-trap-tank",
+      "name": "Italian Trap Tank",
+      "lat": 32.28797,
+      "lng": -110.57422,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 9. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 136
+    },
+    {
+      "id": "w-10-002-redington-road-azt-rainwater-collector",
+      "name": "Redington Road AZT Rainwater Collector",
+      "lat": 32.30845,
+      "lng": -110.57477,
+      "kind": "water",
+      "note": "The Association maps this rainwater collector on passage 10. It is at Redington Road. Filter it. The tank can be low. Flow is not checked.",
+      "mile": 139
+    },
+    {
+      "id": "w-10-044-the-lake",
+      "name": "The Lake (passage 10)",
+      "lat": 32.32177,
+      "lng": -110.62179,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 10. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 140
+    },
+    {
+      "id": "w-10-064-agua-caliente-wash",
+      "name": "Agua Caliente Wash",
+      "lat": 32.32188,
+      "lng": -110.64803,
+      "kind": "water",
+      "note": "The Association maps this as Small Creek on passage 10. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 140
+    },
+    {
+      "id": "w-10-083-west-spring",
+      "name": "West Spring",
+      "lat": 32.33061,
+      "lng": -110.67406,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 10. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 142
+    },
+    {
+      "id": "w-10-105-molino-basin-cache-box",
+      "name": "Molino Basin cache box",
+      "lat": 32.33792,
+      "lng": -110.68988,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 10. A cache can be empty. It is not a flowing source.",
+      "mile": 143
+    },
+    {
+      "id": "w-11-022-sycamore-reservoir",
+      "name": "Sycamore Reservoir",
+      "lat": 32.34933,
+      "lng": -110.74623,
+      "kind": "water",
+      "note": "The Association maps this as Reservoir on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 144
+    },
+    {
+      "id": "w-11-032-sycamore-canyon",
+      "name": "Sycamore Canyon",
+      "lat": 32.35921,
+      "lng": -110.75597,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 146
+    },
+    {
+      "id": "w-11-053-sabino-canyon",
+      "name": "Sabino Canyon",
+      "lat": 32.36572,
+      "lng": -110.7735,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 146
+    },
+    {
+      "id": "w-11-068-hutch-s-pool",
+      "name": "Hutch's Pool",
+      "lat": 32.37473,
+      "lng": -110.79223,
+      "kind": "water",
+      "note": "The Association maps this as Big Pools on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 148
+    },
+    {
+      "id": "w-11a-057-pool-after-campground",
+      "name": "Pool after campground",
+      "lat": 32.3786,
+      "lng": -110.68243,
+      "kind": "water",
+      "note": "The Association maps this as Pool on passage 11A. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 148
+    },
+    {
+      "id": "w-11-109-paradise-visitors-center",
+      "name": "Paradise Visitors Center",
+      "lat": 32.40953,
+      "lng": -110.71318,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 153
+    },
+    {
+      "id": "w-11-118-romero-canyon",
+      "name": "Romero Canyon",
+      "lat": 32.39927,
+      "lng": -110.83027,
+      "kind": "water",
+      "note": "The Association lists this on the water layer on passage 11. The layer does not name a source type. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 154
+    },
+    {
+      "id": "w-11a-138-trail-junction-to-f-86",
+      "name": "Trail Junction to F-86",
+      "lat": 32.42572,
+      "lng": -110.71844,
+      "kind": "water",
+      "note": "The Association maps this as Small Wash on passage 11A. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 155
+    },
+    {
+      "id": "w-11a-139-novio-stream-before-falls",
+      "name": "Novio Stream before falls",
+      "lat": 32.42677,
+      "lng": -110.71934,
+      "kind": "water",
+      "note": "The Association maps this as Small Stream on passage 11A. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 155
+    },
+    {
+      "id": "w-11-149-lemmon-creek",
+      "name": "Lemmon Creek",
+      "lat": 32.41691,
+      "lng": -110.79817,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 11. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 156
+    },
+    {
+      "id": "w-12-077-rice-spring",
+      "name": "Rice Spring",
+      "lat": 32.52041,
+      "lng": -110.74643,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 12. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 168
+    },
+    {
+      "id": "w-12-118-water-trough-at-road-junction",
+      "name": "Water trough at road junction",
+      "lat": 32.56944,
+      "lng": -110.75391,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 12. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 175
+    },
+    {
+      "id": "w-12-135-high-jinks-ranch",
+      "name": "High Jinks Ranch",
+      "lat": 32.57153,
+      "lng": -110.73841,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 12. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 175
+    },
+    {
+      "id": "w-13-040-kannally-ranch",
+      "name": "Kannally Ranch",
+      "lat": 32.6096,
+      "lng": -110.73335,
+      "kind": "water",
+      "note": "The Association maps this state park on passage 13. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 180
+    },
+    {
+      "id": "w-14-000b-tiger-mine-road-cache-box",
+      "name": "Tiger Mine Road cache box",
+      "lat": 32.65093,
+      "lng": -110.73133,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 14. A cache can be empty. It is not a flowing source.",
+      "mile": 185
+    },
+    {
+      "id": "w-14-056-windmill",
+      "name": "Windmill (passage 14)",
+      "lat": 32.68949,
+      "lng": -110.75056,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 191
+    },
+    {
+      "id": "w-14-073-corner-tank",
+      "name": "Corner Tank",
+      "lat": 32.71318,
+      "lng": -110.76242,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 194
+    },
+    {
+      "id": "w-14-121-mountain-view-tank",
+      "name": "Mountain View Tank",
+      "lat": 32.76304,
+      "lng": -110.76259,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 201
+    },
+    {
+      "id": "w-14-166-cowhead-tank",
+      "name": "Cowhead Tank",
+      "lat": 32.8027,
+      "lng": -110.78709,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 206
+    },
+    {
+      "id": "w-14-193-beehive-well",
+      "name": "Beehive Well",
+      "lat": 32.82336,
+      "lng": -110.80723,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 210
+    },
+    {
+      "id": "w-14-218-antelope-tank",
+      "name": "Antelope Tank",
+      "lat": 32.83839,
+      "lng": -110.83326,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 14. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 212
+    },
+    {
+      "id": "w-15-001-freeman-road-rainwater-collector",
+      "name": "Freeman Road rainwater collector",
+      "lat": 32.87158,
+      "lng": -110.88358,
+      "kind": "water",
+      "note": "The Association maps this rainwater collector on passage 15. The layer note says it is 150 feet north of Freeman Road trailhead. Filter it. The tank can be low. Flow is not checked.",
+      "mile": 218
+    },
+    {
+      "id": "w-15-066-dirt-stock-tank",
+      "name": "Dirt stock tank",
+      "lat": 32.91366,
+      "lng": -110.96446,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 226
+    },
+    {
+      "id": "w-15-105-ripsey-ranch-ruins-corral",
+      "name": "Ripsey Ranch ruins corral",
+      "lat": 32.95679,
+      "lng": -110.97618,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 232
+    },
+    {
+      "id": "w-15-119-wildlife-tank",
+      "name": "Wildlife tank (passage 15)",
+      "lat": 32.96984,
+      "lng": -110.97397,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 233
+    },
+    {
+      "id": "w-15-137-stock-tank",
+      "name": "Stock tank (passage 15)",
+      "lat": 32.98309,
+      "lng": -110.98669,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 235
+    },
+    {
+      "id": "w-15-171-new-stock-tank-30yds-s",
+      "name": "new stock tank 30yds S",
+      "lat": 33.01348,
+      "lng": -110.99253,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 239
+    },
+    {
+      "id": "w-15-175-plastic-tank-up-jeep-road-to-w-1mne",
+      "name": "plastic tank up jeep road to W; ~.1mNE",
+      "lat": 33.01758,
+      "lng": -110.99036,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 240
+    },
+    {
+      "id": "w-15-182-ripsey-wash-spring",
+      "name": "Ripsey Wash Spring",
+      "lat": 33.02395,
+      "lng": -110.98219,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 241
+    },
+    {
+      "id": "w-15-261-florence-kelvin-road-cache-box",
+      "name": "Florence-Kelvin Road cache box",
+      "lat": 33.08885,
+      "lng": -110.99009,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 15. A cache can be empty. It is not a flowing source.",
+      "mile": 249
+    },
+    {
+      "id": "w-15-282-gila-river",
+      "name": "Gila River (passage 15)",
+      "lat": 33.10284,
+      "lng": -110.97457,
+      "kind": "water",
+      "note": "The Association maps this as River on passage 15. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 251
+    },
+    {
+      "id": "w-16-002-mineral-creek",
+      "name": "Mineral Creek",
+      "lat": 33.10485,
+      "lng": -110.97469,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 251
+    },
+    {
+      "id": "w-16-001-pinal-county-maintenance-yard",
+      "name": "Pinal County Maintenance Yard",
+      "lat": 33.1056,
+      "lng": -110.97396,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 251
+    },
+    {
+      "id": "w-16-006-kelvin-trailhead",
+      "name": "Kelvin trailhead",
+      "lat": 33.10643,
+      "lng": -110.97897,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 16. A cache can be empty. It is not a flowing source.",
+      "mile": 251
+    },
+    {
+      "id": "w-16-001-wilson-rv-court",
+      "name": "Wilson RV Court",
+      "lat": 33.11003,
+      "lng": -110.974,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 252
+    },
+    {
+      "id": "w-16-065-gila-river",
+      "name": "Gila River (passage 16)",
+      "lat": 33.11293,
+      "lng": -111.02654,
+      "kind": "water",
+      "note": "The Association maps this stream on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 253
+    },
+    {
+      "id": "w-16-132-gila-river-access-down-path",
+      "name": "Gila River Access down path",
+      "lat": 33.10831,
+      "lng": -111.10812,
+      "kind": "water",
+      "note": "The Association maps this as River on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 255
+    },
+    {
+      "id": "w-16-162-gila-river-access",
+      "name": "Gila River Access",
+      "lat": 33.11155,
+      "lng": -111.14536,
+      "kind": "water",
+      "note": "The Association maps this as River on passage 16. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 256
+    },
+    {
+      "id": "w-16-257-ajax-road-rainwater-collector",
+      "name": "Ajax Road rainwater collector",
+      "lat": 33.17955,
+      "lng": -111.13619,
+      "kind": "water",
+      "note": "The Association maps this rainwater collector on passage 16. The Association installed it between the Gila River and the windmill near Picketpost Trailhead. Filter it. The tank can be low. Flow is not checked.",
+      "mile": 265
+    },
+    {
+      "id": "w-17-010-seep-stock-pond",
+      "name": "Seep stock pond",
+      "lat": 33.18945,
+      "lng": -111.13572,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 17. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 266
+    },
+    {
+      "id": "w-17-087-small-flow-in-wash",
+      "name": "Small flow in wash",
+      "lat": 33.24693,
+      "lng": -111.16242,
+      "kind": "water",
+      "note": "The Association maps this as wash on passage 17. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 275
+    },
+    {
+      "id": "w-18-006-picket-post-windmill",
+      "name": "Picket Post windmill",
+      "lat": 33.27117,
+      "lng": -111.1842,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 18. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 278
+    },
+    {
+      "id": "w-18-001-picketpost-trailhead-cache-box",
+      "name": "Picketpost trailhead cache box",
+      "lat": 33.27314,
+      "lng": -111.17763,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 18. A cache can be empty. It is not a flowing source.",
+      "mile": 278
+    },
+    {
+      "id": "w-18-006-arboretum",
+      "name": "Arboretum",
+      "lat": 33.28012,
+      "lng": -111.15928,
+      "kind": "water",
+      "note": "The Association lists this on the water layer on passage 18. The layer does not name a source type. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 279
+    },
+    {
+      "id": "w-18-059-whitford-canyon-for-1-0-miles",
+      "name": "Whitford Canyon for 1.0 miles",
+      "lat": 33.32482,
+      "lng": -111.14881,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 18. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 285
+    },
+    {
+      "id": "w-18-083-windmill",
+      "name": "Windmill (passage 18)",
+      "lat": 33.34174,
+      "lng": -111.13297,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 18. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 286
+    },
+    {
+      "id": "w-18-118a-mud-spring-trough-c",
+      "name": "Mud Spring Trough C",
+      "lat": 33.37123,
+      "lng": -111.14134,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 18. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 290
+    },
+    {
+      "id": "w-18-119-reavis-trail-canyon-for-1-0-miles",
+      "name": "Reavis Trail Canyon for 1.0 miles",
+      "lat": 33.37245,
+      "lng": -111.14135,
+      "kind": "water",
+      "note": "The Association maps this as Sporadic Seeps on passage 18. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 291
+    },
+    {
+      "id": "w-19-000-reavis-trough-trailhead-t4",
+      "name": "Reavis Trough Trailhead T4",
+      "lat": 33.42218,
+      "lng": -111.1733,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 298
+    },
+    {
+      "id": "w-19-001-rogers-spring",
+      "name": "Rogers Spring",
+      "lat": 33.42691,
+      "lng": -111.1714,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 299
+    },
+    {
+      "id": "w-19-037-reavis-saddle-spring",
+      "name": "Reavis Saddle Spring",
+      "lat": 33.45597,
+      "lng": -111.17312,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 304
+    },
+    {
+      "id": "w-19-061-reavis-creek",
+      "name": "Reavis Creek (passage 19)",
+      "lat": 33.48196,
+      "lng": -111.15465,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 307
+    },
+    {
+      "id": "w-19-069-reavis-ranch",
+      "name": "Reavis Ranch",
+      "lat": 33.49131,
+      "lng": -111.15566,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 308
+    },
+    {
+      "id": "w-19-073-reavis-creek",
+      "name": "Reavis Creek (passage 19)",
+      "lat": 33.49623,
+      "lng": -111.15571,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 309
+    },
+    {
+      "id": "w-19-098-pine-creek",
+      "name": "Pine Creek (passage 19)",
+      "lat": 33.51169,
+      "lng": -111.1293,
+      "kind": "water",
+      "note": "The Association maps this as Creek/Pool on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 310
+    },
+    {
+      "id": "w-19-111-walnut-spring",
+      "name": "Walnut Spring",
+      "lat": 33.52482,
+      "lng": -111.13173,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 311
+    },
+    {
+      "id": "w-19-193-stock-pond",
+      "name": "Stock pond (passage 19)",
+      "lat": 33.59753,
+      "lng": -111.11853,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 320
+    },
+    {
+      "id": "w-19-211-cottonwood-spring",
+      "name": "Cottonwood Spring",
+      "lat": 33.61725,
+      "lng": -111.1221,
+      "kind": "water",
+      "note": "The Association maps this as Spring/Creek on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 323
+    },
+    {
+      "id": "w-19-231-join-fr-341",
+      "name": "Join FR 341",
+      "lat": 33.6365,
+      "lng": -111.14047,
+      "kind": "water",
+      "note": "The Association maps this as Metal Tanks on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 326
+    },
+    {
+      "id": "w-19-249-cottonwood-creek",
+      "name": "Cottonwood Creek",
+      "lat": 33.65566,
+      "lng": -111.13387,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 328
+    },
+    {
+      "id": "w-19-270-tank-on-trail",
+      "name": "Tank on trail",
+      "lat": 33.6642,
+      "lng": -111.14536,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 330
+    },
+    {
+      "id": "w-19-261-roosevelt-marina",
+      "name": "Roosevelt Marina",
+      "lat": 33.66928,
+      "lng": -111.13513,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 330
+    },
+    {
+      "id": "w-19-261-roosevelt-visitor-s-center",
+      "name": "Roosevelt Visitor's Center",
+      "lat": 33.67075,
+      "lng": -111.13296,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 19. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 330
+    },
+    {
+      "id": "w-20-090-granite-spring",
+      "name": "Granite Spring",
+      "lat": 33.65542,
+      "lng": -111.27042,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 333
+    },
+    {
+      "id": "w-20-074-buckhorn-creek",
+      "name": "Buckhorn Creek",
+      "lat": 33.66466,
+      "lng": -111.25816,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 334
+    },
+    {
+      "id": "w-20-060-mills-ridge-trailhead-cache-box",
+      "name": "Mills Ridge trailhead cache box",
+      "lat": 33.67196,
+      "lng": -111.24124,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 20. A cache can be empty. It is not a flowing source.",
+      "mile": 334
+    },
+    {
+      "id": "w-20-167-shake-spring",
+      "name": "Shake Spring",
+      "lat": 33.70099,
+      "lng": -111.32021,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 341
+    },
+    {
+      "id": "w-20-175-bear-spring",
+      "name": "Bear Spring (passage 20)",
+      "lat": 33.70223,
+      "lng": -111.33131,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 341
+    },
+    {
+      "id": "w-20-185-pigeon-spring-0-05mn",
+      "name": "Pigeon Spring 0.05mN",
+      "lat": 33.7128,
+      "lng": -111.33486,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 343
+    },
+    {
+      "id": "w-21-086-little-pine-flat-400ft-w",
+      "name": "Little Pine Flat 400ft W",
+      "lat": 33.78819,
+      "lng": -111.38795,
+      "kind": "water",
+      "note": "The Association maps this as Small Flows/ tub on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 354
+    },
+    {
+      "id": "w-21-107-circle-m-spring",
+      "name": "Circle M Spring",
+      "lat": 33.80735,
+      "lng": -111.38223,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 356
+    },
+    {
+      "id": "w-21-123-boulder-creek-for-1-0-miles",
+      "name": "Boulder Creek for 1.0 miles",
+      "lat": 33.8186,
+      "lng": -111.39663,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 358
+    },
+    {
+      "id": "w-21-131-boulder-pools",
+      "name": "Boulder Pools",
+      "lat": 33.82794,
+      "lng": -111.40249,
+      "kind": "water",
+      "note": "The Association maps this as Pools on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 360
+    },
+    {
+      "id": "w-21-133-boulder-creek",
+      "name": "Boulder Creek",
+      "lat": 33.82894,
+      "lng": -111.40646,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 360
+    },
+    {
+      "id": "w-21-150-stock-tank",
+      "name": "Stock tank (passage 21)",
+      "lat": 33.83284,
+      "lng": -111.42417,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 361
+    },
+    {
+      "id": "w-21-150-boulder-creek-pond",
+      "name": "Boulder Creek & pond",
+      "lat": 33.83386,
+      "lng": -111.42592,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 361
+    },
+    {
+      "id": "w-21-175-sycamore-creek",
+      "name": "Sycamore Creek",
+      "lat": 33.85219,
+      "lng": -111.45276,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 21. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 365
+    },
+    {
+      "id": "w-22-028-rock-spring",
+      "name": "Rock Spring",
+      "lat": 33.88533,
+      "lng": -111.48544,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 370
+    },
+    {
+      "id": "w-22-040-stock-pond",
+      "name": "Stock pond (passage 22)",
+      "lat": 33.89809,
+      "lng": -111.49379,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 372
+    },
+    {
+      "id": "w-22-050-wash",
+      "name": "Wash (passage 22)",
+      "lat": 33.91009,
+      "lng": -111.49536,
+      "kind": "water",
+      "note": "The Association maps this as Pools on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 373
+    },
+    {
+      "id": "w-22-060-creek",
+      "name": "Creek (passage 22)",
+      "lat": 33.91974,
+      "lng": -111.4971,
+      "kind": "water",
+      "note": "The Association maps this as Creek/Pools on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 375
+    },
+    {
+      "id": "w-22-120-mcfarland-canyon-for-5m-c",
+      "name": "McFarland Canyon for .5m C",
+      "lat": 33.96902,
+      "lng": -111.50811,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 381
+    },
+    {
+      "id": "w-22-141-wash",
+      "name": "Wash (passage 22)",
+      "lat": 33.97358,
+      "lng": -111.48304,
+      "kind": "water",
+      "note": "The Association maps this as wash on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 381
+    },
+    {
+      "id": "w-22-127-wash",
+      "name": "Wash (passage 22)",
+      "lat": 33.97341,
+      "lng": -111.499,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 382
+    },
+    {
+      "id": "w-22-157-thicket-spring",
+      "name": "Thicket Spring",
+      "lat": 33.99235,
+      "lng": -111.48451,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 22. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 384
+    },
+    {
+      "id": "w-20-083-bear-spring",
+      "name": "Bear Spring (passage 20)",
+      "lat": 34.03787,
+      "lng": -111.47654,
+      "kind": "water",
+      "note": "The Association maps this as Spring Box on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 389
+    },
+    {
+      "id": "w-23-103-windsor-seep",
+      "name": "Windsor Seep",
+      "lat": 34.05839,
+      "lng": -111.46863,
+      "kind": "water",
+      "note": "The Association maps this as Seep/Pools on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 392
+    },
+    {
+      "id": "w-23-144-chilson-spring",
+      "name": "Chilson Spring",
+      "lat": 34.0857,
+      "lng": -111.49068,
+      "kind": "water",
+      "note": "The Association maps this as Spring Box on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 396
+    },
+    {
+      "id": "w-23-168-horse-camp-seep",
+      "name": "Horse Camp Seep",
+      "lat": 34.11288,
+      "lng": -111.49219,
+      "kind": "water",
+      "note": "The Association maps this as Seep/Pot Holes on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 400
+    },
+    {
+      "id": "w-23-176-hopi-spring",
+      "name": "Hopi Spring",
+      "lat": 34.12118,
+      "lng": -111.48583,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 400
+    },
+    {
+      "id": "w-23-210-wet-bottom-creek",
+      "name": "Wet Bottom Creek",
+      "lat": 34.14743,
+      "lng": -111.49974,
+      "kind": "water",
+      "note": "The Association maps this as Creek/Pools on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 404
+    },
+    {
+      "id": "w-23-223-wash",
+      "name": "Wash (passage 23)",
+      "lat": 34.15809,
+      "lng": -111.51348,
+      "kind": "water",
+      "note": "The Association maps this as Pools & Creek on passage 23. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 406
+    },
+    {
+      "id": "w-24-011-red-hills-trail-seeps-for-0-5-miles",
+      "name": "Red Hills Trail seeps for 0.5 miles",
+      "lat": 34.17855,
+      "lng": -111.51679,
+      "kind": "water",
+      "note": "The Association maps this as Pools & Creek on passage 24. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 409
+    },
+    {
+      "id": "w-24-104-lf-ranch",
+      "name": "LF Ranch",
+      "lat": 34.22579,
+      "lng": -111.51206,
+      "kind": "water",
+      "note": "The Association maps water at this ranch on passage 24. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 417
+    },
+    {
+      "id": "w-25-000-verde-river-rock-creek",
+      "name": "Verde River/Rock Creek",
+      "lat": 34.22947,
+      "lng": -111.51316,
+      "kind": "water",
+      "note": "The Association maps this as River/Creek on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 417
+    },
+    {
+      "id": "w-25-005-polk-spring",
+      "name": "Polk Spring",
+      "lat": 34.23508,
+      "lng": -111.5096,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 417
+    },
+    {
+      "id": "w-25-036-spring",
+      "name": "Spring",
+      "lat": 34.27208,
+      "lng": -111.51338,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 422
+    },
+    {
+      "id": "w-25-076-rock-creek",
+      "name": "Rock Creek",
+      "lat": 34.30481,
+      "lng": -111.52552,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 426
+    },
+    {
+      "id": "w-25-150-east-tank",
+      "name": "East Tank",
+      "lat": 34.33402,
+      "lng": -111.48731,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 429
+    },
+    {
+      "id": "w-25-133-bee-tree-tank",
+      "name": "Bee Tree Tank",
+      "lat": 34.33433,
+      "lng": -111.50227,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 429
+    },
+    {
+      "id": "w-25-162-ridge-tank",
+      "name": "Ridge Tank",
+      "lat": 34.34325,
+      "lng": -111.4722,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 429
+    },
+    {
+      "id": "w-25-169-oak-spring",
+      "name": "Oak Spring",
+      "lat": 34.35033,
+      "lng": -111.47316,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 430
+    },
+    {
+      "id": "w-26-046-red-rock-spring",
+      "name": "Red Rock Spring",
+      "lat": 34.37122,
+      "lng": -111.40171,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 430
+    },
+    {
+      "id": "w-26-059-pine-spring",
+      "name": "Pine Spring (passage 26)",
+      "lat": 34.37854,
+      "lng": -111.38971,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 431
+    },
+    {
+      "id": "w-25-190-bradshaw-tank",
+      "name": "Bradshaw Tank",
+      "lat": 34.36803,
+      "lng": -111.45721,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 432
+    },
+    {
+      "id": "w-25-194-pine-creek",
+      "name": "Pine Creek (passage 25)",
+      "lat": 34.37035,
+      "lng": -111.45216,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 25. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 432
+    },
+    {
+      "id": "w-25-206b-pine-trailhead-cache-box",
+      "name": "Pine trailhead cache box",
+      "lat": 34.37331,
+      "lng": -111.44323,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 25. A cache can be empty. It is not a flowing source.",
+      "mile": 432
+    },
+    {
+      "id": "w-26-169-chase-creek",
+      "name": "Chase Creek",
+      "lat": 34.41987,
+      "lng": -111.30142,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 432
+    },
+    {
+      "id": "w-26-216-east-verde-river",
+      "name": "East Verde River",
+      "lat": 34.43135,
+      "lng": -111.25953,
+      "kind": "water",
+      "note": "The Association maps this as River on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 432
+    },
+    {
+      "id": "w-26-096-webber-creek-t2",
+      "name": "Webber Creek T2",
+      "lat": 34.40075,
+      "lng": -111.36568,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 433
+    },
+    {
+      "id": "w-26-136-bray-creek",
+      "name": "Bray Creek",
+      "lat": 34.41489,
+      "lng": -111.33326,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 433
+    },
+    {
+      "id": "w-26-153-n-sycamore-creek",
+      "name": "N Sycamore Creek",
+      "lat": 34.41736,
+      "lng": -111.31791,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 433
+    },
+    {
+      "id": "w-26-181-creek",
+      "name": "Creek (passage 26)",
+      "lat": 34.42389,
+      "lng": -111.29102,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 433
+    },
+    {
+      "id": "w-26-121-bear-spring",
+      "name": "Bear Spring (passage 26)",
+      "lat": 34.41383,
+      "lng": -111.349,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 26. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 434
+    },
+    {
+      "id": "w-27-015-general-springs-canyon",
+      "name": "General Springs Canyon",
+      "lat": 34.46853,
+      "lng": -111.2472,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 27. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 437
+    },
+    {
+      "id": "w-27-077-stock-tank",
+      "name": "Stock tank (passage 27)",
+      "lat": 34.53946,
+      "lng": -111.23534,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 27. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 445
+    },
+    {
+      "id": "w-27-087-east-clear-creek",
+      "name": "East Clear Creek",
+      "lat": 34.5514,
+      "lng": -111.23572,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 27. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 447
+    },
+    {
+      "id": "w-27-104-rock-crossing-campground",
+      "name": "Rock Crossing Campground",
+      "lat": 34.56191,
+      "lng": -111.21944,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 27. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 447
+    },
+    {
+      "id": "w-27-140-blue-ridge-and-moqui-campground",
+      "name": "Blue Ridge and Moqui campground",
+      "lat": 34.59158,
+      "lng": -111.20078,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 27. Treat it. The layer says the faucet is open mid May through September. Flow is not checked, and a source can be seasonal.",
+      "mile": 450
+    },
+    {
+      "id": "w-27-145-elk-tank",
+      "name": "Elk Tank",
+      "lat": 34.59916,
+      "lng": -111.1964,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 27. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 451
+    },
+    {
+      "id": "w-27-153a-blue-ridge-trailhead-cache-box",
+      "name": "Blue Ridge trailhead cache box",
+      "lat": 34.60622,
+      "lng": -111.20019,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 27. A cache can be empty. It is not a flowing source.",
+      "mile": 452
+    },
+    {
+      "id": "w-28-000-blue-ridge-ranger-station",
+      "name": "Blue Ridge Ranger Station",
+      "lat": 34.60986,
+      "lng": -111.18757,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 452
+    },
+    {
+      "id": "w-28-006-hay-meadow-tank",
+      "name": "Hay Meadow Tank",
+      "lat": 34.61287,
+      "lng": -111.2037,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 453
+    },
+    {
+      "id": "w-28-065-waldroup-tank",
+      "name": "Waldroup Tank",
+      "lat": 34.6598,
+      "lng": -111.2582,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 461
+    },
+    {
+      "id": "w-28-068-sheepherders-tank",
+      "name": "Sheepherders Tank",
+      "lat": 34.66312,
+      "lng": -111.27255,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 462
+    },
+    {
+      "id": "w-28-076-homestead-tank",
+      "name": "Homestead Tank",
+      "lat": 34.67365,
+      "lng": -111.26587,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 463
+    },
+    {
+      "id": "w-28-100-foot-in-tree-tank",
+      "name": "Foot In Tree Tank",
+      "lat": 34.69405,
+      "lng": -111.28631,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 467
+    },
+    {
+      "id": "w-28-118-gonzales-tank",
+      "name": "Gonzales Tank",
+      "lat": 34.71461,
+      "lng": -111.29757,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 470
+    },
+    {
+      "id": "w-28-138-dave-s-tank",
+      "name": "Dave's Tank",
+      "lat": 34.74059,
+      "lng": -111.28624,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 473
+    },
+    {
+      "id": "w-28-173-wild-horse-tank",
+      "name": "Wild Horse Tank",
+      "lat": 34.76047,
+      "lng": -111.32527,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 477
+    },
+    {
+      "id": "w-28-198-pine-spring",
+      "name": "Pine Spring (passage 28)",
+      "lat": 34.7744,
+      "lng": -111.3521,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 479
+    },
+    {
+      "id": "w-28-205-bargaman-park-tank",
+      "name": "Bargaman Park Tank",
+      "lat": 34.77296,
+      "lng": -111.36862,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 480
+    },
+    {
+      "id": "w-28-253-shuffs-tank",
+      "name": "Shuffs Tank",
+      "lat": 34.77454,
+      "lng": -111.42041,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 482
+    },
+    {
+      "id": "w-28-268-maxie-tank",
+      "name": "Maxie Tank",
+      "lat": 34.79384,
+      "lng": -111.41715,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 28. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 484
+    },
+    {
+      "id": "w-29-008-allan-lake-tank",
+      "name": "Allan Lake Tank",
+      "lat": 34.82749,
+      "lng": -111.43919,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 490
+    },
+    {
+      "id": "w-29-013-van-deren-spring",
+      "name": "Van Deren Spring",
+      "lat": 34.83561,
+      "lng": -111.44578,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 491
+    },
+    {
+      "id": "w-29-052-spring-tank",
+      "name": "Spring/tank",
+      "lat": 34.88167,
+      "lng": -111.45563,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 497
+    },
+    {
+      "id": "w-29-075-navajo-spring",
+      "name": "Navajo Spring",
+      "lat": 34.89949,
+      "lng": -111.48018,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 500
+    },
+    {
+      "id": "w-29-120-double-springs-campground",
+      "name": "Double Springs Campground",
+      "lat": 34.94223,
+      "lng": -111.493,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 506
+    },
+    {
+      "id": "w-29-137-dairy-springs-campground",
+      "name": "Dairy Springs Campground",
+      "lat": 34.95554,
+      "lng": -111.48542,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 29. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 508
+    },
+    {
+      "id": "w-30-000-mayflower-spring",
+      "name": "Mayflower Spring",
+      "lat": 34.96589,
+      "lng": -111.48844,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 509
+    },
+    {
+      "id": "w-30-051-railroad-tank",
+      "name": "Railroad Tank",
+      "lat": 35.02619,
+      "lng": -111.47364,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 516
+    },
+    {
+      "id": "w-30-065-pine-grove-campground-may-columbus-day",
+      "name": "Pine Grove Campground May-Columbus Day",
+      "lat": 35.03035,
+      "lng": -111.46192,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 30. Treat it. The layer says it is open May through Columbus Day. Flow is not checked, and a source can be seasonal.",
+      "mile": 516
+    },
+    {
+      "id": "w-30-107-horse-lake",
+      "name": "Horse Lake",
+      "lat": 35.06551,
+      "lng": -111.46574,
+      "kind": "water",
+      "note": "The Association maps this as Lake on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 521
+    },
+    {
+      "id": "w-30-133-lakeview-campground-may-columbus-day",
+      "name": "Lakeview Campground May-Columbus Day",
+      "lat": 35.06653,
+      "lng": -111.49735,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 30. Treat it. The layer says it is open May through Columbus Day. Flow is not checked, and a source can be seasonal.",
+      "mile": 522
+    },
+    {
+      "id": "w-30-148-vail-lake",
+      "name": "Vail Lake",
+      "lat": 35.09,
+      "lng": -111.51244,
+      "kind": "water",
+      "note": "The Association maps this as Lake on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 526
+    },
+    {
+      "id": "w-30-165-prime-lake",
+      "name": "Prime Lake",
+      "lat": 35.09872,
+      "lng": -111.53103,
+      "kind": "water",
+      "note": "The Association maps this as Lake on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 528
+    },
+    {
+      "id": "w-31-000-marshall-lake-lower-tank",
+      "name": "Marshall Lake - Lower Tank",
+      "lat": 35.11947,
+      "lng": -111.53067,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 530
+    },
+    {
+      "id": "w-31-019-marshall-mesa-tank",
+      "name": "Marshall Mesa Tank",
+      "lat": 35.11974,
+      "lng": -111.56277,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 531
+    },
+    {
+      "id": "w-31-067-sandys-canyon-campground-may-columbus-day",
+      "name": "Sandys Canyon Campground May-Columbus Day",
+      "lat": 35.12475,
+      "lng": -111.59866,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 31. Treat it. The layer says it is open May through Columbus Day. Flow is not checked, and a source can be seasonal.",
+      "mile": 533
+    },
+    {
+      "id": "w-30-066-sandys-canyon",
+      "name": "Sandys Canyon",
+      "lat": 35.13737,
+      "lng": -111.59889,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 30. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 535
+    },
+    {
+      "id": "w-31-066-walnut-creek",
+      "name": "Walnut Creek",
+      "lat": 35.13738,
+      "lng": -111.59821,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 535
+    },
+    {
+      "id": "w-31-119-wildlife-tank",
+      "name": "Wildlife tank (passage 31)",
+      "lat": 35.15272,
+      "lng": -111.56678,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 536
+    },
+    {
+      "id": "w-31-187-walnut-canyon-national-monument",
+      "name": "Walnut Canyon National Monument",
+      "lat": 35.17183,
+      "lng": -111.50933,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 536
+    },
+    {
+      "id": "w-31-153-wildlife-tank",
+      "name": "Wildlife tank (passage 31)",
+      "lat": 35.16862,
+      "lng": -111.5413,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 31. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 537
+    },
+    {
+      "id": "w-33-068-buffalo-park-trailhead",
+      "name": "Buffalo Park trailhead",
+      "lat": 35.21798,
+      "lng": -111.63279,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 33. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 547
+    },
+    {
+      "id": "w-32-070-highway-89-convience-store",
+      "name": "Highway 89 convience store",
+      "lat": 35.2425,
+      "lng": -111.56749,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 32. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 547
+    },
+    {
+      "id": "w-32-116-little-elden-spring-by-cliff-through-fence-t3",
+      "name": "Little Elden Spring (by cliff through fence) T3",
+      "lat": 35.27693,
+      "lng": -111.57949,
+      "kind": "water",
+      "note": "The Association maps this as Spring on passage 32. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 551
+    },
+    {
+      "id": "w-20-122-little-elden-horse-camp",
+      "name": "Little Elden Horse camp",
+      "lat": 35.28031,
+      "lng": -111.58596,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 20. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 552
+    },
+    {
+      "id": "w-33-140-schultz-creek-for-1-5-miles",
+      "name": "Schultz Creek for 1.5 miles",
+      "lat": 35.26947,
+      "lng": -111.65025,
+      "kind": "water",
+      "note": "The Association maps this as creek on passage 33. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 554
+    },
+    {
+      "id": "w-32-147-schultz-pass-tank",
+      "name": "Schultz Pass Tank",
+      "lat": 35.28518,
+      "lng": -111.62644,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 32. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 554
+    },
+    {
+      "id": "w-34-123-alfa-fia-tank",
+      "name": "Alfa Fia Tank",
+      "lat": 35.32222,
+      "lng": -111.72371,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 563
+    },
+    {
+      "id": "w-34-150-lew-tank",
+      "name": "Lew Tank",
+      "lat": 35.35646,
+      "lng": -111.71807,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 567
+    },
+    {
+      "id": "w-34-155-bismarck-lake",
+      "name": "Bismarck Lake",
+      "lat": 35.36472,
+      "lng": -111.72105,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 568
+    },
+    {
+      "id": "w-34-179-little-spring",
+      "name": "Little Spring",
+      "lat": 35.37464,
+      "lng": -111.72531,
+      "kind": "water",
+      "note": "The Association maps this as Spring / pool on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 570
+    },
+    {
+      "id": "w-34-194-geyler-tank",
+      "name": "Geyler Tank",
+      "lat": 35.38906,
+      "lng": -111.72806,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 572
+    },
+    {
+      "id": "w-34-226-kelly-tank",
+      "name": "Kelly Tank",
+      "lat": 35.41861,
+      "lng": -111.7046,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 574
+    },
+    {
+      "id": "w-34-226c-kelly-tank-cache-box",
+      "name": "Kelly Tank cache box",
+      "lat": 35.41972,
+      "lng": -111.70365,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 34. A cache can be empty. It is not a flowing source.",
+      "mile": 575
+    },
+    {
+      "id": "w-34-249-borrego-trick-tank",
+      "name": "Borrego Trick Tank",
+      "lat": 35.44692,
+      "lng": -111.6978,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 578
+    },
+    {
+      "id": "w-34-268-badger-tank",
+      "name": "Badger Tank",
+      "lat": 35.47262,
+      "lng": -111.6921,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 581
+    },
+    {
+      "id": "w-34-277-bonita-tank",
+      "name": "Bonita Tank",
+      "lat": 35.48724,
+      "lng": -111.69169,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 583
+    },
+    {
+      "id": "w-34-346-east-cedar-tank",
+      "name": "East Cedar Tank",
+      "lat": 35.54522,
+      "lng": -111.76685,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 34. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 593
+    },
+    {
+      "id": "w-35-000-trailhead-fr-9008a-cedar-tank-0-1ms",
+      "name": "Trailhead FR 9008A Cedar Tank 0.1mS",
+      "lat": 35.54731,
+      "lng": -111.78307,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 35. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 594
+    },
+    {
+      "id": "w-34-355b-cedar-ranch-trailhead-cache-box",
+      "name": "Cedar Ranch trailhead cache box",
+      "lat": 35.54753,
+      "lng": -111.7827,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 34. A cache can be empty. It is not a flowing source.",
+      "mile": 594
+    },
+    {
+      "id": "w-35-026-babbitt-lake",
+      "name": "Babbitt Lake",
+      "lat": 35.5596,
+      "lng": -111.82167,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 35. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 597
+    },
+    {
+      "id": "w-35-075-rabbit-tank",
+      "name": "Rabbit Tank",
+      "lat": 35.60951,
+      "lng": -111.7724,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 35. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 601
+    },
+    {
+      "id": "w-35-118-dirt-tank-at-powerline",
+      "name": "Dirt tank at powerline",
+      "lat": 35.63779,
+      "lng": -111.82285,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 35. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 607
+    },
+    {
+      "id": "w-35-157-az-game-fish",
+      "name": "AZ Game & Fish",
+      "lat": 35.68306,
+      "lng": -111.81112,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 35. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 612
+    },
+    {
+      "id": "w-36-024-anderson-tank",
+      "name": "Anderson Tank",
+      "lat": 35.8215,
+      "lng": -111.86802,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 36. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 632
+    },
+    {
+      "id": "w-36-041-russell-tank-big-metal-tank",
+      "name": "\"Russell\" Tank (big metal tank)",
+      "lat": 35.84162,
+      "lng": -111.86565,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 36. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 634
+    },
+    {
+      "id": "w-36-068-russell-tank",
+      "name": "Russell Tank",
+      "lat": 35.87261,
+      "lng": -111.87926,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 36. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 639
+    },
+    {
+      "id": "w-36-125-wildlife-tank",
+      "name": "Wildlife tank (passage 36)",
+      "lat": 35.92113,
+      "lng": -111.91123,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 36. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 646
+    },
+    {
+      "id": "w-36-177-wildlife-tank",
+      "name": "Wildlife tank (passage 36)",
+      "lat": 35.9567,
+      "lng": -111.94552,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 36. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 652
+    },
+    {
+      "id": "w-36-180-grandview-lookout-tower-t1",
+      "name": "Grandview Lookout Tower T1",
+      "lat": 35.95744,
+      "lng": -111.95481,
+      "kind": "water",
+      "note": "The Association says Grandview Lookout Tower has water when it is staffed on passage 36. Treat it. Flow is not checked.",
+      "mile": 652
+    },
+    {
+      "id": "w-37-043-watson-tank",
+      "name": "Watson Tank",
+      "lat": 35.95767,
+      "lng": -112.02264,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 37. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 655
+    },
+    {
+      "id": "w-37-049-halfway-trick-tank",
+      "name": "Halfway Trick Tank",
+      "lat": 35.96917,
+      "lng": -112.031,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 37. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 657
+    },
+    {
+      "id": "w-37-072-upper-ten-x-tank",
+      "name": "Upper ten X Tank",
+      "lat": 35.97194,
+      "lng": -112.05497,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 37. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 658
+    },
+    {
+      "id": "w-37-202-mather-campground",
+      "name": "Mather Campground",
+      "lat": 36.04855,
+      "lng": -112.11664,
+      "kind": "water",
+      "note": "The Association maps this as multiple places on passage 37. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 670
+    },
+    {
+      "id": "w-38-000-south-kaibab-trailhead",
+      "name": "South Kaibab Trailhead",
+      "lat": 36.0534,
+      "lng": -112.08347,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 671
+    },
+    {
+      "id": "w-37-206-mather-point-visitor-center",
+      "name": "Mather Point Visitor Center",
+      "lat": 36.05869,
+      "lng": -112.10936,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 37. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 671
+    },
+    {
+      "id": "w-38-066-bright-angel-creek-footbridge",
+      "name": "Bright Angel Creek footbridge (passage 38)",
+      "lat": 36.09973,
+      "lng": -112.09396,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 677
+    },
+    {
+      "id": "w-38-069-bright-angel-creek-footbridge",
+      "name": "Bright Angel Creek footbridge (passage 38)",
+      "lat": 36.10248,
+      "lng": -112.09608,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 678
+    },
+    {
+      "id": "w-38-073-phantom-ranch-m",
+      "name": "Phantom Ranch M",
+      "lat": 36.1051,
+      "lng": -112.09503,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 678
+    },
+    {
+      "id": "w-38-079-bright-angel-creek-footbridges",
+      "name": "Bright Angel Creek footbridges",
+      "lat": 36.11353,
+      "lng": -112.08819,
+      "kind": "water",
+      "note": "The Association maps this as Creek on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 679
+    },
+    {
+      "id": "w-38-140-cottonwood-campground",
+      "name": "Cottonwood Campground",
+      "lat": 36.17,
+      "lng": -112.04102,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 688
+    },
+    {
+      "id": "w-38-155-yard-area-at-pump-house-residence",
+      "name": "Yard area at pump house residence",
+      "lat": 36.18616,
+      "lng": -112.03198,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 690
+    },
+    {
+      "id": "w-38-207-north-lodge-complex",
+      "name": "North Lodge Complex",
+      "lat": 36.19747,
+      "lng": -112.05242,
+      "kind": "water",
+      "note": "The Association lists the North Rim lodge complex on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 691
+    },
+    {
+      "id": "w-38-207-north-rim-campground",
+      "name": "North Rim Campground",
+      "lat": 36.21041,
+      "lng": -112.06082,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 693
+    },
+    {
+      "id": "w-38-190-supai-tunnel",
+      "name": "Supai Tunnel",
+      "lat": 36.21129,
+      "lng": -112.0494,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 693
+    },
+    {
+      "id": "w-38-207-seasonal-faucet-north-rim-cg-lodge-0-6-1-6msw",
+      "name": "Seasonal faucet; North Rim CG/Lodge 0.6/1.6mSW",
+      "lat": 36.21699,
+      "lng": -112.05662,
+      "kind": "water",
+      "note": "The Association maps a faucet here on passage 38. Treat it. The layer says the faucet is seasonal. Flow is not checked, and a source can be seasonal.",
+      "mile": 694
+    },
+    {
+      "id": "w-40-003b-kaibab-plateau-trailhead-cache-box",
+      "name": "Kaibab Plateau trailhead cache box",
+      "lat": 36.34047,
+      "lng": -112.08935,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 40. A cache can be empty. It is not a flowing source.",
+      "mile": 709
+    },
+    {
+      "id": "w-40-005-upper-north-canyon",
+      "name": "Upper north Canyon",
+      "lat": 36.34146,
+      "lng": -112.08695,
+      "kind": "water",
+      "note": "The Association maps this as creek on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 710
+    },
+    {
+      "id": "w-40-022-sourdough-well",
+      "name": "Sourdough Well",
+      "lat": 36.36424,
+      "lng": -112.08589,
+      "kind": "water",
+      "note": "The Association maps this as well on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 713
+    },
+    {
+      "id": "w-40-023-sourdough-pond",
+      "name": "Sourdough Pond",
+      "lat": 36.36509,
+      "lng": -112.08548,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 713
+    },
+    {
+      "id": "w-40-048-crystal-spring",
+      "name": "Crystal Spring",
+      "lat": 36.38914,
+      "lng": -112.09596,
+      "kind": "water",
+      "note": "The Association maps this as spring on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 716
+    },
+    {
+      "id": "w-40-054-north-canyon-spring",
+      "name": "North Canyon Spring",
+      "lat": 36.39752,
+      "lng": -112.08464,
+      "kind": "water",
+      "note": "The Association maps this as spring on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 717
+    },
+    {
+      "id": "w-40-077-dog-lake",
+      "name": "Dog Lake",
+      "lat": 36.42209,
+      "lng": -112.08967,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 720
+    },
+    {
+      "id": "w-40-078-wildlife-drinker",
+      "name": "Wildlife drinker",
+      "lat": 36.42378,
+      "lng": -112.09197,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 721
+    },
+    {
+      "id": "w-40-155-little-pleasant-valley-tank",
+      "name": "Little Pleasant Valley Tank",
+      "lat": 36.50624,
+      "lng": -112.1279,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 733
+    },
+    {
+      "id": "w-40-159-tank",
+      "name": "Tank (passage 40)",
+      "lat": 36.51049,
+      "lng": -112.13225,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 734
+    },
+    {
+      "id": "w-40-179-crane-lake",
+      "name": "Crane Lake",
+      "lat": 36.52992,
+      "lng": -112.14908,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 736
+    },
+    {
+      "id": "w-40-197-wildlife-tank",
+      "name": "Wildlife tank (passage 40)",
+      "lat": 36.54651,
+      "lng": -112.16835,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 40. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 739
+    },
+    {
+      "id": "w-41-063-wildlife-tank-feeder",
+      "name": "Wildlife tank/feeder",
+      "lat": 36.61822,
+      "lng": -112.17494,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 41. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 748
+    },
+    {
+      "id": "w-41-083a-murrays-lake-trailhead-cache-box",
+      "name": "Murrays Lake trailhead cache box",
+      "lat": 36.63841,
+      "lng": -112.1691,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 41. A cache can be empty. It is not a flowing source.",
+      "mile": 751
+    },
+    {
+      "id": "w-41-111-ridge-tank-buffalo-trick-tank-pond",
+      "name": "Ridge Tank (Buffalo Trick Tank) & pond",
+      "lat": 36.67261,
+      "lng": -112.15899,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 41. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 756
+    },
+    {
+      "id": "w-41-149-big-ridge-tank",
+      "name": "Big Ridge Tank",
+      "lat": 36.71505,
+      "lng": -112.188,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 41. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 761
+    },
+    {
+      "id": "w-41-166a-orderville-trailhead-cache-box",
+      "name": "Orderville trailhead cache box",
+      "lat": 36.73514,
+      "lng": -112.18887,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 41. A cache can be empty. It is not a flowing source.",
+      "mile": 764
+    },
+    {
+      "id": "w-42-059-orderville-trick-tank",
+      "name": "Orderville Trick Tank",
+      "lat": 36.79802,
+      "lng": -112.15484,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 42. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 773
+    },
+    {
+      "id": "w-42-070-umbrella-tank",
+      "name": "Umbrella tank",
+      "lat": 36.80588,
+      "lng": -112.1435,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 42. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 774
+    },
+    {
+      "id": "w-42-069-ponderosa-trick-tank",
+      "name": "Ponderosa Trick Tank",
+      "lat": 36.80593,
+      "lng": -112.14033,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 42. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 774
+    },
+    {
+      "id": "w-42-099-government-reservoir",
+      "name": "Government Reservoir",
+      "lat": 36.83096,
+      "lng": -112.15602,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 42. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 777
+    },
+    {
+      "id": "w-42-114b-navajo-cache-box",
+      "name": "Navajo cache box",
+      "lat": 36.85164,
+      "lng": -112.15114,
+      "kind": "water",
+      "note": "The Association maps this cache box on passage 42. A cache can be empty. It is not a flowing source.",
+      "mile": 780
+    },
+    {
+      "id": "w-42-144-rock-canyon-apron",
+      "name": "Rock Canyon Apron",
+      "lat": 36.88866,
+      "lng": -112.13233,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 42. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 785
+    },
+    {
+      "id": "w-43-000-large-wildlife-tank",
+      "name": "Large wildlife tank",
+      "lat": 36.92166,
+      "lng": -112.11307,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 43. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 789
+    },
+    {
+      "id": "w-43-065-wildlife-tank-guzzler",
+      "name": "Wildlife tank/guzzler",
+      "lat": 36.98112,
+      "lng": -112.07942,
+      "kind": "water",
+      "note": "The Association maps this as stock water on passage 43. Treat it. Flow is not checked, and a source can be seasonal.",
+      "mile": 797
+    }
+  ]
+}

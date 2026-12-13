@@ -1,0 +1,196 @@
+[
+  {
+    "id": "sierra-vista",
+    "gazId": 11284,
+    "gazName": "Sierra Vista",
+    "state": "AZ",
+    "county": "Cochise",
+    "lat": 31.554544331772018,
+    "lng": -110.30370173901254
+  },
+  {
+    "id": "patagonia",
+    "gazId": 32726,
+    "gazName": "Patagonia",
+    "state": "AZ",
+    "county": "Santa Cruz",
+    "lat": 31.539542709196894,
+    "lng": -110.75620692962237
+  },
+  {
+    "id": "sonoita",
+    "gazId": 34635,
+    "gazName": "Sonoita",
+    "state": "AZ",
+    "county": "Santa Cruz",
+    "lat": 31.67953863499406,
+    "lng": -110.65537001759547
+  },
+  {
+    "id": "vail",
+    "gazId": 13150,
+    "gazName": "Vail",
+    "state": "AZ",
+    "county": "Pima",
+    "lat": 32.04786328594428,
+    "lng": -110.71203785226706
+  },
+  {
+    "id": "tucson",
+    "gazId": 43534,
+    "gazName": "Tucson",
+    "state": "AZ",
+    "county": "Pima",
+    "lat": 32.221747901925276,
+    "lng": -110.92648970638427
+  },
+  {
+    "id": "summerhaven",
+    "gazId": 34939,
+    "gazName": "Summerhaven",
+    "state": "AZ",
+    "county": "Pima",
+    "lat": 32.43869204120125,
+    "lng": -110.75982798732869
+  },
+  {
+    "id": "oracle",
+    "gazId": 32541,
+    "gazName": "Oracle",
+    "state": "AZ",
+    "county": "Pinal",
+    "lat": 32.61091046559032,
+    "lng": -110.77094550135233
+  },
+  {
+    "id": "kearny",
+    "gazId": 6633,
+    "gazName": "Kearny",
+    "state": "AZ",
+    "county": "Pinal",
+    "lat": 33.05701362221344,
+    "lng": -110.91067636060397
+  },
+  {
+    "id": "superior",
+    "gazId": 34981,
+    "gazName": "Superior",
+    "state": "AZ",
+    "county": "Pinal",
+    "lat": 33.29395014647224,
+    "lng": -111.09624131470858
+  },
+  {
+    "id": "roosevelt",
+    "gazId": 33788,
+    "gazName": "Roosevelt",
+    "state": "AZ",
+    "county": "Gila",
+    "lat": 33.667553596637525,
+    "lng": -111.13430014941765
+  },
+  {
+    "id": "payson",
+    "gazId": 32746,
+    "gazName": "Payson",
+    "state": "AZ",
+    "county": "Gila",
+    "lat": 34.23087366416246,
+    "lng": -111.32514643112992
+  },
+  {
+    "id": "pine",
+    "gazId": 32916,
+    "gazName": "Pine",
+    "state": "AZ",
+    "county": "Gila",
+    "lat": 34.38447917802907,
+    "lng": -111.45515166917826
+  },
+  {
+    "id": "mormon-lake",
+    "gazId": 32047,
+    "gazName": "Mormon Lake",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 34.90835964778982,
+    "lng": -111.46321611408008
+  },
+  {
+    "id": "flagstaff",
+    "gazId": 29046,
+    "gazName": "Flagstaff",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 35.198072475494214,
+    "lng": -111.65128357603855
+  },
+  {
+    "id": "tusayan",
+    "gazId": 42842,
+    "gazName": "Tusayan",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 35.97360084745966,
+    "lng": -112.1265681396219
+  },
+  {
+    "id": "north-rim",
+    "gazId": 8757,
+    "gazName": "North Rim",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 36.21054368160281,
+    "lng": -112.06129144954525
+  },
+  {
+    "id": "jacob-lake",
+    "gazId": 6336,
+    "gazName": "Jacob Lake",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 36.71332903549074,
+    "lng": -112.21630092881107
+  },
+  {
+    "id": "kanab",
+    "gazId": 1429276,
+    "gazName": "Kanab",
+    "state": "UT",
+    "county": "Kane",
+    "lat": 37.04749105637637,
+    "lng": -112.52632592312308
+  },
+  {
+    "id": "strawberry",
+    "gazName": "Strawberry",
+    "state": "AZ",
+    "county": "Gila",
+    "lat": 34.40781,
+    "lng": -111.49349
+  },
+  {
+    "id": "tonto-basin",
+    "gazName": "Tonto Basin",
+    "state": "AZ",
+    "county": "Gila",
+    "lat": 33.83172,
+    "lng": -111.29459
+  },
+  {
+    "id": "fredonia",
+    "gazName": "Fredonia",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 36.94555,
+    "lng": -112.5266
+  },
+  {
+    "id": "grand-canyon",
+    "gazName": "Grand Canyon",
+    "state": "AZ",
+    "county": "Coconino",
+    "lat": 36.05443,
+    "lng": -112.13935
+  }
+]

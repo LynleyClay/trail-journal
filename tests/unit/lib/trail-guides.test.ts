@@ -158,4 +158,48 @@ describe('trail guides', () => {
     expect(lists.camping.find((s) => s.name === 'Billie Swamp Safari')?.note).toMatch(/Seminole/);
     expect(lists.camping.find((s) => s.name === 'Sulphur Campsite')?.note).toMatch(/Shark's Tooth Spring/);
   });
+
+  it('keeps Arizona Trail resupply, water, and camping as separate lists from Association sources', () => {
+    const azt = getTrailGuide('azt');
+    expect(azt).toBeTruthy();
+    expect(azt!.synopsis).not.toMatch(/[—–]/);
+    const lists = guideListStops(azt!.stops);
+    expect(lists.resupply.length).toBe(22);
+    expect(lists.camping.length).toBe(17);
+    expect(lists.water.length).toBe(293);
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = azt!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Southern terminus')?.mile).toBe(0);
+    expect(highlights.find((s) => s.name === 'Northern terminus')?.mile).toBe(800);
+    const pine = lists.resupply.find((s) => s.name === 'Pine');
+    const strawberry = lists.resupply.find((s) => s.name === 'Strawberry');
+    const roosevelt = lists.resupply.find((s) => s.name === 'Roosevelt');
+    const tonto = lists.resupply.find((s) => s.name === 'Tonto Basin');
+    const fredonia = lists.resupply.find((s) => s.name === 'Fredonia');
+    const kanab = lists.resupply.find((s) => s.name === 'Kanab');
+    const tusayan = lists.resupply.find((s) => s.name === 'Tusayan');
+    const south = lists.resupply.find((s) => s.name === 'Grand Canyon South Rim');
+    expect(pine?.mile).toBeLessThan(strawberry?.mile ?? 0);
+    expect(roosevelt?.mile).toBeLessThan(tonto?.mile ?? 0);
+    expect(tusayan?.mile).toBeLessThan(south?.mile ?? 0);
+    expect(fredonia?.mile).toBeLessThan(kanab?.mile ?? 0);
+    expect(lists.resupply.find((s) => s.name === 'Kearny')?.note).toMatch(/Dudleyville/);
+    expect(lists.resupply.find((s) => s.name === 'Grand Canyon North Rim')?.note).toMatch(/Dragon Bravo/);
+    expect(lists.camping.find((s) => s.name === 'Bright Angel Campground')?.note).toMatch(/March 15/);
+    expect(lists.camping.find((s) => s.name === 'La Selvilla Campground')?.note).toMatch(/El Bosquecito/);
+    expect(lists.camping.some((s) => s.name === 'Pine Creek')).toBe(false);
+    expect(lists.camping.some((s) => /Little Elden/i.test(s.name))).toBe(false);
+    expect(lists.water.some((s) => /rainwater collector/i.test(s.name))).toBe(true);
+    expect(lists.water.some((s) => /as 1\b/.test(s.note))).toBe(false);
+    expect(lists.water.some((s) => /Hot Spring|Warm Spring|Poison/i.test(s.name))).toBe(false);
+    expect(lists.water.some((s) => /water from hikers|water from campers/i.test(s.name))).toBe(false);
+    const miles = lists.water.map((s) => s.mile ?? 0);
+    expect(Math.min(...miles)).toBeLessThan(40);
+    expect(Math.max(...miles)).toBeGreaterThan(750);
+  });
 });

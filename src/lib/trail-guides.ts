@@ -7,6 +7,7 @@ import cdtFieldStops from '../../content/data/cdt-field-stops.json';
 import nctFieldStops from '../../content/data/nct-field-stops.json';
 import iatFieldStops from '../../content/data/iat-field-stops.json';
 import ftFieldStops from '../../content/data/ft-field-stops.json';
+import aztFieldStops from '../../content/data/azt-field-stops.json';
 
 export type TrailStopKind = 'highlight' | 'resupply' | 'water' | 'camping';
 export type TrailGuideListKind = 'resupply' | 'water' | 'camping';
@@ -48,7 +49,8 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
     guide.trailId === 'cdt' ||
     guide.trailId === 'nct' ||
     guide.trailId === 'iat' ||
-    guide.trailId === 'ft'
+    guide.trailId === 'ft' ||
+    guide.trailId === 'azt'
   ) {
     const field = (
       guide.trailId === 'pct'
@@ -59,7 +61,9 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
             ? nctFieldStops
             : guide.trailId === 'iat'
               ? iatFieldStops
-              : ftFieldStops
+              : guide.trailId === 'ft'
+                ? ftFieldStops
+                : aztFieldStops
     ) as {
       resupply: TrailStop[];
       camping: TrailStop[];
