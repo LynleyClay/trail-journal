@@ -284,4 +284,52 @@ describe('trail guides', () => {
     const kootenai = lists.camping.find((s) => s.name === 'Kootenai Lake Camp');
     expect(goat?.mile).toBeLessThan(kootenai?.mile ?? 0);
   });
+
+  it('keeps Potomac Heritage resupply, water, and camping as separate lists from Park Service sources', () => {
+    const pht = getTrailGuide('pht');
+    expect(pht).toBeTruthy();
+    expect(pht!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    const lists = guideListStops(pht!.stops);
+    expect(lists.resupply.length).toBe(21);
+    expect(lists.water.length).toBe(18);
+    expect(lists.camping.length).toBe(45);
+    for (const list of [lists.resupply, lists.water, lists.camping]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = pht!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Pittsburgh end')?.mile).toBe(0);
+    expect(highlights.find((s) => s.name === 'Seward trailhead')?.mile).toBe(107);
+    expect(highlights.find((s) => s.name === 'Point Lookout')?.mile).toBe(709);
+    expect(highlights.find((s) => s.name === 'Smith Point')?.mile).toBe(710);
+    const ohiopyle = lists.resupply.find((s) => s.name === 'Ohiopyle');
+    const cumberland = lists.resupply.find((s) => s.name === 'Cumberland');
+    const harpers = lists.resupply.find((s) => s.name === 'Harpers Ferry');
+    const georgetown = lists.resupply.find((s) => s.name === 'Georgetown');
+    const shepherdstown = lists.resupply.find((s) => s.name === 'Shepherdstown');
+    const sharpsburg = lists.resupply.find((s) => s.name === 'Sharpsburg');
+    const bolivar = lists.resupply.find((s) => s.name === 'Bolivar');
+    const connellsville = lists.resupply.find((s) => s.name === 'Connellsville');
+    expect(connellsville?.mile).toBeLessThan(ohiopyle?.mile ?? 0);
+    expect(ohiopyle?.mile).toBeLessThan(cumberland?.mile ?? 0);
+    expect(cumberland?.mile).toBeLessThan(harpers?.mile ?? 0);
+    expect(harpers?.mile).toBeLessThan(georgetown?.mile ?? 0);
+    expect(shepherdstown?.mile).toBeLessThan(sharpsburg?.mile ?? 0);
+    expect(bolivar?.mile).toBeLessThan(harpers?.mile ?? 0);
+    const evitts = lists.camping.find((s) => s.name === 'Evitts Creek');
+    const swains = lists.camping.find((s) => s.name === 'Swains Lock');
+    const pa56 = lists.camping.find((s) => s.name === 'PA 56 Shelter Area');
+    const ohiopyleShelter = lists.camping.find((s) => s.name === 'Ohiopyle Shelter Area');
+    expect(evitts?.mile).toBeLessThan(swains?.mile ?? 0);
+    expect(pa56?.mile).toBeLessThan(ohiopyleShelter?.mile ?? 0);
+    expect(swains?.note).toMatch(/municipal/);
+    expect(lists.camping.find((s) => s.name === 'Little Pool')?.note).toMatch(/120\.6/);
+    expect(lists.camping.some((s) => /Fort Frederick/.test(s.name))).toBe(false);
+    expect(lists.water.find((s) => s.name === 'Great Falls Tavern')?.note).toMatch(/showed it On/);
+    expect(lists.water.find((s) => s.name === 'Cumberland Visitor Center')?.note).toMatch(/showed it On/);
+    expect(lists.water.find((s) => s.name === 'Lock 5')?.note).toMatch(/showed it Off/);
+    expect(lists.resupply.find((s) => s.name === 'Connellsville')?.note).toMatch(/outside that designated section/);
+  });
 });

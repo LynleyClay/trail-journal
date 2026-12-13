@@ -1,0 +1,765 @@
+{
+  "source": "National Park Service Potomac Heritage trail file dated September 15, 2026, the C&O Canal 2026 superintendent's compendium, the camping page, and the December 1, 2026 conditions page. Towns are the Great Allegheny Passage Conservancy trail town page. Laurel Highlands shelter areas are the Pennsylvania DCNR Laurel Ridge stay page, placed on the Park Service line. Fee campground pins are Recreation.gov facility points. Town pins are USGS GNIS. Not a paid guidebook.",
+  "resupply": [
+    {
+      "id": "pittsburgh",
+      "name": "Pittsburgh",
+      "lat": 40.44063,
+      "lng": -79.99589,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Downtown Pittsburgh at GAP mile 148.8. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Allegheny County, Pennsylvania.",
+      "mile": 0
+    },
+    {
+      "id": "south-side",
+      "name": "South Side",
+      "lat": 40.42924,
+      "lng": -79.98589,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Pittsburgh's South Side at GAP mile 145.2. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS place South Side Flats in Allegheny County, Pennsylvania.",
+      "mile": 2
+    },
+    {
+      "id": "homestead",
+      "name": "Homestead",
+      "lat": 40.40591,
+      "lng": -79.912,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Homestead at GAP mile 140.5. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Allegheny County, Pennsylvania.",
+      "mile": 12
+    },
+    {
+      "id": "mckeesport",
+      "name": "McKeesport",
+      "lat": 40.34786,
+      "lng": -79.86422,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists McKeesport at GAP mile 132.5. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Allegheny County, Pennsylvania.",
+      "mile": 24
+    },
+    {
+      "id": "west-newton",
+      "name": "West Newton",
+      "lat": 40.2098,
+      "lng": -79.76699,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists West Newton at GAP mile 114.1. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Westmoreland County, Pennsylvania. On this corridor the pin is about 4.6 miles off the line.",
+      "mile": 50
+    },
+    {
+      "id": "connellsville",
+      "name": "Connellsville",
+      "lat": 40.01786,
+      "lng": -79.58949,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Connellsville at GAP mile 88.8. The Park Service maps page says the designated Great Allegheny Passage section is the portion from Ohiopyle to Cumberland, so this town is outside that designated section. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Fayette County, Pennsylvania. On this corridor the pin is about 8.7 miles off the line.",
+      "mile": 91
+    },
+    {
+      "id": "ohiopyle",
+      "name": "Ohiopyle",
+      "lat": 39.87175,
+      "lng": -79.49226,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Ohiopyle at GAP mile 71.9. This is the west end of the designated Great Allegheny Passage section, and the south end of the Laurel Highlands Hiking Trail. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Fayette County, Pennsylvania. On this corridor the pin is about 13.1 miles off the line.",
+      "mile": 118
+    },
+    {
+      "id": "confluence",
+      "name": "Confluence",
+      "lat": 39.81286,
+      "lng": -79.3567,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Confluence at GAP mile 61.6, on the designated section from Ohiopyle to Cumberland. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Somerset County, Pennsylvania. On this corridor the pin is about 11.6 miles off the line.",
+      "mile": 139
+    },
+    {
+      "id": "rockwood",
+      "name": "Rockwood",
+      "lat": 39.91564,
+      "lng": -79.15225,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Rockwood at GAP mile 43.8, on the designated section from Ohiopyle to Cumberland. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Somerset County, Pennsylvania.",
+      "mile": 149
+    },
+    {
+      "id": "meyersdale",
+      "name": "Meyersdale",
+      "lat": 39.8137,
+      "lng": -79.02475,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Meyersdale at GAP mile 31.9, on the designated section from Ohiopyle to Cumberland. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Somerset County, Pennsylvania.",
+      "mile": 174
+    },
+    {
+      "id": "frostburg",
+      "name": "Frostburg",
+      "lat": 39.65815,
+      "lng": -78.92836,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Frostburg at GAP mile 15.5, on the designated section from Ohiopyle to Cumberland. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Allegany County, Maryland. On this corridor the pin is about 5.3 miles off the line.",
+      "mile": 202
+    },
+    {
+      "id": "cumberland",
+      "name": "Cumberland",
+      "lat": 39.65287,
+      "lng": -78.76252,
+      "kind": "resupply",
+      "note": "The conservancy trail town page lists Cumberland at GAP mile 0. The same page also prints Cumberland as C&O mile 0. The towpath mile at the Cumberland Visitor Center is 184.5, measured from Georgetown. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Allegany County, Maryland.",
+      "mile": 220
+    },
+    {
+      "id": "paw-paw",
+      "name": "Paw Paw",
+      "lat": 39.53205,
+      "lng": -78.45835,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Paw Paw, West Virginia, at C&O mile 156.0. That matches a towpath mile measured from Georgetown. The Paw Paw campground is a separate stop. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Morgan County, West Virginia. On this corridor the pin is about 1.3 miles off the line.",
+      "mile": 268
+    },
+    {
+      "id": "hancock",
+      "name": "Hancock",
+      "lat": 39.69899,
+      "lng": -78.17973,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Hancock at C&O mile 124.1. That matches a towpath mile measured from Georgetown. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Washington County, Maryland. On this corridor the pin is about 15.1 miles off the line.",
+      "mile": 292
+    },
+    {
+      "id": "williamsport",
+      "name": "Williamsport",
+      "lat": 39.60066,
+      "lng": -77.82055,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Williamsport at C&O mile 99.4. The Park Service prints the visitor center at towpath mile 99.8. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Washington County, Maryland. On this corridor the pin is about 16.2 miles off the line.",
+      "mile": 344
+    },
+    {
+      "id": "shepherdstown",
+      "name": "Shepherdstown",
+      "lat": 39.43011,
+      "lng": -77.80416,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Shepherdstown at C&O mile 72.8. Sharpsburg is printed at the same mile, and both towns are listed. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Jefferson County, West Virginia. Shepherdstown and Sharpsburg share C&O mile 72.8. Shepherdstown is farther west, so this corridor reaches Shepherdstown first. On this corridor the pin is about 5.7 miles off the line.",
+      "mile": 358
+    },
+    {
+      "id": "sharpsburg",
+      "name": "Sharpsburg",
+      "lat": 39.45761,
+      "lng": -77.74888,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Sharpsburg at C&O mile 72.8. Shepherdstown is printed at the same mile, and both towns are listed. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Washington County, Maryland. Shepherdstown and Sharpsburg share C&O mile 72.8. Shepherdstown is farther west, so this corridor reaches Shepherdstown first. On this corridor the pin is about 8.6 miles off the line.",
+      "mile": 363
+    },
+    {
+      "id": "bolivar",
+      "name": "Bolivar",
+      "lat": 39.32344,
+      "lng": -77.75277,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Harpers Ferry / Bolivar as one row at C&O mile 60.7. Both towns are listed. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Jefferson County, West Virginia. Bolivar and Harpers Ferry are one conservancy row. Bolivar sits just west of Harpers Ferry, so this corridor reaches Bolivar first.",
+      "mile": 372
+    },
+    {
+      "id": "harpers-ferry",
+      "name": "Harpers Ferry",
+      "lat": 39.32539,
+      "lng": -77.73888,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Harpers Ferry / Bolivar at C&O mile 60.7. Both towns are listed. The Park Service conditions page prints the Harpers Ferry area at towpath mile 60.6. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Jefferson County, West Virginia. Bolivar and Harpers Ferry are one conservancy row. Bolivar sits just west of Harpers Ferry, so this corridor reaches Bolivar first.",
+      "mile": 374
+    },
+    {
+      "id": "brunswick",
+      "name": "Brunswick",
+      "lat": 39.31428,
+      "lng": -77.62777,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Brunswick at C&O mile 55. The Park Service prints a visitor center there. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place. The county is Frederick County, Maryland. On this corridor the pin is about 3.4 miles off the line.",
+      "mile": 387
+    },
+    {
+      "id": "georgetown",
+      "name": "Georgetown",
+      "lat": 38.90484,
+      "lng": -77.06248,
+      "kind": "resupply",
+      "note": "The conservancy canal town list names Georgetown at C&O mile 0. That is the towpath mile measured from Georgetown, and the east end of the canal. The conservancy does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in the District of Columbia.",
+      "mile": 495
+    }
+  ],
+  "camping": [
+    {
+      "id": "rt-56-shelter",
+      "name": "PA 56 Shelter Area",
+      "lat": 40.35937,
+      "lng": -78.98427,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 64.9, measured from the Ohiopyle trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 29.8 miles off the line.",
+      "mile": 115
+    },
+    {
+      "id": "rt-271-shelter",
+      "name": "PA 271 Shelter Area",
+      "lat": 40.28039,
+      "lng": -79.05313,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 56.9, measured from the Ohiopyle trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 23.3 miles off the line.",
+      "mile": 117
+    },
+    {
+      "id": "rt-31-shelter",
+      "name": "PA 31 Shelter Area",
+      "lat": 40.0808,
+      "lng": -79.25211,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 32.5, measured from the Ohiopyle trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 6 miles off the line.",
+      "mile": 119
+    },
+    {
+      "id": "rt-653-shelter",
+      "name": "PA 653 Shelter Area",
+      "lat": 39.96334,
+      "lng": -79.36108,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 18.5, measured from the Ohiopyle trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 3.8 miles off the line.",
+      "mile": 121
+    },
+    {
+      "id": "rt-30-shelter",
+      "name": "US 30 Shelter Area",
+      "lat": 40.18566,
+      "lng": -79.11712,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 46.5, measured from the Ohiopyle trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 16.2 miles off the line.",
+      "mile": 121
+    },
+    {
+      "id": "grindle-ridge",
+      "name": "Grindle Ridge Shelter Area",
+      "lat": 40.00361,
+      "lng": -79.31221,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 24, measured from the Ohiopyle trailhead. The stay page says this area has no trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter.",
+      "mile": 122
+    },
+    {
+      "id": "turnpike-shelter",
+      "name": "PA Turnpike Shelter Area",
+      "lat": 40.11242,
+      "lng": -79.17789,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 38.2, measured from the Ohiopyle trailhead. The stay page says this area has no trailhead. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 10.2 miles off the line.",
+      "mile": 123
+    },
+    {
+      "id": "ohiopyle-shelter",
+      "name": "Ohiopyle Shelter Area",
+      "lat": 39.86633,
+      "lng": -79.40686,
+      "kind": "camping",
+      "note": "The Pennsylvania DCNR stay page for Laurel Ridge State Park lists this shelter area. Reservations are required. Call 724-455-3744. A fee is charged per person per night. One night at each area. The Park Service line for this trail measures 67.0 miles, and the state park counts 70 miles from Ohiopyle to Seward. The pin is the state-park mile scaled onto that line, from the trail file dated September 15, 2026. It is not a surveyed shelter waypoint. The state park mile is 6.3, measured from the Ohiopyle trailhead. The reservation instructions say the King Road trailhead is closed. Park at the Ferncliff lot, 100 Ferncliff Road, Ohiopyle, PA 15470, and call the park for a parking pass after you receive a permit number. The eight shelter areas run north from Ohiopyle, off this corridor. On this list the north end falls before the Ohiopyle shelter. On this corridor the pin is about 10.5 miles off the line.",
+      "mile": 128
+    },
+    {
+      "id": "evitts-creek",
+      "name": "Evitts Creek",
+      "lat": 39.619,
+      "lng": -78.73333,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Evitts Creek at towpath mile 180.1. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 1.4 miles off the line.",
+      "mile": 226
+    },
+    {
+      "id": "irons-mountain",
+      "name": "Irons Mountain",
+      "lat": 39.58782,
+      "lng": -78.73473,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Irons Mountain at towpath mile 175.3. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 3.4 miles off the line.",
+      "mile": 228
+    },
+    {
+      "id": "spring-gap",
+      "name": "Spring Gap",
+      "lat": 39.56464,
+      "lng": -78.71791,
+      "kind": "camping",
+      "note": "The 2026 compendium lists Spring Gap as a drive-in campground at towpath mile 173.3, and a group site at the same mile. Reservation only, on recreation.gov. The camping page updated September 29, 2026 says 20 dollars a site a night, a limit of eight people, 14 days between May 1 and October 1, and 30 days in a calendar year. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. A group site is 40 dollars a night in peak season and 20 dollars outside it. The pin is Recreation.gov facility 252967. On this corridor the pin is about 4.6 miles off the line.",
+      "mile": 232
+    },
+    {
+      "id": "pigmans-ferry",
+      "name": "Pigmans Ferry",
+      "lat": 39.53909,
+      "lng": -78.65049,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Pigmans Ferry at towpath mile 169.1. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 4.8 miles off the line.",
+      "mile": 243
+    },
+    {
+      "id": "potomac-forks",
+      "name": "Potomac Forks",
+      "lat": 39.53046,
+      "lng": -78.58837,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Potomac Forks at towpath mile 164.8. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 4.1 miles off the line.",
+      "mile": 251
+    },
+    {
+      "id": "town-creek",
+      "name": "Town Creek",
+      "lat": 39.52435,
+      "lng": -78.54019,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Town Creek at towpath mile 162.1. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 3.5 miles off the line.",
+      "mile": 258
+    },
+    {
+      "id": "sorrel-ridge",
+      "name": "Sorrel Ridge",
+      "lat": 39.57122,
+      "lng": -78.4532,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Sorrel Ridge at towpath mile 154.1. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath. On this corridor the pin is about 1.3 miles off the line.",
+      "mile": 266
+    },
+    {
+      "id": "purslane-run",
+      "name": "Purslane Run",
+      "lat": 39.53564,
+      "lng": -78.46443,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Purslane Run at towpath mile 156.9. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath. On this corridor the pin is about 1.2 miles off the line.",
+      "mile": 267
+    },
+    {
+      "id": "paw-paw",
+      "name": "Paw Paw",
+      "lat": 39.54158,
+      "lng": -78.45969,
+      "kind": "camping",
+      "note": "The 2026 compendium lists Paw Paw as a walk-in tent campground at towpath mile 156.2, and a group site at the same mile. The faucet list prints mile 156.1. The reservable campgrounds page lists it with the drive-in campgrounds and says you cannot park on the site. Reservation only, on recreation.gov. The camping page updated September 29, 2026 says 20 dollars a site a night, a limit of eight people, 14 days between May 1 and October 1, and 30 days in a calendar year. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. A group site is 40 dollars a night in peak season and 20 dollars outside it. The pin is Recreation.gov facility 252971. The town of Paw Paw is a separate stop. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath.",
+      "mile": 267
+    },
+    {
+      "id": "devils-alley",
+      "name": "Devils Alley",
+      "lat": 39.62269,
+      "lng": -78.41286,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Devils Alley at towpath mile 144.5. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath. On this corridor the pin is about 5.4 miles off the line.",
+      "mile": 267
+    },
+    {
+      "id": "fifteenmile-creek",
+      "name": "Fifteenmile Creek",
+      "lat": 39.62473,
+      "lng": -78.38484,
+      "kind": "camping",
+      "note": "The 2026 compendium lists Fifteenmile Creek as a drive-in campground at towpath mile 140.9, and a group site at mile 141.0. The faucet list spells it Fifteen Mile Creek and prints mile 140.9. Reservation only, on recreation.gov. The camping page updated September 29, 2026 says 20 dollars a site a night, a limit of eight people, 14 days between May 1 and October 1, and 30 days in a calendar year. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. A group site is 40 dollars a night in peak season and 20 dollars outside it. The pin is Recreation.gov facility 252968. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath. On this corridor the pin is about 6.1 miles off the line.",
+      "mile": 271
+    },
+    {
+      "id": "stickpile-hill",
+      "name": "Stickpile Hill",
+      "lat": 39.58293,
+      "lng": -78.39895,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Stickpile Hill at towpath mile 149.4. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The Paw Paw bends fold this stretch onto a few corridor miles, so the order here does not follow the towpath. On this corridor the pin is about 3.2 miles off the line.",
+      "mile": 272
+    },
+    {
+      "id": "indigo-neck",
+      "name": "Indigo Neck",
+      "lat": 39.62709,
+      "lng": -78.35841,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Indigo Neck at towpath mile 139.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 6.8 miles off the line.",
+      "mile": 274
+    },
+    {
+      "id": "cacapon-junction",
+      "name": "Cacapon Junction",
+      "lat": 39.62198,
+      "lng": -78.2815,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Cacapon Junction at towpath mile 133.6. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 8.1 miles off the line.",
+      "mile": 284
+    },
+    {
+      "id": "leopards-mill",
+      "name": "Leopards Mill",
+      "lat": 39.65338,
+      "lng": -78.2378,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Leopards Mill at towpath mile 129.9. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 11 miles off the line.",
+      "mile": 287
+    },
+    {
+      "id": "white-rock",
+      "name": "White Rock",
+      "lat": 39.67878,
+      "lng": -78.20577,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists White Rock at towpath mile 126.4. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 13.2 miles off the line.",
+      "mile": 290
+    },
+    {
+      "id": "little-pool",
+      "name": "Little Pool",
+      "lat": 39.68459,
+      "lng": -78.11159,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Little Pool at towpath mile 120.6. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The recreational guide by milepost prints Little Pool at 126.6, beside White Rock. The compendium, the primitive campsites page, and the faucet list print 120.6 or 120.7. This pin uses 120.6. On this corridor the pin is about 15.5 miles off the line.",
+      "mile": 301
+    },
+    {
+      "id": "licking-creek",
+      "name": "Licking Creek",
+      "lat": 39.64572,
+      "lng": -78.04484,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Licking Creek at towpath mile 116. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 14.4 miles off the line.",
+      "mile": 312
+    },
+    {
+      "id": "mccoys-ferry",
+      "name": "McCoys Ferry",
+      "lat": 39.60945,
+      "lng": -77.96991,
+      "kind": "camping",
+      "note": "The 2026 compendium lists McCoys Ferry as a drive-in campground at towpath mile 110.4, and a group site at the same mile. The faucet list prints mile 110. Recreation.gov spells the name McCoy's Ferry. Reservation only, on recreation.gov. The camping page updated September 29, 2026 says 20 dollars a site a night, a limit of eight people, 14 days between May 1 and October 1, and 30 days in a calendar year. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. A group site is 40 dollars a night in peak season and 20 dollars outside it. The pin is Recreation.gov facility 252969. On this corridor the pin is about 13.7 miles off the line.",
+      "mile": 325
+    },
+    {
+      "id": "north-mountain",
+      "name": "North Mountain",
+      "lat": 39.61063,
+      "lng": -77.96259,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists North Mountain at towpath mile 110. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. The conditions page faucet list prints this site at mile 109.2. The compendium prints 110.0. On this corridor the pin is about 13.9 miles off the line.",
+      "mile": 325
+    },
+    {
+      "id": "jordan-junction",
+      "name": "Jordan Junction",
+      "lat": 39.60956,
+      "lng": -77.85,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Jordan Junction at towpath mile 101.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 16.2 miles off the line.",
+      "mile": 340
+    },
+    {
+      "id": "cumberland-valley",
+      "name": "Cumberland Valley",
+      "lat": 39.56177,
+      "lng": -77.87124,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Cumberland Valley at towpath mile 95.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 12.7 miles off the line.",
+      "mile": 341
+    },
+    {
+      "id": "opequon-junction",
+      "name": "Opequon Junction",
+      "lat": 39.51607,
+      "lng": -77.86072,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Opequon Junction at towpath mile 90.9. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 10 miles off the line.",
+      "mile": 345
+    },
+    {
+      "id": "big-woods",
+      "name": "Big Woods",
+      "lat": 39.49207,
+      "lng": -77.79563,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Big Woods at towpath mile 82.7. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 9.8 miles off the line.",
+      "mile": 355
+    },
+    {
+      "id": "killiansburg-cave",
+      "name": "Killiansburg Cave",
+      "lat": 39.45729,
+      "lng": -77.79676,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Killiansburg Cave at towpath mile 75.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 7.6 miles off the line.",
+      "mile": 357
+    },
+    {
+      "id": "horseshoe-bend",
+      "name": "Horseshoe Bend",
+      "lat": 39.48508,
+      "lng": -77.78292,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Horseshoe Bend at towpath mile 79.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 9.6 miles off the line.",
+      "mile": 357
+    },
+    {
+      "id": "antietam-creek",
+      "name": "Antietam Creek",
+      "lat": 39.41907,
+      "lng": -77.74654,
+      "kind": "camping",
+      "note": "The 2026 compendium lists Antietam Creek as a walk-in tent campground at towpath mile 69.7. The faucet list prints mile 69.6. The reservable campgrounds page lists it with the drive-in campgrounds and says you cannot park on the site. Reservation only, on recreation.gov. The camping page updated September 29, 2026 says 20 dollars a site a night, a limit of eight people, 14 days between May 1 and October 1, and 30 days in a calendar year. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. The pin is Recreation.gov facility 252970. On this corridor the pin is about 6.2 miles off the line.",
+      "mile": 366
+    },
+    {
+      "id": "huckleberry-hill",
+      "name": "Huckleberry Hill",
+      "lat": 39.34262,
+      "lng": -77.7568,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Huckleberry Hill at towpath mile 62.9. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 1.1 miles off the line.",
+      "mile": 370
+    },
+    {
+      "id": "bald-eagle-island",
+      "name": "Bald Eagle Island",
+      "lat": 39.29935,
+      "lng": -77.55688,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Bald Eagle Island at towpath mile 50.3. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 4.9 miles off the line.",
+      "mile": 397
+    },
+    {
+      "id": "calico-rocks",
+      "name": "Calico Rocks",
+      "lat": 39.27142,
+      "lng": -77.53078,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Calico Rocks at towpath mile 47.6. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 4.3 miles off the line.",
+      "mile": 402
+    },
+    {
+      "id": "indian-flats",
+      "name": "Indian Flats",
+      "lat": 39.22913,
+      "lng": -77.45618,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Indian Flats at towpath mile 42.5. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 4.4 miles off the line.",
+      "mile": 415
+    },
+    {
+      "id": "marble-quarry",
+      "name": "Marble Quarry",
+      "lat": 39.18179,
+      "lng": -77.48568,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Marble Quarry at towpath mile 38.2. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint.",
+      "mile": 417
+    },
+    {
+      "id": "turtle-run",
+      "name": "Turtle Run",
+      "lat": 39.14003,
+      "lng": -77.51573,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Turtle Run at towpath mile 34.4. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 2.4 miles off the line.",
+      "mile": 419
+    },
+    {
+      "id": "chisel-branch",
+      "name": "Chisel Branch",
+      "lat": 39.10313,
+      "lng": -77.47227,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Chisel Branch at towpath mile 30.5. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 2.9 miles off the line.",
+      "mile": 428
+    },
+    {
+      "id": "horsepen-branch",
+      "name": "Horsepen Branch",
+      "lat": 39.07083,
+      "lng": -77.40701,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Horsepen Branch at towpath mile 26.1. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. On this corridor the pin is about 2.5 miles off the line.",
+      "mile": 438
+    },
+    {
+      "id": "swains-lock",
+      "name": "Swains Lock",
+      "lat": 39.03311,
+      "lng": -77.24735,
+      "kind": "camping",
+      "note": "The 2026 superintendent's compendium, effective September 11, 2026, lists Swains Lock at towpath mile 16.6. No fee and no reservation. One night. The camping page updated September 29, 2026 says the site has a chemical toilet, a picnic table, a firepit, and a non-potable well. Treat the well before you drink it. The well is turned off from about mid-November to mid-April. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed campsite waypoint. This site is the exception on that page. It draws the same municipal supply as the lockhouse, and the park says that supply stays potable. The December 1, 2026 conditions page still showed the faucet Off for the winter.",
+      "mile": 460
+    },
+    {
+      "id": "marsden-tract",
+      "name": "Marsden Tract",
+      "lat": 38.97868,
+      "lng": -77.21607,
+      "kind": "camping",
+      "note": "The 2026 compendium lists Marsden Tract as a group site at towpath mile 11.0, and says organized groups only may stay there. The faucet list prints mile 11.5. Reservation only, on recreation.gov. The camping page says 40 dollars a site a night in peak season and 20 dollars outside it. Groups of more than eight people use the group sites. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. The well is turned off from about mid-November to mid-April. The December 1, 2026 conditions page showed this faucet Off. The pin is the Recreation.gov facility point. On this corridor the pin is about 1.2 miles off the line.",
+      "mile": 469
+    }
+  ],
+  "water": [
+    {
+      "id": "cumberland-visitor-center",
+      "name": "Cumberland Visitor Center",
+      "lat": 39.64971,
+      "lng": -78.76357,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists the Cumberland Visitor Center as a potable faucet at towpath mile 184.5, and showed it On. Park building water is municipal. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Recreation.gov facility point for the visitor center.",
+      "mile": 220
+    },
+    {
+      "id": "spring-gap",
+      "name": "Spring Gap",
+      "lat": 39.56464,
+      "lng": -78.71791,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Spring Gap Campground as a potable faucet at towpath mile 173.3, and showed it Off. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is Recreation.gov facility 252967. On this corridor the pin is about 4.6 miles off the line.",
+      "mile": 232
+    },
+    {
+      "id": "paw-paw",
+      "name": "Paw Paw",
+      "lat": 39.54158,
+      "lng": -78.45969,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Paw Paw Campground as a potable faucet at towpath mile 156.1, and showed it Off. The compendium prints the walk-in campground at mile 156.2. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is Recreation.gov facility 252971.",
+      "mile": 267
+    },
+    {
+      "id": "fifteenmile-creek",
+      "name": "Fifteenmile Creek",
+      "lat": 39.62473,
+      "lng": -78.38484,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Fifteen Mile Creek Campground as a potable faucet at towpath mile 140.9, and showed it Off. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is Recreation.gov facility 252968. On this corridor the pin is about 6.1 miles off the line.",
+      "mile": 271
+    },
+    {
+      "id": "mccoys-ferry",
+      "name": "McCoys Ferry",
+      "lat": 39.60945,
+      "lng": -77.96991,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists McCoys Ferry Campground as a potable faucet at towpath mile 110, and showed it Off. The compendium prints the drive-in campground at mile 110.4. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is Recreation.gov facility 252969. On this corridor the pin is about 13.7 miles off the line.",
+      "mile": 325
+    },
+    {
+      "id": "cushwa-basin",
+      "name": "Cushwa Basin",
+      "lat": 39.60024,
+      "lng": -77.8272,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Cushwa Basin restrooms as a potable faucet at towpath mile 99.7, and showed it Off. The Williamsport Visitor Center is at mile 99.8. Park building water is municipal. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint. On this corridor the pin is about 16 miles off the line.",
+      "mile": 343
+    },
+    {
+      "id": "antietam-creek",
+      "name": "Antietam Creek",
+      "lat": 39.41907,
+      "lng": -77.74654,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Antietam Creek Campground as a potable faucet at towpath mile 69.6, and showed it Off. The compendium prints the walk-in campground at mile 69.7. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is Recreation.gov facility 252970. On this corridor the pin is about 6.2 miles off the line.",
+      "mile": 366
+    },
+    {
+      "id": "brunswick-visitor-center",
+      "name": "Brunswick Visitor Center",
+      "lat": 39.31179,
+      "lng": -77.63191,
+      "kind": "water",
+      "note": "The conditions page says visitor center water is potable and comes from the local municipality. Brunswick has a visitor center at towpath mile 55. The remote faucet list does not name a faucet here, and the recreational guide leaves the water column blank. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint. On this corridor the pin is about 3.1 miles off the line.",
+      "mile": 387
+    },
+    {
+      "id": "seneca",
+      "name": "Seneca",
+      "lat": 39.06832,
+      "lng": -77.3461,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Seneca Creek at Rileys Lock as a potable faucet at towpath mile 22.8, and showed it Off. The recreational guide leaves the water column blank at Seneca. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 445
+    },
+    {
+      "id": "swains-lock",
+      "name": "Swains Lock",
+      "lat": 39.03311,
+      "lng": -77.24735,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists the Swains Lockhouse at towpath mile 16.6 and the hiker-biker site at mile 16.7 as potable, and showed both Off. The camping page says the hiker-biker site draws the same municipal supply as the lockhouse. This pin is mile 16.6 and covers both. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 460
+    },
+    {
+      "id": "great-falls-tavern",
+      "name": "Great Falls Tavern",
+      "lat": 39.00433,
+      "lng": -77.2464,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Great Falls Tavern restrooms as a potable faucet at towpath mile 14.3, and showed it On. Park building water is municipal. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 463
+    },
+    {
+      "id": "anglers",
+      "name": "Anglers",
+      "lat": 38.98246,
+      "lng": -77.23084,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Anglers Access as a potable faucet at towpath mile 12.2, and showed it Off. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 467
+    },
+    {
+      "id": "marsden-tract",
+      "name": "Marsden Tract",
+      "lat": 38.97868,
+      "lng": -77.21607,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Marsden Tract Campground as a potable faucet at towpath mile 11.5, and showed it Off. The compendium prints the group site at mile 11.0. The well is potable and treated with iodine. Do not drink it if you have an iodine allergy or if you take medication for an overactive thyroid. The park also says to boil or treat it, because the well is in a flood zone. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Recreation.gov facility point for the group site. On this corridor the pin is about 1.2 miles off the line.",
+      "mile": 469
+    },
+    {
+      "id": "carderock",
+      "name": "Carderock",
+      "lat": 38.97588,
+      "lng": -77.20342,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Carderock as a potable faucet at towpath mile 10.5, and showed it Off. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 471
+    },
+    {
+      "id": "lock-10",
+      "name": "Lock 10",
+      "lat": 38.97241,
+      "lng": -77.17392,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Lock 10 as a potable faucet at towpath mile 8.8, and showed it Off. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 475
+    },
+    {
+      "id": "lock-5",
+      "name": "Lock 5",
+      "lat": 38.94296,
+      "lng": -77.12348,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Lock 5 as a potable faucet at towpath mile 5, and showed it Off. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 484
+    },
+    {
+      "id": "fletchers-cove",
+      "name": "Fletchers Cove",
+      "lat": 38.92226,
+      "lng": -77.1043,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists potable faucets at the lower and upper parking areas at towpath mile 3.2, and showed both Off. The recreational guide prints Fletchers Cove at mile 3.1 and leaves the water column blank. This pin covers both parking faucets. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 488
+    },
+    {
+      "id": "lock-3",
+      "name": "Lock 3",
+      "lat": 38.90432,
+      "lng": -77.06597,
+      "kind": "water",
+      "note": "The December 1, 2026 conditions page lists Lock 3 as a potable faucet at towpath mile 0.5, and showed it Off. The recreational guide by milepost prints Lock 3 at Georgetown at mile 0.4, with a visitor center. Park building water is municipal. Faucets in camping areas are turned off from about mid-November to mid-April. Check the conditions page before you go. The pin is the Park Service towpath line at that mile, from the trail file dated September 15, 2026. It is not a surveyed faucet waypoint.",
+      "mile": 494
+    }
+  ]
+}
