@@ -146,13 +146,19 @@ function TrailDetail({
                   ? 'No drinking sources are listed. The association says there is not a guide to water sources, and this list does not add springs or brooks. Treat or filter any water you collect. Ridge water is seasonal and limited, especially in summer and fall. Flow is not checked.'
                   : trail.id === 'pnt'
                     ? 'No drinking sources are listed. The association does not publish a drinking-water chart, and this list does not add springs, creeks, or lakes. Treat or filter any water you collect. Flow is not checked, and a source can be seasonal.'
-                    : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
+                    : trail.id === 'ct'
+                      ? 'No drinking sources are listed. The foundation says water is common on most of the trail, and the mile-by-mile chart is in the paid databook and guidebook, which are not copied here. The water page names three long dry stretches: 14.3 miles on segments 2 and 3, 11.1 miles in the Cochetopa Hills on segments 18 and 19, and about 22 miles on segments 26 and 27. Treat water you collect unless a sign marks it potable. Flow is not checked, and a source can be seasonal.'
+                      : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
             }
           />
           <GuideStops
             title="Camping"
             stops={lists?.camping ?? []}
-            emptyHint="No shelters, huts, or campsites in this guide yet. Open the official guide for overnight sites."
+            emptyHint={
+              trail.id === 'ct'
+                ? 'No designated sites are listed. The foundation does not publish a free campsite chart, and the guidebook site notes are not copied here. Nights on national forest land are dispersed. The Forest Service says camping and fires are not permitted on the first 6.7 miles, in Waterton Canyon. Check the ranger district on the segment page before you stay.'
+                : 'No shelters, huts, or campsites in this guide yet. Open the official guide for overnight sites.'
+            }
           />
         </div>
       ) : (
