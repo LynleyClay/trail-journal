@@ -215,65 +215,56 @@
   },
   {
     "trailId": "lt",
-    "synopsis": "The Green Mountain Club publishes the Long Trail Guide, maps, and a digital End-to-Ender’s Guide covering shelters, water, and Vermont trail towns.",
-    "bestSeason": "June to September",
-    "typicalDuration": "3 to 4 weeks end-to-end",
+    "synopsis": "The Green Mountain Club stewards the Long Trail. The club Long Trail page counts 272 miles from the Massachusetts line to the Canadian border, marked with white blazes and crossed by 88 blue-blazed side trails. It says backpackers can use one of 72 free rustic shelters or tent sites, and that overnight use is allowed at more than 70 free sites. Each site has a composting privy and a source. The thru-hiking page recommends July, August, or September. June is also busy, with snow possible up high and black flies. April and May are mud season, and the page does not recommend a thru-hike from October through March. It says the trip averages 20 to 30 days, that sites are spaced about 5 to 10 miles apart, and that the sites are free and first come, first served. It says a caretaker site is donation-based. It says to treat all water collected on the trail, and that a source can fail in dry weather. It says the detailed source chart is in the Long Trail Guide. This list does not copy that paid guide. It uses the club public map. The public map overnight layer has 72 points. This list keeps 67 of them: the sites in Long Trail divisions 1 through 12, plus two ski resort warming huts the map leaves without a division, Bromley Mountain Summit Warming Hut and Stark's Nest. It leaves off four Appalachian Trail shelters east of Maine Junction: Thistle Hill Shelter, Stony Brook Shelter, Wintturi Shelter, and Happy Hill Cabin. It also leaves off Sherman Brook Campsite in Massachusetts. Those five are on the same layer and are not on the Long Trail. Miles on these stops are snapped to this app's 273 mile corridor. Mile 0 is the Massachusetts end. They are not the club's 272 mile count, and they are not the public map mile markers, which run from 1 to 259. The south end of the club line is mile 0. The north end is mile 272, about 1.1 miles off the line and about 1 mile short of the corridor's last vertex. Corridor order follows the divisions from south to north. Stratton Pond Shelter and South Bourn Pond Tenting Area share mile 43. South Bourn Pond sits about 2.0 miles off the tread. Stratton View Shelter and North Bourn Pond Tenting Area share mile 44. North Bourn Pond sits about 1.5 miles off the tread. Peru Peak Shelter and Griffith Lake Tenting Area share mile 67. Pico Camp and Churchill Scott Shelter share mile 107. Stark's Nest and Theron Dean Shelter share mile 171. Maine Junction, Tucker Johnson Shelter, and the Killington town pin share mile 111. Journey's End Camp and the northern end share mile 272. Old Job Shelter is about 0.9 miles off the tread. Chittenden Brook Camping Area is about 1.8 miles off the tread, and the map name marks it as a Forest Service fee site. The map marks a fee at 12 sites. Each of those also has a caretaker. Stratton View Shelter and Twin Brooks Tenting Area have a caretaker and no fee mark. The thru-hiking page says caretaker sites are donation-based. Chittenden Brook is the Forest Service fee site, so that donation note is not used there. Water stops are the source notes on those overnight points. Bromley Mountain Summit Warming Hut has no source on the map, and Chittenden Brook Camping Area has no source note, so they are not listed as water. This list does not add sources between sites. Where the short water field and the source note disagree, the note says both. That is Seth Warner Shelter and Stratton View Shelter. At Little Rock Pond Shelter and the Little Rock Pond group site, the map gives a number and does not name a unit. Resupply is the towns the thru-hiking page names: Bennington, Manchester, Killington, Rutland, Waitsfield, Waterbury, Stowe, and Johnson. Killington and Rutland are one entry on that page, and both are listed. On this corridor Rutland falls at mile 100, about 5.6 miles west of the line, and Killington falls at mile 111, about 3.2 miles off the line. Bennington is mile 14, about 4.3 miles off the line. Manchester is mile 48, about 1.4 miles off the line. Waitsfield is mile 171, about 3.6 miles off the line. Waterbury is mile 192, about 5.5 miles off the line. Stowe is mile 208, about 5.2 miles off the line. Johnson is mile 226, about 0.7 miles off the line. The thru-hiking page does not publish a store list. The End-to-Ender's Guide is the club town guide. It is a free download behind a request form, and this list does not copy it. What is open varies, so confirm before you ship a box. The food storage page says bear boxes are at about a dozen Long Trail shelters, and it names 20 sites. The overnight map marks a bear box at 15 sites in this list, and those 15 are on the food storage page. The page also names Governor Clement Shelter, Taylor Lodge, Sterling Pond Shelter, and Tillotson Camp. The overnight map does not mark a bear box at those four. The page also names Stony Brook Shelter on the Appalachian Trail, which is not listed here. The food storage page also lists a canister loan in North Adams, Massachusetts. That town is not on the thru-hiking resupply list, so it is not pinned. The club says the Appalachian Trail shares the southern 100 miles, then leaves toward New Hampshire. On this corridor that split, Maine Junction, is mile 111. The club also says 23 miles of the North Country Trail use the Long Trail, including the eastern end at Maine Junction. Camel's Hump is mile 186. The club map spells the summit Camels Hump and lists it at 4,083 feet. Mount Mansfield's high point, The Chin, is mile 212, the same mile as Taft Lodge, and the map lists it at 4,395 feet. Paid guidebooks and phone apps were not used.",
+    "bestSeason": "July to September",
+    "typicalDuration": "3 to 4 weeks",
     "sourceName": "Green Mountain Club",
     "sourceUrl": "https://greenmountainclub.org/hike/the-long-trail/",
     "stops": [
       {
-        "id": "williamstown",
-        "name": "Massachusetts line / Williamstown access",
-        "lat": 42.75,
-        "lng": -73.17,
+        "id": "southern-terminus",
+        "name": "Southern terminus",
+        "lat": 42.74381,
+        "lng": -73.15555,
         "kind": "highlight",
         "mile": 0,
-        "note": "Southern terminus. GMC notes overlap with the AT for ~100 mi."
+        "note": "South end of the Long Trail, on the Vermont line with Massachusetts. The club counts 272 miles from here to the Canadian border. This app draws a 273 mile corridor, and this pin falls at mile 0. The pin is the south end of division 1 on the club trail line, about 0.8 miles off this corridor."
       },
       {
-        "id": "manchester",
-        "name": "Manchester / Routes 11/30",
-        "lat": 43.16,
-        "lng": -73.07,
-        "kind": "resupply",
-        "mile": 40,
-        "note": "Early Vermont town access from the ridge."
-      },
-      {
-        "id": "killington",
-        "name": "Killington / US-4",
-        "lat": 43.68,
-        "lng": -72.78,
-        "kind": "resupply",
-        "mile": 100,
-        "note": "AT splits east here. Grocery in town."
+        "id": "maine-junction",
+        "name": "Maine Junction",
+        "lat": 43.67479,
+        "lng": -72.83921,
+        "kind": "highlight",
+        "mile": 111,
+        "note": "The Appalachian Trail leaves the Long Trail here and heads east toward New Hampshire. The club says the two trails share the southern 100 miles. On this corridor the split is mile 111. The North Country Trail ends here too. The club says that route uses 23 miles of the Long Trail, including this end. The pin is the meeting point on the club trail line, about 0.2 miles off this corridor."
       },
       {
         "id": "camels-hump",
         "name": "Camel's Hump",
-        "lat": 44.32,
-        "lng": -72.89,
+        "lat": 44.32033,
+        "lng": -72.88638,
         "kind": "highlight",
-        "mile": 180,
-        "note": "Classic Green Mountain summit. Shelter water nearby."
+        "mile": 186,
+        "note": "Summit on the Long Trail. The club map spells it Camels Hump and lists it at 4,083 feet. The pin is that summit. On this corridor it is mile 186, about 0.2 miles off the line."
       },
       {
-        "id": "mansfield",
+        "id": "mount-mansfield",
         "name": "Mount Mansfield",
-        "lat": 44.54,
-        "lng": -72.81,
+        "lat": 44.54402,
+        "lng": -72.81473,
         "kind": "highlight",
-        "mile": 215,
-        "note": "Vermont high point. Alpine zone, treat water."
+        "mile": 212,
+        "note": "Highest point in Vermont. The club map pins the high point as The Chin, at 4,395 feet, on the Long Trail. The pin is that summit. On this corridor it is mile 212, about 2.8 miles off the line. The ridge bends west of this corridor there."
       },
       {
-        "id": "journeys-end",
-        "name": "Journey's End, Canadian border",
-        "lat": 45.01,
-        "lng": -72.49,
+        "id": "northern-terminus",
+        "name": "Northern terminus",
+        "lat": 45.0087,
+        "lng": -72.48824,
         "kind": "highlight",
-        "mile": 273,
-        "note": "Northern terminus. GMC register at the border approach."
+        "mile": 272,
+        "note": "North end of the Long Trail at the Canadian border. The club counts 272 miles to here. On this corridor the pin is mile 272, about 1.1 miles off the line. The pin is the north end of division 12 on the club trail line."
       }
     ]
   },

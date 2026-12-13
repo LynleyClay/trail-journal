@@ -332,4 +332,54 @@ describe('trail guides', () => {
     expect(lists.water.find((s) => s.name === 'Lock 5')?.note).toMatch(/showed it Off/);
     expect(lists.resupply.find((s) => s.name === 'Connellsville')?.note).toMatch(/outside that designated section/);
   });
+
+  it('keeps Long Trail resupply, water, and camping as separate lists from club sources', () => {
+    const lt = getTrailGuide('lt');
+    expect(lt).toBeTruthy();
+    expect(lt!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    const lists = guideListStops(lt!.stops);
+    expect(lists.resupply.length).toBe(8);
+    expect(lists.water.length).toBe(65);
+    expect(lists.camping.length).toBe(67);
+    for (const list of [lists.resupply, lists.water, lists.camping]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = lt!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Southern terminus')?.mile).toBe(0);
+    expect(highlights.find((s) => s.name === 'Maine Junction')?.mile).toBe(111);
+    expect(highlights.find((s) => s.name === "Camel's Hump")?.mile).toBe(186);
+    expect(highlights.find((s) => s.name === 'Mount Mansfield')?.mile).toBe(212);
+    expect(highlights.find((s) => s.name === 'Northern terminus')?.mile).toBe(272);
+    const bennington = lists.resupply.find((s) => s.name === 'Bennington');
+    const manchester = lists.resupply.find((s) => s.name === 'Manchester');
+    const rutland = lists.resupply.find((s) => s.name === 'Rutland');
+    const killington = lists.resupply.find((s) => s.name === 'Killington');
+    const waitsfield = lists.resupply.find((s) => s.name === 'Waitsfield');
+    const waterbury = lists.resupply.find((s) => s.name === 'Waterbury');
+    const stowe = lists.resupply.find((s) => s.name === 'Stowe');
+    const johnson = lists.resupply.find((s) => s.name === 'Johnson');
+    expect(bennington?.mile).toBeLessThan(manchester?.mile ?? 0);
+    expect(manchester?.mile).toBeLessThan(rutland?.mile ?? 0);
+    expect(rutland?.mile).toBeLessThan(killington?.mile ?? 0);
+    expect(killington?.mile).toBeLessThan(waitsfield?.mile ?? 0);
+    expect(waitsfield?.mile).toBeLessThan(waterbury?.mile ?? 0);
+    expect(waterbury?.mile).toBeLessThan(stowe?.mile ?? 0);
+    expect(stowe?.mile).toBeLessThan(johnson?.mile ?? 0);
+    const seth = lists.camping.find((s) => s.name === 'Seth Warner Shelter');
+    const journey = lists.camping.find((s) => s.name === "Journey's End Camp");
+    expect(seth?.mile).toBeLessThan(journey?.mile ?? 0);
+    expect(seth?.note).toMatch(/bear box/);
+    expect(lists.camping.find((s) => s.name === 'Taylor Lodge')?.note).toMatch(/food storage page/);
+    expect(lists.camping.find((s) => s.name === 'Chittenden Brook Camping Area')?.note).toMatch(/Forest Service/);
+    expect(lists.water.find((s) => s.name === 'Seth Warner Shelter')?.note).toMatch(/0\.3 miles/);
+    expect(lists.water.find((s) => s.name === 'Little Rock Pond Shelter')?.note).toMatch(/does not name a unit/);
+    expect(lists.water.some((s) => s.name === 'Bromley Mountain Summit Warming Hut')).toBe(false);
+    expect(lists.water.some((s) => s.name === 'Chittenden Brook Camping Area')).toBe(false);
+    expect(lists.camping.some((s) => /Thistle Hill|Stony Brook|Wintturi|Happy Hill|Sherman Brook/.test(s.name))).toBe(false);
+    expect(lists.resupply.find((s) => s.name === 'Rutland')?.mile).toBe(100);
+    expect(lists.resupply.find((s) => s.name === 'Killington')?.mile).toBe(111);
+  });
 });

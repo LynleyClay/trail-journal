@@ -1,0 +1,1269 @@
+{
+  "source": "Green Mountain Club Long Trail public map overnight sites layer, the club Long Trail page, the thru-hiking page, and the food storage page, as published in 2026. Town pins are USGS GNIS populated places. The End-to-Ender's Guide is not copied. The paid Long Trail Guide is not copied. Not a paid phone app.",
+  "resupply": [
+    {
+      "id": "bennington",
+      "name": "Bennington",
+      "lat": 42.87814,
+      "lng": -73.19678,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Bennington as a common resupply stop. The food storage page lists bear canister loans at the Bennington Rec Center, 655 Gage Street, 802-442-1053, and at the Bennington Free Library, 101 Silver Street, 802-442-9051. Hours are on that page. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Bennington County, Vermont. On this corridor the pin is about 4.3 miles off the line.",
+      "mile": 14
+    },
+    {
+      "id": "manchester",
+      "name": "Manchester",
+      "lat": 43.1637,
+      "lng": -73.07233,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Manchester as a common resupply stop. The food storage page lists a bear canister loan at The Mountain Goat, 4886 Main Street, Manchester Center, 802-362-5159. That address is Manchester Center, a separate populated place. This pin is Manchester. Hours are on that page. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Bennington County, Vermont. On this corridor the pin is about 1.4 miles off the line.",
+      "mile": 48
+    },
+    {
+      "id": "rutland",
+      "name": "Rutland",
+      "lat": 43.61063,
+      "lng": -72.97261,
+      "kind": "resupply",
+      "note": "The thru-hiking page lists Killington/Rutland as one common resupply stop, and both places are listed. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Rutland County, Vermont. On this corridor the pin is about 5.6 miles off the line.",
+      "mile": 100
+    },
+    {
+      "id": "killington",
+      "name": "Killington",
+      "lat": 43.67758,
+      "lng": -72.77983,
+      "kind": "resupply",
+      "note": "The thru-hiking page lists Killington/Rutland as one common resupply stop, and both places are listed. The food storage page lists a bear canister loan at Gifford Woods State Park, 34 Gifford Woods Road, Killington, 802-775-5354. Hours are on that page. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Rutland County, Vermont. On this corridor the pin is about 3.2 miles off the line.",
+      "mile": 111
+    },
+    {
+      "id": "waitsfield",
+      "name": "Waitsfield",
+      "lat": 44.19007,
+      "lng": -72.82484,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Waitsfield as a common resupply stop. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Washington County, Vermont. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 171
+    },
+    {
+      "id": "waterbury",
+      "name": "Waterbury",
+      "lat": 44.33784,
+      "lng": -72.75623,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Waterbury as a common resupply stop. The club visitor center loans canisters at 4711 Waterbury-Stowe Road, Waterbury Center, 802-244-7037. That address is Waterbury Center. This pin is Waterbury. Hours are on the food storage page. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Washington County, Vermont. On this corridor the pin is about 5.5 miles off the line.",
+      "mile": 192
+    },
+    {
+      "id": "stowe",
+      "name": "Stowe",
+      "lat": 44.46534,
+      "lng": -72.68456,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Stowe as a common resupply stop. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lamoille County, Vermont. On this corridor the pin is about 5.2 miles off the line.",
+      "mile": 208
+    },
+    {
+      "id": "johnson",
+      "name": "Johnson",
+      "lat": 44.63562,
+      "lng": -72.6804,
+      "kind": "resupply",
+      "note": "The thru-hiking page names Johnson as a common resupply stop. The thru-hiking page does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lamoille County, Vermont. On this corridor the pin is about 0.7 miles off the line.",
+      "mile": 226
+    }
+  ],
+  "camping": [
+    {
+      "id": "seth-warner-shelter",
+      "name": "Seth Warner Shelter",
+      "lat": 42.79812,
+      "lng": -73.11855,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 1. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists no tent space. The map lists the elevation as 2,205 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 6
+    },
+    {
+      "id": "congdon-shelter",
+      "name": "Congdon Shelter",
+      "lat": 42.84812,
+      "lng": -73.10999,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 1. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,088 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 12
+    },
+    {
+      "id": "melville-nauheim-shelter",
+      "name": "Melville Nauheim Shelter",
+      "lat": 42.88787,
+      "lng": -73.09557,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 2. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,458 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 17
+    },
+    {
+      "id": "goddard-shelter",
+      "name": "Goddard Shelter",
+      "lat": 42.97412,
+      "lng": -73.07212,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 2. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists tent space for 6. The map lists the elevation as 3,565 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 27
+    },
+    {
+      "id": "kid-gore-shelter",
+      "name": "Kid Gore Shelter",
+      "lat": 43.01413,
+      "lng": -73.04293,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 2. The map calls the structure a log lean-to. The map lists shelter space for 8. The map lists tent space for 3. The map lists the elevation as 2,784 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 32
+    },
+    {
+      "id": "story-spring-shelter",
+      "name": "Story Spring Shelter",
+      "lat": 43.05049,
+      "lng": -73.01236,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 2. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 10. The map lists the elevation as 2,806 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 37
+    },
+    {
+      "id": "stratton-pond-shelter",
+      "name": "Stratton Pond Shelter",
+      "lat": 43.10054,
+      "lng": -72.96405,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 3. The map calls the structure a frame lean-to. The map lists shelter space for 20. The map lists tent space for 6. The map lists the elevation as 2,660 feet. The map lists an accessible mouldering privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 43
+    },
+    {
+      "id": "south-bourn-pond-tenting-area",
+      "name": "South Bourn Pond Tenting Area",
+      "lat": 43.10372,
+      "lng": -73.00642,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 3. The map calls the structure a tenting area. The map does not list shelter space. The map does not list tent space. The map does not list an elevation. The map does not list a privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 2.0 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 43
+    },
+    {
+      "id": "stratton-view-shelter",
+      "name": "Stratton View Shelter",
+      "lat": 43.1064,
+      "lng": -72.97164,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 3. The map calls the structure a lean-to. The map lists shelter space for 12. The map lists tent space for 2. The map lists the elevation as 2,592 feet. The map lists an accessible mouldering privy. The map assigns a caretaker and does not mark a fee. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 44
+    },
+    {
+      "id": "north-bourn-pond-tenting-area",
+      "name": "North Bourn Pond Tenting Area",
+      "lat": 43.11005,
+      "lng": -73.0002,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 3. The map calls the structure a tenting area. The map does not list shelter space. The map lists tent space for 6. The map lists the elevation as 2,553 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 1.5 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 44
+    },
+    {
+      "id": "william-douglas-shelter",
+      "name": "William Douglas Shelter",
+      "lat": 43.14456,
+      "lng": -72.99091,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 3. The map calls the structure a log lean-to. The map lists shelter space for 10. The map lists tent space for 2. The map lists the elevation as 2,207 feet. The map lists an accessible mouldering privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 48
+    },
+    {
+      "id": "spruce-peak-shelter",
+      "name": "Spruce Peak Shelter",
+      "lat": 43.1786,
+      "lng": -72.99521,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 3. The map calls the structure a log cabin. The map lists shelter space for 16. The map lists tent space for 4. The map lists the elevation as 2,155 feet. The map lists a batch-bin privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 52
+    },
+    {
+      "id": "bromley-shelter",
+      "name": "Bromley Shelter",
+      "lat": 43.22242,
+      "lng": -72.95051,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 3. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists tent space for 4. The map lists the elevation as 2,561 feet. The map lists a mouldering privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 58
+    },
+    {
+      "id": "bromley-mountain-summit-warming-hut",
+      "name": "Bromley Mountain Summit Warming Hut",
+      "lat": 43.22748,
+      "lng": -72.93992,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter and does not assign a division. The map calls the structure a ski resort warming hut. The map lists shelter space for 12. The map lists tent space for 10. The map does not list an elevation. The map does not list a privy. The map marks no fee and does not assign a caretaker. The map does not mark a bear box. The map says there is no source on site and that drinking water has to be carried in.",
+      "mile": 59
+    },
+    {
+      "id": "peru-peak-shelter",
+      "name": "Peru Peak Shelter",
+      "lat": 43.30127,
+      "lng": -72.95235,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a log lean-to. The map lists shelter space for 10. The map lists tent space for 1. The map lists the elevation as 2,595 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 67
+    },
+    {
+      "id": "griffith-lake-tenting-area",
+      "name": "Griffith Lake Tenting Area",
+      "lat": 43.30359,
+      "lng": -72.95768,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 4. The map calls the structure a tenting area. The map does not list shelter space. The map lists tent space for 8. The map lists the elevation as 2,606 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 67
+    },
+    {
+      "id": "lost-pond-shelter",
+      "name": "Lost Pond Shelter",
+      "lat": 43.3476,
+      "lng": -72.95307,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a log lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,170 feet. The map lists a pit privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 72
+    },
+    {
+      "id": "old-job-shelter",
+      "name": "Old Job Shelter",
+      "lat": 43.35416,
+      "lng": -72.92849,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a log lean-to. The map lists shelter space for 8. The map lists tent space for 6. The map lists the elevation as 1,667 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 0.9 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 73
+    },
+    {
+      "id": "big-branch-shelter",
+      "name": "Big Branch Shelter",
+      "lat": 43.36425,
+      "lng": -72.9464,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 1,498 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 74
+    },
+    {
+      "id": "little-rock-pond-shelter",
+      "name": "Little Rock Pond Shelter",
+      "lat": 43.39876,
+      "lng": -72.95479,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a frame lean-to. The map lists shelter space for 14. The map lists tent space for 4. The map lists the elevation as 1,902 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 77
+    },
+    {
+      "id": "little-rock-pond-group-tenting-site",
+      "name": "Little Rock Pond Group Tenting Site",
+      "lat": 43.40405,
+      "lng": -72.95313,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 4. The map calls the structure a tenting area. The map does not list shelter space. The map lists tent space for 8. The map lists the elevation as 1,869 feet. The map lists a mouldering privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 78
+    },
+    {
+      "id": "greenwall-shelter",
+      "name": "Greenwall Shelter",
+      "lat": 43.4406,
+      "lng": -72.92949,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 4. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 6. The map lists the elevation as 2,041 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 83
+    },
+    {
+      "id": "minerva-hinchey-shelter",
+      "name": "Minerva Hinchey Shelter",
+      "lat": 43.48804,
+      "lng": -72.92555,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 5. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 6. The map lists the elevation as 1,607 feet. The map lists a pit privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 88
+    },
+    {
+      "id": "clarendon-shelter",
+      "name": "Clarendon Shelter",
+      "lat": 43.52368,
+      "lng": -72.91265,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 5. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists tent space for 12. The map lists the elevation as 1,224 feet. The map lists an accessible mouldering privy. The map assigns a ridge runner and does not mark a fee. The map marks a bear box. The map records a source at this site.",
+      "mile": 92
+    },
+    {
+      "id": "governor-clement-shelter",
+      "name": "Governor Clement Shelter",
+      "lat": 43.56466,
+      "lng": -72.84832,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 5. The map calls the structure a stone lean-to. The map lists shelter space for 10. The map lists tent space for 4. The map lists the elevation as 1,904 feet. The map lists an accessible mouldering privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The food storage page names this site. The map records a source at this site.",
+      "mile": 98
+    },
+    {
+      "id": "cooper-lodge",
+      "name": "Cooper Lodge",
+      "lat": 43.60601,
+      "lng": -72.8225,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 5. The map calls the structure a stone cabin. The map lists shelter space for 12. The map lists tent space for 3. The map lists the elevation as 3,897 feet. The map lists a batch-bin privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 103
+    },
+    {
+      "id": "pico-camp",
+      "name": "Pico Camp",
+      "lat": 43.63911,
+      "lng": -72.83048,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 5. The map calls the structure a frame cabin. The map lists shelter space for 12. The map lists no tent space. The map lists the elevation as 3,484 feet. The map lists a mouldering privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 107
+    },
+    {
+      "id": "churchill-scott-shelter",
+      "name": "Churchill Scott Shelter",
+      "lat": 43.64497,
+      "lng": -72.85334,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 5. The map calls the structure a frame cabin. The map lists shelter space for 8. The map lists tent space for 1. The map lists the elevation as 2,581 feet. The map lists a batch-bin privy. The map assigns a ridge runner and does not mark a fee. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 107
+    },
+    {
+      "id": "tucker-johnson-shelter",
+      "name": "Tucker Johnson Shelter",
+      "lat": 43.67938,
+      "lng": -72.84303,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 6. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 8. The map lists the elevation as 2,290 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 111
+    },
+    {
+      "id": "rolston-rest-shelter",
+      "name": "Rolston Rest Shelter",
+      "lat": 43.71284,
+      "lng": -72.86163,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 6. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,177 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 115
+    },
+    {
+      "id": "david-logan-shelter",
+      "name": "David Logan Shelter",
+      "lat": 43.76783,
+      "lng": -72.92262,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 6. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,559 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 122
+    },
+    {
+      "id": "chittenden-brook-camping-area",
+      "name": "Chittenden Brook Camping Area",
+      "lat": 43.82375,
+      "lng": -72.90649,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 6. The map does not list shelter space. The map lists tent space for 17. The map lists the elevation as 1,837 feet. The map does not list a privy. The map name marks this as a Forest Service fee site. The map marks a fee and assigns a caretaker. The map does not mark a bear box. This pin is about 1.8 miles off the Long Trail line on the club map. The map does not record a source.",
+      "mile": 128
+    },
+    {
+      "id": "sunrise-shelter",
+      "name": "Sunrise Shelter",
+      "lat": 43.82348,
+      "lng": -72.94594,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 6. The map calls the structure a frame lean-to. The map lists shelter space for 14-18. The map lists no tent space. The map lists the elevation as 2,551 feet. The map lists a pit privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 129
+    },
+    {
+      "id": "sucker-brook-shelter",
+      "name": "Sucker Brook Shelter",
+      "lat": 43.8937,
+      "lng": -72.97161,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 7. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,323 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 137
+    },
+    {
+      "id": "boyce-shelter",
+      "name": "Boyce Shelter",
+      "lat": 43.96684,
+      "lng": -72.9479,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 7. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 2,938 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 145
+    },
+    {
+      "id": "skyline-lodge",
+      "name": "Skyline Lodge",
+      "lat": 43.98696,
+      "lng": -72.93633,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 7. The map calls the structure a log cabin. The map lists shelter space for 14. The map lists no tent space. The map lists the elevation as 3,351 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 147
+    },
+    {
+      "id": "emily-proctor-shelter",
+      "name": "Emily Proctor Shelter",
+      "lat": 44.00143,
+      "lng": -72.9322,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 7. The map calls the structure a log lean-to. The map lists shelter space for 5. The map lists tent space for 4. The map lists the elevation as 3,454 feet. The map lists an accessible mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 149
+    },
+    {
+      "id": "cooley-glen-shelter",
+      "name": "Cooley Glen Shelter",
+      "lat": 44.04977,
+      "lng": -72.91408,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 8. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 3,121 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 154
+    },
+    {
+      "id": "battell-shelter",
+      "name": "Battell Shelter",
+      "lat": 44.11179,
+      "lng": -72.93679,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 8. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 3,289 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 162
+    },
+    {
+      "id": "glen-ellen-lodge",
+      "name": "Glen Ellen Lodge",
+      "lat": 44.17795,
+      "lng": -72.9274,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 8. The map calls the structure a log cabin. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 3,251 feet. The map lists a batch-bin privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 169
+    },
+    {
+      "id": "starks-nest",
+      "name": "Stark's Nest",
+      "lat": 44.19167,
+      "lng": -72.93105,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter and does not assign a division. The map calls the structure a ski resort warming hut. The map lists shelter space for 30. The map does not list tent space. The map does not list an elevation. The map lists a mouldering privy. The map marks no fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 171
+    },
+    {
+      "id": "theron-dean-shelter",
+      "name": "Theron Dean Shelter",
+      "lat": 44.19845,
+      "lng": -72.93553,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 8. The map calls the structure a log lean-to. The map lists shelter space for 5. The map lists no tent space. The map lists the elevation as 3,231 feet. The map lists a batch-bin privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 171
+    },
+    {
+      "id": "birch-glen-camp",
+      "name": "Birch Glen Camp",
+      "lat": 44.23672,
+      "lng": -72.93035,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 9. The map calls the structure a log camp. The map lists shelter space for 12. The map lists tent space for 2. The map lists the elevation as 2,023 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 176
+    },
+    {
+      "id": "cowles-cove-shelter",
+      "name": "Cowles Cove Shelter",
+      "lat": 44.25459,
+      "lng": -72.90596,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 9. The map calls the structure a log lean-to. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,508 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 178
+    },
+    {
+      "id": "montclair-glen-lodge",
+      "name": "Montclair Glen Lodge",
+      "lat": 44.30105,
+      "lng": -72.88298,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 9. The map calls the structure a log cabin. The map lists shelter space for 10. The map lists tent space for 1. The map lists the elevation as 2,727 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. The map records a source at this site.",
+      "mile": 183
+    },
+    {
+      "id": "hump-brook-tenting-area",
+      "name": "Hump Brook Tenting Area",
+      "lat": 44.30792,
+      "lng": -72.87072,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 9. The map calls the structure a tenting area. The map does not list shelter space. The map does not list tent space. The map lists the elevation as 2,355 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map marks a bear box. This pin is about 0.6 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 184
+    },
+    {
+      "id": "bamforth-ridge-shelter",
+      "name": "Bamforth Ridge Shelter",
+      "lat": 44.35052,
+      "lng": -72.86219,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 9. The map calls the structure a log lean-to. The map lists shelter space for 9. The map lists tent space for 3. The map lists the elevation as 1,881 feet. The map lists a batch-bin privy. The map does not mark a fee and does not assign a caretaker. The map marks a bear box. The map records a source at this site.",
+      "mile": 190
+    },
+    {
+      "id": "duck-brook-shelter",
+      "name": "Duck Brook Shelter",
+      "lat": 44.39117,
+      "lng": -72.9179,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 9. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists tent space for 2. The map lists the elevation as 715 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 0.5 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 192
+    },
+    {
+      "id": "buchanan-shelter",
+      "name": "Buchanan Shelter",
+      "lat": 44.42746,
+      "lng": -72.87645,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 9. The map calls the structure a frame camp. The map lists shelter space for 16. The map lists tent space for 4. The map lists the elevation as 2,151 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 197
+    },
+    {
+      "id": "puffer-shelter",
+      "name": "Puffer Shelter",
+      "lat": 44.45403,
+      "lng": -72.83877,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 10. The map calls the structure a frame lean-to. The map lists shelter space for 6. The map lists no tent space. The map lists the elevation as 3,101 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 201
+    },
+    {
+      "id": "taylor-lodge",
+      "name": "Taylor Lodge",
+      "lat": 44.48487,
+      "lng": -72.82669,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 10. The map calls the structure a frame camp. The map lists shelter space for 15. The map lists tent space for 3. The map lists the elevation as 1,874 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The food storage page names this site. The map records a source at this site.",
+      "mile": 205
+    },
+    {
+      "id": "twin-brooks-tenting-area",
+      "name": "Twin Brooks Tenting Area",
+      "lat": 44.50219,
+      "lng": -72.82923,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this tent site in division 10. The map calls the structure a tenting area. The map does not list shelter space. The map lists tent space for 10. The map lists the elevation as 2,246 feet. The map lists a mouldering privy. The map assigns a caretaker and does not mark a fee. The thru-hiking page says caretaker sites are donation-based. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 207
+    },
+    {
+      "id": "butler-lodge",
+      "name": "Butler Lodge",
+      "lat": 44.51553,
+      "lng": -72.82023,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 10. The map calls the structure a log cabin. The map lists shelter space for 14. The map lists no tent space. The map lists the elevation as 3,009 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 209
+    },
+    {
+      "id": "taft-lodge",
+      "name": "Taft Lodge",
+      "lat": 44.54266,
+      "lng": -72.80965,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 10. The map calls the structure a log cabin. The map lists shelter space for 24. The map lists no tent space. The map lists the elevation as 3,609 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 212
+    },
+    {
+      "id": "sterling-pond-shelter",
+      "name": "Sterling Pond Shelter",
+      "lat": 44.55698,
+      "lng": -72.77288,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 10. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 3,025 feet. The map lists a batch-bin privy. The map marks a fee and assigns a caretaker. The thru-hiking page says caretaker sites are donation-based. The map does not mark a bear box. The food storage page names this site. The map records a source at this site.",
+      "mile": 214
+    },
+    {
+      "id": "beaver-meadow-lodge",
+      "name": "Beaver Meadow Lodge",
+      "lat": 44.56939,
+      "lng": -72.74187,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this lodge in division 10. The map calls the structure a log cabin. The map lists shelter space for 15. The map lists no tent space. The map lists the elevation as 2,182 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 0.5 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 217
+    },
+    {
+      "id": "whiteface-shelter",
+      "name": "Whiteface Shelter",
+      "lat": 44.57882,
+      "lng": -72.741,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 10. The map calls the structure a log lean-to. The map lists shelter space for 5. The map lists no tent space. The map lists the elevation as 3,053 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 218
+    },
+    {
+      "id": "bear-hollow-shelter",
+      "name": "Bear Hollow Shelter",
+      "lat": 44.60357,
+      "lng": -72.71725,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 10. The map calls the structure a frame lean-to. The map lists shelter space for 12. The map lists tent space for 2. The map lists the elevation as 1,532 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 221
+    },
+    {
+      "id": "round-top-shelter",
+      "name": "Round Top Shelter",
+      "lat": 44.67256,
+      "lng": -72.7267,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 11. The map calls the structure a log lean-to. The map lists shelter space for 10. The map lists tent space for 4. The map lists the elevation as 1,608 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 228
+    },
+    {
+      "id": "corliss-camp",
+      "name": "Corliss Camp",
+      "lat": 44.70598,
+      "lng": -72.68418,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 11. The map calls the structure a frame cabin. The map lists shelter space for 14. The map lists tent space for 4. The map lists the elevation as 1,775 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 233
+    },
+    {
+      "id": "spruce-ledge-camp",
+      "name": "Spruce Ledge Camp",
+      "lat": 44.74451,
+      "lng": -72.60917,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 11. The map calls the structure a frame cabin. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 1,517 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 240
+    },
+    {
+      "id": "tillotson-camp",
+      "name": "Tillotson Camp",
+      "lat": 44.79918,
+      "lng": -72.55096,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 12. The map calls the structure a frame cabin. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,547 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The food storage page names this site. The map records a source at this site.",
+      "mile": 247
+    },
+    {
+      "id": "hazens-notch-camp",
+      "name": "Hazen's Notch Camp",
+      "lat": 44.84987,
+      "lng": -72.51656,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 12. The map calls the structure a frame cabin. The map lists shelter space for 8. The map lists tent space for 4. The map lists the elevation as 2,063 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 254
+    },
+    {
+      "id": "jay-camp",
+      "name": "Jay Camp",
+      "lat": 44.91378,
+      "lng": -72.51019,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 12. The map calls the structure a frame cabin. The map lists shelter space for 10. The map lists tent space for 4. The map lists the elevation as 2,245 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 261
+    },
+    {
+      "id": "laura-woodward-shelter",
+      "name": "Laura Woodward Shelter",
+      "lat": 44.93719,
+      "lng": -72.53472,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 12. The map calls the structure a frame lean-to. The map lists shelter space for 8. The map lists tent space for 6. The map lists the elevation as 2,719 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 263
+    },
+    {
+      "id": "shooting-star-shelter",
+      "name": "Shooting Star Shelter",
+      "lat": 44.96959,
+      "lng": -72.51173,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this shelter in division 12. The map calls the structure a frame lean-to. The map lists shelter space for 6. The map lists no tent space. The map lists the elevation as 2,200 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. The map records a source at this site.",
+      "mile": 267
+    },
+    {
+      "id": "journeys-end-camp",
+      "name": "Journey's End Camp",
+      "lat": 45.00681,
+      "lng": -72.47927,
+      "kind": "camping",
+      "note": "The Green Mountain Club overnight map lists this camp in division 12. The map calls the structure a frame cabin. The map lists shelter space for 8. The map lists no tent space. The map lists the elevation as 1,676 feet. The map lists a mouldering privy. The map does not mark a fee and does not assign a caretaker. The map does not mark a bear box. This pin is about 0.5 miles off the Long Trail line on the club map. The map records a source at this site.",
+      "mile": 272
+    }
+  ],
+  "water": [
+    {
+      "id": "seth-warner-shelter-source",
+      "name": "Seth Warner Shelter",
+      "lat": 42.79812,
+      "lng": -73.11855,
+      "kind": "water",
+      "note": "The source note says 0.3 miles north on the Long Trail, a small outflow. The shorter water field says a brook 0.1 miles north on the Long Trail. The map codes the source as a small outflow.",
+      "mile": 6
+    },
+    {
+      "id": "congdon-shelter-source",
+      "name": "Congdon Shelter",
+      "lat": 42.84812,
+      "lng": -73.10999,
+      "kind": "water",
+      "note": "The map says: Small brook east of shelter.",
+      "mile": 12
+    },
+    {
+      "id": "melville-nauheim-shelter-source",
+      "name": "Melville Nauheim Shelter",
+      "lat": 42.88787,
+      "lng": -73.09557,
+      "kind": "water",
+      "note": "The map says: Stream on the Long Trail at shelter spur junction. The map codes the source as a brook.",
+      "mile": 17
+    },
+    {
+      "id": "goddard-shelter-source",
+      "name": "Goddard Shelter",
+      "lat": 42.97412,
+      "lng": -73.07212,
+      "kind": "water",
+      "note": "The map says: Spring 150 feet south of shelter on the Long Trail.",
+      "mile": 27
+    },
+    {
+      "id": "kid-gore-shelter-source",
+      "name": "Kid Gore Shelter",
+      "lat": 43.01413,
+      "lng": -73.04293,
+      "kind": "water",
+      "note": "The map says: Spring 30 feet north of shelter. The map says this still needs to be verified.",
+      "mile": 32
+    },
+    {
+      "id": "story-spring-shelter-source",
+      "name": "Story Spring Shelter",
+      "lat": 43.05049,
+      "lng": -73.01236,
+      "kind": "water",
+      "note": "The map says: Spring on the Long Trail 135 feet north of shelter.",
+      "mile": 37
+    },
+    {
+      "id": "stratton-pond-shelter-source",
+      "name": "Stratton Pond Shelter",
+      "lat": 43.10054,
+      "lng": -72.96405,
+      "kind": "water",
+      "note": "The map names Bigelow Spring, west of the Willis Ross clearing on the Lye Brook Trail, and says it is unreliable in a drought. It also lists the pond. The map codes the source as an unreliable spring.",
+      "mile": 43
+    },
+    {
+      "id": "south-bourn-pond-tenting-area-source",
+      "name": "South Bourn Pond Tenting Area",
+      "lat": 43.10372,
+      "lng": -73.00642,
+      "kind": "water",
+      "note": "The map codes the source as a brook and leaves the source note blank.",
+      "mile": 43
+    },
+    {
+      "id": "stratton-view-shelter-source",
+      "name": "Stratton View Shelter",
+      "lat": 43.1064,
+      "lng": -72.97164,
+      "kind": "water",
+      "note": "The source note says a spring 50 feet south, or the pond. The shorter water field says a spring past the tent sites. The map codes the source as a spring.",
+      "mile": 44
+    },
+    {
+      "id": "north-bourn-pond-tenting-area-source",
+      "name": "North Bourn Pond Tenting Area",
+      "lat": 43.11005,
+      "lng": -73.0002,
+      "kind": "water",
+      "note": "The map codes the source as a brook and leaves the source note blank.",
+      "mile": 44
+    },
+    {
+      "id": "william-douglas-shelter-source",
+      "name": "William Douglas Shelter",
+      "lat": 43.14456,
+      "lng": -72.99091,
+      "kind": "water",
+      "note": "The map says: Spring 50 feet south on branch pond trail.",
+      "mile": 48
+    },
+    {
+      "id": "spruce-peak-shelter-source",
+      "name": "Spruce Peak Shelter",
+      "lat": 43.1786,
+      "lng": -72.99521,
+      "kind": "water",
+      "note": "The map says: Reliable piped spring 100 feet south of shelter.",
+      "mile": 52
+    },
+    {
+      "id": "bromley-shelter-source",
+      "name": "Bromley Shelter",
+      "lat": 43.22242,
+      "lng": -72.95051,
+      "kind": "water",
+      "note": "The map says: Unreliable spring just below shelter on extension of spur trail.",
+      "mile": 58
+    },
+    {
+      "id": "peru-peak-shelter-source",
+      "name": "Peru Peak Shelter",
+      "lat": 43.30127,
+      "lng": -72.95235,
+      "kind": "water",
+      "note": "The map says: Nearby brook or piped spring .9 miles south on the Long Trail.",
+      "mile": 67
+    },
+    {
+      "id": "griffith-lake-tenting-area-source",
+      "name": "Griffith Lake Tenting Area",
+      "lat": 43.30359,
+      "lng": -72.95768,
+      "kind": "water",
+      "note": "The map says a brook at Peru Peak Shelter, or the pond. The map codes the source as a brook.",
+      "mile": 67
+    },
+    {
+      "id": "lost-pond-shelter-source",
+      "name": "Lost Pond Shelter",
+      "lat": 43.3476,
+      "lng": -72.95307,
+      "kind": "water",
+      "note": "The map says: Stream in ravine west of shelter. The map codes the source as a brook.",
+      "mile": 72
+    },
+    {
+      "id": "old-job-shelter-source",
+      "name": "Old Job Shelter",
+      "lat": 43.35416,
+      "lng": -72.92849,
+      "kind": "water",
+      "note": "The map says: Brook.",
+      "mile": 73
+    },
+    {
+      "id": "big-branch-shelter-source",
+      "name": "Big Branch Shelter",
+      "lat": 43.36425,
+      "lng": -72.9464,
+      "kind": "water",
+      "note": "The map says: Big Branch River. The map codes the source as a brook.",
+      "mile": 74
+    },
+    {
+      "id": "little-rock-pond-shelter-source",
+      "name": "Little Rock Pond Shelter",
+      "lat": 43.39876,
+      "lng": -72.95479,
+      "kind": "water",
+      "note": "The map says a spring 0.1 north on the Long Trail. It does not name a unit for that number. The map codes the source as a spring.",
+      "mile": 77
+    },
+    {
+      "id": "little-rock-pond-group-tenting-site-source",
+      "name": "Little Rock Pond Group Tenting Site",
+      "lat": 43.40405,
+      "lng": -72.95313,
+      "kind": "water",
+      "note": "The map says a spring .3 south on the Long Trail, near the shelter site. It does not name a unit for that number. The map codes the source as a spring.",
+      "mile": 78
+    },
+    {
+      "id": "greenwall-shelter-source",
+      "name": "Greenwall Shelter",
+      "lat": 43.4406,
+      "lng": -72.92949,
+      "kind": "water",
+      "note": "The map says: Spur trail 600 feet northeast to unreliable spring.",
+      "mile": 83
+    },
+    {
+      "id": "minerva-hinchey-shelter-source",
+      "name": "Minerva Hinchey Shelter",
+      "lat": 43.48804,
+      "lng": -72.92555,
+      "kind": "water",
+      "note": "The map says: Small spring 150 feet south.",
+      "mile": 88
+    },
+    {
+      "id": "clarendon-shelter-source",
+      "name": "Clarendon Shelter",
+      "lat": 43.52368,
+      "lng": -72.91265,
+      "kind": "water",
+      "note": "The map says: Brook 50 feet east.",
+      "mile": 92
+    },
+    {
+      "id": "governor-clement-shelter-source",
+      "name": "Governor Clement Shelter",
+      "lat": 43.56466,
+      "lng": -72.84832,
+      "kind": "water",
+      "note": "The map says: Brook 200 feet east.",
+      "mile": 98
+    },
+    {
+      "id": "cooper-lodge-source",
+      "name": "Cooper Lodge",
+      "lat": 43.60601,
+      "lng": -72.8225,
+      "kind": "water",
+      "note": "The map says: 100 feet west on the Long Trail. The map codes the source as a spring.",
+      "mile": 103
+    },
+    {
+      "id": "pico-camp-source",
+      "name": "Pico Camp",
+      "lat": 43.63911,
+      "lng": -72.83048,
+      "kind": "water",
+      "note": "The map says: 100 feet north on Sherburne Pass Trail. The map codes the source as a spring.",
+      "mile": 107
+    },
+    {
+      "id": "churchill-scott-shelter-source",
+      "name": "Churchill Scott Shelter",
+      "lat": 43.64497,
+      "lng": -72.85334,
+      "kind": "water",
+      "note": "The map says: Spring 450 feet south of shelter.",
+      "mile": 107
+    },
+    {
+      "id": "tucker-johnson-shelter-source",
+      "name": "Tucker Johnson Shelter",
+      "lat": 43.67938,
+      "lng": -72.84303,
+      "kind": "water",
+      "note": "The map says: Eagle square brook.",
+      "mile": 111
+    },
+    {
+      "id": "rolston-rest-shelter-source",
+      "name": "Rolston Rest Shelter",
+      "lat": 43.71284,
+      "lng": -72.86163,
+      "kind": "water",
+      "note": "The map says: Brook south of shelter.",
+      "mile": 115
+    },
+    {
+      "id": "david-logan-shelter-source",
+      "name": "David Logan Shelter",
+      "lat": 43.76783,
+      "lng": -72.92262,
+      "kind": "water",
+      "note": "The map says: Piped spring 200 feet north along New Boston Trail.",
+      "mile": 122
+    },
+    {
+      "id": "sunrise-shelter-source",
+      "name": "Sunrise Shelter",
+      "lat": 43.82348,
+      "lng": -72.94594,
+      "kind": "water",
+      "note": "The map says: Brook 200 feet south on the Long Trail.",
+      "mile": 129
+    },
+    {
+      "id": "sucker-brook-shelter-source",
+      "name": "Sucker Brook Shelter",
+      "lat": 43.8937,
+      "lng": -72.97161,
+      "kind": "water",
+      "note": "The map says: Sucker Brook 50 feet down Sucker Brook trail.",
+      "mile": 137
+    },
+    {
+      "id": "boyce-shelter-source",
+      "name": "Boyce Shelter",
+      "lat": 43.96684,
+      "lng": -72.9479,
+      "kind": "water",
+      "note": "The map says: Unreliable brook 200 feet north on the Long Trail.",
+      "mile": 145
+    },
+    {
+      "id": "skyline-lodge-source",
+      "name": "Skyline Lodge",
+      "lat": 43.98696,
+      "lng": -72.93633,
+      "kind": "water",
+      "note": "The map says: Unreliable spring 250 feet north or from pond.",
+      "mile": 147
+    },
+    {
+      "id": "emily-proctor-shelter-source",
+      "name": "Emily Proctor Shelter",
+      "lat": 44.00143,
+      "lng": -72.9322,
+      "kind": "water",
+      "note": "The map says: Reliable brook 20 feet to the south on the Long Trail.",
+      "mile": 149
+    },
+    {
+      "id": "cooley-glen-shelter-source",
+      "name": "Cooley Glen Shelter",
+      "lat": 44.04977,
+      "lng": -72.91408,
+      "kind": "water",
+      "note": "The map says: Spring 600 feet west on Cooley Glen Trail.",
+      "mile": 154
+    },
+    {
+      "id": "battell-shelter-source",
+      "name": "Battell Shelter",
+      "lat": 44.11179,
+      "lng": -72.93679,
+      "kind": "water",
+      "note": "The map says: Spring 100 feet east.",
+      "mile": 162
+    },
+    {
+      "id": "glen-ellen-lodge-source",
+      "name": "Glen Ellen Lodge",
+      "lat": 44.17795,
+      "lng": -72.9274,
+      "kind": "water",
+      "note": "The map says: Unreliable spring west of the Long Trail/Barton Trail junction or brook past outhouse.",
+      "mile": 169
+    },
+    {
+      "id": "starks-nest-source",
+      "name": "Stark's Nest",
+      "lat": 44.19167,
+      "lng": -72.93105,
+      "kind": "water",
+      "note": "The map says: Rain barrel on site, not always reliable.",
+      "mile": 171
+    },
+    {
+      "id": "theron-dean-shelter-source",
+      "name": "Theron Dean Shelter",
+      "lat": 44.19845,
+      "lng": -72.93553,
+      "kind": "water",
+      "note": "The map says: Unreliable spring west of shelter.",
+      "mile": 171
+    },
+    {
+      "id": "birch-glen-camp-source",
+      "name": "Birch Glen Camp",
+      "lat": 44.23672,
+      "lng": -72.93035,
+      "kind": "water",
+      "note": "The map says: Brook 100 feet south of shelter.",
+      "mile": 176
+    },
+    {
+      "id": "cowles-cove-shelter-source",
+      "name": "Cowles Cove Shelter",
+      "lat": 44.25459,
+      "lng": -72.90596,
+      "kind": "water",
+      "note": "The map says: Brook 100 feet south of shelter on the Long Trail.",
+      "mile": 178
+    },
+    {
+      "id": "montclair-glen-lodge-source",
+      "name": "Montclair Glen Lodge",
+      "lat": 44.30105,
+      "lng": -72.88298,
+      "kind": "water",
+      "note": "The map says: Brook 80 feet north on the Long Trail.",
+      "mile": 183
+    },
+    {
+      "id": "hump-brook-tenting-area-source",
+      "name": "Hump Brook Tenting Area",
+      "lat": 44.30792,
+      "lng": -72.87072,
+      "kind": "water",
+      "note": "The map says: Reliable stream. The map codes the source as a brook.",
+      "mile": 184
+    },
+    {
+      "id": "bamforth-ridge-shelter-source",
+      "name": "Bamforth Ridge Shelter",
+      "lat": 44.35052,
+      "lng": -72.86219,
+      "kind": "water",
+      "note": "The map says: Unreliable brook north of shelter.",
+      "mile": 190
+    },
+    {
+      "id": "duck-brook-shelter-source",
+      "name": "Duck Brook Shelter",
+      "lat": 44.39117,
+      "lng": -72.9179,
+      "kind": "water",
+      "note": "The map says: Duck Brook in deep ravine below shelter.",
+      "mile": 192
+    },
+    {
+      "id": "buchanan-shelter-source",
+      "name": "Buchanan Shelter",
+      "lat": 44.42746,
+      "lng": -72.87645,
+      "kind": "water",
+      "note": "The map says: Unreliable brook 100 feet north of shelter.",
+      "mile": 197
+    },
+    {
+      "id": "puffer-shelter-source",
+      "name": "Puffer Shelter",
+      "lat": 44.45403,
+      "lng": -72.83877,
+      "kind": "water",
+      "note": "The map says: Unreliable brook west of shelter.",
+      "mile": 201
+    },
+    {
+      "id": "taylor-lodge-source",
+      "name": "Taylor Lodge",
+      "lat": 44.48487,
+      "lng": -72.82669,
+      "kind": "water",
+      "note": "The map says: Spring .2 miles down Lake Mansfield Trail.",
+      "mile": 205
+    },
+    {
+      "id": "twin-brooks-tenting-area-source",
+      "name": "Twin Brooks Tenting Area",
+      "lat": 44.50219,
+      "lng": -72.82923,
+      "kind": "water",
+      "note": "The map says: Brook .2 miles south on the Long Trail.",
+      "mile": 207
+    },
+    {
+      "id": "butler-lodge-source",
+      "name": "Butler Lodge",
+      "lat": 44.51553,
+      "lng": -72.82023,
+      "kind": "water",
+      "note": "The map says: Unreliable brook 75 feet east of lodge.",
+      "mile": 209
+    },
+    {
+      "id": "taft-lodge-source",
+      "name": "Taft Lodge",
+      "lat": 44.54266,
+      "lng": -72.80965,
+      "kind": "water",
+      "note": "The map says: Brook 300 feet south of lodge.",
+      "mile": 212
+    },
+    {
+      "id": "sterling-pond-shelter-source",
+      "name": "Sterling Pond Shelter",
+      "lat": 44.55698,
+      "lng": -72.77288,
+      "kind": "water",
+      "note": "The map says: Unreliable spring 300 feet south of shelter on Elephant's Head Trail.",
+      "mile": 214
+    },
+    {
+      "id": "beaver-meadow-lodge-source",
+      "name": "Beaver Meadow Lodge",
+      "lat": 44.56939,
+      "lng": -72.74187,
+      "kind": "water",
+      "note": "The map says: Several adjacent brooks.",
+      "mile": 217
+    },
+    {
+      "id": "whiteface-shelter-source",
+      "name": "Whiteface Shelter",
+      "lat": 44.57882,
+      "lng": -72.741,
+      "kind": "water",
+      "note": "The map says: Brook 150 feet east on Whiteface Trail.",
+      "mile": 218
+    },
+    {
+      "id": "bear-hollow-shelter-source",
+      "name": "Bear Hollow Shelter",
+      "lat": 44.60357,
+      "lng": -72.71725,
+      "kind": "water",
+      "note": "The map says: Brook .1 miles south on the Long Trail.",
+      "mile": 221
+    },
+    {
+      "id": "round-top-shelter-source",
+      "name": "Round Top Shelter",
+      "lat": 44.67256,
+      "lng": -72.7267,
+      "kind": "water",
+      "note": "The map says: North on the Long Trail, spur trail leads 150 yards to hand pump.",
+      "mile": 228
+    },
+    {
+      "id": "corliss-camp-source",
+      "name": "Corliss Camp",
+      "lat": 44.70598,
+      "lng": -72.68418,
+      "kind": "water",
+      "note": "The map says: Brook 350 feet on spur off Davis Neighborhood Trail.",
+      "mile": 233
+    },
+    {
+      "id": "spruce-ledge-camp-source",
+      "name": "Spruce Ledge Camp",
+      "lat": 44.74451,
+      "lng": -72.60917,
+      "kind": "water",
+      "note": "The map says: Stream at beginning of spur trail or spring 250 feet behind camp. The map codes the source as a brook.",
+      "mile": 240
+    },
+    {
+      "id": "tillotson-camp-source",
+      "name": "Tillotson Camp",
+      "lat": 44.79918,
+      "lng": -72.55096,
+      "kind": "water",
+      "note": "The map says: Brook 100 feet north on the Long Trail.",
+      "mile": 247
+    },
+    {
+      "id": "hazens-notch-camp-source",
+      "name": "Hazen's Notch Camp",
+      "lat": 44.84987,
+      "lng": -72.51656,
+      "kind": "water",
+      "note": "The map says: Brook 50 feet south of camp.",
+      "mile": 254
+    },
+    {
+      "id": "jay-camp-source",
+      "name": "Jay Camp",
+      "lat": 44.91378,
+      "lng": -72.51019,
+      "kind": "water",
+      "note": "The map says: Spring 50 feet in front of camp.",
+      "mile": 261
+    },
+    {
+      "id": "laura-woodward-shelter-source",
+      "name": "Laura Woodward Shelter",
+      "lat": 44.93719,
+      "lng": -72.53472,
+      "kind": "water",
+      "note": "The map says: Spring 200 feet west of trail.",
+      "mile": 263
+    },
+    {
+      "id": "shooting-star-shelter-source",
+      "name": "Shooting Star Shelter",
+      "lat": 44.96959,
+      "lng": -72.51173,
+      "kind": "water",
+      "note": "The map says: Spur trail 190 feet south of shelter leads to well with hand pump, or 450 feet downhill east in front of shelter.",
+      "mile": 267
+    },
+    {
+      "id": "journeys-end-camp-source",
+      "name": "Journey's End Camp",
+      "lat": 45.00681,
+      "lng": -72.47927,
+      "kind": "water",
+      "note": "The map says: Brook 300 feet north.",
+      "mile": 272
+    }
+  ]
+}
