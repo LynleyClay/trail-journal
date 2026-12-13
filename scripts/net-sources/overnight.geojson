@@ -1,0 +1,17 @@
+{
+"type": "FeatureCollection",
+"name": "OvernightSites_20221202",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "Name": "Trustees of Reservations Shelter at Royalston Falls", "Type": "Shelter", "Capacity": 10, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/royalston-falls\/" }, "geometry": { "type": "Point", "coordinates": [ -72.249913598353245, 42.718484805823181 ] } },
+{ "type": "Feature", "properties": { "Name": "Richardson-Zlogar Cabin", "Type": "Cabin", "Capacity": 12, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/richardson-zlogar-cabin\/" }, "geometry": { "type": "Point", "coordinates": [ -72.401034471292704, 42.680846178632216 ] } },
+{ "type": "Feature", "properties": { "Name": "Wendell State Forest Shelter", "Type": "Shelter", "Capacity": 8, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/wendell\/" }, "geometry": { "type": "Point", "coordinates": [ -72.450618033683256, 42.554163137529144 ] } },
+{ "type": "Feature", "properties": { "Name": "Mt. Holyoke Outing Club Cabin", "Type": "Cabin", "Capacity": 8, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/mt-holyoke-outing-club-cabin\/" }, "geometry": { "type": "Point", "coordinates": [ -72.599503648602422, 42.28973232256002 ] } },
+{ "type": "Feature", "properties": { "Name": "Mt. Grace Shelter", "Type": "Shelter", "Capacity": 8, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/mt-grace-shelter\/" }, "geometry": { "type": "Point", "coordinates": [ -72.353807902118959, 42.705003585786137 ] } },
+{ "type": "Feature", "properties": { "Name": "Godman Group Campsite", "Type": "Group Tentsite", "Capacity": 4, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/godman-group-campsite\/" }, "geometry": { "type": "Point", "coordinates": [ -72.673486251316547, 41.420605142715409 ] } },
+{ "type": "Feature", "properties": { "Name": "Cattails Shelter", "Type": "Shelter", "Capacity": 3, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/cattails-shelter\/" }, "geometry": { "type": "Point", "coordinates": [ -72.726187393440952, 41.472897438986102 ] } },
+{ "type": "Feature", "properties": { "Name": "Lamentation Mt Primitive Tentsite", "Type": "Tentsite", "Capacity": 8, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/lamentation-mt-state-park-primitive-tentsite\/" }, "geometry": { "type": "Point", "coordinates": [ -72.759724397560277, 41.578777687971119 ] } },
+{ "type": "Feature", "properties": { "Name": "Windsor Locks Primitive Tentsite", "Type": "Tentsite", "Capacity": 10, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/windsor-locks-scouts-primitive-tentsite\/" }, "geometry": { "type": "Point", "coordinates": [ -72.739503509756304, 41.971259489469631 ] } },
+{ "type": "Feature", "properties": { "Name": "Harold Akey Tentsite", "Type": "Tentsite", "Capacity": 4, "NET_URL": "https:\/\/newenglandtrail.org\/overnight-sites\/harold-akey-tentsite\/" }, "geometry": { "type": "Point", "coordinates": [ -72.683349192902341, 42.115916826641225 ] } }
+]
+}

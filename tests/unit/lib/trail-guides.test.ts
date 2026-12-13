@@ -202,4 +202,48 @@ describe('trail guides', () => {
     expect(Math.min(...miles)).toBeLessThan(40);
     expect(Math.max(...miles)).toBeGreaterThan(750);
   });
+
+  it('keeps New England Trail resupply, water, and camping as separate lists from association sources', () => {
+    const net = getTrailGuide('net');
+    expect(net).toBeTruthy();
+    expect(net!.synopsis).not.toMatch(/[—–]/);
+    const lists = guideListStops(net!.stops);
+    expect(lists.resupply.length).toBe(40);
+    expect(lists.water.length).toBe(0);
+    expect(lists.camping.length).toBe(10);
+    for (const list of [lists.resupply, lists.camping]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = net!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Southern terminus')?.mile).toBe(3);
+    expect(highlights.find((s) => s.name === 'Northern terminus')?.mile).toBe(214);
+    const guilford = lists.resupply.find((s) => s.name === 'Guilford');
+    const madison = lists.resupply.find((s) => s.name === 'Madison');
+    const wallingford = lists.resupply.find((s) => s.name === 'Wallingford');
+    const durham = lists.resupply.find((s) => s.name === 'Durham');
+    const haddam = lists.resupply.find((s) => s.name === 'Haddam');
+    const southington = lists.resupply.find((s) => s.name === 'Southington');
+    const berlin = lists.resupply.find((s) => s.name === 'Berlin');
+    const hadley = lists.resupply.find((s) => s.name === 'Hadley');
+    const belchertown = lists.resupply.find((s) => s.name === 'Belchertown');
+    const royalston = lists.resupply.find((s) => s.name === 'Royalston');
+    const warwick = lists.resupply.find((s) => s.name === 'Warwick');
+    const northfield = lists.resupply.find((s) => s.name === 'Northfield');
+    expect(guilford?.mile).toBeLessThan(madison?.mile ?? 0);
+    expect(wallingford?.mile).toBeLessThan(durham?.mile ?? 0);
+    expect(durham?.mile).toBeLessThan(haddam?.mile ?? 0);
+    expect(southington?.mile).toBeLessThan(berlin?.mile ?? 0);
+    expect(belchertown?.mile).toBeLessThan(hadley?.mile ?? 0);
+    expect(royalston?.mile).toBeLessThan(warwick?.mile ?? 0);
+    expect(warwick?.mile).toBeLessThan(northfield?.mile ?? 0);
+    expect(haddam?.note).toMatch(/section 9/);
+    expect(lists.resupply.find((s) => s.name === 'Granby')?.note).toMatch(/Massachusetts/);
+    expect(lists.camping.find((s) => s.name === 'Harold Akey Tentsite')?.note).toMatch(/further notice/);
+    expect(lists.camping.find((s) => s.name === 'Richardson-Zlogar Cabin')?.note).toMatch(/April 1, 2027/);
+    expect(lists.camping.find((s) => s.name === 'Godman Group Campsite')?.note).toMatch(/fires are not allowed/);
+    expect(lists.camping.some((s) => /FarOut/i.test(s.note))).toBe(false);
+  });
 });

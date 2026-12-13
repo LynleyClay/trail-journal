@@ -113,47 +113,29 @@
   },
   {
     "trailId": "net",
-    "synopsis": "The New England National Scenic Trail is managed with the National Park Service and local clubs. Official maps cover Connecticut and Massachusetts from Long Island Sound to the New Hampshire line.",
-    "bestSeason": "April to November",
-    "typicalDuration": "2 to 3 weeks thru-hike",
+    "synopsis": "New England Trail section towns for resupply, plus overnight sites from the association map. The Connecticut route is the Menunkatuck, Mattabesett, and Metacomet, blazed light blue. Massachusetts is the Metacomet-Monadnock, blazed white. The National Park Service administers the trail. The Connecticut Forest & Park Association manages Connecticut, and the Appalachian Mountain Club manages Massachusetts. The about page says the trail travels through 41 communities. The section pages name 40 towns, and those are the towns listed. The association does not publish a store list. What is open varies, so confirm before you ship a box. Connecticut sections 1 through 4 are the eastern Mattabesett branch, about 23 miles. They link to each other, and section 4 links west to section 9. Haddam is only on that branch. The Sound-to-border route on the section pages starts at CT section 5 in Guilford and ends at MA section 19 in Royalston. Camping on this list is the ten sites on the overnight page and the association map. The FAQ says there are nine designated overnight sites. This list follows the page and the map. Each overnight pin is on the association line. When a site note says it is off the line, that is this corridor, not the trail. Camping is allowed only at those sites. Stealth camping is not permitted. Much of the trail is on private land. Where there is no site, leave the trail for a room. Nearby rooms and campgrounds on the accommodations map are not listed. Fires are not allowed at overnight sites in Connecticut. The Godman page lists a fire ring, and the thru-hiking rule still says no fires in Connecticut. In Massachusetts, fires are only at an existing designated fire ring. No fee or permit is required to hike. Some sites suggest a donation. The Richardson-Zlogar Cabin is closed from November 1, 2026, to April 1, 2027, and the tent platforms stay open. The Mt. Holyoke Outing Club Cabin is open only from September through April, not on school holidays, and it has no nearby water. The closures page says not to use the water at Harold Akey until further notice. After Lamentation Mountain the next site is the Windsor Locks tentsite. After the Holyoke cabin the next site is the Wendell lean-to. The association says there is not a guide to water sources. No springs or brooks are listed. Treat or filter any water you collect. Water on the ridge is seasonal and limited, especially in summer and fall. Flow is not checked. Some site notes say whether that site has water. That is not a water list. Section 16 says to treat Briggs Brook and Packard Brook as contaminated. They receive seepage from the Northfield Mountain pumped-storage plant, which draws from the Connecticut River. The page says drinking water from those brooks must be filtered, boiled, or chemically treated. Section 16 is closed until further notice between Mountain Road in Erving and South Mountain Road in Northfield because of logging. The reroute is a 1-mile road walk, and signage marks it. The Westfield River is sometimes crossable on foot. If it is high, the thru-hiking page says to email Heather at squareroot123@gmail.com a few days ahead. The page describes the walk around as about 3 miles in one place and 3.7 miles in another, on MA 187 and US 20. There is no foot crossing of the Connecticut River. A road walk on US 5 and MA 47 adds 10.2 miles, and the page does not suggest it. Those crossing notes use the mile count on that page, not this corridor. Sections 12 through 14 are mostly gated logging roads, about 14 miles, in Pelham, Shutesbury, New Salem, and Wendell. The Belchertown road walk on Federal Street and Gulf Road is 2.7 miles. Miles are south-to-north estimates snapped to this app's New England corridor (215 mi), not the section-page miles and not the 235 miles on the association about page. The named lines on the association map add to about 236 miles. The section pages add to about 242 miles. The southern terminus at Chittenden Park is mile 3, about 8 miles east of where this corridor starts. The northern terminus is mile 214, about 13 miles east of the end of the line. The Metacomet-Monadnock Trail continues about 18 miles from that line to the summit of Mount Monadnock, and that stretch is not part of the designated trail. Madison falls at mile 6, beside Guilford. On the trail, Madison is section 8, after the Guilford sections. The Madison pin is the shoreline place, about 11 miles east of this line. Haddam is about 13 miles east and falls at mile 36, after Wallingford. The branch joins section 9, which comes before Wallingford. Durham falls at mile 33, after Wallingford at mile 26. On the trail, Durham is section 9 and Wallingford is section 10. Southington falls at mile 46, before Berlin at mile 51. Section 13 names Berlin before section 14 names Southington. Southington is about 7 miles west of the line. Easthampton falls beside South Hadley and Granby. On the trail, Easthampton is section 6, South Hadley is section 7, and Granby is section 8. Hadley falls after Belchertown. On the trail, Hadley is section 7 and Belchertown is section 9. Amherst is about 5 miles north of the association line, and the corridor cuts through the town, so Amherst falls after Belchertown. Suffield is under a mile off this line. The trail there is on West Suffield Mountain, and the town center is about 4 miles from that line. Agawam sits on this line and about 5 miles from the trail. New Salem is about 9 miles east of the line and still falls between Shutesbury and Wendell. Montague falls just before Wendell. On the trail, Wendell starts at section 14 and Montague is section 15. Royalston, Warwick, and Northfield fall in that order near the end. On the trail, Northfield comes first, then Warwick, then Royalston. Royalston is about 16 miles east of the line. Warwick is about 8 miles east. The northern overnight sites are compressed the same way. Richardson-Zlogar is mile 208, Mt. Grace is mile 211, and Royalston Falls is mile 213. They are spread across sections 17 through 19.",
+    "bestSeason": "April to June, then September to November",
+    "typicalDuration": "2 to 4 weeks thru-hike",
     "sourceName": "New England Trail",
     "sourceUrl": "https://newenglandtrail.org/",
     "stops": [
       {
-        "id": "guilford",
-        "name": "Guilford, CT / Long Island Sound",
-        "lat": 41.26,
-        "lng": -72.68,
+        "id": "southern-terminus",
+        "name": "Southern terminus",
+        "lat": 41.26751,
+        "lng": -72.67196,
         "kind": "highlight",
-        "mile": 0,
-        "note": "Southern terminus near the Sound."
+        "mile": 3,
+        "note": "Southern terminus at Chittenden Park on Long Island Sound in Guilford. The pin is the south end of the Menunkatuck line on the association map. Parking for this end is at the Guilford Amtrak station. On this corridor it is mile 3, about 8 miles east of where the line starts."
       },
       {
-        "id": "middletown",
-        "name": "Middletown, CT",
-        "lat": 41.56,
-        "lng": -72.65,
-        "kind": "resupply",
-        "mile": 40,
-        "note": "Connecticut River town with grocery and transit."
-      },
-      {
-        "id": "holyoke",
-        "name": "Holyoke Range / Amherst area",
-        "lat": 42.3,
-        "lng": -72.53,
-        "kind": "resupply",
-        "mile": 120,
-        "note": "Pioneer Valley resupply."
-      },
-      {
-        "id": "monadnock-nh",
-        "name": "Massachusetts / New Hampshire line",
-        "lat": 42.73,
-        "lng": -72.28,
+        "id": "northern-terminus",
+        "name": "Northern terminus",
+        "lat": 42.72071,
+        "lng": -72.24805,
         "kind": "highlight",
-        "mile": 215,
-        "note": "Northern terminus of the designated NET."
+        "mile": 214,
+        "note": "Northern terminus at the Massachusetts and New Hampshire line. The pin is the north end of the association map, near Royalston Falls. Parking is on Athol Richmond Road, about 1 mile from the line. The Metacomet-Monadnock Trail continues about 18 miles to the summit of Mount Monadnock, and that stretch is not part of the designated trail. On this corridor it is mile 214, about 13 miles east of the end of the line."
       }
     ]
   },

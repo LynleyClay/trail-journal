@@ -1,0 +1,362 @@
+[
+  {
+    "id": "guilford",
+    "gazId": 207555,
+    "gazName": "Guilford",
+    "state": "CT",
+    "county": "South Central Connecticut",
+    "lat": 41.28899501449432,
+    "lng": -72.68176265668734
+  },
+  {
+    "id": "madison",
+    "gazId": 208668,
+    "gazName": "Madison",
+    "state": "CT",
+    "county": "South Central Connecticut",
+    "lat": 41.279551416514416,
+    "lng": -72.59842682902685
+  },
+  {
+    "id": "north-branford",
+    "gazId": 209327,
+    "gazName": "North Branford",
+    "state": "CT",
+    "county": "South Central Connecticut",
+    "lat": 41.32760551871581,
+    "lng": -72.7673208867163
+  },
+  {
+    "id": "durham",
+    "gazId": 206760,
+    "gazName": "Durham",
+    "state": "CT",
+    "county": "Lower Connecticut River Valley",
+    "lat": 41.481773152006205,
+    "lng": -72.68120696783572
+  },
+  {
+    "id": "haddam",
+    "gazId": 207580,
+    "gazName": "Haddam",
+    "state": "CT",
+    "county": "Lower Connecticut River Valley",
+    "lat": 41.47732975657925,
+    "lng": -72.51203431293224
+  },
+  {
+    "id": "wallingford",
+    "gazId": 211781,
+    "gazName": "Wallingford",
+    "state": "CT",
+    "county": "South Central Connecticut",
+    "lat": 41.457050241954136,
+    "lng": -72.82315631190292
+  },
+  {
+    "id": "middlefield",
+    "gazId": 208874,
+    "gazName": "Middlefield",
+    "state": "CT",
+    "county": "Lower Connecticut River Valley",
+    "lat": 41.517328757794424,
+    "lng": -72.71204128063701
+  },
+  {
+    "id": "meriden",
+    "gazId": 208834,
+    "gazName": "Meriden",
+    "state": "CT",
+    "county": "South Central Connecticut",
+    "lat": 41.53816195802571,
+    "lng": -72.80704461226058
+  },
+  {
+    "id": "middletown",
+    "gazId": 208877,
+    "gazName": "Middletown",
+    "state": "CT",
+    "county": "Lower Connecticut River Valley",
+    "lat": 41.56232936821999,
+    "lng": -72.65064986345303
+  },
+  {
+    "id": "berlin",
+    "gazId": 205454,
+    "gazName": "Berlin",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.62149647655087,
+    "lng": -72.74565299744722
+  },
+  {
+    "id": "southington",
+    "gazId": 211030,
+    "gazName": "Southington",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.59649536741377,
+    "lng": -72.87760243860372
+  },
+  {
+    "id": "new-britain",
+    "gazId": 209217,
+    "gazName": "New Britain",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.66121888294356,
+    "lng": -72.77954301053582
+  },
+  {
+    "id": "plainville",
+    "gazId": 209834,
+    "gazName": "Plainville",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.67455168313676,
+    "lng": -72.85815693733012
+  },
+  {
+    "id": "farmington",
+    "gazId": 207036,
+    "gazName": "Farmington",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.71983009216918,
+    "lng": -72.83204463229453
+  },
+  {
+    "id": "west-hartford",
+    "gazId": 211952,
+    "gazName": "West Hartford",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.76205320356434,
+    "lng": -72.74204100464044
+  },
+  {
+    "id": "avon",
+    "gazId": 205171,
+    "gazName": "Avon",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.80982940966761,
+    "lng": -72.83065523768897
+  },
+  {
+    "id": "bloomfield",
+    "gazId": 205590,
+    "gazName": "Bloomfield",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.826496516661095,
+    "lng": -72.73009560504758
+  },
+  {
+    "id": "simsbury",
+    "gazId": 210878,
+    "gazName": "Simsbury",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.875939623173245,
+    "lng": -72.80120933134641
+  },
+  {
+    "id": "east-granby",
+    "gazId": 206814,
+    "gazName": "East Granby",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.94121663718575,
+    "lng": -72.72731691105791
+  },
+  {
+    "id": "suffield",
+    "gazId": 211279,
+    "gazName": "Suffield",
+    "state": "CT",
+    "county": "Capitol",
+    "lat": 41.98177164871498,
+    "lng": -72.65064728888142
+  },
+  {
+    "id": "southwick",
+    "gazId": 608501,
+    "gazName": "Southwick",
+    "state": "MA",
+    "county": "Hampden",
+    "lat": 42.05482525877066,
+    "lng": -72.77037353183333
+  },
+  {
+    "id": "agawam",
+    "gazId": 608970,
+    "gazName": "Agawam",
+    "state": "MA",
+    "county": "Hampden",
+    "lat": 42.06954766648938,
+    "lng": -72.6148127825288
+  },
+  {
+    "id": "westfield",
+    "gazId": 608962,
+    "gazName": "Westfield",
+    "state": "MA",
+    "county": "Hampden",
+    "lat": 42.12510147263772,
+    "lng": -72.74953912912926
+  },
+  {
+    "id": "west-springfield",
+    "gazId": 609105,
+    "gazName": "West Springfield",
+    "state": "MA",
+    "county": "Hampden",
+    "lat": 42.1070468733997,
+    "lng": -72.62036858587999
+  },
+  {
+    "id": "holyoke",
+    "gazId": 617679,
+    "gazName": "Holyoke",
+    "state": "MA",
+    "county": "Hampden",
+    "lat": 42.20426729237335,
+    "lng": -72.6162019911831
+  },
+  {
+    "id": "easthampton",
+    "gazId": 608739,
+    "gazName": "Easthampton",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.266765602494615,
+    "lng": -72.66898111241453
+  },
+  {
+    "id": "hadley",
+    "gazId": 609014,
+    "gazName": "Hadley",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.34176511954977,
+    "lng": -72.58842329063421
+  },
+  {
+    "id": "amherst",
+    "gazId": 608974,
+    "gazName": "Amherst",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.380376228776484,
+    "lng": -72.52314407180008
+  },
+  {
+    "id": "south-hadley",
+    "gazId": 609089,
+    "gazName": "South Hadley",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.258433103946444,
+    "lng": -72.57453428082127
+  },
+  {
+    "id": "granby",
+    "gazId": 609013,
+    "gazName": "Granby",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.256489305553714,
+    "lng": -72.51619936162855
+  },
+  {
+    "id": "belchertown",
+    "gazId": 609121,
+    "gazName": "Belchertown",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.27704481340406,
+    "lng": -72.40091862499787
+  },
+  {
+    "id": "pelham",
+    "gazId": 609200,
+    "gazName": "Pelham",
+    "state": "MA",
+    "county": "Hampshire",
+    "lat": 42.393154235586366,
+    "lng": -72.40369713303627
+  },
+  {
+    "id": "shutesbury",
+    "gazId": 609222,
+    "gazName": "Shutesbury",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.456486546992124,
+    "lng": -72.40980873932509
+  },
+  {
+    "id": "new-salem",
+    "gazId": 609449,
+    "gazName": "New Salem",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.50426375837344,
+    "lng": -72.33202991696163
+  },
+  {
+    "id": "wendell",
+    "gazId": 609237,
+    "gazName": "Wendell",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.548151564762385,
+    "lng": -72.39675344065597
+  },
+  {
+    "id": "montague",
+    "gazId": 608899,
+    "gazName": "Montague",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.53565125748972,
+    "lng": -72.53508908511736
+  },
+  {
+    "id": "erving",
+    "gazId": 609148,
+    "gazName": "Erving",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.60009497436044,
+    "lng": -72.39814264481869
+  },
+  {
+    "id": "northfield",
+    "gazId": 609322,
+    "gazName": "Northfield",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.695926090524964,
+    "lng": -72.45286636801028
+  },
+  {
+    "id": "warwick",
+    "gazId": 609489,
+    "gazName": "Warwick",
+    "state": "MA",
+    "county": "Franklin",
+    "lat": 42.68203799180574,
+    "lng": -72.33897533051403
+  },
+  {
+    "id": "royalston",
+    "gazId": 609707,
+    "gazName": "Royalston",
+    "state": "MA",
+    "county": "Worcester",
+    "lat": 42.67759429644526,
+    "lng": -72.18786138020644
+  }
+]

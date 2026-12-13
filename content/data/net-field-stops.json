@@ -1,0 +1,458 @@
+{
+  "source": "New England Trail section pages and hike geojson for towns, USGS GNIS populated places, and the association overnight map plus site pages (newenglandtrail.org). The thru-hiking page says there is not a water guide. Not FarOut and not the paid map set.",
+  "resupply": [
+    {
+      "id": "guilford",
+      "name": "Guilford",
+      "lat": 41.289,
+      "lng": -72.68176,
+      "kind": "resupply",
+      "note": "The section pages name Guilford on CT sections 5, 6, 7, 8, and 9. The southern terminus is in this town, at Chittenden Park. Amtrak stops in Guilford. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 5
+    },
+    {
+      "id": "madison",
+      "name": "Madison",
+      "lat": 41.27955,
+      "lng": -72.59843,
+      "kind": "resupply",
+      "note": "The section pages name Madison on CT sections 8 and 9. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 3 miles from the association line. On this corridor it is about 11 miles off the line.",
+      "mile": 6
+    },
+    {
+      "id": "north-branford",
+      "name": "North Branford",
+      "lat": 41.32761,
+      "lng": -72.76732,
+      "kind": "resupply",
+      "note": "The section pages name North Branford on CT section 9. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 4 miles from the association line.",
+      "mile": 9
+    },
+    {
+      "id": "wallingford",
+      "name": "Wallingford",
+      "lat": 41.45705,
+      "lng": -72.82316,
+      "kind": "resupply",
+      "note": "The section pages name Wallingford on CT sections 10 and 11. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 4 miles from the association line.",
+      "mile": 26
+    },
+    {
+      "id": "durham",
+      "name": "Durham",
+      "lat": 41.48177,
+      "lng": -72.68121,
+      "kind": "resupply",
+      "note": "The section pages name Durham on CT sections 4, 9, 10, and 11. CT section 4 is the eastern Mattabesett branch, which joins section 9. The Sound-to-border route also names the town on CT sections 9, 10, and 11. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 2 miles from the association line.",
+      "mile": 33
+    },
+    {
+      "id": "haddam",
+      "name": "Haddam",
+      "lat": 41.47733,
+      "lng": -72.51203,
+      "kind": "resupply",
+      "note": "The section pages name Haddam on CT sections 2, 3, and 4. Those sections are the eastern Mattabesett branch. Section 4 links west to section 9. The Sound-to-border route on the section pages starts at CT section 5 and does not include this branch. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 4 miles from the association line. On this corridor it is about 13 miles off the line.",
+      "mile": 36
+    },
+    {
+      "id": "middlefield",
+      "name": "Middlefield",
+      "lat": 41.51733,
+      "lng": -72.71204,
+      "kind": "resupply",
+      "note": "The section pages name Middlefield on CT sections 11 and 12. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line.",
+      "mile": 37
+    },
+    {
+      "id": "meriden",
+      "name": "Meriden",
+      "lat": 41.53816,
+      "lng": -72.80704,
+      "kind": "resupply",
+      "note": "The section pages name Meriden on CT sections 11, 13, and 14. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 2 miles from the association line.",
+      "mile": 38
+    },
+    {
+      "id": "middletown",
+      "name": "Middletown",
+      "lat": 41.56233,
+      "lng": -72.65065,
+      "kind": "resupply",
+      "note": "The section pages name Middletown on CT sections 1, 2, 3, 12, and 13. CT sections 1, 2, and 3 are the eastern Mattabesett branch, which joins section 9. The Sound-to-border route also names the town on CT sections 12 and 13. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 3 miles from the association line. On this corridor it is about 5 miles off the line.",
+      "mile": 44
+    },
+    {
+      "id": "southington",
+      "name": "Southington",
+      "lat": 41.5965,
+      "lng": -72.8776,
+      "kind": "resupply",
+      "note": "The section pages name Southington on CT sections 14 and 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 3 miles from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 46
+    },
+    {
+      "id": "berlin",
+      "name": "Berlin",
+      "lat": 41.6215,
+      "lng": -72.74565,
+      "kind": "resupply",
+      "note": "The section pages name Berlin on CT sections 13, 14, and 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line.",
+      "mile": 51
+    },
+    {
+      "id": "new-britain",
+      "name": "New Britain",
+      "lat": 41.66122,
+      "lng": -72.77954,
+      "kind": "resupply",
+      "note": "The section pages name New Britain on CT section 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 2 miles from the association line.",
+      "mile": 57
+    },
+    {
+      "id": "plainville",
+      "name": "Plainville",
+      "lat": 41.67455,
+      "lng": -72.85816,
+      "kind": "resupply",
+      "note": "The section pages name Plainville on CT sections 15 and 16. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 58
+    },
+    {
+      "id": "farmington",
+      "name": "Farmington",
+      "lat": 41.71983,
+      "lng": -72.83204,
+      "kind": "resupply",
+      "note": "The section pages name Farmington on CT sections 16 and 17. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line. On this corridor it is about 6 miles off the line.",
+      "mile": 65
+    },
+    {
+      "id": "west-hartford",
+      "name": "West Hartford",
+      "lat": 41.76205,
+      "lng": -72.74204,
+      "kind": "resupply",
+      "note": "The section pages name West Hartford on CT sections 16 and 17. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 3 miles from the association line.",
+      "mile": 72
+    },
+    {
+      "id": "avon",
+      "name": "Avon",
+      "lat": 41.80983,
+      "lng": -72.83066,
+      "kind": "resupply",
+      "note": "The section pages name Avon on CT section 17. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 2 miles from the association line. On this corridor it is about 6 miles off the line.",
+      "mile": 78
+    },
+    {
+      "id": "bloomfield",
+      "name": "Bloomfield",
+      "lat": 41.8265,
+      "lng": -72.7301,
+      "kind": "resupply",
+      "note": "The section pages name Bloomfield on CT sections 17, 18, and 19. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 3 miles from the association line.",
+      "mile": 81
+    },
+    {
+      "id": "simsbury",
+      "name": "Simsbury",
+      "lat": 41.87594,
+      "lng": -72.80121,
+      "kind": "resupply",
+      "note": "The section pages name Simsbury on CT sections 17, 18, and 19. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line. On this corridor it is about 5 miles off the line.",
+      "mile": 87
+    },
+    {
+      "id": "east-granby",
+      "name": "East Granby",
+      "lat": 41.94122,
+      "lng": -72.72732,
+      "kind": "resupply",
+      "note": "The section pages name East Granby on CT sections 18, 19, and 20. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 1 mile from the association line.",
+      "mile": 97
+    },
+    {
+      "id": "suffield",
+      "name": "Suffield",
+      "lat": 41.98177,
+      "lng": -72.65065,
+      "kind": "resupply",
+      "note": "The section pages name Suffield on CT section 21. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Connecticut. The town center is about 4 miles from the association line.",
+      "mile": 105
+    },
+    {
+      "id": "southwick",
+      "name": "Southwick",
+      "lat": 42.05483,
+      "lng": -72.77037,
+      "kind": "resupply",
+      "note": "The section pages name Southwick on MA sections 1 and 2. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampden County, Massachusetts. The town center is about 3 miles from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 110
+    },
+    {
+      "id": "agawam",
+      "name": "Agawam",
+      "lat": 42.06955,
+      "lng": -72.61481,
+      "kind": "resupply",
+      "note": "The section pages name Agawam on MA sections 1 and 2. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampden County, Massachusetts. The town center is about 5 miles from the association line.",
+      "mile": 118
+    },
+    {
+      "id": "westfield",
+      "name": "Westfield",
+      "lat": 42.1251,
+      "lng": -72.74954,
+      "kind": "resupply",
+      "note": "The section pages name Westfield on MA sections 2 and 4. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampden County, Massachusetts. The town center is about 3 miles from the association line. On this corridor it is about 8 miles off the line.",
+      "mile": 121
+    },
+    {
+      "id": "west-springfield",
+      "name": "West Springfield",
+      "lat": 42.10705,
+      "lng": -72.62037,
+      "kind": "resupply",
+      "note": "The section pages name West Springfield on MA sections 3 and 4. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampden County, Massachusetts. The town center is about 3 miles from the association line.",
+      "mile": 123
+    },
+    {
+      "id": "holyoke",
+      "name": "Holyoke",
+      "lat": 42.20427,
+      "lng": -72.6162,
+      "kind": "resupply",
+      "note": "The section pages name Holyoke on MA sections 4, 5, and 6. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampden County, Massachusetts. The town center is about 2 miles from the association line.",
+      "mile": 136
+    },
+    {
+      "id": "south-hadley",
+      "name": "South Hadley",
+      "lat": 42.25843,
+      "lng": -72.57453,
+      "kind": "resupply",
+      "note": "The section pages name South Hadley on MA section 7. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 2 miles from the association line.",
+      "mile": 146
+    },
+    {
+      "id": "easthampton",
+      "name": "Easthampton",
+      "lat": 42.26677,
+      "lng": -72.66898,
+      "kind": "resupply",
+      "note": "The section pages name Easthampton on MA section 6. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 2 miles from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 146
+    },
+    {
+      "id": "granby",
+      "name": "Granby",
+      "lat": 42.25649,
+      "lng": -72.5162,
+      "kind": "resupply",
+      "note": "The section pages name Granby on MA sections 8 and 9. This is Granby, Massachusetts, not Granby, Connecticut. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 3 miles from the association line.",
+      "mile": 147
+    },
+    {
+      "id": "belchertown",
+      "name": "Belchertown",
+      "lat": 42.27704,
+      "lng": -72.40092,
+      "kind": "resupply",
+      "note": "The section pages name Belchertown on MA sections 9 and 10. The thru-hiking page describes a 2.7-mile road walk on Federal Street and Gulf Road here, from the relocation off the historic Metacomet-Monadnock route. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 3 miles from the association line. On this corridor it is about 7 miles off the line.",
+      "mile": 151
+    },
+    {
+      "id": "hadley",
+      "name": "Hadley",
+      "lat": 42.34177,
+      "lng": -72.58842,
+      "kind": "resupply",
+      "note": "The section pages name Hadley on MA section 7. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 3 miles from the association line.",
+      "mile": 158
+    },
+    {
+      "id": "amherst",
+      "name": "Amherst",
+      "lat": 42.38038,
+      "lng": -72.52314,
+      "kind": "resupply",
+      "note": "The section pages name Amherst on MA sections 7, 8, and 9. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is about 5 miles from the association line.",
+      "mile": 164
+    },
+    {
+      "id": "pelham",
+      "name": "Pelham",
+      "lat": 42.39315,
+      "lng": -72.4037,
+      "kind": "resupply",
+      "note": "The section pages name Pelham on MA sections 11 and 12. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Hampshire County, Massachusetts. The town center is under a mile from the association line. On this corridor it is about 6 miles off the line.",
+      "mile": 168
+    },
+    {
+      "id": "shutesbury",
+      "name": "Shutesbury",
+      "lat": 42.45649,
+      "lng": -72.40981,
+      "kind": "resupply",
+      "note": "The section pages name Shutesbury on MA sections 12, 13, 14, and 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is under a mile from the association line.",
+      "mile": 177
+    },
+    {
+      "id": "new-salem",
+      "name": "New Salem",
+      "lat": 42.50426,
+      "lng": -72.33203,
+      "kind": "resupply",
+      "note": "The section pages name New Salem on MA section 13. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is about 2 miles from the association line. On this corridor it is about 9 miles off the line.",
+      "mile": 182
+    },
+    {
+      "id": "montague",
+      "name": "Montague",
+      "lat": 42.53565,
+      "lng": -72.53509,
+      "kind": "resupply",
+      "note": "The section pages name Montague on MA section 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is about 4 miles from the association line.",
+      "mile": 187
+    },
+    {
+      "id": "wendell",
+      "name": "Wendell",
+      "lat": 42.54815,
+      "lng": -72.39675,
+      "kind": "resupply",
+      "note": "The section pages name Wendell on MA sections 14 and 15. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is about 2 miles from the association line. On this corridor it is about 5 miles off the line.",
+      "mile": 189
+    },
+    {
+      "id": "erving",
+      "name": "Erving",
+      "lat": 42.60009,
+      "lng": -72.39814,
+      "kind": "resupply",
+      "note": "The section pages name Erving on MA section 16. Section 16 is closed until further notice between Mountain Road in Erving and South Mountain Road in Northfield because of logging. The reroute is a 1-mile road walk, and signage marks it. The Crag Mountain portion of this section is temporarily on South Mountain Road and Gulf Road. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is about 1 mile from the association line. On this corridor it is about 5 miles off the line.",
+      "mile": 196
+    },
+    {
+      "id": "royalston",
+      "name": "Royalston",
+      "lat": 42.67759,
+      "lng": -72.18786,
+      "kind": "resupply",
+      "note": "The section pages name Royalston on MA sections 18 and 19. The thru-hiking page says there is no major public transportation to Royalston. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Worcester County, Massachusetts. The town center is about 4 miles from the association line. On this corridor it is about 16 miles off the line.",
+      "mile": 207
+    },
+    {
+      "id": "warwick",
+      "name": "Warwick",
+      "lat": 42.68204,
+      "lng": -72.33898,
+      "kind": "resupply",
+      "note": "The section pages name Warwick on MA sections 17 and 18. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is under a mile from the association line. On this corridor it is about 8 miles off the line.",
+      "mile": 208
+    },
+    {
+      "id": "northfield",
+      "name": "Northfield",
+      "lat": 42.69593,
+      "lng": -72.45287,
+      "kind": "resupply",
+      "note": "The section pages name Northfield on MA sections 16 and 17. Section 16 is closed until further notice between Mountain Road in Erving and South Mountain Road in Northfield because of logging. The reroute is a 1-mile road walk, and signage marks it. The Richardson-Zlogar page says Northfield, 5 miles west on Alexander Hill Road, has restaurants, a grocery, a convenience store, and a bed and breakfast. The association does not publish a store list. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Franklin County, Massachusetts. The town center is about 3 miles from the association line.",
+      "mile": 210
+    }
+  ],
+  "camping": [
+    {
+      "id": "godman",
+      "name": "Godman Group Campsite",
+      "lat": 41.42061,
+      "lng": -72.67349,
+      "kind": "camping",
+      "note": "Group site on CT section 9 in Rockland Preserve, managed by the Town of Madison. The page lists tent platforms, a privy, and a fire ring. The thru-hiking page says fires are not allowed at overnight sites in Connecticut. No potable water on site. The page says to treat water from local streams. A reservation is required two weeks ahead. Two night limit. The pin is the association overnight point. On this corridor it is about 6 miles off the line.",
+      "mile": 24
+    },
+    {
+      "id": "cattails",
+      "name": "Cattails Shelter",
+      "lat": 41.4729,
+      "lng": -72.72619,
+      "kind": "camping",
+      "note": "Small shelter just south of Route 68 in Durham, on CT section 10. A neighboring family runs it. Space for 2 to 3 people. No fires. No potable water. The hosts may let you fill containers at their hose. First come, first served. The pin is the association overnight point.",
+      "mile": 31
+    },
+    {
+      "id": "lamentation",
+      "name": "Lamentation Mountain primitive tentsite",
+      "lat": 41.57878,
+      "lng": -72.75972,
+      "kind": "camping",
+      "note": "Primitive tentsite on CT section 13 in the Lamentation Mountain State Scenic Reserve. The page says 3 to 5 tent spaces for equipped hikers, and no other amenities. No reliable water. Use a stove. Fires are not allowed. Pack out trash and toilet paper. One night limit. No reservation is required. An intent note on the calendar does not hold a spot. The pin is the association overnight point.",
+      "mile": 45
+    },
+    {
+      "id": "windsor-locks",
+      "name": "Windsor Locks Scouts primitive tentsite",
+      "lat": 41.97126,
+      "lng": -72.7395,
+      "kind": "camping",
+      "note": "Primitive tentsite on CT section 20, provided by the Windsor Locks Scout Foundation. The page says 3 to 5 tent spaces and no other amenities. No reliable water source. Water has been left here, but it can run out in hot weather or when use is high. If you empty it, call 860-346-8733 or email ccain@ctwoodlands.org. The page prints the phone as 860-346-TREE. Fires are not allowed. Two night limit. No reservation is required. An intent note on the calendar does not hold a spot. The pin is the association overnight point.",
+      "mile": 100
+    },
+    {
+      "id": "harold-akey",
+      "name": "Harold Akey Tentsite",
+      "lat": 42.11592,
+      "lng": -72.68335,
+      "kind": "camping",
+      "note": "Tentsite on MA section 3, on land managed by Peckham Industries. One tent platform and hammock spots. The page says water is opposite the site, down the embankment. The site page and the closures page say not to use that water until further notice. The pin is the association overnight point.",
+      "mile": 122
+    },
+    {
+      "id": "holyoke-cabin",
+      "name": "Mt. Holyoke Outing Club Cabin",
+      "lat": 42.28973,
+      "lng": -72.5995,
+      "kind": "camping",
+      "note": "Cabin on MA section 7 in South Hadley. Open only during the academic year, September through April, and not during school holidays in those months. No running water and no nearby source. The page says there are no beds, and that cots are coming. Reservation is through the Mount Holyoke Outing Club. The page lists 5 dollars a person for college students, staff, and faculty, and 10 to 20 dollars for other guests. A lost key is 30 dollars. The pin is the association overnight point.",
+      "mile": 150
+    },
+    {
+      "id": "wendell-lean-to",
+      "name": "Wendell State Forest Lean-to",
+      "lat": 42.55416,
+      "lng": -72.45062,
+      "kind": "camping",
+      "note": "Lean-to on MA section 15 in Wendell State Forest, managed by the Massachusetts Department of Conservation and Recreation. Sleeps 6 to 8. The page lists a fire pit. In Massachusetts, fires are only at an existing designated fire ring. Water is a short distance away. A portable toilet at the forest headquarters is open from late spring to late fall. The site is near the main entrance, and Ruggles Pond is nearby. No reservation is required. An intent note on the calendar does not hold a spot. The pin is the association overnight point. The map labels this Wendell State Forest Shelter.",
+      "mile": 190
+    },
+    {
+      "id": "richardson-zlogar",
+      "name": "Richardson-Zlogar Cabin",
+      "lat": 42.68085,
+      "lng": -72.40103,
+      "kind": "camping",
+      "note": "Cabin on MA section 17, on Stratton Mountain in Northfield. Mount Grace Land Conservation Trust owns the lot. Reservations are required at least two weeks ahead and are not taken more than three months ahead. You must be 18 or older to reserve. The cabin holds 8. Two tent platforms can be reserved separately. The cabin is closed from November 1, 2026, to April 1, 2027. The tent platforms stay open. No electricity, no running water, and no stove. Fires only in the built fire pit. Suggested donation is 3 dollars a person. Parking is at the power line on Alexander Hill Road, about a 10 minute walk south of the cabin. The pin is the association overnight point. On this corridor it is about 5 miles off the line.",
+      "mile": 208
+    },
+    {
+      "id": "mt-grace",
+      "name": "Mt. Grace Lean-to",
+      "lat": 42.705,
+      "lng": -72.35381,
+      "kind": "camping",
+      "note": "Lean-to near the main entrance of Mount Grace State Forest, managed by the Massachusetts Department of Conservation and Recreation. The Richardson-Zlogar page says the next site north of that cabin is on the north side of Mount Grace, about 4 miles past the Bass Road trailhead. The summit is 1,617 feet, with a fire tower. The roof was replaced in 2015. Water is a short distance away. No reservation is required. An intent note on the calendar does not hold a spot. The pin is the association overnight point. The map labels this Mt. Grace Shelter. On this corridor it is about 7 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "royalston-falls",
+      "name": "Royalston Falls Lean-to",
+      "lat": 42.71848,
+      "lng": -72.24991,
+      "kind": "camping",
+      "note": "Trustees of Reservations lean-to on MA section 19. Four bunks in a three-sided shelter with no front door. The page says water is in Falls Brook, beside the site. The lean-to is half a mile downhill from the trailhead, near where the trail leaves the Tully Trail. No reservation is required. An intent note on the calendar does not hold a spot. The pin is the association overnight point. The map calls this the Trustees of Reservations Shelter at Royalston Falls. On this corridor it is about 13 miles off the line.",
+      "mile": 213
+    }
+  ],
+  "water": []
+}

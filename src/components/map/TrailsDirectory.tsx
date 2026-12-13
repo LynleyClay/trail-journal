@@ -142,7 +142,9 @@ function TrailDetail({
             emptyHint={
               trail.id === 'ft'
                 ? 'No drinking sources are listed. The Forest Service map has no water layer, and the paid Data Book is not used here. Treat surface water unless a sign says it is potable. A source can be seasonal.'
-                : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
+                : trail.id === 'net'
+                  ? 'No drinking sources are listed. The association says there is not a guide to water sources, and this list does not add springs or brooks. Treat or filter any water you collect. Ridge water is seasonal and limited, especially in summer and fall. Flow is not checked.'
+                  : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
             }
           />
           <GuideStops
