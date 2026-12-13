@@ -354,47 +354,29 @@
   },
   {
     "trailId": "ouachita",
-    "synopsis": "The Ouachita National Forest and volunteer groups maintain the ~223 mi Ouachita Trail from Talimena State Park, Oklahoma, to Pinnacle Mountain, Arkansas.",
+    "synopsis": "The Friends of the Ouachita Trail says the trail is 223 miles from Talimena State Park in Oklahoma, through Queen Wilhelmina State Park, to Pinnacle Mountain State Park near Little Rock. The Forest Service trail page, updated March 17, 2026, says the forest portion is 192 miles, from Talimena State Park on Highway 271 near Talihina to Highway 9 south of Perryville, plus 32 more miles on other land to Pinnacle Mountain State Park, about 15 miles west of Little Rock. The 2026 Queen Wilhelmina brochure says 225 miles. This app draws a 223 mile corridor from the Talimena coordinates to Pinnacle Mountain. Miles on these stops are snapped to that corridor and scaled to 223. They are not chart miles. The line is a shortcut. On the west it follows the ridges, and a snapped mile lands close to the chart. From Story east the line runs south of the trail, so a shelter can sit several miles off the line and the snapped mile can run ahead of the chart mile. West to east on this corridor: Talimena is mile 0, Rock Garden 8, the Winding Stair backpacker camp 24, Pashubbe 32, the state line shelter 45, Queen Wilhelmina 50, Foran Gap 69, Story Creek 124, Bluebell 126, John Archer 130, Oak Mountain 170, Brown Creek 185, Lake Sylvia 196, Nancy Mountain 197, Red Bluff 204, Highway 10 209, Reece's Creek 216, and the visitor center 223. Pashubbe is about 5.5 miles off the line. John Archer is about 6.9 miles off the line. Oak Mountain is about 9.4 miles off the line. Brown Creek is about 12.3 miles off the line. Lake Sylvia is about 11 miles off the line. Bluebell is about 2.9 miles off the line. The shuttle page's 5 miles is the road south from Highway 27, not that offset. The about page says miles 0 to 30.5 and 54 to 160 are open to bikes. The 2006 forest map says horses, pack animals, and vehicles are prohibited. The same map says 6 to 8 miles a day is a realistic beginner pace, and an experienced hiker may cover 16, so a full hike is on the order of 2 to 6 weeks. The forest trail page says the trail is open year-round and that autumn through spring is the favorable season. The 2006 map says summer is hot and humid and that late summer and early fall are the driest. Resupply is not a town chart. The association does not publish one. These stops are the lodge and restaurant at Queen Wilhelmina, Bluebell Store and Cafe in Story, and pizza at the Pinnacle Mountain visitor center. The brochure says Mena is 13 miles from Queen Wilhelmina, and the Mena-Oden ranger office is there. This list does not add Mena as a store. What is open varies, so confirm before you count on a stop. Water is the March 1, 2019 navigation chart, the rows that name a source and print a usable coordinate, plus park water at Talimena. The chart says even a good source may be dry, most fixes use NAD27, and not all were verified. The 2006 map says to treat water. It says iodine or chlorine tablets are not reliable against Giardia. Flow is not checked. Reliable sources the chart names and does not fix, so they are not pinned, include Big Cedar Creek, Pashubbe Creek, the Kiamichi River, Clear Fork, Story Creek, Green Thumb Spring, Crystal Prong Creek, and the Maumelle River. The 2006 map says water is scarce in dry weather, that from mile 58 to mile 68 the only dependable water is what you start with, and that the next reliable source after a rainy-season stream at mile 67.7 is the spring at mile 74.2. Camping is the shelter page plus campgrounds the state parks and the Forest Service still describe. The shelter page lists 23 shelters. Scott Tarvin Shelter, at mile 210.2, has no published coordinate, so it is not pinned. The nine shelters from John Archer through Nancy Mountain use decimals from the Wikipedia shelter table, which cites the association page from September 2017. The current page lists those shelters at the same miles and does not repeat the coordinates. The chart's Brown Creek crossing and the creek at Big Bear sit next to those pins. Queen Wilhelmina allows camping only in the park campground. The 2006 map says to camp at least 100 feet from the trail. Forest order OA-ONF-02-2026 prohibits camping in the Big Brushy and Horsethief Springs day-use areas through June 26, 2028. Central Arkansas Water says nights on its land, from mile 195.1 to mile 220.1, are for through-hikers and limited to one night. Paid guidebooks and phone apps were not copied.",
     "bestSeason": "October to April",
-    "typicalDuration": "2 to 3 weeks",
-    "sourceName": "USFS Ouachita National Forest",
-    "sourceUrl": "https://www.fs.usda.gov/ouachita",
+    "typicalDuration": "2 to 6 weeks",
+    "sourceName": "Friends of the Ouachita Trail",
+    "sourceUrl": "https://www.friendsoftheouachita.org/about-the-ot/",
     "stops": [
       {
         "id": "talimena",
-        "name": "Talimena State Park, OK",
-        "lat": 34.78,
-        "lng": -94.95,
+        "name": "Talimena State Park",
+        "lat": 34.78317,
+        "lng": -94.951,
         "kind": "highlight",
         "mile": 0,
-        "note": "Western terminus on Talimena Scenic Drive."
-      },
-      {
-        "id": "mena",
-        "name": "Mena, AR",
-        "lat": 34.59,
-        "lng": -94.24,
-        "kind": "resupply",
-        "mile": 50,
-        "note": "First Arkansas grocery after the Oklahoma highlands."
-      },
-      {
-        "id": "queen",
-        "name": "Queen Wilhelmina State Park",
-        "lat": 34.69,
-        "lng": -94.37,
-        "kind": "resupply",
-        "mile": 40,
-        "note": "Lodge and water on Rich Mountain."
+        "note": "Western end at Talimena State Park on Highway 271 near Talihina, Oklahoma. The Forest Service trail page and the Friends of the Ouachita Trail about page both start the trail here. The 2019 navigation chart pins mile 0 at this park. This pin is that chart fix. The park GPS used for the other Talimena stops is a short distance from this point. On this corridor it is mile 0, about 0.2 miles off the line."
       },
       {
         "id": "pinnacle",
-        "name": "Pinnacle Mountain State Park, AR",
-        "lat": 34.84,
-        "lng": -92.49,
+        "name": "Pinnacle Mountain State Park",
+        "lat": 34.842758,
+        "lng": -92.463382,
         "kind": "highlight",
         "mile": 223,
-        "note": "Eastern terminus near Little Rock."
+        "note": "Eastern end at Pinnacle Mountain State Park near Little Rock. The about page ends the trail here. The Forest Service says the forest portion ends at Highway 9 south of Perryville, and about 32 more miles on other land reach this park. The 2019 chart places the visitor center at its mile 222.5. The chart says the gates close one hour after sunset. This pin is the chart grid for that visitor center, converted the same way as the Talimena grid. On this corridor it is mile 223, about 0.3 miles off the line."
       }
     ]
   },

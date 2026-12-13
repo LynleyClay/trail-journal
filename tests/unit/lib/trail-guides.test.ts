@@ -518,4 +518,70 @@ describe('trail guides', () => {
     expect(sht!.synopsis).toMatch(/300 miles of main trail/);
     expect(sht!.synopsis).toMatch(/February 2025/);
   });
+
+  it('keeps Ouachita resupply, water, and camping as separate lists', () => {
+    const ouachita = getTrailGuide('ouachita');
+    expect(ouachita).toBeTruthy();
+    expect(ouachita!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(ouachita!.sourceUrl).toBe('https://www.friendsoftheouachita.org/about-the-ot/');
+    for (const stop of ouachita!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(ouachita!.stops);
+    expect(lists.resupply.length).toBe(3);
+    expect(lists.water.length).toBe(15);
+    expect(lists.camping.length).toBe(26);
+    const ids = ouachita!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = ouachita!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Talimena State Park')?.mile).toBe(0);
+    expect(highlights.find((s) => s.name === 'Pinnacle Mountain State Park')?.mile).toBe(223);
+    expect(lists.resupply.map((s) => s.name)).toEqual([
+      'Queen Wilhelmina State Park',
+      'Bluebell Store and Cafe',
+      'Pinnacle Mountain visitor center',
+    ]);
+    expect(lists.resupply.map((s) => s.mile)).toEqual([50, 126, 223]);
+    expect(lists.resupply.find((s) => s.name === 'Queen Wilhelmina State Park')?.note).toMatch(
+      /Queen's Restaurant/,
+    );
+    expect(lists.resupply.find((s) => s.name === 'Bluebell Store and Cafe')?.note).toMatch(
+      /8 Highway 298 East/,
+    );
+    expect(lists.resupply.some((s) => s.name === 'Mena')).toBe(false);
+    expect(lists.water.find((s) => s.name === "Deadman's Gap")?.mile).toBe(7);
+    expect(lists.water.find((s) => s.name === 'Fiddlers Creek')?.mile).toBe(108);
+    expect(lists.water.find((s) => s.name === "Reece's Creek")?.mile).toBe(216);
+    expect(lists.water.find((s) => s.name === 'Old road spring')?.note).toMatch(/quarter mile/);
+    const campMiles = [
+      'Talimena State Park',
+      'Rock Garden Shelter',
+      'Winding Stair backpacker camp',
+      'Pashubbe Shelter',
+      'State Line Shelter',
+      'Queen Wilhelmina campground',
+      'Foran Gap Shelter',
+      'Story Creek Shelter',
+      'John Archer Shelter',
+      'Big Bear Shelter',
+      'Brown Creek Shelter',
+      'Lake Sylvia',
+      'Nancy Mountain Shelter',
+      'Red Bluff Creek Shelter',
+    ].map((name) => lists.camping.find((s) => s.name === name)?.mile ?? -1);
+    expect(campMiles).toEqual([...campMiles].sort((a, b) => a - b));
+    expect(lists.camping.find((s) => s.name === 'Rock Garden Shelter')?.mile).toBe(8);
+    expect(lists.camping.find((s) => s.name === 'Queen Wilhelmina campground')?.mile).toBe(50);
+    expect(lists.camping.find((s) => s.name === 'Red Bluff Creek Shelter')?.mile).toBe(204);
+    expect(lists.camping.some((s) => s.name === 'Scott Tarvin Shelter')).toBe(false);
+    expect(ouachita!.synopsis).toMatch(/223 miles/);
+    expect(ouachita!.synopsis).toMatch(/23 shelters/);
+    expect(ouachita!.synopsis).toMatch(/Scott Tarvin Shelter/);
+    expect(ouachita!.synopsis).toMatch(/March 1, 2019/);
+    expect(ouachita!.synopsis).toMatch(/Green Thumb Spring/);
+  });
 });

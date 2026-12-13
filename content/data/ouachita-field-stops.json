@@ -1,0 +1,405 @@
+{
+  "source": "Friends of the Ouachita Trail about page, shelter page, and March 1, 2019 navigation chart; Forest Service trail page updated March 17, 2026, Winding Stair campground page updated March 27, 2026, Big Brushy day-use page, and the December 2006 segment maps (TR-01DETAIL); forest order OA-ONF-02-2026; Oklahoma State Parks Talimena page; Arkansas State Parks Queen Wilhelmina 2026 brochure and the Pinnacle Mountain park page; Central Arkansas Water Lake Maumelle page; Census Bureau address match for the Story store. Eastern shelter coordinates that the current shelter page does not print are the decimals in the Wikipedia shelter table, which cites the association shelter page from September 2017. The paid FoOT guidebook and phone apps were not copied.",
+  "resupply": [
+    {
+      "id": "queen-wilhelmina",
+      "name": "Queen Wilhelmina State Park",
+      "lat": 34.686863,
+      "lng": -94.389344,
+      "kind": "resupply",
+      "note": "The December 2006 forest map lists the lodge at its mile 51.6, with a restaurant and rooms. The 2026 park brochure says the lodge has 40 guest rooms and a gift shop, and that the Queen's Restaurant serves meals. Hours on the park page are 7 a.m. to 9 p.m. from March through November, and 8 a.m. to 8 p.m. from December through February. The lodge and gift shop are open all year. Mountain Glory Station, a concession on the park page, sells snacks from Memorial Day to Labor Day: Wednesday through Friday 10 a.m. to 2 p.m., and Saturday and Sunday 10 a.m. to 6 p.m. The park phone is 479-394-2863. The address on that page is 3877 Highway 88 West, Mena, AR 71953. A census match for that street address falls in Mena, not on Rich Mountain, so this pin is the 2019 chart fix for the park. The brochure says the park is 13 miles from Mena. The Mena-Oden ranger district is at 1603 Highway 71 North, phone 479-394-2382. The association does not publish a town chart, and this list does not add Mena as a store. On this corridor the pin is about 2.3 miles off the line.",
+      "mile": 50
+    },
+    {
+      "id": "bluebell",
+      "name": "Bluebell Store and Cafe",
+      "lat": 34.693171,
+      "lng": -93.51743,
+      "kind": "resupply",
+      "note": "The association shuttle page, updated March 2025, lists Bluebell Store and Cafe, phone 870-867-3999, and says it will shuttle the whole trail. It places the store near mile 122, 5 miles south of the Highway 27 junction in Story. That phone matches the store at 8 Highway 298 East, Story, AR 71970. The pin is the Census Bureau match for that address. It is not the trail junction. The page's 5 miles is the distance it prints from the junction, not the distance from this pin to the shortcut line. What is open varies, so call before you count on a ride or a meal. On this corridor the pin is about 2.9 miles off the line.",
+      "mile": 126
+    },
+    {
+      "id": "pinnacle-food",
+      "name": "Pinnacle Mountain visitor center",
+      "lat": 34.842758,
+      "lng": -92.463382,
+      "kind": "resupply",
+      "note": "The park page says the visitor center is open daily from 8 a.m. to 5 p.m., and that Point Remove Brewing Company there serves pizza and beer. The park phone is 501-868-5806. The address on that page is 9600 Highway 300, Roland, AR 72135. A census search did not match that address. This pin is the 2019 chart's zone 15 grid for the visitor center at its mile 222.5, converted the same way as the chart's Talimena grid, which lands on the decimals the chart prints. The chart says the gates close one hour after sunset. This is a day-use park, not a grocery. On this corridor the pin is about 0.3 miles off the line.",
+      "mile": 223
+    }
+  ],
+  "camping": [
+    {
+      "id": "talimena-camp",
+      "name": "Talimena State Park",
+      "lat": 34.78513,
+      "lng": -94.95251,
+      "kind": "camping",
+      "note": "Oklahoma State Parks says the park has 10 RV sites with 30 amp electricity and water hookups, and seven designated tent sites with pads. Online reservations are required for those sites. The park office phone is 918-471-5394. The address is 50884 Highway 271, Talihina, OK 74571. The page says the park is 6 miles north of Talihina. A small gift shop is on site. The pin is the park GPS, 34.78513, -94.95251. It is not the chart's mile 0 point. On this corridor the pin is about 0.4 miles off the line.",
+      "mile": 0
+    },
+    {
+      "id": "rock-garden",
+      "name": "Rock Garden Shelter",
+      "lat": 34.773117,
+      "lng": -94.863317,
+      "kind": "camping",
+      "note": "The association shelter page lists Rock Garden at mile 9.4, N34 46.387 / W94 51.799. The 2019 chart repeats the latitude minutes in the longitude, so this pin uses the shelter page. The chart says a seasonal spring is just east of the shelter, and that a wildlife pond a quarter mile down the road is the best source until mile 19.9. Those two are not given their own fixes. On this corridor the pin is about 0.2 miles off the line.",
+      "mile": 8
+    },
+    {
+      "id": "holson-valley",
+      "name": "Holson Valley Vista Shelter",
+      "lat": 34.74665,
+      "lng": -94.767933,
+      "kind": "camping",
+      "note": "The shelter page lists Holson Valley Vista at mile 16.8, N34 44.799 / W94 46.076. The 2019 chart uses that fix. It does not call this shelter a water source. On this corridor the pin is about 1 miles off the line.",
+      "mile": 16
+    },
+    {
+      "id": "winding-stair-camp",
+      "name": "Winding Stair backpacker camp",
+      "lat": 34.714984,
+      "lng": -94.678973,
+      "kind": "camping",
+      "note": "The Forest Service campground page, updated March 27, 2026, puts the campground at mile post 23.7, reached by a short spur blazed white. It says the main campground is closed for the season. A backpacker camp about 300 feet west of it is open year-round, with five tent pads, a table, a fire ring, lantern poles, and a pit toilet. The fee on that page is $3 a night for the backpacker camp, $8 for a single site, and $14 for a double. Potable water is not available. The 2019 chart says this trailhead campground is closed in winter and has no water. The pin is the Forest Service coordinate for the campground, not a separate point for the backpacker pads. On this corridor the pin is about 2.5 miles off the line.",
+      "mile": 24
+    },
+    {
+      "id": "winding-stairs-shelter",
+      "name": "Winding Stairs Shelter",
+      "lat": 34.70935,
+      "lng": -94.677417,
+      "kind": "camping",
+      "note": "The shelter page lists Winding Stairs Shelter at mile 25, N34 42.561 / W94 40.645. The 2019 chart calls it Winding Stairs Mt. Shelter and uses that fix. Rows on the chart at miles 26.3 and 28 say there is no water. On this corridor the pin is about 2.8 miles off the line.",
+      "mile": 25
+    },
+    {
+      "id": "pashubbe",
+      "name": "Pashubbe Shelter",
+      "lat": 34.662417,
+      "lng": -94.6042,
+      "kind": "camping",
+      "note": "The shelter page lists Pashubbe Shelter at mile 34, N34 39.745 / W94 36.252. The chart says to refill at Pashubbe Creek for the climb from the trailhead at mile 34.3. The creek is not given its own fix. On this corridor the pin is about 5.5 miles off the line.",
+      "mile": 32
+    },
+    {
+      "id": "state-line",
+      "name": "State Line Shelter",
+      "lat": 34.692867,
+      "lng": -94.451983,
+      "kind": "camping",
+      "note": "The shelter page lists State Line Shelter at mile 46.4, N34 41.572 / W94 27.119. The chart uses that fix. The 2006 forest map puts the Arkansas state line, and the high point on Rich Mountain at 2,610 feet, at mile 46.3. On this corridor the pin is about 2.3 miles off the line.",
+      "mile": 45
+    },
+    {
+      "id": "queen-camp",
+      "name": "Queen Wilhelmina campground",
+      "lat": 34.686863,
+      "lng": -94.389344,
+      "kind": "camping",
+      "note": "The 2026 brochure says the campground has 40 sites and a bathhouse, and a separate walk-in tent site south of the lodge. Campers register at the lodge. Sites can be reserved up to one year ahead. The phone is 479-394-2863. The brochure says no water is available at campsites in December, January, and February. The 2006 forest map says camping in this park is only permitted in the park campground. The 2019 chart gives one fix for the park, at its mile 51.6, and marks it as a campground. This pin is that fix. On this corridor the pin is about 2.3 miles off the line.",
+      "mile": 50
+    },
+    {
+      "id": "black-fork",
+      "name": "Black Fork Mountain Shelter",
+      "lat": 34.690617,
+      "lng": -94.3104,
+      "kind": "camping",
+      "note": "The shelter page lists Black Fork Mountain Shelter at mile 57.8, N34 41.437 / W94 18.624. The chart uses that fix. The 2006 map says the only dependable water from mile 58 to mile 68 is what you start with, and it names Clear Fork at mile 58.5 as reliable. Clear Fork has no coordinate on the 2019 chart, so it is not pinned. On this corridor the pin is about 1.4 miles off the line.",
+      "mile": 57
+    },
+    {
+      "id": "foran-gap",
+      "name": "Foran Gap Shelter",
+      "lat": 34.68635,
+      "lng": -94.174533,
+      "kind": "camping",
+      "note": "The shelter page lists Foran Gap Shelter at mile 68.9, N34 41.181 / W94 10.472. The 2019 chart calls this the Art Crowley Shelter at Foran Gap and uses that fix. The association history page spells the trail founder's name Cowley. The 2006 map puts Highway 71 and a registration box at Foran Gap at mile 68.1. On this corridor the pin is about 0.8 miles off the line.",
+      "mile": 69
+    },
+    {
+      "id": "turner-gap",
+      "name": "Turner Gap Shelter",
+      "lat": 34.6764,
+      "lng": -94.011883,
+      "kind": "camping",
+      "note": "The shelter page lists Turner Gap Shelter at mile 79.9, N34 40.584 / W94 00.713. The chart says water is east to an ATV road, then right (south) 0.3 miles to the Turner Creek bottom, where pools are normal. That creek is not given its own fix. On this corridor the pin is about 0.7 miles off the line.",
+      "mile": 83
+    },
+    {
+      "id": "brushy-creek-shelter",
+      "name": "Brushy Creek Shelter",
+      "lat": 34.668733,
+      "lng": -93.8566,
+      "kind": "camping",
+      "note": "The shelter page lists Brushy Creek Shelter at mile 90.6, N34 40.124 / W93 51.396. The chart row for this shelter prints a garbled latitude, so this pin uses the shelter page. On this corridor the pin is about 0.5 miles off the line.",
+      "mile": 97
+    },
+    {
+      "id": "fiddler-creek-shelter",
+      "name": "Fiddler Creek Shelter",
+      "lat": 34.69205,
+      "lng": -93.721917,
+      "kind": "camping",
+      "note": "The shelter page lists Fiddler Creek Shelter at mile 100.9, N34 41.523 / W93 43.315. The chart uses that fix. Fiddlers Creek, which the chart calls a reliable source, is a separate pin at its mile 101.1. On this corridor the pin is about 1.8 miles off the line.",
+      "mile": 108
+    },
+    {
+      "id": "suck-mountain",
+      "name": "Suck Mountain Shelter",
+      "lat": 34.724383,
+      "lng": -93.628683,
+      "kind": "camping",
+      "note": "The shelter page lists Suck Mountain Shelter at mile 108.6, N34 43.463 / W93 37.721. The chart says water is 0.3 miles down an old roadway behind the shelter, at a wildlife pond. That pond is not given its own fix. On this corridor the pin is about 4.5 miles off the line.",
+      "mile": 116
+    },
+    {
+      "id": "story-creek",
+      "name": "Story Creek Shelter",
+      "lat": 34.727383,
+      "lng": -93.5396,
+      "kind": "camping",
+      "note": "The shelter page lists Story Creek Shelter at mile 116.7, N34 43.643 / W93 32.376. The chart calls Story Creek a reliable spring at this mile. The coordinate it prints on that row does not match this shelter fix, so the spring is not pinned separately. The 2006 map also calls Story Creek reliable water at mile 116.7. On this corridor the pin is about 5.1 miles off the line.",
+      "mile": 124
+    },
+    {
+      "id": "john-archer",
+      "name": "John Archer Shelter",
+      "lat": 34.751083,
+      "lng": -93.485217,
+      "kind": "camping",
+      "note": "The current shelter page lists John Archer Shelter at mile 122.6 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile. That table cites the association shelter page from September 2017. The 2006 map says a spur goes left to the shelter. The chart does not call it a water source. On this corridor the pin is about 6.9 miles off the line.",
+      "mile": 130
+    },
+    {
+      "id": "bill-potter",
+      "name": "Bill Potter Shelter",
+      "lat": 34.743167,
+      "lng": -93.423367,
+      "kind": "camping",
+      "note": "The current shelter page lists Bill Potter Shelter at mile 127.5 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The 2006 map says the spur down to the shelter is a steep climb on the way back. Irons Fork Creek is a separate pin at chart mile 128.8. On this corridor the pin is about 6 miles off the line.",
+      "mile": 136
+    },
+    {
+      "id": "big-branch",
+      "name": "Big Branch Shelter",
+      "lat": 34.73345,
+      "lng": -93.356417,
+      "kind": "camping",
+      "note": "The current shelter page lists Big Branch Shelter at mile 134.0 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The chart and the 2006 map both say the spur down to the shelter has reliable water, and that the climb back is steep. The chart does not give that water a separate fix. On this corridor the pin is about 5 miles off the line.",
+      "mile": 141
+    },
+    {
+      "id": "blue-mountain",
+      "name": "Blue Mountain Shelter",
+      "lat": 34.71815,
+      "lng": -93.290233,
+      "kind": "camping",
+      "note": "The current shelter page lists Blue Mountain Shelter at mile 143.2 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The chart says a seasonal spring is on this spur. The spring is not given its own fix. On this corridor the pin is about 3.7 miles off the line.",
+      "mile": 147
+    },
+    {
+      "id": "big-bear",
+      "name": "Big Bear Shelter",
+      "lat": 34.724067,
+      "lng": -93.1897,
+      "kind": "camping",
+      "note": "The current shelter page lists Big Bear Shelter at mile 150.8 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The chart says fairly reliable water here. An unnamed creek bridge at the same chart mile is a separate pin. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 156
+    },
+    {
+      "id": "moonshine",
+      "name": "Moonshine Shelter",
+      "lat": 34.765217,
+      "lng": -93.106683,
+      "kind": "camping",
+      "note": "The current shelter page lists Moonshine Shelter at mile 158.4 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The 2006 map says a road trace goes left to the shelter. The chart does not call it a water source. On this corridor the pin is about 6 miles off the line.",
+      "mile": 163
+    },
+    {
+      "id": "oak-mountain",
+      "name": "Oak Mountain Shelter",
+      "lat": 34.819567,
+      "lng": -93.03305,
+      "kind": "camping",
+      "note": "The current shelter page lists Oak Mountain Shelter at mile 167.4 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The association shelter-projects page says the largest gap among the older eastern shelters is 15.1 miles, from here across the Flatside Wilderness to Brown Creek. The Flatside page says potable water is not available there. On this corridor the pin is about 9.4 miles off the line.",
+      "mile": 170
+    },
+    {
+      "id": "brown-creek-shelter",
+      "name": "Brown Creek Shelter",
+      "lat": 34.873817,
+      "lng": -92.868817,
+      "kind": "camping",
+      "note": "The current shelter page lists Brown Creek Shelter at mile 182.5 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. It sits next to the chart's Brown Creek crossing at mile 183.1, which is a separate pin. On this corridor the pin is about 12.3 miles off the line.",
+      "mile": 185
+    },
+    {
+      "id": "lake-sylvia",
+      "name": "Lake Sylvia",
+      "lat": 34.86924,
+      "lng": -92.82233,
+      "kind": "camping",
+      "note": "The 2006 forest map lists a spur at mile 187.3 to Lake Sylvia and the campground, and it does not print the spur length. The Forest Service says Arkansas State Parks now manages the area. The state tourism page lists 14 sites with water and electricity, seven primitive sites, two group tent sites, and seven camper cabins. Sites are first come, with a cash self-pay station. The phone on that page is 501-868-5806, the same number as Pinnacle Mountain. The 2019 chart does not print a coordinate for the campground. This pin is the USGS reservoir Lake Sylvia in Perry County. It is not a campsite footprint. On this corridor the pin is about 11 miles off the line.",
+      "mile": 196
+    },
+    {
+      "id": "nancy-mountain",
+      "name": "Nancy Mountain Shelter",
+      "lat": 34.852417,
+      "lng": -92.7951,
+      "kind": "camping",
+      "note": "The current shelter page lists Nancy Mountain Shelter at mile 189.5 and does not print a coordinate. This pin is the decimal in the Wikipedia shelter table for that mile, citing the September 2017 association page. The 2006 map says a spur goes to the shelter, and Highway 9 is at mile 191.8. On this corridor the pin is about 9.3 miles off the line.",
+      "mile": 197
+    },
+    {
+      "id": "red-bluff",
+      "name": "Red Bluff Creek Shelter",
+      "lat": 34.862819,
+      "lng": -92.716708,
+      "kind": "camping",
+      "note": "The shelter page lists Red Bluff Creek Shelter at mile 196.2 and does not print a coordinate. The association says this is a refitted hunting cabin, finished in spring 2025, on land Central Arkansas Water allowed the association to use. Central Arkansas Water places a designated site at mile 196.3. The 2019 chart, written before that conversion, marks a deer camp at mile 196.3 and prints a zone 15 grid. This pin is that grid converted. The chart's Red Bluff Branch Creek decimal at the same mile is about 0.1 miles north. Central Arkansas Water says camping on its land, from mile 195.1 to mile 220.1, is for through-hikers and limited to one night. On this corridor the pin is about 7.9 miles off the line.",
+      "mile": 204
+    }
+  ],
+  "water": [
+    {
+      "id": "talimena-water",
+      "name": "Talimena State Park",
+      "lat": 34.78513,
+      "lng": -94.95251,
+      "kind": "water",
+      "note": "Oklahoma State Parks says the RV sites have water hookups and the picnic pavilion has water and electric. That is park water. The pin is the park GPS. The chart's mile 0 point is the separate terminus pin. Confirm the park is open before you count on a hookup. On this corridor the pin is about 0.4 miles off the line.",
+      "mile": 0
+    },
+    {
+      "id": "deadmans-gap",
+      "name": "Deadman's Gap",
+      "lat": 34.7721,
+      "lng": -94.87186,
+      "kind": "water",
+      "note": "The 2019 chart calls Deadman's Gap, at its mile 8, an access point and a water stash point. The 2006 map says the same: a place to stash water. A stash can be empty. The pin is the chart decimal for that row. The chart says even a good source may be dry, and that not every fix was verified. Treat what you collect. Flow is not checked. On this corridor the pin is on the line.",
+      "mile": 7
+    },
+    {
+      "id": "horsethief",
+      "name": "Horsethief Springs",
+      "lat": 34.736868,
+      "lng": -94.726941,
+      "kind": "water",
+      "note": "The 2019 chart says the spur to Horsethief Springs, at its mile 19.9, is good water. The 2006 map says the same spur. Forest order OA-ONF-02-2026 prohibits camping in the Horsethief Springs day-use area from June 26, 2026 through June 26, 2028. The pin is the chart decimal for that row, which is the access, not a surveyed spring box. Treat what you collect. Flow is not checked. On this corridor the pin is about 1.3 miles off the line.",
+      "mile": 20
+    },
+    {
+      "id": "queen-water",
+      "name": "Queen Wilhelmina State Park",
+      "lat": 34.686863,
+      "lng": -94.389344,
+      "kind": "water",
+      "note": "The 2019 chart marks the park at mile 51.6 and says the water is reliable. The 2026 brochure says no water is available at campsites in December, January, and February. The pin is the chart's park fix. Treat what you collect unless a sign marks it potable. Flow is not checked. On this corridor the pin is about 2.3 miles off the line.",
+      "mile": 50
+    },
+    {
+      "id": "old-road-spring",
+      "name": "Old road spring",
+      "lat": 34.689263,
+      "lng": -94.092757,
+      "kind": "water",
+      "note": "The 2019 chart says at mile 74.2 the trail leaves an old road, and that for water you stay on the road about a quarter mile and look for a spring on the right. The 2006 map says there is no reliable water from a rainy-season stream at mile 67.7 until this spring. The pin is the chart decimal on the mile 74.2 row, where the trail leaves the road, not a separate fix a quarter mile farther down the road. Treat it. Flow is not checked. On this corridor the pin is about 0.2 miles off the line.",
+      "mile": 76
+    },
+    {
+      "id": "brushy-creek",
+      "name": "Brushy Creek",
+      "lat": 34.684703,
+      "lng": -93.809589,
+      "kind": "water",
+      "note": "The 2019 chart lists a Brushy Creek bridge at mile 94.4 and prints this decimal. The 2006 map calls Brushy Creek dependable water at Big Brushy, mile 94.5. The chart says that campground is closed. The day-use page, updated October 28, 2025, says potable water is not available, and the 2026 fee schedule says Big Brushy is day use all year. Forest order OA-ONF-02-2026 prohibits camping in that day-use area through June 26, 2028. The day-use coordinate is 34.68494, -93.81003, next to this bridge fix. Treat the creek. Flow is not checked. On this corridor the pin is about 0.9 miles off the line.",
+      "mile": 101
+    },
+    {
+      "id": "fiddlers-creek",
+      "name": "Fiddlers Creek",
+      "lat": 34.692734,
+      "lng": -93.718691,
+      "kind": "water",
+      "note": "The 2019 chart calls Fiddlers Creek a reliable source at mile 101.1 and prints this decimal. The grid numbers on that row do not match the decimal, so this pin uses the decimal. The 2006 map also calls it reliable. Fiddler Creek Shelter is a separate pin at mile 100.9. Treat it. Flow is not checked. On this corridor the pin is about 1.9 miles off the line.",
+      "mile": 108
+    },
+    {
+      "id": "rainy-creek",
+      "name": "Rainy Creek",
+      "lat": 34.701521,
+      "lng": -93.668231,
+      "kind": "water",
+      "note": "The 2019 chart says Rainy Creek, a bridge at mile 105.6, is reliable and says to fill up. This pin is the decimal on that row. The grid numbers on that row do not match the decimal. The 2006 map says the same: fill up before going on. Treat it. Flow is not checked. On this corridor the pin is about 2.7 miles off the line.",
+      "mile": 113
+    },
+    {
+      "id": "muddy-creek",
+      "name": "Muddy Creek",
+      "lat": 34.741741,
+      "lng": -93.528756,
+      "kind": "water",
+      "note": "The 2019 chart lists Muddy Creek at a bridge on Forest Road 149, mile 118.7, and says water. The 2006 map names Muddy Creek at that mile. Treat it. Flow is not checked. On this corridor the pin is about 6.2 miles off the line.",
+      "mile": 125
+    },
+    {
+      "id": "irons-fork",
+      "name": "Irons Fork Creek",
+      "lat": 34.735804,
+      "lng": -93.412808,
+      "kind": "water",
+      "note": "The 2019 chart lists Irons Fork Creek at a bridge, mile 128.8, and prints this decimal. The 2006 map calls it a refill. Treat it. Flow is not checked. On this corridor the pin is about 5.5 miles off the line.",
+      "mile": 136
+    },
+    {
+      "id": "big-bear-creek",
+      "name": "Creek at Big Bear",
+      "lat": 34.724507,
+      "lng": -93.188601,
+      "kind": "water",
+      "note": "The 2019 chart lists an unnamed creek bridge at mile 150.8 and prints this decimal. The shelter row at the same mile says fairly reliable water. The 2006 map ties that water to Big Bear Shelter. Big Bear Shelter is a separate pin. Treat it. Flow is not checked. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 156
+    },
+    {
+      "id": "blakely-creek",
+      "name": "Blakely Creek",
+      "lat": 34.753539,
+      "lng": -93.118467,
+      "kind": "water",
+      "note": "The 2019 chart calls Blakely Creek, a bridge at mile 157, a rainy-season source, and prints this decimal. The 2006 map says the same. A rainy-season source can be dry. Treat it. Flow is not checked. On this corridor the pin is about 5.2 miles off the line.",
+      "mile": 162
+    },
+    {
+      "id": "brown-creek",
+      "name": "Brown Creek",
+      "lat": 34.869421,
+      "lng": -92.867407,
+      "kind": "water",
+      "note": "The 2019 chart lists Brown Creek at a bridge on Forest Road 805, mile 183.1, and says the water is seasonal. This pin is that decimal. Brown Creek Shelter is a separate pin at mile 182.5. Treat it. Flow is not checked. On this corridor the pin is about 12 miles off the line.",
+      "mile": 185
+    },
+    {
+      "id": "highway-10",
+      "name": "Highway 10",
+      "lat": 34.870592,
+      "lng": -92.653746,
+      "kind": "water",
+      "note": "The 2019 chart lists Highway 10 at mile 202 as an access point with lake water, and prints a zone 15 grid. This pin is that grid converted. Central Arkansas Water says the Vista Point trailhead is at mile 202.0, address 37198 Highway 10, Bigelow, AR 72016. Treat lake water. Flow is not checked. On this corridor the pin is about 6.8 miles off the line.",
+      "mile": 209
+    },
+    {
+      "id": "reeces-creek",
+      "name": "Reece's Creek",
+      "lat": 34.90348,
+      "lng": -92.592968,
+      "kind": "water",
+      "note": "The 2019 chart calls Reece's Creek a reliable source at mile 208.2 and prints a zone 15 grid. This pin is that grid converted. The chart does not print a decimal on that row. Treat it. Flow is not checked. On this corridor the pin is about 7.3 miles off the line.",
+      "mile": 216
+    }
+  ]
+}
