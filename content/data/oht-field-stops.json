@@ -1,0 +1,144 @@
+{
+  "source": "Ozark Highlands Trail Association trail page and FAQ; USPS location pages for the Ozone post office (location 1376540) and the Pelsor post office (location 1377109), which match the addresses on the USPS leased-facilities list; Forest Service trail page updated September 2, 2025, White Rock Mountain page updated August 21, 2026, the May 22, 2026 Forest Service Road 1003 alert and news release, Shores Lake page updated August 20, 2026, Ozone Recreation Area page updated March 17, 2026, Haw Creek Falls page updated September 17, 2025, Redding page updated July 1, 2026, Fairview trailhead page updated June 9, 2026, and Richland Creek page updated June 9, 2026; National Park Service Buffalo National River camping page updated December 3, 2026; Arkansas Tourism page for Lake Fort Smith State Park. USGS populated places for Ozone and Sand Gap were checked against the post office coordinates and were not used as the pins. The paid guidebook, paper maps, and phone app were not copied.",
+  "resupply": [
+    {
+      "id": "ozone-po",
+      "name": "Ozone Post Office",
+      "lat": 35.640495,
+      "lng": -93.4425249,
+      "kind": "resupply",
+      "note": "The association FAQ says there is no grocery within a reasonable hiking distance, and that the Ozone post office takes mailed packages. It says the office is within two miles of the trail. This pin is the USPS location for 101 Highway 21 N, Ozone, AR 72854, phone 479-292-3607. That page lists general delivery. Business hours on that page are Monday through Friday 8 a.m. to noon, Saturday 9 a.m. to 11 a.m., and closed Sunday. Hours change, so call before you count on a pickup. The Forest Service campground pin is about 2.2 miles north of this office, at the trail. A census range match for this address falls about 4.7 miles north of the campground, on the wrong end of a long highway range, so it is not used. This office snaps just after the campground because the pin sits south of the line. It is not a point farther east on the trail. On this corridor the pin is about 9.7 miles off the line.",
+      "mile": 89
+    },
+    {
+      "id": "pelsor-po",
+      "name": "Pelsor Post Office",
+      "lat": 35.720856,
+      "lng": -93.0960219,
+      "kind": "resupply",
+      "note": "The association FAQ says the Pelsor post office takes mailed packages and is within two miles of the trail. This pin is the USPS location for 38501 SR 7 N, Pelsor, AR 72856, phone 870-294-5280. That page lists general delivery. Business hours on that page are Monday through Friday 8:30 a.m. to 12:30 p.m., Saturday 9 a.m. to 10:30 a.m., and closed Sunday. Hours change, so call before you count on a pickup. The Fairview trailhead is about 1.2 miles north of this office, and the two pins snap to the same mile. The office is south of the trailhead, not farther east on the trail. USGS files a populated place named Sand Gap on this point. A census range match for the street address sits about 0.6 miles south of this pin and is not used. On this corridor the pin is about 6.2 miles off the line.",
+      "mile": 138
+    }
+  ],
+  "camping": [
+    {
+      "id": "lake-fort-smith",
+      "name": "Lake Fort Smith State Park",
+      "lat": 35.694624,
+      "lng": -94.11849,
+      "kind": "camping",
+      "note": "Arkansas Tourism says the park has 30 campsites, 20 Class AAA with water, sewer, and 50 amp service, and 10 Class B with water and 30 amp service, plus 10 cabins. The campground is open all year. Restrooms are open March through November. The visitor center is open daily from 8 a.m. to 5 p.m., and closed New Year's Day, Thanksgiving Day, Christmas Eve, and Christmas Day. The association FAQ says the sites are by reservation and that the park has hot showers. The park phone is 479-369-2469. The address on the tourism page is 15458 Shepherd Springs Road, Mountainburg, AR 72946. The park pages do not publish a coordinate. This pin is the association trailhead fix at its mile 0, 35.694624, -94.11849. A census range match for the street address falls about 2.6 miles from this pin and is not used. On this corridor the pin is about 1 mile off the line.",
+      "mile": 1
+    },
+    {
+      "id": "shores-lake",
+      "name": "Shores Lake",
+      "lat": 35.64341055,
+      "lng": -93.96218722,
+      "kind": "camping",
+      "note": "The association FAQ lists Shores Lake as a public campground via a spur. The White Rock page says the loop south to Shores Lake is 13.4 miles. The Forest Service page, updated August 20, 2026, says there are 18 campsites. Single sites are $15 a night, $20 with electricity, and double sites are $30. Day use is $3 a vehicle. The pavilion is $35. The beach is open Memorial Day to Labor Day. The page says water is available from March to November, that water and electricity may go out in bad weather, and the current conditions line says water is turned off for the season. The Boston Mountain Ranger District phone is 479-667-2191. This pin is the Forest Service coordinate, 35.64341055, -93.96218722. It snaps before White Rock because the pin sits south of the line. The loop leaves the main trail at White Rock. It is not a stop that comes first. On this corridor the pin is about 4.3 miles off the line.",
+      "mile": 19
+    },
+    {
+      "id": "white-rock",
+      "name": "White Rock Mountain",
+      "lat": 35.69093,
+      "lng": -93.95686,
+      "kind": "camping",
+      "note": "The Forest Service page, updated August 21, 2026, says the area has 8 family units with tent pads and fire pits, one group site for up to 10 guests, 3 rental cabins, and a lodge for up to 30. It lists $15 a night, $15 for the group site, and $5 for day use. The concessionaire campground page lists $15 for sites 1 through 8 and $20 for the group site, up to 12 guests, so confirm the price. Reservations are through whiterockmountain.com or 877-444-6777. The concessionaire phone on the May 22, 2026 Forest Service news release is 479-369-4128. The page says the area is open all year and managed by a concessionaire. It says a 13.4 mile loop goes south to Shores Lake and returns to the Ozark Highlands Trail. The association FAQ gives the same 13.4 miles and lists this campground on the trail. The association trail page places the parking at its mile 17.4, 35.68953, -93.95447. This pin is the Forest Service coordinate, 35.69093, -93.95686. An alert updated May 22, 2026, still listed on that page, says the repaired stretch of Forest Service Road 1003 between Bliss Ridge Road (FSR 1505-1) and Wood's Gap at Bowles Gap Road (FSR 1505-2) is open, and that the eastern slide near Spirits Creek Bridge has no repair estimate. The alert also spells Bowles as Boles. Check the alert before you drive in. On this corridor the pin is about 1.1 miles off the line.",
+      "mile": 22
+    },
+    {
+      "id": "redding",
+      "name": "Redding",
+      "lat": 35.68282778,
+      "lng": -93.78651111,
+      "kind": "camping",
+      "note": "The association FAQ lists Redding as a public campground via a spur. The FAQ says the Redding to Spy Rock loop is 8.8 miles. The Forest Service page, updated July 1, 2026, says the campground is open all year, $15 a night, with flush toilets and warm showers, on the Mulberry River. The opening description says a well system has spouts in the campground. The Water line on the same page says potable water is not available, so this list does not count it as drinking water. The Pleasant Hill Ranger District phone is 479-754-2864. Directions on the page are Arkansas 23 north from Ozark for 18 miles, then Forest Service Road 1003 east for 3 miles. This pin is the Forest Service coordinate, 35.68282778, -93.78651111. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 44
+    },
+    {
+      "id": "ozone",
+      "name": "Ozone Campground",
+      "lat": 35.67138889,
+      "lng": -93.45027778,
+      "kind": "camping",
+      "note": "The Forest Service page, updated March 17, 2026, says this is the old Ozone Civilian Conservation Corps camp, with 8 family units, open all year, $10 a night. A pavilion is $35. Trailers are allowed, with no special facilities. Potable water is at the picnic pavilion in the day use area. The Pleasant Hill Ranger District phone is 479-754-2864. The association trail page places the campground at its mile 84.7, 35.672979, -93.450776. This pin is the Forest Service coordinate, 35.67138889, -93.45027778. The post office is a separate pin about 2.2 miles south. On this corridor the pin is about 7.5 miles off the line.",
+      "mile": 88
+    },
+    {
+      "id": "haw-creek",
+      "name": "Haw Creek Falls",
+      "lat": 35.67744361,
+      "lng": -93.25615833,
+      "kind": "camping",
+      "note": "The Forest Service page, updated September 17, 2025, says the Ozark Highlands Trail goes through this point of interest, and that camping is allowed in designated sites. There is no fee. It is open year-round. There is no trash service. The page says potable water is not available. A low water bridge is at the entrance, and the area can flash flood. Directions are Arkansas 123 north from Hagarville for 14 miles, or Arkansas 123 west from Pelsor for 12 miles. The association trail page's Fort Douglas trailhead, also called Big Piney Creek, is a different point at its mile 103.8 and is not a campground, so it is not listed. This pin is the Forest Service coordinate, 35.67744361, -93.25615833. On this corridor the pin is about 8.6 miles off the line.",
+      "mile": 116
+    },
+    {
+      "id": "richland-creek",
+      "name": "Richland Creek",
+      "lat": 35.79697,
+      "lng": -92.93411,
+      "kind": "camping",
+      "note": "The Forest Service page, updated June 9, 2026, says there are 16 family units, open all year, $10 a night. Roads are rough, and the page says not to bring camping trailers. The hours line says no water is available from November to March. The Water line says potable water is not available, so this list does not count it as drinking water. The Big Piney Ranger District phone is 479-284-3150. The association trail page places the campground at its mile 143.2, 35.7964, -92.9303. This pin is the Forest Service coordinate, 35.79697, -92.93411. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 160
+    },
+    {
+      "id": "woolum",
+      "name": "Woolum",
+      "lat": 35.9721127,
+      "lng": -92.8819327,
+      "kind": "camping",
+      "note": "The association FAQ lists Woolum as a public campground and says you have to wade the Buffalo River to reach it from the trail. The National Park Service camping page, updated December 3, 2026, says primitive camping is year-round, first come, first served, with no fee. There are no designated sites, picnic tables, fire rings, or potable water. Do not drive or camp in the agricultural lease fields. A vault toilet is open with limited servicing. Horse camping is permitted. Pack out trash. The page says Woolum is 7 miles southwest of St. Joe on paved and gravel roads. This pin is the park coordinate, 35.9721127, -92.8819327. The association parking at the ford is a separate point, 35.971941, -92.886213, at its mile 164. On this corridor the pin is about 10.5 miles off the line.",
+      "mile": 165
+    }
+  ],
+  "water": [
+    {
+      "id": "lake-fort-smith-water",
+      "name": "Lake Fort Smith State Park",
+      "lat": 35.694624,
+      "lng": -94.11849,
+      "kind": "water",
+      "note": "The Forest Service trail page says water along the trail is not for drinking except at campgrounds. Arkansas Tourism lists water hookups on the Class AAA and Class B campsites. The association FAQ says the park has hot showers. Restrooms are open March through November. This is water at the park, not a tap the association charts on the tread. The park pages do not publish a coordinate. This pin is the association trailhead fix. On this corridor the pin is about 1 mile off the line.",
+      "mile": 1
+    },
+    {
+      "id": "shores-lake-water",
+      "name": "Shores Lake",
+      "lat": 35.64341055,
+      "lng": -93.96218722,
+      "kind": "water",
+      "note": "The Forest Service page says potable water is available, and that water is available from March to November. It also says water may be temporarily unavailable, and the current conditions line says water is turned off for the season. Flow is not checked. This pin is the Forest Service coordinate. On this corridor the pin is about 4.3 miles off the line.",
+      "mile": 19
+    },
+    {
+      "id": "white-rock-water",
+      "name": "White Rock Mountain",
+      "lat": 35.69093,
+      "lng": -93.95686,
+      "kind": "water",
+      "note": "The Forest Service page says potable water is available. The concessionaire campground page says there is accessible drinking water. Flow is not checked. This pin is the Forest Service coordinate for the recreation area. On this corridor the pin is about 1.1 miles off the line.",
+      "mile": 22
+    },
+    {
+      "id": "ozone-water",
+      "name": "Ozone Campground",
+      "lat": 35.67138889,
+      "lng": -93.45027778,
+      "kind": "water",
+      "note": "The Forest Service page says potable water is available next to the picnic pavilion in the day use area. Flow is not checked. This pin is the Forest Service campground coordinate. On this corridor the pin is about 7.5 miles off the line.",
+      "mile": 88
+    },
+    {
+      "id": "fairview",
+      "name": "Fairview trailhead",
+      "lat": 35.73824194,
+      "lng": -93.09413,
+      "kind": "water",
+      "note": "The Forest Service page, updated June 9, 2026, says the campground has been decommissioned and the site is only a trailhead. The same page says potable water is available, with a vault toilet, and that the site is free and open year-round. The association FAQ still names Fairview as a campground. It is not pinned as a night. Flow is not checked. The association trail page places Fairview Campground at its mile 123.8, 35.73875, -93.09376. This pin is the Forest Service coordinate, 35.73824194, -93.09413. On this corridor the pin is about 5 miles off the line.",
+      "mile": 138
+    }
+  ]
+}

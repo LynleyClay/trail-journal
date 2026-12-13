@@ -584,4 +584,63 @@ describe('trail guides', () => {
     expect(ouachita!.synopsis).toMatch(/March 1, 2019/);
     expect(ouachita!.synopsis).toMatch(/Green Thumb Spring/);
   });
+
+  it('keeps Ozark Highlands resupply, water, and camping as separate lists', () => {
+    const oht = getTrailGuide('oht');
+    expect(oht).toBeTruthy();
+    expect(oht!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(oht!.sourceUrl).toBe('https://ozarkhighlandstrail.com/trail/');
+    for (const stop of oht!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(oht!.stops);
+    expect(lists.resupply.length).toBe(2);
+    expect(lists.water.length).toBe(5);
+    expect(lists.camping.length).toBe(8);
+    const ids = oht!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = oht!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Western terminus')?.mile).toBe(1);
+    expect(highlights.find((s) => s.name === 'Woolum ford')?.mile).toBe(165);
+    expect(lists.resupply.map((s) => s.name)).toEqual(['Ozone Post Office', 'Pelsor Post Office']);
+    expect(lists.resupply.map((s) => s.mile)).toEqual([89, 138]);
+    expect(lists.resupply.find((s) => s.name === 'Ozone Post Office')?.note).toMatch(
+      /101 Highway 21 N/,
+    );
+    expect(lists.resupply.find((s) => s.name === 'Pelsor Post Office')?.note).toMatch(
+      /38501 SR 7 N/,
+    );
+    expect(lists.water.map((s) => s.mile)).toEqual([1, 19, 22, 88, 138]);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'Lake Fort Smith State Park',
+      'Shores Lake',
+      'White Rock Mountain',
+      'Ozone Campground',
+      'Fairview trailhead',
+    ]);
+    expect(lists.water.find((s) => s.name === 'Fairview trailhead')?.note).toMatch(/decommissioned/);
+    expect(lists.camping.map((s) => s.mile)).toEqual([1, 19, 22, 44, 88, 116, 160, 165]);
+    expect(lists.camping.map((s) => s.name)).toEqual([
+      'Lake Fort Smith State Park',
+      'Shores Lake',
+      'White Rock Mountain',
+      'Redding',
+      'Ozone Campground',
+      'Haw Creek Falls',
+      'Richland Creek',
+      'Woolum',
+    ]);
+    expect(lists.camping.some((s) => s.name === 'Fairview trailhead')).toBe(false);
+    expect(lists.camping.find((s) => s.name === 'Woolum')?.note).toMatch(/10\.5 miles off the line/);
+    expect(oht!.stops.some((s) => /tyler bend/i.test(s.name))).toBe(false);
+    expect(oht!.synopsis).toMatch(/164 miles/);
+    expect(oht!.synopsis).toMatch(/about 290 miles are built/);
+    expect(oht!.synopsis).toMatch(/Ozone and Pelsor post offices/);
+    expect(oht!.synopsis).toMatch(/Fairview campground has been decommissioned/);
+    expect(oht!.synopsis).toMatch(/10\.5 miles off the line/);
+  });
 });
