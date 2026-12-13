@@ -298,7 +298,7 @@
   },
   {
     "trailId": "jmt",
-    "synopsis": "The Pacific Crest Trail Association hosts the official John Muir Trail overview. Permits, bear canisters, and resupply at Muir Trail Ranch or Vermilion Valley are the usual plan.",
+    "synopsis": "The Pacific Crest Trail Association says the John Muir Trail is 211 miles from Yosemite Valley to Mount Whitney, mostly shared with the Pacific Crest Trail, through Yosemite, the Ansel Adams and John Muir Wildernesses, Kings Canyon, and Sequoia. A Yosemite trails page gives the length as 210.4 miles. This app draws a 211 mile corridor from Happy Isles to the summit. Miles on these stops are snapped to that corridor and scaled to 211. They are not Inyo National Forest itinerary miles. The line is a shortcut, so a place on the crest can sit several miles off the line. Whitney Trail stops below the summit pile up at mile 211. Resupply follows the association resupply page, plus food purchase and general-delivery mail in Yosemite Valley from the park John Muir Trail page. Remote stops are seasonal, from June or July into September. Caching food on the trail is illegal. What is open varies, so confirm before you ship a box. The pages do not publish a grocery inventory. Yosemite Valley is mile 0, about 2.8 miles off the line. Tuolumne Meadows is mile 22, about 5.6 miles off the line. The forest sheet puts the store at its mile 23.9. Reds Meadow is mile 58, about 2.6 miles off the line. Mammoth Lakes is mile 62, about 8.1 miles off the line. Vermilion Valley Resort is mile 88, about 3.8 miles off the line. The pin is the Forest Service Vermillion Campground, and that page says the resort is within walking distance. Muir Trail Ranch is mile 108, about 1.3 miles off the line. The pin is Blayney Meadows. The forest sheet uses mile 108 for the ranch. Bishop is mile 127, about 26.6 miles off the line, the same mile as Evolution Lake. On the trail, Bishop Pass is south of Muir Pass. Independence is mile 191, about 12.1 miles off the line. The forest sheet puts the Kearsarge junction at its mile 178. A Yosemite wilderness permit covers a continuous hike that starts in the park. It does not need a separate Whitney stamp. The park limits exits over Donohue Pass to 45 people a day, 15 from Happy Isles past Little Yosemite Valley and 30 from Lyell Canyon. The first night on the Happy Isles through permit cannot be in Little Yosemite Valley. The regulations page spells the pass Donahue. The USGS name is Donohue Pass. Pets are not allowed in the parks. Group size is 15. An allowed bear canister is required in Yosemite and in the zones the regulations page names, including Donohue Pass to Reds Meadow, Duck Lake to Lake Virginia, the Dusy Basin and Bishop Pass corridor, Pinchot Pass to Forester Pass, the Kearsarge corridor, and the Whitney Zone. Water stops are not listed. The association maps page says the purpose-built map sets show sources. Those sets are not copied. The association pages used here do not publish a drinking-water chart. The Forest Service says potable water is available at Whitney Portal, the exit past the summit. Treat water you collect unless a sign marks it potable. Flow is not checked. Camping is the forest itinerary sheet. The sheet says the names are general areas, not specific sites. Limits on a named area are in that stop note. Trail Camp and Outpost Camp are named on the Whitney Trail and are not pinned, because this survey extract has no point for those names. Heart Lake and Wanda Lake are named on the sheet and are not pinned, for the same reason. Senger Creek is mile 106 and Sallie Keyes Lakes is mile 107. On the sheet, Sallie Keyes is mile 102 and Senger Creek is mile 104. Woods Creek is mile 168 and Twin Lakes is mile 171. On the sheet, Twin Lakes comes first. Paid guidebooks and phone apps were not used.",
     "bestSeason": "July to September",
     "typicalDuration": "2 to 3 weeks",
     "sourceName": "Pacific Crest Trail Association (John Muir Trail)",
@@ -306,57 +306,21 @@
     "stops": [
       {
         "id": "happy-isles",
-        "name": "Happy Isles, Yosemite Valley",
-        "lat": 37.73,
-        "lng": -119.56,
+        "name": "Happy Isles",
+        "lat": 37.72993,
+        "lng": -119.55906,
         "kind": "highlight",
         "mile": 0,
-        "note": "Northern terminus. Wilderness permit required."
+        "note": "Northern end of the John Muir Trail. The Pacific Crest Trail Association says the trail is 211 miles from Yosemite Valley to Mount Whitney. The National Park Service starts the trail at Happy Isles. The pin is the USGS record Happy Isles, classed as an island, in Mariposa County, California. On this corridor it is mile 0, about 0.2 miles off the line."
       },
       {
-        "id": "tuolumne",
-        "name": "Tuolumne Meadows",
-        "lat": 37.87,
-        "lng": -119.36,
-        "kind": "resupply",
-        "mile": 22,
-        "note": "Store and post office in season."
-      },
-      {
-        "id": "reds",
-        "name": "Reds Meadow / Mammoth",
-        "lat": 37.62,
-        "lng": -119.07,
-        "kind": "resupply",
-        "mile": 60,
-        "note": "Shuttle to Mammoth Lakes for full grocery."
-      },
-      {
-        "id": "mtr",
-        "name": "Muir Trail Ranch",
-        "lat": 37.23,
-        "lng": -118.89,
-        "kind": "resupply",
-        "mile": 108,
-        "note": "Classic JMT resupply ranch. Reserve buckets early."
-      },
-      {
-        "id": "kearsarge",
-        "name": "Kearsarge Pass / Onion Valley",
-        "lat": 36.77,
-        "lng": -118.34,
-        "kind": "resupply",
-        "mile": 175,
-        "note": "Exit to Independence or Bishop."
-      },
-      {
-        "id": "whitney",
+        "id": "mount-whitney",
         "name": "Mount Whitney",
-        "lat": 36.58,
-        "lng": -118.29,
+        "lat": 36.57858,
+        "lng": -118.29243,
         "kind": "highlight",
         "mile": 211,
-        "note": "Southern high point. Extra permit quota for Whitney."
+        "note": "Southern end of the John Muir Trail. The association and the National Park Service end the trail at the summit. A Yosemite permit for the full trail does not need a separate Whitney stamp. The pin is the USGS summit on the Inyo County and Tulare County line. On this corridor it is mile 211, on the line."
       }
     ]
   },

@@ -146,9 +146,11 @@ function TrailDetail({
                   ? 'No drinking sources are listed. The association says there is not a guide to water sources, and this list does not add springs or brooks. Treat or filter any water you collect. Ridge water is seasonal and limited, especially in summer and fall. Flow is not checked.'
                   : trail.id === 'pnt'
                     ? 'No drinking sources are listed. The association does not publish a drinking-water chart, and this list does not add springs, creeks, or lakes. Treat or filter any water you collect. Flow is not checked, and a source can be seasonal.'
-                    : trail.id === 'ct'
+                    :               trail.id === 'ct'
                       ? 'No drinking sources are listed. The foundation says water is common on most of the trail, and the mile-by-mile chart is in the paid databook and guidebook, which are not copied here. The water page names three long dry stretches: 14.3 miles on segments 2 and 3, 11.1 miles in the Cochetopa Hills on segments 18 and 19, and about 22 miles on segments 26 and 27. Treat water you collect unless a sign marks it potable. Flow is not checked, and a source can be seasonal.'
-                      : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
+                      : trail.id === 'jmt'
+                        ? 'No drinking sources are listed. The Pacific Crest Trail Association says the John Muir Trail map sets show sources, and those sets are not copied here. The association pages used here do not publish a drinking-water chart. The Forest Service says potable water is available at Whitney Portal, the exit trailhead past the summit. Treat water you collect unless a sign marks it potable. Flow is not checked, and a source can be seasonal.'
+                        : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
             }
           />
           <GuideStops
