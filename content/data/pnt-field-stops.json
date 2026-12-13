@@ -1,0 +1,845 @@
+{
+  "source": "Pacific Northwest Trail Association resupply chart V5.0, still published on the trail towns page, and the association Glacier, North Cascades, and Olympic permit planners. Camp pins are National Park Service wilderness campground waypoints, Recreation.gov facility points, one Forest Service trailhead, and one Census address geocode. Town pins are USGS GNIS populated places. Not FarOut, and not the PNT Digest.",
+  "resupply": [
+    {
+      "id": "east-glacier",
+      "name": "East Glacier",
+      "lat": 48.44692,
+      "lng": -113.22316,
+      "kind": "resupply",
+      "note": "The resupply chart names East Glacier. The chart names the Amtrak station and prints the distance as 97 or 66.7 miles from the PNT. It is not on the primary-route mileage. The permits page says the eastern terminus is 60 miles north of East Glacier. USGS also maps a place named East Glacier Park about half a mile from East Glacier Park Village. The pin is the USGS populated place in Glacier County, Montana. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 28 miles off the line.",
+      "mile": 0
+    },
+    {
+      "id": "polebridge",
+      "name": "Polebridge",
+      "lat": 48.76525,
+      "lng": -114.28515,
+      "kind": "resupply",
+      "note": "The resupply chart names Polebridge. The chart places it on the primary route. The Glacier permit planner calls it an off-grid community with a hostel, a bakery, and a tavern. Backcountry permits are issued at the Polebridge Ranger Station. The pin is the USGS populated place in Flathead County, Montana. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 62
+    },
+    {
+      "id": "eureka",
+      "name": "Eureka",
+      "lat": 48.87997,
+      "lng": -115.05351,
+      "kind": "resupply",
+      "note": "The resupply chart names Eureka. The chart places it on the primary route. The pin is the USGS populated place in Lincoln County, Montana. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 4 miles off the line.",
+      "mile": 144
+    },
+    {
+      "id": "rexford",
+      "name": "Rexford",
+      "lat": 48.89941,
+      "lng": -115.17213,
+      "kind": "resupply",
+      "note": "The resupply chart names Rexford. The chart leaves the trail distance blank and lists 0.2 miles by road. The pin is the USGS populated place in Lincoln County, Montana. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 5 miles off the line.",
+      "mile": 157
+    },
+    {
+      "id": "yaak",
+      "name": "Yaak",
+      "lat": 48.83302,
+      "lng": -115.70881,
+      "kind": "resupply",
+      "note": "The resupply chart names Yaak. The chart lists 0 miles on trails and 7.3 miles by road. The pin is the USGS populated place in Lincoln County, Montana. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 3 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "bonners-ferry",
+      "name": "Bonners Ferry",
+      "lat": 48.69133,
+      "lng": -116.31632,
+      "kind": "resupply",
+      "note": "The resupply chart names Bonners Ferry. The chart lists 0 miles on trails and 15 miles by road. The pin is the USGS populated place in Boundary County, Idaho. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 13 miles off the line.",
+      "mile": 280
+    },
+    {
+      "id": "metaline-falls",
+      "name": "Metaline Falls",
+      "lat": 48.86382,
+      "lng": -117.37248,
+      "kind": "resupply",
+      "note": "The resupply chart names Metaline Falls. The chart places it on the primary route. The pin is the USGS populated place in Pend Oreille County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 5 miles off the line.",
+      "mile": 386
+    },
+    {
+      "id": "northport",
+      "name": "Northport",
+      "lat": 48.91603,
+      "lng": -117.78166,
+      "kind": "resupply",
+      "note": "The resupply chart names Northport. The chart places it on the primary route. The pin is the USGS populated place in Stevens County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 11 miles off the line.",
+      "mile": 427
+    },
+    {
+      "id": "orient",
+      "name": "Orient",
+      "lat": 48.86602,
+      "lng": -118.2028,
+      "kind": "resupply",
+      "note": "The resupply chart names Orient. The chart lists 0 miles on trails and 3.9 miles by road. The pin is the USGS populated place in Ferry County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 10 miles off the line.",
+      "mile": 472
+    },
+    {
+      "id": "curlew",
+      "name": "Curlew",
+      "lat": 48.88546,
+      "lng": -118.59949,
+      "kind": "resupply",
+      "note": "The resupply chart names Curlew. The chart lists 0 miles on trails and 10.7 miles by road. The chart names the access as Deer Creek Summit Campground. The pin is the USGS populated place in Ferry County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 13 miles off the line.",
+      "mile": 512
+    },
+    {
+      "id": "republic",
+      "name": "Republic",
+      "lat": 48.64822,
+      "lng": -118.73782,
+      "kind": "resupply",
+      "note": "The resupply chart names Republic. The chart lists 0 miles on trails and 8.7 miles by road. The chart lists one town from three road accesses. From Sherman Pass it is 17.5 miles by road, at chart westbound mile 475. From Highway 21 it is 9.5 miles by road, at chart westbound mile 505. From Sweat Creek trailhead it is 8.7 miles by road, at chart westbound mile 529. This pin is the town, so those three accesses are one stop. The pin is the USGS populated place in Ferry County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 532
+    },
+    {
+      "id": "oroville",
+      "name": "Oroville",
+      "lat": 48.93906,
+      "lng": -119.43564,
+      "kind": "resupply",
+      "note": "The resupply chart names Oroville. The chart places it on the primary route. This is Oroville, Washington, not Oroville, California. The pin is the USGS populated place in Okanogan County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 23 miles off the line.",
+      "mile": 598
+    },
+    {
+      "id": "omak",
+      "name": "Omak",
+      "lat": 48.41099,
+      "lng": -119.52757,
+      "kind": "resupply",
+      "note": "The resupply chart names Omak. The chart lists 0 miles on trails and 38.5 miles by road. The chart names the access as Whistler Canyon trailhead. The pin is the USGS populated place in Okanogan County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 13 miles off the line.",
+      "mile": 620
+    },
+    {
+      "id": "loomis",
+      "name": "Loomis",
+      "lat": 48.82099,
+      "lng": -119.63342,
+      "kind": "resupply",
+      "note": "The resupply chart names Loomis. The chart lists 0 miles on trails and 2.3 miles by road. USGS also maps a Loomis in Pacific County, on the coast. This pin is the Okanogan County place the chart names. The pin is the USGS populated place in Okanogan County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 16 miles off the line.",
+      "mile": 621
+    },
+    {
+      "id": "winthrop",
+      "name": "Winthrop",
+      "lat": 48.47793,
+      "lng": -120.18621,
+      "kind": "resupply",
+      "note": "The resupply chart names Winthrop. The chart lists 0 miles on trails and 54.3 miles by road. The chart names the access as East Bank trailhead, the same access it lists for Mazama. The road distance on the chart is longer than the Mazama distance. The pin is the USGS populated place in Okanogan County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 4 miles off the line.",
+      "mile": 687
+    },
+    {
+      "id": "mazama",
+      "name": "Mazama",
+      "lat": 48.59209,
+      "lng": -120.404,
+      "kind": "resupply",
+      "note": "The resupply chart names Mazama. The chart lists 0 miles on trails and 41.6 miles by road. The chart names the access as East Bank trailhead, the same access it lists for Winthrop. The pin is the USGS populated place in Okanogan County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 6 miles off the line.",
+      "mile": 707
+    },
+    {
+      "id": "glacier-wa",
+      "name": "Glacier",
+      "lat": 48.89013,
+      "lng": -121.94572,
+      "kind": "resupply",
+      "note": "The resupply chart names Glacier. The chart lists 0 miles on trails and 13.2 miles by road. This is Glacier, Washington, not Glacier National Park. The chart names the access as Hannegan Pass Road. The North Cascades permits page lists the Glacier Public Service Center at 360-599-2714 for eastbound permit pickup. The pin is the USGS populated place in Whatcom County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 21 miles off the line.",
+      "mile": 856
+    },
+    {
+      "id": "concrete",
+      "name": "Concrete",
+      "lat": 48.53929,
+      "lng": -121.74627,
+      "kind": "resupply",
+      "note": "The resupply chart names Concrete. The chart lists 0 miles on trails and 11.5 miles by road. The chart names the access as Koma Kulshan Guard Station. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 5 miles off the line.",
+      "mile": 863
+    },
+    {
+      "id": "hamilton",
+      "name": "Hamilton",
+      "lat": 48.52151,
+      "lng": -121.98933,
+      "kind": "resupply",
+      "note": "The resupply chart names Hamilton. The chart lists 1.2 miles on trails and 3.4 miles by road. The chart names the access as the Les Hilde Trail. This is Hamilton, Washington, not Hamilton, Ohio. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 887
+    },
+    {
+      "id": "lyman",
+      "name": "Lyman",
+      "lat": 48.52706,
+      "lng": -122.06183,
+      "kind": "resupply",
+      "note": "The resupply chart names Lyman. The chart lists 0.1 miles on trails and 1.7 miles by road. The chart names the access as Pipeline Road. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 894
+    },
+    {
+      "id": "sedro-woolley",
+      "name": "Sedro-Woolley",
+      "lat": 48.5039,
+      "lng": -122.23613,
+      "kind": "resupply",
+      "note": "The resupply chart names Sedro-Woolley. The chart lists 22.5 miles on trails and 11.5 miles by road. The chart lists it by alternate routes, not on the primary-route mileage. The association office is in this town, at 209 Ferry Street. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 4 miles off the line.",
+      "mile": 912
+    },
+    {
+      "id": "alger",
+      "name": "Alger",
+      "lat": 48.61984,
+      "lng": -122.34129,
+      "kind": "resupply",
+      "note": "The resupply chart names Alger. The chart lists 0 miles on trails and 0.7 miles by road. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 13 miles off the line.",
+      "mile": 913
+    },
+    {
+      "id": "bellingham",
+      "name": "Bellingham",
+      "lat": 48.75956,
+      "lng": -122.48824,
+      "kind": "resupply",
+      "note": "The resupply chart names Bellingham. The chart lists 0 miles on trails and 11 miles by road. The chart lists one town from two accesses. From Hannegan Pass Road it is 48.7 miles by road, at the same chart mile as Glacier, Washington. From Squires Lake trailhead it is 11 miles by road. This pin is the town. The pin is the USGS populated place in Whatcom County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 25 miles off the line.",
+      "mile": 916
+    },
+    {
+      "id": "bow",
+      "name": "Bow",
+      "lat": 48.56178,
+      "lng": -122.39823,
+      "kind": "resupply",
+      "note": "The resupply chart names Bow. The chart places it on the primary route. The chart lists Bow and Edison as one row. Both towns are listed. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 11 miles off the line.",
+      "mile": 922
+    },
+    {
+      "id": "edison",
+      "name": "Edison",
+      "lat": 48.56233,
+      "lng": -122.44379,
+      "kind": "resupply",
+      "note": "The resupply chart names Edison. The chart places it on the primary route. The chart lists Bow and Edison as one row. Both towns are listed. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 12 miles off the line.",
+      "mile": 927
+    },
+    {
+      "id": "anacortes",
+      "name": "Anacortes",
+      "lat": 48.51261,
+      "lng": -122.61269,
+      "kind": "resupply",
+      "note": "The resupply chart names Anacortes. The chart places it on the primary route. The pin is the USGS populated place in Skagit County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 12 miles off the line.",
+      "mile": 946
+    },
+    {
+      "id": "oak-harbor",
+      "name": "Oak Harbor",
+      "lat": 48.29316,
+      "lng": -122.64324,
+      "kind": "resupply",
+      "note": "The resupply chart names Oak Harbor. The chart lists 0 miles on trails and 3 miles by road. The pin is the USGS populated place in Island County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 965
+    },
+    {
+      "id": "coupeville",
+      "name": "Coupeville",
+      "lat": 48.21983,
+      "lng": -122.6863,
+      "kind": "resupply",
+      "note": "The resupply chart names Coupeville. The chart lists 0 miles on trails and 2.4 miles by road. The pin is the USGS populated place in Island County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 4 miles off the line.",
+      "mile": 975
+    },
+    {
+      "id": "port-townsend",
+      "name": "Port Townsend",
+      "lat": 48.11704,
+      "lng": -122.76046,
+      "kind": "resupply",
+      "note": "The resupply chart names Port Townsend. The chart places it on the primary route. The town page says historic Port Townsend is at mile 1,000. The chart places it on the primary route at westbound mile 1,018. The pin is the USGS populated place in Jefferson County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 9 miles off the line.",
+      "mile": 989
+    },
+    {
+      "id": "port-angeles",
+      "name": "Port Angeles",
+      "lat": 48.11815,
+      "lng": -123.43076,
+      "kind": "resupply",
+      "note": "The resupply chart names Port Angeles. The chart lists 0 miles on trails and 19 miles by road. The chart names the access as the Hurricane Ridge alternate. The Olympic permits page lists the Wilderness Information Center at 3002 Mount Angeles Road, 360-565-3100, for permits and bear canister rental. The pin is the USGS populated place in Clallam County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 6 miles off the line.",
+      "mile": 1052
+    },
+    {
+      "id": "forks",
+      "name": "Forks",
+      "lat": 47.95036,
+      "lng": -124.3855,
+      "kind": "resupply",
+      "note": "The resupply chart names Forks. The chart lists 0 miles on trails and 5.4 miles by road. The coast planner lists Forks Outfitters for bear canister rental, hardware, and groceries, at 360-374-6161. The interior planner says the Bogachiel trailhead is 11 miles south of Forks. The pin is the USGS populated place in Clallam County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 11 miles off the line.",
+      "mile": 1158
+    },
+    {
+      "id": "la-push",
+      "name": "La Push",
+      "lat": 47.90869,
+      "lng": -124.63662,
+      "kind": "resupply",
+      "note": "The resupply chart names La Push. The chart lists 0 miles on trails and 0.1 miles by road. The coast planner says the primary route needs a boat ride across the river at the Quillayute Marina. Contact the harbor master, or take the alternate on Mora Road and La Push Road. The access trail to Second Beach passes through the Quileute Indian Reservation. The pin is the USGS populated place in Clallam County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box. On this corridor the pin is about 16 miles off the line.",
+      "mile": 1183
+    },
+    {
+      "id": "ozette",
+      "name": "Ozette",
+      "lat": 48.15479,
+      "lng": -124.66719,
+      "kind": "resupply",
+      "note": "The resupply chart names Ozette. The chart lists 3.2 miles on trails and 0 miles by road. The chart gives it no primary-route mileage. Ozette Campground is a separate stop. The pin is the USGS populated place in Clallam County, Washington. The association does not publish a store list. What is open varies, so confirm before you ship a box.",
+      "mile": 1193
+    }
+  ],
+  "camping": [
+    {
+      "id": "gable",
+      "name": "Gable Creek Camp",
+      "lat": 48.93476,
+      "lng": -113.71307,
+      "kind": "camping",
+      "note": "Gable Creek Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 4 sites, 3 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 16 miles off the line.",
+      "mile": 6
+    },
+    {
+      "id": "elizabeth",
+      "name": "Elizabeth Lake Foot Camp",
+      "lat": 48.89184,
+      "lng": -113.72535,
+      "kind": "camping",
+      "note": "Elizabeth Lake Foot Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 5 sites, 4 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 13 miles off the line.",
+      "mile": 7
+    },
+    {
+      "id": "cosley",
+      "name": "Cosley Lake Camp",
+      "lat": 48.92526,
+      "lng": -113.75688,
+      "kind": "camping",
+      "note": "Cosley Lake Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 4 sites, 3 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 15 miles off the line.",
+      "mile": 11
+    },
+    {
+      "id": "glenns-foot",
+      "name": "Glenns Lake Foot Camp",
+      "lat": 48.91468,
+      "lng": -113.77883,
+      "kind": "camping",
+      "note": "Glenns Lake Foot Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 4 sites, 3 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 14 miles off the line.",
+      "mile": 13
+    },
+    {
+      "id": "glenns-head",
+      "name": "Glenns Lake Head Camp",
+      "lat": 48.89101,
+      "lng": -113.80814,
+      "kind": "camping",
+      "note": "Glenns Lake Head Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 3 sites, 2 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 12 miles off the line.",
+      "mile": 15
+    },
+    {
+      "id": "mokowanis-lake",
+      "name": "Mokowanis Lake Camp",
+      "lat": 48.8779,
+      "lng": -113.81247,
+      "kind": "camping",
+      "note": "Mokowanis Lake Camp is on the association Glacier permit planner, in the Many Glacier area. It opens July 1. The planner lists 2 sites, 1 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 12 miles off the line.",
+      "mile": 15
+    },
+    {
+      "id": "mokowanis-jct",
+      "name": "Mokowanis Junction Camp",
+      "lat": 48.88982,
+      "lng": -113.81806,
+      "kind": "camping",
+      "note": "Mokowanis Junction Camp is on the association Glacier permit planner, in the Many Glacier area. It opens June 15. The planner lists 5 sites, 4 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 12 miles off the line.",
+      "mile": 16
+    },
+    {
+      "id": "stoney",
+      "name": "Stoney Indian Lake Camp",
+      "lat": 48.8874,
+      "lng": -113.86901,
+      "kind": "camping",
+      "note": "Stoney Indian Lake Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens August 1. The planner lists 3 sites, 2 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The planner says snow hazards may be present early in the season. The pin is the park wilderness campground waypoint. On this corridor the pin is about 12 miles off the line.",
+      "mile": 21
+    },
+    {
+      "id": "goat-haunt",
+      "name": "Goat Haunt Shelters",
+      "lat": 48.95936,
+      "lng": -113.88819,
+      "kind": "camping",
+      "note": "Goat Haunt Shelters is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 7 sites, 6 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The park describes these as three-sided structures near the boat dock at the head of Waterton Lake. The pin is the park wilderness campground waypoint. On this corridor the pin is about 17 miles off the line.",
+      "mile": 25
+    },
+    {
+      "id": "kootenai",
+      "name": "Kootenai Lake Camp",
+      "lat": 48.92632,
+      "lng": -113.90204,
+      "kind": "camping",
+      "note": "Kootenai Lake Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 4 sites, 3 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 14 miles off the line.",
+      "mile": 26
+    },
+    {
+      "id": "waterton",
+      "name": "Waterton River Camp",
+      "lat": 48.95646,
+      "lng": -113.89765,
+      "kind": "camping",
+      "note": "Waterton River Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 5 sites, 4 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The planner says the northern terminus of the CDT is 3.6 miles north. The pin is the park wilderness campground waypoint. On this corridor the pin is about 16 miles off the line.",
+      "mile": 26
+    },
+    {
+      "id": "janet",
+      "name": "Lake Janet Camp",
+      "lat": 48.94272,
+      "lng": -113.95174,
+      "kind": "camping",
+      "note": "Lake Janet Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 2 sites, 1 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 15 miles off the line.",
+      "mile": 31
+    },
+    {
+      "id": "hawksbill",
+      "name": "Hawksbill Camp",
+      "lat": 48.94597,
+      "lng": -114.01094,
+      "kind": "camping",
+      "note": "Hawksbill Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 2 sites, 2 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 15 miles off the line.",
+      "mile": 37
+    },
+    {
+      "id": "francis",
+      "name": "Lake Francis Camp",
+      "lat": 48.94085,
+      "lng": -114.00478,
+      "kind": "camping",
+      "note": "Lake Francis Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens June 15. The planner lists 2 sites, 1 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The planner spells it Francis. The park waypoint is labeled Lake Frances. The pin is the park wilderness campground waypoint. On this corridor the pin is about 15 miles off the line.",
+      "mile": 37
+    },
+    {
+      "id": "brown",
+      "name": "Brown Pass Camp",
+      "lat": 48.95285,
+      "lng": -114.0419,
+      "kind": "camping",
+      "note": "Brown Pass Camp is on the association Glacier permit planner, in the North Fork area. It opens July 15. The planner lists 3 sites, 2 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 15 miles off the line.",
+      "mile": 41
+    },
+    {
+      "id": "glac-hole",
+      "name": "Hole-in-the-Wall Camp",
+      "lat": 48.96522,
+      "lng": -114.06812,
+      "kind": "camping",
+      "note": "Hole-in-the-Wall Camp is on the association Glacier permit planner, in the Goat Haunt area. It opens August 1. The planner lists 4 sites, 3 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The planner says snow hazards may be present early in the season. This is the Glacier site, not the Olympic coast site of the same name. The pin is the park wilderness campground waypoint. On this corridor the pin is about 16 miles off the line.",
+      "mile": 44
+    },
+    {
+      "id": "bowman-head",
+      "name": "Bowman Lake Head Camp",
+      "lat": 48.90433,
+      "lng": -114.12069,
+      "kind": "camping",
+      "note": "Bowman Lake Head Camp is on the association Glacier permit planner, in the North Fork area. It opens June 15. The planner lists 6 sites, 5 of which can be reserved. Food storage is a bear hang or a wire. A wilderness permit is required. The pin is the park wilderness campground waypoint. On this corridor the pin is about 12 miles off the line.",
+      "mile": 48
+    },
+    {
+      "id": "bowman-cg",
+      "name": "Bowman Lake Campground",
+      "lat": 48.82905,
+      "lng": -114.20313,
+      "kind": "camping",
+      "note": "On the association Glacier permit planner, in the North Fork. It opens May 28. The planner lists a 46-site campground, first come, first served, with a bear box, and 0 sites reservable in advance. This is not a wilderness permit site on that chart. The permits page says it is on the primary route, 7 miles north of Polebridge. The pin is the Recreation.gov facility point for Glacier National Park. On this corridor the pin is about 6 miles off the line.",
+      "mile": 55
+    },
+    {
+      "id": "hannegan-th",
+      "name": "Hannegan Trailhead Camp",
+      "lat": 48.91019,
+      "lng": -121.59199,
+      "kind": "camping",
+      "note": "On the association North Cascades permit planner, on the Mount Baker-Snoqualmie National Forest. The planner says food storage is a bear hang, and that the trailhead is 19 miles east of Glacier, Washington. The pass camp 4 miles farther along that planner is not pinned. Bear Skull Cabin is not pinned. The pin is the Forest Service trailhead. On this corridor the pin is about 15 miles off the line.",
+      "mile": 828
+    },
+    {
+      "id": "home-lake",
+      "name": "Home Lake Camp",
+      "lat": 47.77112,
+      "lng": -123.1637,
+      "kind": "camping",
+      "note": "Home Lake Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 21 miles off the line.",
+      "mile": 1053
+    },
+    {
+      "id": "sunnybrook",
+      "name": "Sunnybrook Meadows Camp",
+      "lat": 47.77014,
+      "lng": -123.19268,
+      "kind": "camping",
+      "note": "Sunnybrook Meadows Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 21 miles off the line.",
+      "mile": 1056
+    },
+    {
+      "id": "dose-forks",
+      "name": "Dose Forks Camp",
+      "lat": 47.74261,
+      "lng": -123.19387,
+      "kind": "camping",
+      "note": "Dose Forks Camp is on the association Olympic interior permit planner. The planner says food storage is a bear hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner says this is the access to the Dosewallips trailhead. The pin is the park camp area. On this corridor the pin is about 22 miles off the line.",
+      "mile": 1058
+    },
+    {
+      "id": "deception",
+      "name": "Deception Creek Camp",
+      "lat": 47.7974,
+      "lng": -123.26504,
+      "kind": "camping",
+      "note": "Deception Creek Camp is on the association Olympic interior permit planner. The planner says food storage is a bear hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 17 miles off the line.",
+      "mile": 1060
+    },
+    {
+      "id": "bear",
+      "name": "Bear Camp",
+      "lat": 47.80915,
+      "lng": -123.31396,
+      "kind": "camping",
+      "note": "Bear Camp is on the association Olympic interior permit planner. The planner says food storage is a bear hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 16 miles off the line.",
+      "mile": 1064
+    },
+    {
+      "id": "canyon",
+      "name": "Canyon Camp",
+      "lat": 47.88624,
+      "lng": -123.47996,
+      "kind": "camping",
+      "note": "Canyon Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister or a hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "dose-meadows",
+      "name": "Dose Meadows Camp",
+      "lat": 47.7971,
+      "lng": -123.34467,
+      "kind": "camping",
+      "note": "Dose Meadows Camp is on the association Olympic interior permit planner. The planner says food storage is a bear hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner says this is the access to the Grand Pass connection, stage 44C. The pin is the park camp area. On this corridor the pin is about 16 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "elkhorn",
+      "name": "Elkhorn Camp",
+      "lat": 47.87196,
+      "lng": -123.46978,
+      "kind": "camping",
+      "note": "Elkhorn Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 9 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "hayes",
+      "name": "Hayes River Camp",
+      "lat": 47.80938,
+      "lng": -123.45398,
+      "kind": "camping",
+      "note": "Hayes River Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner lists a ranger station. The pin is the park camp area. On this corridor the pin is about 13 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "lillian",
+      "name": "Lillian River Camp",
+      "lat": 47.93849,
+      "lng": -123.51478,
+      "kind": "camping",
+      "note": "Lillian River Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The park camp area is labeled Lillian Camp. The pin is the park camp area. On this corridor the pin is about 4 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "marys",
+      "name": "Mary's Falls Camp",
+      "lat": 47.90231,
+      "lng": -123.49033,
+      "kind": "camping",
+      "note": "Mary's Falls Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 7 miles off the line.",
+      "mile": 1067
+    },
+    {
+      "id": "humes",
+      "name": "Humes Ranch Camp",
+      "lat": 47.94859,
+      "lng": -123.54628,
+      "kind": "camping",
+      "note": "Humes Ranch Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 4 miles off the line.",
+      "mile": 1070
+    },
+    {
+      "id": "boulder-creek",
+      "name": "Boulder Creek Camp",
+      "lat": 47.97808,
+      "lng": -123.68881,
+      "kind": "camping",
+      "note": "Boulder Creek Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner says Olympic Hot Springs. The pin is the park camp area. On this corridor the pin is about 3 miles off the line.",
+      "mile": 1086
+    },
+    {
+      "id": "appleton",
+      "name": "Appleton Pass Camp",
+      "lat": 47.93864,
+      "lng": -123.71935,
+      "kind": "camping",
+      "note": "Appleton Pass Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner says it is 23 miles to Hyak Shelter. The park page says hikers who cannot get a Sol Duc quota permit should stay here the night before that crossing. The pin is the park camp area. On this corridor the pin is about 6 miles off the line.",
+      "mile": 1088
+    },
+    {
+      "id": "sol-duc-park",
+      "name": "Sol Duc Park Camp",
+      "lat": 47.91949,
+      "lng": -123.72876,
+      "kind": "camping",
+      "note": "Sol Duc Park Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The planner writes the name as Sol Duc Park Camp/s. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1088
+    },
+    {
+      "id": "heart",
+      "name": "Heart Lake Camp",
+      "lat": 47.91085,
+      "lng": -123.73312,
+      "kind": "camping",
+      "note": "Heart Lake Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1089
+    },
+    {
+      "id": "sol-duc-crossing",
+      "name": "Sol Duc Crossing",
+      "lat": 47.93032,
+      "lng": -123.73841,
+      "kind": "camping",
+      "note": "Sol Duc Crossing is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The pin is the park camp area. On this corridor the pin is about 7 miles off the line.",
+      "mile": 1090
+    },
+    {
+      "id": "appleton-jct",
+      "name": "Appleton Junction Camp",
+      "lat": 47.93221,
+      "lng": -123.75187,
+      "kind": "camping",
+      "note": "Appleton Junction Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The planner says this is the access to the Sol Duc trailhead. The pin is the park camp area. On this corridor the pin is about 7 miles off the line.",
+      "mile": 1091
+    },
+    {
+      "id": "rocky",
+      "name": "Rocky Creek Camp",
+      "lat": 47.93188,
+      "lng": -123.74826,
+      "kind": "camping",
+      "note": "Rocky Creek Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The pin is the park camp area. On this corridor the pin is about 7 miles off the line.",
+      "mile": 1091
+    },
+    {
+      "id": "hoh-lake",
+      "name": "Hoh Lake Camp",
+      "lat": 47.89754,
+      "lng": -123.78892,
+      "kind": "camping",
+      "note": "Hoh Lake Camp is on the association Olympic interior permit planner. The planner says food storage is a wire. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The pin is the park camp area. On this corridor the pin is about 10 miles off the line.",
+      "mile": 1094
+    },
+    {
+      "id": "lunch",
+      "name": "Lunch Lake Camp",
+      "lat": 47.9167,
+      "lng": -123.78414,
+      "kind": "camping",
+      "note": "Lunch Lake Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1094
+    },
+    {
+      "id": "deer",
+      "name": "Deer Lake Camp",
+      "lat": 47.92652,
+      "lng": -123.82212,
+      "kind": "camping",
+      "note": "Deer Lake Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister only. The planner marks this as a limited quota site in the Sol Duc and Seven Lakes area. The park page updated November 24, 2026 says the Sol Duc quota is not part of the PNT zone permit. A specific site has to be booked. The same page says a hiker without that permit should be ready to hike 19 miles and 4,900 feet of gain through the area before staying in the Bogachiel zone. The planner says this is the access to the Sol Duc trailhead. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1098
+    },
+    {
+      "id": "hyak",
+      "name": "Hyak Shelter",
+      "lat": 47.92402,
+      "lng": -123.9718,
+      "kind": "camping",
+      "note": "Hyak Shelter is on the association Olympic interior permit planner. The planner says food storage is a bear canister or a hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The planner says it is 23 miles to Appleton Pass Camp. The pin is the park camp area. On this corridor the pin is about 9 miles off the line.",
+      "mile": 1114
+    },
+    {
+      "id": "flapjack",
+      "name": "Flapjack Camp",
+      "lat": 47.88412,
+      "lng": -124.08971,
+      "kind": "camping",
+      "note": "Flapjack Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister or a hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the Bogachiel Flapjack camp area, not Flapjack Lakes. The pin is the park camp area. On this corridor the pin is about 13 miles off the line.",
+      "mile": 1125
+    },
+    {
+      "id": "bogachiel",
+      "name": "Bogachiel Camp",
+      "lat": 47.88263,
+      "lng": -124.16763,
+      "kind": "camping",
+      "note": "Bogachiel Camp is on the association Olympic interior permit planner. The planner says food storage is a bear canister or a hang. A wilderness permit is required. The 2023 planner is the source for the storage note. The park page updated November 24, 2026 requires a bear canister for food, garbage, scented items, and beverages other than water. The pin is the park camp area. On this corridor the pin is about 14 miles off the line.",
+      "mile": 1133
+    },
+    {
+      "id": "mosquito",
+      "name": "Mosquito Creek Camp",
+      "lat": 47.79801,
+      "lng": -124.48111,
+      "kind": "camping",
+      "note": "Mosquito Creek Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The planner says there is a 2-foot tidal restriction between this camp and Oil City. The pin is the park camp area. On this corridor the pin is about 22 miles off the line.",
+      "mile": 1163
+    },
+    {
+      "id": "toleak",
+      "name": "Toleak Point Camp",
+      "lat": 47.8346,
+      "lng": -124.54036,
+      "kind": "camping",
+      "note": "Toleak Point Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 20 miles off the line.",
+      "mile": 1170
+    },
+    {
+      "id": "strawberry",
+      "name": "Strawberry Point Camp",
+      "lat": 47.84622,
+      "lng": -124.55014,
+      "kind": "camping",
+      "note": "Strawberry Point Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 20 miles off the line.",
+      "mile": 1172
+    },
+    {
+      "id": "scott",
+      "name": "Scott Creek Camp",
+      "lat": 47.86013,
+      "lng": -124.55778,
+      "kind": "camping",
+      "note": "Scott Creek Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 19 miles off the line.",
+      "mile": 1173
+    },
+    {
+      "id": "second-beach",
+      "name": "Second Beach Camp",
+      "lat": 47.89009,
+      "lng": -124.62621,
+      "kind": "camping",
+      "note": "Second Beach Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The planner says the access trail passes through the Quileute Indian Reservation. The pin is the park camp area. On this corridor the pin is about 17 miles off the line.",
+      "mile": 1181
+    },
+    {
+      "id": "olym-hole",
+      "name": "Hole-in-the-Wall Camp",
+      "lat": 47.94496,
+      "lng": -124.65283,
+      "kind": "camping",
+      "note": "Hole-in-the-Wall Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The planner says this is the access to the Rialto Beach trailhead. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. This is the Olympic coast site, not the Glacier site of the same name. The pin is the park camp area. On this corridor the pin is about 14 miles off the line.",
+      "mile": 1185
+    },
+    {
+      "id": "chilean",
+      "name": "Chilean Memorial Camp",
+      "lat": 47.96386,
+      "lng": -124.66397,
+      "kind": "camping",
+      "note": "Chilean Memorial Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 13 miles off the line.",
+      "mile": 1187
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar Creek Camp",
+      "lat": 48.0195,
+      "lng": -124.68026,
+      "kind": "camping",
+      "note": "Cedar Creek Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 9 miles off the line.",
+      "mile": 1191
+    },
+    {
+      "id": "norwegian",
+      "name": "Norwegian Memorial Camp",
+      "lat": 48.03364,
+      "lng": -124.68129,
+      "kind": "camping",
+      "note": "Norwegian Memorial Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. A wilderness permit is required. The pin is the park camp area. On this corridor the pin is about 8 miles off the line.",
+      "mile": 1191
+    },
+    {
+      "id": "lost-resort",
+      "name": "Lost Resort",
+      "lat": 48.15068,
+      "lng": -124.65813,
+      "kind": "camping",
+      "note": "The coast planner calls this Lost Lake Resort. It lists 30 sites, says reservations are not required, and prints 800-950-2899. The resort page calls it the Lost Resort, at 20860 Hoko-Ozette Road, Clallam Bay, Washington 98326. Campsites do not take reservations. That phone number is for cabin reservations. The planner puts it 0.5 miles off the route. The pin is the Census geocode of the address on the resort page.",
+      "mile": 1192
+    },
+    {
+      "id": "ozette-cg",
+      "name": "Ozette Campground",
+      "lat": 48.15324,
+      "lng": -124.66769,
+      "kind": "camping",
+      "note": "On the association Olympic coast permit planner. It lists 15 sites, first come, first served, and puts the campground 2 miles off the route. This is not a wilderness permit site on that chart. The pin is the Recreation.gov facility point for Olympic National Park.",
+      "mile": 1193
+    },
+    {
+      "id": "yellow-banks",
+      "name": "Yellow Banks Camp",
+      "lat": 48.0947,
+      "lng": -124.68658,
+      "kind": "camping",
+      "note": "Yellow Banks Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. The planner marks permits as limited and says 100 percent of them may be reserved online in advance. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. The pin is the park camp area. On this corridor the pin is about 4 miles off the line.",
+      "mile": 1194
+    },
+    {
+      "id": "south-sand",
+      "name": "South Sand Point Camp",
+      "lat": 48.11915,
+      "lng": -124.69682,
+      "kind": "camping",
+      "note": "South Sand Point Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. The planner marks permits as limited and says 100 percent of them may be reserved online in advance. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. The pin is the park camp area. On this corridor the pin is about 3 miles off the line.",
+      "mile": 1195
+    },
+    {
+      "id": "sand-point",
+      "name": "Sand Point Camp",
+      "lat": 48.12578,
+      "lng": -124.70938,
+      "kind": "camping",
+      "note": "Sand Point Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. The planner marks permits as limited and says this is the access to the Sand Point trailhead and Ozette. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. The pin is the park camp area. On this corridor the pin is about 2 miles off the line.",
+      "mile": 1197
+    },
+    {
+      "id": "wedding",
+      "name": "Wedding Rocks Camp",
+      "lat": 48.14519,
+      "lng": -124.71692,
+      "kind": "camping",
+      "note": "Wedding Rocks Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. The planner spells it Wedding Rock, marks permits as limited, and says 100 percent of them may be reserved online in advance. The park camp area is labeled Wedding Rocks. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. The pin is the park camp area.",
+      "mile": 1198
+    },
+    {
+      "id": "cape-alava-camp",
+      "name": "Cape Alava Camp",
+      "lat": 48.16353,
+      "lng": -124.73279,
+      "kind": "camping",
+      "note": "Cape Alava Camp is on the association Olympic coast permit planner. The planner says food storage is a bear canister only. The planner marks permits as limited and lists this at the western terminus, with access from the Sand Point trailhead. The park page updated November 24, 2026 says a North Coast zone permit covers sites from Sand Point to Hole-in-the-Wall. Sites north of Sand Point, including Wedding Rocks and Cape Alava, have to be booked separately. The pin is the park camp area.",
+      "mile": 1200
+    }
+  ],
+  "water": []
+}

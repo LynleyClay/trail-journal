@@ -246,4 +246,42 @@ describe('trail guides', () => {
     expect(lists.camping.find((s) => s.name === 'Godman Group Campsite')?.note).toMatch(/fires are not allowed/);
     expect(lists.camping.some((s) => /FarOut/i.test(s.note))).toBe(false);
   });
+
+  it('keeps PNT resupply, water, and camping as separate lists from association sources', () => {
+    const pnt = getTrailGuide('pnt');
+    expect(pnt).toBeTruthy();
+    expect(pnt!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|cache:/i);
+    const lists = guideListStops(pnt!.stops);
+    expect(lists.resupply.length).toBe(33);
+    expect(lists.water.length).toBe(0);
+    expect(lists.camping.length).toBe(60);
+    for (const list of [lists.resupply, lists.camping]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = pnt!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Eastern terminus')?.mile).toBe(2);
+    expect(highlights.find((s) => s.name === 'Western terminus')?.mile).toBe(1200);
+    const oroville = lists.resupply.find((s) => s.name === 'Oroville');
+    const omak = lists.resupply.find((s) => s.name === 'Omak');
+    const winthrop = lists.resupply.find((s) => s.name === 'Winthrop');
+    const mazama = lists.resupply.find((s) => s.name === 'Mazama');
+    const glacier = lists.resupply.find((s) => s.name === 'Glacier');
+    const bellingham = lists.resupply.find((s) => s.name === 'Bellingham');
+    expect(oroville?.mile).toBeLessThan(omak?.mile ?? 0);
+    expect(winthrop?.mile).toBeLessThan(mazama?.mile ?? 0);
+    expect(glacier?.mile).toBeLessThan(bellingham?.mile ?? 0);
+    expect(lists.resupply.find((s) => s.name === 'Loomis')?.note).toMatch(/Okanogan/);
+    expect(lists.resupply.find((s) => s.name === 'East Glacier')?.note).toMatch(/97 or 66\.7/);
+    expect(lists.resupply.some((s) => /Fiest|Bonaparte Lake Resort|Ross Lake Resort/.test(s.name))).toBe(false);
+    expect(lists.camping.filter((s) => s.name === 'Hole-in-the-Wall Camp')).toHaveLength(2);
+    expect(lists.camping.find((s) => s.name === 'Lost Resort')?.note).toMatch(/800-950-2899/);
+    expect(lists.camping.find((s) => s.name === 'Bowman Lake Campground')?.note).toMatch(/first come, first served/);
+    expect(lists.camping.some((s) => /Bear Skull|Silver Creek|Camp Mystery/.test(s.name))).toBe(false);
+    const goat = lists.camping.find((s) => s.name === 'Goat Haunt Shelters');
+    const kootenai = lists.camping.find((s) => s.name === 'Kootenai Lake Camp');
+    expect(goat?.mile).toBeLessThan(kootenai?.mile ?? 0);
+  });
 });
