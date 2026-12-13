@@ -150,7 +150,9 @@ function TrailDetail({
                       ? 'No drinking sources are listed. The foundation says water is common on most of the trail, and the mile-by-mile chart is in the paid databook and guidebook, which are not copied here. The water page names three long dry stretches: 14.3 miles on segments 2 and 3, 11.1 miles in the Cochetopa Hills on segments 18 and 19, and about 22 miles on segments 26 and 27. Treat water you collect unless a sign marks it potable. Flow is not checked, and a source can be seasonal.'
                       : trail.id === 'jmt'
                         ? 'No drinking sources are listed. The Pacific Crest Trail Association says the John Muir Trail map sets show sources, and those sets are not copied here. The association pages used here do not publish a drinking-water chart. The Forest Service says potable water is available at Whitney Portal, the exit trailhead past the summit. Treat water you collect unless a sign marks it potable. Flow is not checked, and a source can be seasonal.'
-                        : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
+                        : trail.id === 'sht'
+                          ? 'No drinking sources are listed. The mile-by-mile chart is in the paid guidebook and databook, which are not copied here. The association says most designated sites are near a natural source, and that river and lake water must be treated. Smaller sources can dry up in late summer. The Judge C.R. Magney section page says that trailhead has drinking water. Flow is not checked, and a source can be seasonal.'
+                          : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
             }
           />
           <GuideStops
@@ -159,7 +161,9 @@ function TrailDetail({
             emptyHint={
               trail.id === 'ct'
                 ? 'No designated sites are listed. The foundation does not publish a free campsite chart, and the guidebook site notes are not copied here. Nights on national forest land are dispersed. The Forest Service says camping and fires are not permitted on the first 6.7 miles, in Waterton Canyon. Check the ranger district on the segment page before you stay.'
-                : 'No shelters, huts, or campsites in this guide yet. Open the official guide for overnight sites.'
+                : trail.id === 'sht'
+                  ? 'No designated sites are listed. The association says there are 94 sites and that camping off those sites is prohibited. The named chart is in the paid guidebook, databook, and map series, which are not copied here. Sites need no permit, fee, or reservation, and they must be shared. One association site is a third of a mile north of the southern terminus, and there are no other association sites through Duluth. State park sites need a reservation and a fee. The Jay Cooke section names Lost Lake, Ash Ridge, High Landing, and Silver Creek. The Judge C.R. Magney section says that park has 36 fee sites.'
+                  : 'No shelters, huts, or campsites in this guide yet. Open the official guide for overnight sites.'
             }
           />
         </div>

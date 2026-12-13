@@ -326,65 +326,29 @@
   },
   {
     "trailId": "sht",
-    "synopsis": "The Superior Hiking Trail Association publishes maps, a databook, and town guides for the 310 mi Lake Superior footpath.",
+    "synopsis": "The Superior Hiking Trail Association says the trail has 300 miles of main trail and 41 miles of spur trail, from the Minnesota-Wisconsin border south of Duluth to the 270 Degree Overlook. The know-before page splits that into 48 main trail miles from the border through Duluth, and 248 main trail miles from the Duluth city limits to the northern end. The six section pages list 50.2, 57.1, 53.03, 51.2, 53.2, and 54.2 miles, and some of those lengths include access spurs. A thru-hike page calls the route about 300 miles, not counting spurs, and says a full hike generally takes 2 to 4 weeks. This app draws a 310 mile corridor that still starts at the Jay Cooke coordinates and ends farther east than the overlook. Miles on these stops are snapped to that corridor and scaled to 310. They are not guidebook miles. The line is a shortcut, so a town on the shore can sit off the line. South to north on this corridor: the border is mile 2, Duluth 33, Two Harbors 85, Beaver Bay 133, Silver Bay 140, Finland 153, Schroeder 189, Tofte 196, Lutsen 214, Grand Marais 249, Hovland 285, and the overlook 307. Finland is about 7.2 miles off the line because the town sits inland. The border is about 5.1 miles off the line. The overlook is about 3.6 miles off the line. Resupply is the association town sheet last updated May 2020, plus the February 2025 package-hold sheet. A town on the sheet can take a general-delivery box, but what is open varies, so confirm before you ship a box. Address a post office box to your name, General Delivery, City, MN, Zip, and write Hold for SHT Hiker on it. The 2025 sheet says prior arrangements are necessary for every business hold. The thru-hike page says an unexpected package may be returned. Superior Shuttle will deliver a box to a trailhead if you arrange it, at 218-834-5511. That service is not a town pin. Water stops are not listed. The mile-by-mile chart is in the paid guidebook (10th edition, 2025) and databook (second edition, 2026), and those books are not copied. The know-before page says river and lake water must be treated. The backpacking page says most sites are near a natural source, and that smaller sources can dry up in late summer. The Judge C.R. Magney section page says that trailhead has drinking water. Flow is not checked. Camping stops are not listed. The association says there are 94 designated sites, and camping off those sites is prohibited on the entire trail. The know-before page says one site is at the Red River a third of a mile north of the southern terminus, and there are no other association sites through Duluth. The Martin Road section says 93 sites from there to the northern terminus. Sites need no permit, fee, or reservation, must be shared, and are meant for one night. Most, but not all, are near a natural source. The named chart is in the guidebook, databook, and map series. State park sites need a reservation and a fee. The Jay Cooke section names Lost Lake, Ash Ridge, High Landing, and Silver Creek. The Judge C.R. Magney section says that park has 36 fee sites. The thru-hike page says there are no association sites inside the Duluth city limits, names fee campgrounds at Spirit Mountain, Bagley Nature Area, and Indian Point, and says fires are prohibited in the city. Dogs must be on a leash. The backpacking page says the trail crosses more than 80 parcels of private land. Groups of 8 or more should split across sites. There is no camping at a trailhead. Much of the trail north of Duluth closes for two weeks each November for deer firearms season. The Duluth section closes in the spring thaw, about April 1 through mid-May, and in the fall freeze, about mid-October to mid-November. The northern end is remote, and the thru-hike page says there is no regular ride at either end. Paid guidebooks and phone apps were not copied.",
     "bestSeason": "May to October",
-    "typicalDuration": "2 to 4 weeks thru-hike",
+    "typicalDuration": "2 to 4 weeks",
     "sourceName": "Superior Hiking Trail Association",
-    "sourceUrl": "https://shta.org/",
+    "sourceUrl": "https://superiorhiking.org/thru-hiking/",
     "stops": [
       {
-        "id": "jay-cooke",
-        "name": "Jay Cooke State Park",
-        "lat": 46.65,
-        "lng": -92.37,
+        "id": "mn-wi-border",
+        "name": "Minnesota-Wisconsin border",
+        "lat": 46.59795,
+        "lng": -92.29161,
         "kind": "highlight",
-        "mile": 0,
-        "note": "Southern terminus near Duluth / Carlton."
+        "mile": 2,
+        "note": "Southern end at the Minnesota-Wisconsin border. The association section page says this end is 1.9 miles from the Wild Valley Road trailhead, and that reaching it is an out-and-back from that trailhead. The North Country Trail continues into Wisconsin from here. Jay Cooke State Park is not this end. That page places the visitor center 5.9 miles north of Wild Valley Road. The pin is a vertex on the North Country Trail Association public trail line, 1.96 miles from the Wild Valley Road trailhead on that same map. The association does not publish its own coordinate for the border. On this corridor it is mile 2, about 5.1 miles off the line, because the line starts at the Jay Cooke coordinates, north of the border."
       },
       {
-        "id": "duluth",
-        "name": "Duluth, MN",
-        "lat": 46.79,
-        "lng": -92.1,
-        "kind": "resupply",
-        "mile": 40,
-        "note": "First city resupply on the ridge above the lake."
-      },
-      {
-        "id": "two-harbors",
-        "name": "Two Harbors, MN",
-        "lat": 47.03,
-        "lng": -91.67,
-        "kind": "resupply",
-        "mile": 80,
-        "note": "Grocery and lodging on the North Shore."
-      },
-      {
-        "id": "tettegouche",
-        "name": "Tettegouche State Park",
-        "lat": 47.34,
-        "lng": -91.2,
-        "kind": "water",
-        "mile": 140,
-        "note": "Reliable park water and camping."
-      },
-      {
-        "id": "grand-marais",
-        "name": "Grand Marais, MN",
-        "lat": 47.75,
-        "lng": -90.33,
-        "kind": "resupply",
-        "mile": 250,
-        "note": "Last full town before the Canadian-border sections."
-      },
-      {
-        "id": "270-deg",
-        "name": "270 Degree Overlook terminus",
-        "lat": 48,
-        "lng": -90,
+        "id": "overlook-270",
+        "name": "270 Degree Overlook",
+        "lat": 47.99878,
+        "lng": -89.9336,
         "kind": "highlight",
-        "mile": 310,
-        "note": "Northern terminus near the Border Route junction."
+        "mile": 307,
+        "note": "Northern end at the 270 Degree Overlook. The association section page says this overlook is the official northern terminus. That last section is 1.2 miles from the road trailhead on the page. After a short road walk, the trail shares the Border Route for a mile to the overlook. The Border Route Trail Association lists a day hike of 1.8 miles from the junction with this trail to the overlook, so those two points are not the same on that mileage. The northern end is remote. The thru-hike page says there is no regular ride at either end. The pin is the North Country Trail Association public map point of this name. The association does not publish its own coordinate. On this corridor it is mile 307, about 3.6 miles off the line. The line ends farther east, so this pin is not mile 310."
       }
     ]
   },

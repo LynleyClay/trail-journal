@@ -14,6 +14,7 @@ import phtFieldStops from '../../content/data/pht-field-stops.json';
 import ltFieldStops from '../../content/data/lt-field-stops.json';
 import ctFieldStops from '../../content/data/ct-field-stops.json';
 import jmtFieldStops from '../../content/data/jmt-field-stops.json';
+import shtFieldStops from '../../content/data/sht-field-stops.json';
 
 export type TrailStopKind = 'highlight' | 'resupply' | 'water' | 'camping';
 export type TrailGuideListKind = 'resupply' | 'water' | 'camping';
@@ -62,7 +63,8 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
     guide.trailId === 'pht' ||
     guide.trailId === 'lt' ||
     guide.trailId === 'ct' ||
-    guide.trailId === 'jmt'
+    guide.trailId === 'jmt' ||
+    guide.trailId === 'sht'
   ) {
     const field = (
       guide.trailId === 'pct'
@@ -87,7 +89,9 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
                           ? ltFieldStops
                           : guide.trailId === 'ct'
                             ? ctFieldStops
-                            : jmtFieldStops
+                            : guide.trailId === 'jmt'
+                              ? jmtFieldStops
+                              : shtFieldStops
     ) as {
       resupply: TrailStop[];
       camping: TrailStop[];

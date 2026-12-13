@@ -305,7 +305,7 @@ export const LONG_TRAILS: LongTrail[] = [
     region: 'Midwest',
     miles: 310,
     color: '#2F5D50',
-    termini: ['Jay Cooke SP, MN', 'Canadian border, MN'],
+    termini: ['Minnesota-Wisconsin border', '270 Degree Overlook'],
     path: [
       { lat: 46.65, lng: -92.37 },
       { lat: 47.0, lng: -91.7 },

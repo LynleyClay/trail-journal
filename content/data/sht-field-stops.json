@@ -1,0 +1,97 @@
+{
+  "source": "Superior Hiking Trail Association know-before, thru-hike, backpacking, and section pages at superiorhiking.org, the May 2020 town services sheet, and the February 2025 package-hold sheet. Town pins are USGS GNIS populated places. The association does not publish a free coordinate chart of the 94 campsites or a drinking-water chart. Those charts are in the paid guidebook, databook, and map series, which are not copied. Not a paid phone app.",
+  "resupply": [
+    {
+      "id": "duluth",
+      "name": "Duluth",
+      "lat": 46.78447,
+      "lng": -92.08472,
+      "kind": "resupply",
+      "mile": 33,
+      "note": "The association town sheet, last updated May 2020, lists the Duluth main post office, zip 55806, phone 218-723-2526. It lists meals, lodging, groceries, a laundromat, and outfitting, plus two hospitals and a clinic, and says the trail passes through town. It also marks camping as a town service. The thru-hike page says there are no association campsites inside the city limits. The February 2025 package sheet does not list a business hold here. Address a post office box to your name, General Delivery, Duluth, MN, 55806, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in St. Louis County, Minnesota. It is not the post office building. On this corridor the pin is about 0.8 miles off the line."
+    },
+    {
+      "id": "two-harbors",
+      "name": "Two Harbors",
+      "lat": 47.02272,
+      "lng": -91.67074,
+      "kind": "resupply",
+      "mile": 85,
+      "note": "The May 2020 town sheet lists Two Harbors, zip 55616, phone 218-834-3430, 6 miles from the trail. It lists meals, lodging, groceries, a laundromat, and outfitting, plus a hospital and a clinic. The February 2025 package sheet says the association office at 618 1st Avenue, PO Box 315, holds boxes. Hours on that sheet are Monday through Friday, 9 a.m. to 4 p.m., and other times only if you arrange them. Write your name, phone number, and estimated pickup date on the box. The office phone is 218-834-2700. Prior arrangements are necessary. Address a post office box to your name, General Delivery, Two Harbors, MN, 55616, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lake County, Minnesota. It is not the office. On this corridor the pin is about 0.3 miles off the line. The sheet's 6 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "beaver-bay",
+      "name": "Beaver Bay",
+      "lat": 47.25771,
+      "lng": -91.30045,
+      "kind": "resupply",
+      "mile": 133,
+      "note": "The May 2020 town sheet lists Beaver Bay, zip 55601, phone 218-226-4129, 1.5 miles from the trail. It lists meals, lodging, limited groceries, and a laundromat, and no medical service. The February 2025 package sheet says Cove Point Lodge, 4614 Highway 61, PO Box 504, phone 218-226-3221, holds boxes, with easy access on a spur. Prior arrangements are necessary. Address a post office box to your name, General Delivery, Beaver Bay, MN, 55601, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lake County, Minnesota. It is not the lodge. On this corridor the pin is about 0.9 miles off the line. The sheet's 1.5 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "silver-bay",
+      "name": "Silver Bay",
+      "lat": 47.29437,
+      "lng": -91.25739,
+      "kind": "resupply",
+      "mile": 140,
+      "note": "The May 2020 town sheet lists Silver Bay, zip 55614, phone 218-226-3700, 2.5 miles from the trail. It lists meals, lodging, groceries, and a laundromat, plus a clinic. The February 2025 package sheet does not list a business hold here. Address a post office box to your name, General Delivery, Silver Bay, MN, 55614, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lake County, Minnesota. It is not the post office. On this corridor the pin is about 1.5 miles off the line. The sheet's 2.5 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "finland",
+      "name": "Finland",
+      "lat": 47.41798,
+      "lng": -91.25044,
+      "kind": "resupply",
+      "mile": 153,
+      "note": "The May 2020 town sheet lists Finland, zip 55603, phone 218-353-7318, 1.3 miles from the trail. It lists meals, lodging, and groceries, and no medical service. The February 2025 package sheet names Claire Nelson Recreation Center, 6866 Cramer Road, phone 218-353-0300. The Lake County Road 7 section page spells that trailhead Clair Nelson Community Center. Hours on the package sheet are Monday, Wednesday, and Friday, 10 a.m. to 4 p.m. Packages can be picked up then, or left in the library at the front entrance. Nancy Olson is the contact on the sheet. UPS or FedEx only. Give an expected arrival date and a discard date. The sheet says the building is near the Lake County Road 7 trailhead. Prior arrangements are necessary. Address a post office box to your name, General Delivery, Finland, MN, 55603, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Lake County, Minnesota. It is not the community center. Finland sits inland, and this shortcut runs closer to the shore, so the pin is about 7.2 miles off the line. The sheet's 1.3 miles is the walk it prints, not that offset."
+    },
+    {
+      "id": "schroeder",
+      "name": "Schroeder",
+      "lat": 47.54436,
+      "lng": -90.89183,
+      "kind": "resupply",
+      "mile": 189,
+      "note": "The May 2020 town sheet lists Schroeder, zip 55613, phone 218-663-7568, 2.4 miles from the trail. It lists meals and lodging. It does not list groceries. It lists no medical service. It also marks camping as a town service. The February 2025 package sheet does not list a business hold here. Address a post office box to your name, General Delivery, Schroeder, MN, 55613, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Cook County, Minnesota. It is not the post office. On this corridor the pin is about 0.6 miles off the line. The sheet's 2.4 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "tofte",
+      "name": "Tofte",
+      "lat": 47.5738,
+      "lng": -90.83627,
+      "kind": "resupply",
+      "mile": 196,
+      "note": "The May 2020 town sheet lists Tofte, zip 55615, phone 218-663-7985, 2.7 miles from the trail. It lists meals, lodging, groceries, and outfitting, and no medical service. The February 2025 package sheet says Sawtooth Outfitters, 7213 Highway 61, PO Box 2214, phone 218-663-7643, holds boxes. The walk it prints is 2.7 miles on the Sawbill Trail, Cook County 2, plus 0.2 miles to the store. Hours are May to mid-October, 8 a.m. to 6 p.m., and Memorial Day through Labor Day, 7 a.m. to 6 p.m. The opening date varies. The Tofte paragraph says you do not need to call ahead. The sheet header still says prior arrangements are necessary in all locations. Address a post office box to your name, General Delivery, Tofte, MN, 55615, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Cook County, Minnesota. It is not the store. On this corridor the pin is on the line. The sheet's 2.7 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "lutsen",
+      "name": "Lutsen",
+      "lat": 47.64713,
+      "lng": -90.67487,
+      "kind": "resupply",
+      "mile": 214,
+      "note": "The May 2020 town sheet lists Lutsen, zip 55612, phone 218-663-7323, 4.5 miles from the trail via the Caribou Trail, Cook County 4. It lists groceries only, and no medical service. The February 2025 package sheet does not list a business hold here. Address a post office box to your name, General Delivery, Lutsen, MN, 55612, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Cook County, Minnesota. It is not the post office. On this corridor the pin is about 0.3 miles off the line. The sheet's 4.5 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "grand-marais",
+      "name": "Grand Marais",
+      "lat": 47.74976,
+      "lng": -90.33928,
+      "kind": "resupply",
+      "mile": 249,
+      "note": "The May 2020 town sheet lists Grand Marais, zip 55604, phone 218-387-1020, 2.5 miles from the trail. It lists meals, lodging, groceries, a laundromat, and outfitting, plus a hospital and a clinic. The February 2025 package sheet lists two business holds. Lake Superior Trading Post, 10 S. 1st Avenue W., phone 218-387-2020, says do not use USPS. Use FedEx, UPS, or Speedy. The walk it prints is 1 mile on the Gunflint Trail into town, then another half mile on town roads. Hours are Monday through Saturday, 9 a.m. to 6 p.m., and Sunday, 9 a.m. to 5:30 p.m., from Memorial Day through Labor Day weekend. Northern Goods, 22 E. 1st Street, PO Box 296, phone 218-387-2706, was Stone Harbor Wilderness Supply. The same walk applies. Hours are Monday, 10 a.m. to 5 p.m., closed Tuesday, Wednesday and Thursday, 11 a.m. to 5 p.m., and Friday and Saturday, 10 a.m. to 5 p.m. Prior arrangements are necessary. Address a post office box to your name, General Delivery, Grand Marais, MN, 55604, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Cook County, Minnesota. It is not either store. On this corridor the pin is about 0.2 miles off the line. The sheet's 2.5 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    },
+    {
+      "id": "hovland",
+      "name": "Hovland",
+      "lat": 47.83879,
+      "lng": -89.97205,
+      "kind": "resupply",
+      "mile": 285,
+      "note": "The May 2020 town sheet lists Hovland, zip 55606, 3.5 miles from the trail. It lists meals and limited groceries, and no medical service. The sheet leaves the phone blank. The February 2025 package sheet does not list a business hold here. Address a post office box to your name, General Delivery, Hovland, MN, 55606, and write Hold for SHT Hiker on it. What is open varies, so confirm before you ship a box. The pin is the USGS populated place in Cook County, Minnesota. It is not the post office. On this corridor the pin is about 2.3 miles off the line. The sheet's 3.5 miles is the walk it prints, not the distance from this pin to the shortcut line."
+    }
+  ],
+  "camping": [],
+  "water": []
+}
