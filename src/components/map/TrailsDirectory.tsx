@@ -139,7 +139,11 @@ function TrailDetail({
           <GuideStops
             title="Water"
             stops={lists?.water ?? []}
-            emptyHint="No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town."
+            emptyHint={
+              trail.id === 'ft'
+                ? 'No drinking sources are listed. The Forest Service map has no water layer, and the paid Data Book is not used here. Treat surface water unless a sign says it is potable. A source can be seasonal.'
+                : 'No named water in this guide yet. Daily water is usually a few miles apart on trail, not in town.'
+            }
           />
           <GuideStops
             title="Camping"

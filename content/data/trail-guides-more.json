@@ -57,65 +57,29 @@
   },
   {
     "trailId": "ft",
-    "synopsis": "The Florida Trail Association and U.S. Forest Service steward the 1,500 mi Florida National Scenic Trail from Big Cypress to Gulf Islands, with section maps and water notes.",
+    "synopsis": "Florida Trail Association Gateway Communities for resupply, plus campsites, shelters, and campgrounds from the Forest Service public map. A Gateway Community welcomes hikers, but what is open varies, so confirm before you ship a box. Marion County is one community, and FTA names Ocala, Belleview, Silver Springs, and Dunnellon. The Forest Service pin sits on this corridor in eastern Marion County, about 18 miles from Silver Springs, 23 from Ocala, 26 from Belleview, and 44 from Dunnellon. Glades County is one community, and FTA names Moore Haven, Lakeport, and Buckhead Ridge. The pin is at Moore Haven. Lakeport is about 10 miles from that pin, and Buckhead Ridge is about 24 miles from it. Camping on this list is what the Forest Service maps. Six of those sites are shelters. Two mapped points had no name and are left off. One of those sits about 25 miles east of this corridor. Billie Swamp Safari is listed because the Forest Service maps it. The Seminole permit still says not to camp along the trail on the reservation, and a notarized release is required before the crossing. Big Cypress National Preserve requires a backcountry permit. Eglin Air Force Base requires a permit from Jackson Guard at 850-882-4165 or 850-882-4166, and hikers check the public access map each day. St. Marks National Wildlife Refuge requires a written permit, and overnights there are only for hikers going the length of the refuge. Call 850-925-6121. Some other sections allow only Florida Trail Association members to cross. During hunting season many land managers limit overnights to developed campgrounds. The 2024-2025 thru-hiker packet says there are nine shelters. This map types six sites as shelters. In 2024 FTA said a little less than 300 miles were still on roads. The Forest Service map does not publish a drinking-water layer. The paid Data Book is not used here. Treat surface water unless a sign says it is potable. A source can be seasonal, and flow is not checked. Some campsite notes mention a pump, a spigot, or a nearby river. That is not a water list. The trail is about 1,500 miles, with a choice of sides around Lake Okeechobee, a choice of routes through central Florida, and a choice at Deer Lake Junction. The 2024-2025 packet says a thru-hike is about 1,100 miles because hikers take one side of each choice. FTA recommends a northbound start no earlier than January because of hunting season. Miles are south-to-north estimates snapped to this app's Florida corridor (1,500 mi), not Data Book miles. The southern terminus at the Oasis Visitor Center in Big Cypress is mile 0. The northern terminus at Fort Pickens is mile 1,500. The corridor ends near Pensacola Beach, and Fort Pickens is about 9 miles farther west. At Deer Lake Junction the other choice turns north through Blackwater River State Forest to the Alabama line. This corridor stays with Fort Pickens, so Blackwater sites fall on the main line, between Crestview and Pensacola Beach. Bear Lake Campground is about 25 miles north of the line. Okeechobee is about 30 miles east of the line. Clewiston is about 19 miles east, and the Glades County pin is about 10 miles east. Their order follows the west side of the lake. The east side is not a separate line. Oviedo and Winter Springs are the eastern route through the Orlando area. Inverness is the western route and sits about 47 miles west of the line, so it falls beside Marion County. On the western route, Inverness comes first. Palatka is about 22 miles east of the line and still comes before Keystone Heights and Lake Butler. Sopchoppy is about 24 miles off the line. FTA says the town itself is just under four miles west of the trail. St. Marks is about 16 miles off the line.",
     "bestSeason": "October to April",
     "typicalDuration": "2 to 3 months thru-hike",
     "sourceName": "Florida Trail Association",
     "sourceUrl": "https://floridatrail.org/",
     "stops": [
       {
-        "id": "big-cypress",
-        "name": "Oasis Visitor Center, Big Cypress",
-        "lat": 25.86,
-        "lng": -81.03,
+        "id": "southern-terminus",
+        "name": "Southern terminus",
+        "lat": 25.85711,
+        "lng": -81.03292,
         "kind": "highlight",
         "mile": 0,
-        "note": "Southern terminus. Check seasonal flooding before you start."
-      },
-      {
-        "id": "okeechobee",
-        "name": "Lake Okeechobee, FL",
-        "lat": 26.98,
-        "lng": -80.93,
-        "kind": "resupply",
-        "mile": 180,
-        "note": "Towns on the lake loop for grocery and water."
-      },
-      {
-        "id": "kissimmee",
-        "name": "Kissimmee, FL",
-        "lat": 28.29,
-        "lng": -81.41,
-        "kind": "resupply",
-        "mile": 420,
-        "note": "Central Florida resupply near the Orlando-area sections."
-      },
-      {
-        "id": "gold-head",
-        "name": "Gold Head Branch State Park",
-        "lat": 29.83,
-        "lng": -81.95,
-        "kind": "water",
-        "mile": 780,
-        "note": "Reliable water and camping on the northern forest sections."
-      },
-      {
-        "id": "st-marks",
-        "name": "St. Marks, FL",
-        "lat": 30.16,
-        "lng": -84.21,
-        "kind": "resupply",
-        "mile": 1100,
-        "note": "Coastal town before the Panhandle."
+        "note": "Southern terminus at the visitor center in Big Cypress National Preserve. Carry the backcountry permit from the preserve. On this corridor it is mile 0."
       },
       {
         "id": "fort-pickens",
-        "name": "Fort Pickens, Gulf Islands",
-        "lat": 30.33,
-        "lng": -87.14,
+        "name": "Fort Pickens",
+        "lat": 30.32862,
+        "lng": -87.2897,
         "kind": "highlight",
         "mile": 1500,
-        "note": "Northern terminus on Santa Rosa Island."
+        "note": "Northern terminus at Fort Pickens in Gulf Islands National Seashore, on Santa Rosa Island. The corridor ends near Pensacola Beach. This pin is about 9 miles farther west, at mile 1,500."
       }
     ]
   },

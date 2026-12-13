@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { LONG_TRAILS } from '@/lib/long-trails';
-import { getTrailGuide, guideListStops, hasTrailGuide } from '@/lib/trail-guides';
+import { getTrailGuide, guideListCategory, guideListStops, hasTrailGuide } from '@/lib/trail-guides';
 
 describe('trail guides', () => {
   it('has a guide with an official source for every catalog trail', () => {
@@ -118,5 +118,44 @@ describe('trail guides', () => {
     expect(lists.resupply.find((s) => s.name === 'Lowell')?.note).toMatch(/headquarters/);
     expect(lists.resupply.find((s) => s.name === 'Dayton')?.note).toMatch(/both/);
     expect(lists.camping.find((s) => s.name === "Mac's Kayak Camp")?.note).toMatch(/419-266-5885/);
+  });
+
+  it('keeps Florida Trail resupply, water, and camping as separate lists from Forest Service sources', () => {
+    const ft = getTrailGuide('ft');
+    expect(ft).toBeTruthy();
+    expect(ft!.synopsis).not.toMatch(/[—–]/);
+    const lists = guideListStops(ft!.stops);
+    expect(lists.resupply.length).toBe(17);
+    expect(lists.water.length).toBe(0);
+    expect(lists.camping.length).toBe(175);
+    for (const list of [lists.resupply, lists.camping]) {
+      const ids = list.map((stop) => stop.id);
+      expect(new Set(ids).size).toBe(ids.length);
+      expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
+    }
+    const highlights = ft!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'Clewiston')).toBe(true);
+    expect(lists.resupply.some((s) => s.name === 'DeFuniak Springs')).toBe(true);
+    expect(lists.camping.some((s) => s.name === 'Blackwater Shelter')).toBe(true);
+    expect(lists.camping.some((s) => /unnamed/i.test(s.name))).toBe(false);
+    const clewiston = lists.resupply.find((s) => s.name === 'Clewiston');
+    const glades = lists.resupply.find((s) => s.name === 'Glades County');
+    const okeechobee = lists.resupply.find((s) => s.name === 'Okeechobee');
+    const marion = lists.resupply.find((s) => s.name === 'Marion County');
+    const inverness = lists.resupply.find((s) => s.name === 'Inverness');
+    const defuniak = lists.resupply.find((s) => s.name === 'DeFuniak Springs');
+    const crestview = lists.resupply.find((s) => s.name === 'Crestview');
+    const beach = lists.resupply.find((s) => s.name === 'Pensacola Beach');
+    expect(clewiston?.mile).toBeLessThan(glades?.mile ?? 0);
+    expect(glades?.mile).toBeLessThan(okeechobee?.mile ?? 0);
+    expect(Math.abs((marion?.mile ?? 0) - (inverness?.mile ?? 0))).toBeLessThan(5);
+    expect(defuniak?.mile).toBeLessThan(crestview?.mile ?? 0);
+    expect(crestview?.mile).toBeLessThan(beach?.mile ?? 0);
+    expect(highlights.find((s) => s.name === 'Southern terminus')?.mile).toBe(0);
+    expect(highlights.find((s) => s.name === 'Fort Pickens')?.mile).toBe(1500);
+    expect(lists.resupply.find((s) => s.name === 'Marion County')?.note).toMatch(/Ocala/);
+    expect(lists.camping.find((s) => s.name === 'Billie Swamp Safari')?.note).toMatch(/Seminole/);
+    expect(lists.camping.find((s) => s.name === 'Sulphur Campsite')?.note).toMatch(/Shark's Tooth Spring/);
   });
 });

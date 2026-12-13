@@ -1,0 +1,1738 @@
+{
+  "source": "USDA Forest Service Florida National Scenic Trail public map: FT Gateway Communities and FT Campsites. Not the Florida Trail Data Book or FarOut. The map has no drinking-water layer.",
+  "mileNote": "Miles are south-to-north estimates snapped to this app's Florida corridor (1,500 mi). Data Book miles are a different measurement. The corridor is one line, so the lake sides, the central routes, and the Blackwater choice share it. Okeechobee is about 30 miles east of the line. Inverness is about 47 miles west and falls beside Marion County. Fort Pickens is about 9 miles west of the corridor end.",
+  "coverage": "Resupply is the 17 Florida Trail Gateway Communities on the Forest Service map. Marion County and Glades County are each one community. Camping is the named campsites, designated campsites, shelters, and campgrounds on that map. Two points with no name are left off. Water is not listed. Treat surface water unless a sign says it is potable.",
+  "resupply": [
+    {
+      "id": "clewiston",
+      "name": "Clewiston",
+      "lat": 26.75517,
+      "lng": -80.93416,
+      "kind": "resupply",
+      "note": "Often the first town stop for a northbound hiker, at the south end of the lake. On this corridor the pin is about 19 miles east of the line. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 145
+    },
+    {
+      "id": "glades-county",
+      "name": "Glades County",
+      "lat": 26.83169,
+      "lng": -81.09048,
+      "kind": "resupply",
+      "note": "FTA lists Glades County as one Gateway Community and names Moore Haven, Lakeport, and Buckhead Ridge on the west side of the lake. This pin is at Moore Haven. Lakeport is about 10 miles from the pin, and Buckhead Ridge is about 24 miles from it. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 163
+    },
+    {
+      "id": "okeechobee",
+      "name": "Okeechobee",
+      "lat": 27.24374,
+      "lng": -80.82988,
+      "kind": "resupply",
+      "note": "The two walks around the lake meet here. Grocery stores are in town. On this corridor the pin is about 30 miles east of the line. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 234
+    },
+    {
+      "id": "oviedo",
+      "name": "Oviedo",
+      "lat": 28.67105,
+      "lng": -81.20845,
+      "kind": "resupply",
+      "note": "The trail follows the edge of town near Little Big Econ State Forest. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 473
+    },
+    {
+      "id": "winter-springs",
+      "name": "Winter Springs",
+      "lat": 28.69873,
+      "lng": -81.30548,
+      "kind": "resupply",
+      "note": "The trail goes through town. A sidewalk leads to the town center and a grocery. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 481
+    },
+    {
+      "id": "marion-county",
+      "name": "Marion County",
+      "lat": 29.36671,
+      "lng": -81.82197,
+      "kind": "resupply",
+      "note": "FTA lists Marion County as one Gateway Community and names Ocala, Belleview, Silver Springs, and Dunnellon. This pin is in eastern Marion County, about 18 miles from Silver Springs, 23 from Ocala, 26 from Belleview, and 44 from Dunnellon. The 88 store is on the trail. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 617
+    },
+    {
+      "id": "inverness",
+      "name": "Inverness",
+      "lat": 28.83569,
+      "lng": -82.33092,
+      "kind": "resupply",
+      "note": "FTA says the town is about two miles from the western route, where the trail meets the Withlacoochee State Trail. On this corridor the pin is about 47 miles west of the line and falls beside Marion County. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 618
+    },
+    {
+      "id": "palatka",
+      "name": "Palatka",
+      "lat": 29.64857,
+      "lng": -81.63758,
+      "kind": "resupply",
+      "note": "The trail skirts town along Rice Creek. Amtrak stops here. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 626
+    },
+    {
+      "id": "keystone-heights",
+      "name": "Keystone Heights",
+      "lat": 29.78584,
+      "lng": -82.03125,
+      "kind": "resupply",
+      "note": "The trail goes through town on the Palatka-Lake Butler State Trail. Ace Hardware sells fuel canisters. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 686
+    },
+    {
+      "id": "lake-butler",
+      "name": "Lake Butler",
+      "lat": 30.02674,
+      "lng": -82.33882,
+      "kind": "resupply",
+      "note": "The trail runs through town. FTA calls this the rough halfway point. City Hall has a hiker log, a resupply box, and a place to stay on the property. Restrooms and drinking water are there. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 763
+    },
+    {
+      "id": "white-springs",
+      "name": "White Springs",
+      "lat": 30.33474,
+      "lng": -82.76095,
+      "kind": "resupply",
+      "note": "The first Gateway Community. The trail follows a road through town. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 849
+    },
+    {
+      "id": "st-marks",
+      "name": "St. Marks",
+      "lat": 30.15936,
+      "lng": -84.19549,
+      "kind": "resupply",
+      "note": "The trail runs through town on the historic railroad trail. Laundry and some lodging are in town. St. Marks National Wildlife Refuge requires a written permit before you enter, and overnights there are only for hikers going the length of the refuge. Call 850-925-6121. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1053
+    },
+    {
+      "id": "sopchoppy",
+      "name": "Sopchoppy",
+      "lat": 30.06121,
+      "lng": -84.49086,
+      "kind": "resupply",
+      "note": "FTA says the town is just under four miles west of the trail. Sopchoppy Grocery is the resupply stop, and hikers can stay at Myron B. Hodge City Park. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1095
+    },
+    {
+      "id": "blountstown",
+      "name": "Blountstown",
+      "lat": 30.44355,
+      "lng": -85.045,
+      "kind": "resupply",
+      "note": "FTA says amenities are on the trail. The Panhandle Pioneer Settlement offers camping to hikers. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1182
+    },
+    {
+      "id": "defuniak-springs",
+      "name": "DeFuniak Springs",
+      "lat": 30.72222,
+      "lng": -86.12187,
+      "kind": "resupply",
+      "note": "FTA says it is a short hitch from the two nearest trailheads. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1343
+    },
+    {
+      "id": "crestview",
+      "name": "Crestview",
+      "lat": 30.76212,
+      "lng": -86.57051,
+      "kind": "resupply",
+      "note": "FTA says the trail walks through downtown. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1396
+    },
+    {
+      "id": "pensacola-beach",
+      "name": "Pensacola Beach",
+      "lat": 30.33369,
+      "lng": -87.13771,
+      "kind": "resupply",
+      "note": "The trail follows the beach here, with lodging and dining, before Gulf Islands National Seashore. Official Florida Trail Gateway Community. The pin is the Forest Service point. What is open varies, so confirm before you ship a box.",
+      "mile": 1499
+    }
+  ],
+  "camping": [
+    {
+      "id": "camp-woodpecker-camp",
+      "name": "Woodpecker Camp",
+      "lat": 25.94065,
+      "lng": -81.00765,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a picnic table. The Forest Service notes: Formerly 7 Mile Camp.",
+      "mile": 13
+    },
+    {
+      "id": "camp-okalee-wachekaleshke-lightning-bug-camp",
+      "name": "Okalee Wachekaleshke (Lightning Bug Camp)",
+      "lat": 25.96428,
+      "lng": -80.9861,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table. The Forest Service notes: Formerly 10 Mile Camp.",
+      "mile": 16
+    },
+    {
+      "id": "camp-pennyroyal-camp",
+      "name": "Pennyroyal Camp",
+      "lat": 26.02962,
+      "lng": -81.03381,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table. The Forest Service notes: Formerly 13 Mile Camp.",
+      "mile": 28
+    },
+    {
+      "id": "camp-oak-hill-camp",
+      "name": "Oak Hill Camp",
+      "lat": 26.08445,
+      "lng": -81.03635,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a fire ring. The Forest Service notes: Dense island in swamp. Room in interior for several tents, small fire circle.",
+      "mile": 37
+    },
+    {
+      "id": "camp-ivy-camp",
+      "name": "Ivy Camp",
+      "lat": 26.12683,
+      "lng": -81.05903,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring. The Forest Service notes: Poison Ivy and poison wood located at this campsite, be aware of surroundings.",
+      "mile": 45
+    },
+    {
+      "id": "camp-carpenter-camp",
+      "name": "Carpenter Camp",
+      "lat": 26.19256,
+      "lng": -81.05538,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite off the trail. The Forest Service lists 10 sites. The Forest Service lists a fire ring. The Forest Service notes: No well or pond, seasonal water.",
+      "mile": 56
+    },
+    {
+      "id": "camp-panther-camp",
+      "name": "Panther Camp",
+      "lat": 26.20951,
+      "lng": -81.02788,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 15 sites. The Forest Service lists a fire ring. The Forest Service notes: Small water hole, seasonal.",
+      "mile": 58
+    },
+    {
+      "id": "camp-nobles-campsite",
+      "name": "Nobles Campsite",
+      "lat": 26.23453,
+      "lng": -81.07339,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 15 sites. The Forest Service lists a picnic table.",
+      "mile": 63
+    },
+    {
+      "id": "camp-ccc-camp",
+      "name": "CCC Camp",
+      "lat": 26.23621,
+      "lng": -81.0499,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring, and a bench. The Forest Service notes: No water.",
+      "mile": 63
+    },
+    {
+      "id": "camp-billie-swamp-safari",
+      "name": "Billie Swamp Safari",
+      "lat": 26.33021,
+      "lng": -81.05521,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.5 miles from the trail. The Forest Service lists 20 sites. The Forest Service lists a fee of $40. The Forest Service lists a bench. The Forest Service notes: Shower and restroom facilities available. The Seminole permit says not to camp along the trail on the reservation. Hikers may visit this campground. A notarized release is required to cross the reservation.",
+      "mile": 79
+    },
+    {
+      "id": "camp-sta-5-6-campsite",
+      "name": "STA 5/6 Campsite",
+      "lat": 26.43332,
+      "lng": -80.94121,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring.",
+      "mile": 92
+    },
+    {
+      "id": "camp-south-bay-rv-campground",
+      "name": "South Bay RV Campground",
+      "lat": 26.68282,
+      "lng": -80.73048,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 72 sites. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 127
+    },
+    {
+      "id": "camp-belle-glade-rec-area",
+      "name": "Belle Glade Rec Area",
+      "lat": 26.70493,
+      "lng": -80.71585,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail, about 0.2 miles from the trail. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 130
+    },
+    {
+      "id": "camp-l1-e-campsite",
+      "name": "L1-E Campsite",
+      "lat": 26.66728,
+      "lng": -80.94975,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring.",
+      "mile": 131
+    },
+    {
+      "id": "camp-clewiston-campsite",
+      "name": "Clewiston Campsite",
+      "lat": 26.73227,
+      "lng": -80.86015,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Designated campsite. Covered picnic table and fire grate.",
+      "mile": 139
+    },
+    {
+      "id": "camp-pahokee-campground",
+      "name": "Pahokee Campground",
+      "lat": 26.82424,
+      "lng": -80.66815,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 118 sites. The Forest Service lists a fee of $25. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area.",
+      "mile": 148
+    },
+    {
+      "id": "camp-liberty-point-campsite",
+      "name": "Liberty Point Campsite",
+      "lat": 26.80497,
+      "lng": -80.97843,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 155
+    },
+    {
+      "id": "camp-uncle-joe-s-fish-camp",
+      "name": "Uncle Joe's Fish Camp",
+      "lat": 26.81169,
+      "lng": -80.98564,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a fee of $15. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Shower and restroom facilities available.",
+      "mile": 156
+    },
+    {
+      "id": "camp-port-mayaca-campsite",
+      "name": "Port Mayaca Campsite",
+      "lat": 26.95153,
+      "lng": -80.61101,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: ACoE designated campsite.",
+      "mile": 167
+    },
+    {
+      "id": "camp-c-5a-campsite",
+      "name": "C-5A campsite",
+      "lat": 26.88528,
+      "lng": -81.11985,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail, about 0.1 miles from the trail.",
+      "mile": 173
+    },
+    {
+      "id": "camp-lakeport-campsite",
+      "name": "Lakeport Campsite",
+      "lat": 26.9779,
+      "lng": -81.10355,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail.",
+      "mile": 187
+    },
+    {
+      "id": "camp-indian-prairie-campsite",
+      "name": "Indian Prairie Campsite",
+      "lat": 27.06084,
+      "lng": -80.97204,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service notes: No facilities available.",
+      "mile": 205
+    },
+    {
+      "id": "camp-buckhead-ridge-campsite",
+      "name": "Buckhead Ridge Campsite",
+      "lat": 27.13884,
+      "lng": -80.8744,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a fee of $30. The Forest Service notes: RV Site.",
+      "mile": 217
+    },
+    {
+      "id": "camp-lakeview-rv-park",
+      "name": "Lakeview RV Park",
+      "lat": 27.15117,
+      "lng": -80.86816,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 50 sites. The Forest Service lists a fee of $40. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: RV Park.",
+      "mile": 219
+    },
+    {
+      "id": "camp-nubbin-slough-camp",
+      "name": "Nubbin Slough Camp",
+      "lat": 27.1965,
+      "lng": -80.77142,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table.",
+      "mile": 226
+    },
+    {
+      "id": "camp-yates-marsh-south-camp",
+      "name": "Yates Marsh South Camp",
+      "lat": 27.31333,
+      "lng": -81.00004,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.1 miles from the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Nice campsite in Live Oak hammock. Pitcher pump at location.",
+      "mile": 248
+    },
+    {
+      "id": "camp-chandler-slough-east",
+      "name": "Chandler Slough East",
+      "lat": 27.32882,
+      "lng": -81.02169,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 10 sites.",
+      "mile": 250
+    },
+    {
+      "id": "camp-chandler-slough-south",
+      "name": "Chandler Slough South",
+      "lat": 27.34422,
+      "lng": -81.03221,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table.",
+      "mile": 253
+    },
+    {
+      "id": "camp-micco-landing-campsite",
+      "name": "Micco Landing Campsite",
+      "lat": 27.3833,
+      "lng": -81.04192,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail, about 0.1 miles from the trail. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Temporarily closed due to flooding (9/29/2025) Permit required for camping-sfwmd.gov.",
+      "mile": 260
+    },
+    {
+      "id": "camp-oak-creek-camp",
+      "name": "Oak Creek Camp",
+      "lat": 27.444,
+      "lng": -81.1428,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Water from nearby river. Well shaded camp.",
+      "mile": 271
+    },
+    {
+      "id": "camp-starvation-slough-south",
+      "name": "Starvation Slough South",
+      "lat": 27.47007,
+      "lng": -81.15582,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a fire ring.",
+      "mile": 276
+    },
+    {
+      "id": "camp-starvation-slough-north",
+      "name": "Starvation Slough North",
+      "lat": 27.50435,
+      "lng": -81.18813,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Surface water located nearby.",
+      "mile": 282
+    },
+    {
+      "id": "camp-cowboy-crossing-campsite",
+      "name": "Cowboy Crossing Campsite",
+      "lat": 27.56783,
+      "lng": -81.12991,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.2 miles from the trail. The Forest Service lists a fire ring.",
+      "mile": 292
+    },
+    {
+      "id": "camp-kissimmee-prairie-preserve-state-park-campground",
+      "name": "Kissimmee Prairie Preserve State Park Campground",
+      "lat": 27.57994,
+      "lng": -81.04308,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 17 sites. The Forest Service lists a fee of $16. The Forest Service lists a fire ring. The Forest Service notes: Shower facilities available.",
+      "mile": 293
+    },
+    {
+      "id": "camp-pine-island-slough-campsite",
+      "name": "Pine Island Slough Campsite",
+      "lat": 27.64239,
+      "lng": -81.08507,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Thru-hikers must stop at the KPPSP office at waypoint 34-5 and pay the park entrance fee and any camping fees. Reservations for KPPSP's three primitive campsites are required: call (863) 462-5360.",
+      "mile": 304
+    },
+    {
+      "id": "camp-tick-island-slough-campsite",
+      "name": "Tick Island Slough Campsite",
+      "lat": 27.65382,
+      "lng": -81.1515,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail, about 0.4 miles from the trail. The Forest Service lists 5 sites.",
+      "mile": 307
+    },
+    {
+      "id": "camp-town-of-kicco-campground",
+      "name": "Town of KICCO Campground",
+      "lat": 27.66911,
+      "lng": -81.14531,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Pass of Permit required at this campsite, water available at the river.",
+      "mile": 309
+    },
+    {
+      "id": "camp-rattlesnake-hammock",
+      "name": "Rattlesnake Hammock",
+      "lat": 27.69126,
+      "lng": -81.15351,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 313
+    },
+    {
+      "id": "camp-long-hammock-campsite",
+      "name": "Long Hammock Campsite",
+      "lat": 27.75252,
+      "lng": -81.18604,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 10 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 324
+    },
+    {
+      "id": "camp-godwin-hammock-camp",
+      "name": "Godwin Hammock Camp",
+      "lat": 27.85979,
+      "lng": -81.14068,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 341
+    },
+    {
+      "id": "camp-dry-pond-camp",
+      "name": "Dry Pond Camp",
+      "lat": 27.90723,
+      "lng": -81.15496,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 349
+    },
+    {
+      "id": "camp-parker-hammock-camp",
+      "name": "Parker Hammock Camp",
+      "lat": 27.90807,
+      "lng": -81.13468,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite off the trail, about 0.1 miles from the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 349
+    },
+    {
+      "id": "camp-lake-jackson-campground",
+      "name": "Lake Jackson Campground",
+      "lat": 27.90921,
+      "lng": -81.15001,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail, about 0.1 miles from the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Permit required for camping.",
+      "mile": 350
+    },
+    {
+      "id": "camp-three-lakes-group-campsite",
+      "name": "Three Lakes Group Campsite",
+      "lat": 27.91002,
+      "lng": -81.12586,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite off the trail, about 0.1 miles from the trail. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Bathrooms and pitcher pump available.",
+      "mile": 350
+    },
+    {
+      "id": "camp-three-lakes-camp",
+      "name": "Three Lakes Camp",
+      "lat": 27.97943,
+      "lng": -81.06704,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 12 sites. The Forest Service lists a picnic table. The Forest Service notes: Nice designated campsite just off trail in oak hammock. Picnic table and register.",
+      "mile": 361
+    },
+    {
+      "id": "camp-little-scrub-campsite",
+      "name": "Little Scrub Campsite",
+      "lat": 28.00611,
+      "lng": -80.94866,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 364
+    },
+    {
+      "id": "camp-jane-green-campsite",
+      "name": "Jane Green campsite",
+      "lat": 28.10674,
+      "lng": -80.92761,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 381
+    },
+    {
+      "id": "camp-rock-ridge-rd",
+      "name": "Rock Ridge Rd",
+      "lat": 28.30349,
+      "lng": -81.9185,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 20 sites. The Forest Service lists a fire ring. The Forest Service notes: Several campsites extending about 1000 feet along Rock Ridge Rd inside the fence.",
+      "mile": 423
+    },
+    {
+      "id": "camp-gator-hole-campsite",
+      "name": "Gator Hole Campsite",
+      "lat": 28.31676,
+      "lng": -82.0675,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 427
+    },
+    {
+      "id": "camp-trial-ford-campsite",
+      "name": "Trial Ford Campsite",
+      "lat": 28.3187,
+      "lng": -82.03257,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 427
+    },
+    {
+      "id": "camp-mott-hammock-campsite",
+      "name": "Mott Hammock Campsite",
+      "lat": 28.34669,
+      "lng": -81.96055,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.1 miles from the trail. The Forest Service lists 8 sites. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 431
+    },
+    {
+      "id": "camp-tiger-branch-camp",
+      "name": "Tiger Branch Camp",
+      "lat": 28.47779,
+      "lng": -80.95455,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 12 sites. The Forest Service lists a fee of $4. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Benches, latrine; 0.07 miles from the Trail.",
+      "mile": 452
+    },
+    {
+      "id": "camp-hoot-owl-campsite",
+      "name": "Hoot Owl Campsite",
+      "lat": 28.51432,
+      "lng": -80.97839,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Water source is Tosohatchee Creek.",
+      "mile": 452
+    },
+    {
+      "id": "camp-seminole-ranch",
+      "name": "Seminole Ranch",
+      "lat": 28.54451,
+      "lng": -80.98358,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.3 miles from the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table. The Forest Service notes: Where trail turns north onto Penwaw Rd., continue east on Echo Rd approx 0.25 miles. Camping area is to south of road.",
+      "mile": 452
+    },
+    {
+      "id": "camp-fern-campsite",
+      "name": "Fern Campsite",
+      "lat": 28.58704,
+      "lng": -81.00931,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring. The Forest Service notes: Camping by permit only call (407) 971-3500 for permit.",
+      "mile": 452
+    },
+    {
+      "id": "camp-concession-stand-campsite",
+      "name": "Concession Stand Campsite",
+      "lat": 28.36764,
+      "lng": -82.10123,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 455
+    },
+    {
+      "id": "camp-joshua-creek-campsite",
+      "name": "Joshua Creek Campsite",
+      "lat": 28.59969,
+      "lng": -81.04574,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 6 sites. The Forest Service lists a fee of $10. The Forest Service lists a fire ring. The Forest Service notes: Water source is Joshua Creek, about 500 feet south on main trail; Camping by permit call (407) 971-3500.",
+      "mile": 455
+    },
+    {
+      "id": "camp-foster-bridge",
+      "name": "Foster Bridge",
+      "lat": 28.39566,
+      "lng": -82.12985,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail, about 0.1 miles from the trail. The Forest Service lists 3 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Backcountry site.",
+      "mile": 461
+    },
+    {
+      "id": "camp-wiley-dykes-sr-camp",
+      "name": "Wiley Dykes Sr Camp",
+      "lat": 28.6338,
+      "lng": -81.09638,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Mills Creek Woodlands Campsite.",
+      "mile": 463
+    },
+    {
+      "id": "camp-high-bluff-campsite",
+      "name": "High Bluff Campsite",
+      "lat": 28.4492,
+      "lng": -82.14253,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Get water from Withlacoochee River where Blue blaze to campsite leaves main trail.",
+      "mile": 470
+    },
+    {
+      "id": "camp-west-camp-2",
+      "name": "West Camp 2",
+      "lat": 28.68535,
+      "lng": -81.15374,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-west-camp-3",
+      "name": "West Camp 3",
+      "lat": 28.68554,
+      "lng": -81.15276,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-west-camp-1",
+      "name": "West Camp 1",
+      "lat": 28.6858,
+      "lng": -81.15559,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-west-camp-6",
+      "name": "West Camp 6",
+      "lat": 28.68608,
+      "lng": -81.14913,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-west-camp-5",
+      "name": "West Camp 5",
+      "lat": 28.68659,
+      "lng": -81.15004,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-west-camp-4",
+      "name": "West Camp 4",
+      "lat": 28.68672,
+      "lng": -81.15121,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Camping by permit only, call (407) 971-3500 for a camping permit.",
+      "mile": 473
+    },
+    {
+      "id": "camp-spring-hammock",
+      "name": "Spring Hammock",
+      "lat": 28.719,
+      "lng": -81.30612,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.1 miles from the trail. The Forest Service notes: Thru Hikers Only. Must notify FTA in advance. 352-378-8823.",
+      "mile": 484
+    },
+    {
+      "id": "camp-b-loop-campsite",
+      "name": "B-Loop Campsite",
+      "lat": 28.59688,
+      "lng": -82.23855,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail.",
+      "mile": 498
+    },
+    {
+      "id": "camp-a-loop-designated-campsite",
+      "name": "A-Loop Designated Campsite",
+      "lat": 28.59859,
+      "lng": -82.29485,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite off the trail.",
+      "mile": 500
+    },
+    {
+      "id": "camp-colonel-robins-campsite",
+      "name": "Colonel Robins Campsite",
+      "lat": 28.61184,
+      "lng": -82.35235,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 4 sites. The Forest Service lists a fire ring. The Forest Service notes: Water source at reservation required site 100 yards South.",
+      "mile": 505
+    },
+    {
+      "id": "camp-trail-shelter",
+      "name": "Trail Shelter",
+      "lat": 28.82509,
+      "lng": -81.4218,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring.",
+      "mile": 506
+    },
+    {
+      "id": "camp-black-creek-campsite",
+      "name": "Black Creek Campsite",
+      "lat": 28.85732,
+      "lng": -81.4353,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.1 miles from the trail. The Forest Service lists 12 sites. The Forest Service lists a fire ring.",
+      "mile": 512
+    },
+    {
+      "id": "camp-sulphur-campsite",
+      "name": "Sulphur Campsite",
+      "lat": 28.87234,
+      "lng": -81.43944,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Water at Shark's Tooth Spring, north on trail 330 ft then 600 ft on path.",
+      "mile": 514
+    },
+    {
+      "id": "camp-sawgrass-fill-camp",
+      "name": "Sawgrass Fill Camp",
+      "lat": 28.93928,
+      "lng": -81.49429,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.1 miles from the trail.",
+      "mile": 527
+    },
+    {
+      "id": "camp-mutual-mine-rec-area",
+      "name": "Mutual Mine Rec Area",
+      "lat": 28.75828,
+      "lng": -82.35435,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 1.9 miles from the trail. The Forest Service lists 13 sites. The Forest Service lists a fee of $23. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: No day use, camping only. Restroom facilities available.",
+      "mile": 529
+    },
+    {
+      "id": "camp-clearwater-lake-recreation-area",
+      "name": "Clearwater Lake Recreation Area",
+      "lat": 28.97864,
+      "lng": -81.55253,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.2 miles from the trail. The Forest Service lists 42 sites. The Forest Service lists a fee of $19. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Restroom facilities and parking available, $5.50 for secure parking and $5 entrance fee.",
+      "mile": 536
+    },
+    {
+      "id": "camp-alexander-springs-recreation-area",
+      "name": "Alexander Springs Recreation Area",
+      "lat": 29.07919,
+      "lng": -81.57796,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.6 miles from the trail. The Forest Service lists 67 sites. The Forest Service lists a fee of $21. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Secure parking $5.50.",
+      "mile": 553
+    },
+    {
+      "id": "camp-coon-hollow",
+      "name": "Coon Hollow",
+      "lat": 29.08665,
+      "lng": -81.64387,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 8 sites.",
+      "mile": 557
+    },
+    {
+      "id": "camp-buck-lake-group-use-area",
+      "name": "Buck Lake Group Use Area",
+      "lat": 29.09846,
+      "lng": -81.65086,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.7 miles from the trail. The Forest Service lists 50 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 559
+    },
+    {
+      "id": "camp-juniper-springs-recreation-area",
+      "name": "Juniper Springs Recreation Area",
+      "lat": 29.18213,
+      "lng": -81.71229,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail, about 0.2 miles from the trail. The Forest Service lists 79 sites. The Forest Service lists a fee of $21. The Forest Service lists a picnic table, a fire ring, and a swim area.",
+      "mile": 585
+    },
+    {
+      "id": "camp-hopkins-prairie-campground",
+      "name": "Hopkins Prairie Campground",
+      "lat": 29.27587,
+      "lng": -81.69372,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 21 sites. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Pitcher pump on site.",
+      "mile": 593
+    },
+    {
+      "id": "camp-grassy-pond",
+      "name": "Grassy Pond",
+      "lat": 29.37845,
+      "lng": -81.80824,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 40 sites. The Forest Service notes: Former FS campground, all amenities removed, but nice tent area by pond.",
+      "mile": 617
+    },
+    {
+      "id": "camp-santos-campground",
+      "name": "Santos Campground",
+      "lat": 29.10585,
+      "lng": -82.09417,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.1 miles from the trail. The Forest Service lists 22 sites. The Forest Service lists a fee of $22. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 620
+    },
+    {
+      "id": "camp-lake-delancy-west",
+      "name": "Lake Delancy West",
+      "lat": 29.42936,
+      "lng": -81.78861,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fee of $6. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Tent camping, camping trailer, fee charged for some activities. Picnic tables, toilets, parking available at site. No drinking water available at site.",
+      "mile": 620
+    },
+    {
+      "id": "camp-holder-mine",
+      "name": "Holder Mine",
+      "lat": 28.80026,
+      "lng": -82.38293,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.9 miles from the trail. The Forest Service lists 27 sites. The Forest Service lists a fee of $23. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Reservations required, parking and pavilion available for paying campers only.",
+      "mile": 621
+    },
+    {
+      "id": "camp-land-bridge-campsite",
+      "name": "Land Bridge Campsite",
+      "lat": 29.0586,
+      "lng": -82.15767,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 10 sites. The Forest Service lists a picnic table. The Forest Service notes: Picnic table available.",
+      "mile": 623
+    },
+    {
+      "id": "camp-sw-49th-ave",
+      "name": "SW 49th Ave",
+      "lat": 29.04092,
+      "lng": -82.20106,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.2 miles from the trail. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 626
+    },
+    {
+      "id": "camp-st-johns-loop-south",
+      "name": "St Johns Loop South",
+      "lat": 29.54396,
+      "lng": -81.72932,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a fee of $13. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Users can use pavilion and facilities at the North St Johns loop, users have to cross Buckmans lock, parking also available there.",
+      "mile": 626
+    },
+    {
+      "id": "camp-shangri-la-campground",
+      "name": "Shangri-La Campground",
+      "lat": 29.03847,
+      "lng": -82.24047,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.9 miles from the trail. The Forest Service lists 24 sites. The Forest Service lists a fee of $18. The Forest Service lists a picnic table, and a bench. The Forest Service notes: Shower, restroom, and picnic tables available.",
+      "mile": 630
+    },
+    {
+      "id": "camp-rodman-campground",
+      "name": "Rodman Campground",
+      "lat": 29.52102,
+      "lng": -81.79534,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur. The Forest Service lists 26 sites. The Forest Service lists a fee of $12. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Drinking water, restroom facilities parking available.",
+      "mile": 631
+    },
+    {
+      "id": "camp-spring-park-campsite",
+      "name": "Spring Park Campsite",
+      "lat": 29.04439,
+      "lng": -82.2752,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Spring dry.",
+      "mile": 634
+    },
+    {
+      "id": "camp-oak-hammock-campsite",
+      "name": "Oak Hammock campsite",
+      "lat": 29.67287,
+      "lng": -81.75723,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail.",
+      "mile": 643
+    },
+    {
+      "id": "camp-etoniah-creek-camp",
+      "name": "Etoniah Creek Camp",
+      "lat": 29.73371,
+      "lng": -81.82787,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail, about 0.8 miles from the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 657
+    },
+    {
+      "id": "camp-iron-bridge-shelter",
+      "name": "Iron Bridge Shelter",
+      "lat": 29.7621,
+      "lng": -81.82742,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on a spur. The Forest Service lists 20 sites. The Forest Service notes: Screened cabin with sleeping loft built in Spring 2003 by Halifax-St Johns Chapter and AHS.",
+      "mile": 660
+    },
+    {
+      "id": "camp-primitive-camp-area",
+      "name": "Primitive Camp Area",
+      "lat": 29.82937,
+      "lng": -81.94134,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.2 miles from the trail. The Forest Service lists 8 sites. The Forest Service lists a fee of $5. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: 2 camp areas with 4 tent sites each, picnic pavilion, garbage bin. $4 per person per night; campsite 0.2 miles from the Trail.",
+      "mile": 680
+    },
+    {
+      "id": "camp-mike-roess-gold-head-branch-campground",
+      "name": "Mike Roess Gold Head Branch Campground",
+      "lat": 29.83084,
+      "lng": -81.95004,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail, about 0.4 miles from the trail. The Forest Service lists 26 sites. The Forest Service lists a fee of $20. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Three facilities, Sandhill, Turkey Oak and Lakeview, each site has picnic table, firering, grill and potable water.",
+      "mile": 682
+    },
+    {
+      "id": "camp-cow-creek-camp",
+      "name": "Cow Creek Camp",
+      "lat": 29.83121,
+      "lng": -82.06678,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring.",
+      "mile": 723
+    },
+    {
+      "id": "camp-olustee-creek-campsite",
+      "name": "Olustee Creek Campsite",
+      "lat": 30.14381,
+      "lng": -82.45839,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a fire ring.",
+      "mile": 785
+    },
+    {
+      "id": "camp-olustee-camp",
+      "name": "Olustee Camp",
+      "lat": 30.2124,
+      "lng": -82.39044,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 20 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 793
+    },
+    {
+      "id": "camp-cobb-hunt-camp",
+      "name": "Cobb Hunt Camp",
+      "lat": 30.24667,
+      "lng": -82.41046,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 50 sites.",
+      "mile": 796
+    },
+    {
+      "id": "camp-ocean-pond-rec-area",
+      "name": "Ocean Pond Rec Area",
+      "lat": 30.23931,
+      "lng": -82.43531,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.6 miles from the trail. The Forest Service lists 65 sites. The Forest Service lists a fee of $8. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: 18 sites electricity & water ($18), 27 sites water ($12), 20 sites primitive ($6); 0.5 miles off the Trail. Restroom/shower facilities.",
+      "mile": 799
+    },
+    {
+      "id": "camp-osceola-shelter",
+      "name": "Osceola Shelter",
+      "lat": 30.27592,
+      "lng": -82.4757,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on a spur.",
+      "mile": 806
+    },
+    {
+      "id": "camp-west-tower-spur",
+      "name": "West Tower spur",
+      "lat": 30.32131,
+      "lng": -82.55604,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 10 sites. The Forest Service lists a picnic table. The Forest Service notes: Public water supply at West Tower. Campsite is just off main trail on blue blaze. Campsite 0.3 miles off the Trail.",
+      "mile": 819
+    },
+    {
+      "id": "camp-west-tower-hunt-camp",
+      "name": "West Tower Hunt Camp",
+      "lat": 30.32279,
+      "lng": -82.55858,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a picnic table. The Forest Service notes: Tent camping, toilets, drinking water, parking available.",
+      "mile": 819
+    },
+    {
+      "id": "camp-nice-camping-area-in-oaks",
+      "name": "Nice camping area in oaks",
+      "lat": 30.34322,
+      "lng": -82.58884,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 10 sites. The Forest Service notes: Nice camping area in oaks just east of FR 237.",
+      "mile": 824
+    },
+    {
+      "id": "camp-stephen-foster-folk-culture-center-state-park",
+      "name": "Stephen Foster Folk Culture Center State Park",
+      "lat": 30.33168,
+      "lng": -82.76306,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 39 sites. The Forest Service lists a fee of $20. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 849
+    },
+    {
+      "id": "camp-cable-crossing",
+      "name": "Cable Crossing",
+      "lat": 30.32614,
+      "lng": -82.77201,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Reservations required.",
+      "mile": 850
+    },
+    {
+      "id": "camp-suwannee-river-campsite-at-swift-creek",
+      "name": "Suwannee River Campsite at Swift Creek",
+      "lat": 30.34492,
+      "lng": -82.80668,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Large flat area in oak hammock at end of closed road.",
+      "mile": 855
+    },
+    {
+      "id": "camp-jerry-branch",
+      "name": "Jerry Branch",
+      "lat": 30.34348,
+      "lng": -82.84186,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring.",
+      "mile": 860
+    },
+    {
+      "id": "camp-disappearing-creek",
+      "name": "Disappearing creek",
+      "lat": 30.37014,
+      "lng": -82.88776,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring.",
+      "mile": 868
+    },
+    {
+      "id": "camp-suwannee-river-farms-campsite",
+      "name": "Suwannee River Farms Campsite",
+      "lat": 30.38671,
+      "lng": -82.88922,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 8 sites. The Forest Service lists a fire ring. The Forest Service notes: At end of road above Suwannee.",
+      "mile": 868
+    },
+    {
+      "id": "camp-holton-creek-river-camp",
+      "name": "Holton Creek River Camp",
+      "lat": 30.42972,
+      "lng": -83.03599,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, and a bench. The Forest Service notes: No fire ring, but grill available. Showers and restoom facilities available.",
+      "mile": 890
+    },
+    {
+      "id": "camp-suwannee-river-banks-campsite-at-holton-creek",
+      "name": "Suwannee River Banks Campsite at Holton Creek",
+      "lat": 30.42831,
+      "lng": -83.0516,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 4 sites. The Forest Service notes: To south of trail at point in Suwannee River.",
+      "mile": 893
+    },
+    {
+      "id": "camp-holton-creek-campsite",
+      "name": "Holton Creek Campsite",
+      "lat": 30.43674,
+      "lng": -83.05555,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 12 sites. The Forest Service notes: Near B1 sign on Rd 8. Vehicle accessible with permit.",
+      "mile": 893
+    },
+    {
+      "id": "camp-small-campsite-on-suwannee-river",
+      "name": "Small campsite on Suwannee River",
+      "lat": 30.42292,
+      "lng": -83.13356,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 3 sites. The Forest Service notes: Small campsite on bank of Suwannee River.",
+      "mile": 904
+    },
+    {
+      "id": "camp-campsite-in-celaring-where-road-meets-suwannee-river",
+      "name": "Campsite in celaring where road meets Suwannee River",
+      "lat": 30.42291,
+      "lng": -83.14264,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 5 sites. The Forest Service notes: Campsite in clearing where jeep road joins river.",
+      "mile": 906
+    },
+    {
+      "id": "camp-old-suwannee-campsite",
+      "name": "Old Suwannee Campsite",
+      "lat": 30.38624,
+      "lng": -83.17076,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Water from Withlacoochee River where it joins the Suwannee River.",
+      "mile": 909
+    },
+    {
+      "id": "camp-pipeline-crossing",
+      "name": "Pipeline Crossing",
+      "lat": 30.39243,
+      "lng": -83.16829,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 909
+    },
+    {
+      "id": "camp-coopers-bluff-campsite",
+      "name": "Coopers Bluff Campsite",
+      "lat": 30.38472,
+      "lng": -83.17847,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 50 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Nearby road access. Covered pavilion.",
+      "mile": 910
+    },
+    {
+      "id": "camp-withlacoochee-camp",
+      "name": "Withlacoochee Camp",
+      "lat": 30.39783,
+      "lng": -83.17499,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 910
+    },
+    {
+      "id": "camp-black-tract-campsite",
+      "name": "Black Tract Campsite",
+      "lat": 30.34586,
+      "lng": -83.21328,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 30 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 914
+    },
+    {
+      "id": "camp-mill-creek-north-campsite",
+      "name": "Mill Creek North Campsite",
+      "lat": 30.30274,
+      "lng": -83.22493,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 915
+    },
+    {
+      "id": "camp-deerwood-inn-madison-campground",
+      "name": "Deerwood Inn & Madison Campground",
+      "lat": 30.39227,
+      "lng": -83.35556,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists a fee of $30. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Camping $30 and Inn rooms $63+.",
+      "mile": 936
+    },
+    {
+      "id": "camp-yogi-bear-s-jellystone-park",
+      "name": "Yogi Bear's Jellystone Park",
+      "lat": 30.39641,
+      "lng": -83.36816,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 16 sites. The Forest Service lists a fee of $45. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: 16 Primitive sites, and several others with electricity and water.",
+      "mile": 938
+    },
+    {
+      "id": "camp-upper-aucilla-camp",
+      "name": "Upper Aucilla Camp",
+      "lat": 30.26045,
+      "lng": -83.89189,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail.",
+      "mile": 1011
+    },
+    {
+      "id": "camp-south-aucilla-river-camp",
+      "name": "South Aucilla River Camp",
+      "lat": 30.20873,
+      "lng": -83.92308,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1015
+    },
+    {
+      "id": "camp-aucilla-river-camp",
+      "name": "Aucilla River Camp",
+      "lat": 30.19114,
+      "lng": -83.94349,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail.",
+      "mile": 1017
+    },
+    {
+      "id": "camp-pinhook-campsite",
+      "name": "Pinhook Campsite",
+      "lat": 30.12792,
+      "lng": -84.02135,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur. The Forest Service lists 10 sites. The Forest Service lists a bench.",
+      "mile": 1027
+    },
+    {
+      "id": "camp-ring-levee-campsite",
+      "name": "Ring Levee Campsite",
+      "lat": 30.10506,
+      "lng": -84.10942,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fee of $1.",
+      "mile": 1040
+    },
+    {
+      "id": "camp-port-leon-campsite",
+      "name": "Port Leon Campsite",
+      "lat": 30.13229,
+      "lng": -84.19224,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a bench.",
+      "mile": 1052
+    },
+    {
+      "id": "camp-wakulla-river-campsite",
+      "name": "Wakulla River Campsite",
+      "lat": 30.15452,
+      "lng": -84.23071,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fee of $1. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1058
+    },
+    {
+      "id": "camp-wakulla-field",
+      "name": "Wakulla Field",
+      "lat": 30.12943,
+      "lng": -84.29342,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 8 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1067
+    },
+    {
+      "id": "camp-porter-tract-campsite",
+      "name": "Porter Tract Campsite",
+      "lat": 30.09998,
+      "lng": -84.31436,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail.",
+      "mile": 1069
+    },
+    {
+      "id": "camp-marsh-point",
+      "name": "Marsh Point",
+      "lat": 30.07859,
+      "lng": -84.3502,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a fire ring, and a bench. The Forest Service notes: Pick up water at spring creek to the east. Campsite open only to through hikers by permit.",
+      "mile": 1075
+    },
+    {
+      "id": "camp-porter-lake-campground",
+      "name": "Porter Lake Campground",
+      "lat": 30.17685,
+      "lng": -84.67735,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 7 sites. The Forest Service lists a fire ring. The Forest Service notes: Fire pits, pit latrines.",
+      "mile": 1124
+    },
+    {
+      "id": "camp-indian-creek-camp",
+      "name": "Indian Creek Camp",
+      "lat": 30.19778,
+      "lng": -84.72723,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1132
+    },
+    {
+      "id": "camp-sapling-head-campsite",
+      "name": "Sapling Head Campsite",
+      "lat": 30.2142,
+      "lng": -84.80248,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 10 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1143
+    },
+    {
+      "id": "camp-vilas-campsite",
+      "name": "Vilas Campsite",
+      "lat": 30.21869,
+      "lng": -84.88341,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring, and a bench. The Forest Service notes: Clearing around sign. No water. No other facilities.",
+      "mile": 1155
+    },
+    {
+      "id": "camp-bonnet-pond",
+      "name": "Bonnet Pond",
+      "lat": 30.25711,
+      "lng": -84.95435,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring. The Forest Service notes: water source is Bonnet Pond to the North.",
+      "mile": 1166
+    },
+    {
+      "id": "camp-camel-lake-campground",
+      "name": "Camel Lake Campground",
+      "lat": 30.27676,
+      "lng": -84.98656,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.1 miles from the trail. The Forest Service lists 11 sites. The Forest Service lists a fee of $10. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area. The Forest Service notes: Water spigots in campsites, restrooms with flush toilets and cold showers. Reservation required.",
+      "mile": 1171
+    },
+    {
+      "id": "camp-pioneer-settlement-campsites",
+      "name": "Pioneer Settlement Campsites",
+      "lat": 30.45625,
+      "lng": -85.07043,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.6 miles from the trail. The Forest Service lists a fee of $5. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Tent camping $5 per night; restroom and showers available.",
+      "mile": 1186
+    },
+    {
+      "id": "camp-chipola-campsite",
+      "name": "Chipola Campsite",
+      "lat": 30.52094,
+      "lng": -85.15781,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur. The Forest Service lists 10 sites. The Forest Service notes: Great site for larger groups.",
+      "mile": 1200
+    },
+    {
+      "id": "camp-two-penny-bridge-campsite",
+      "name": "Two Penny Bridge Campsite",
+      "lat": 30.5397,
+      "lng": -85.45501,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1243
+    },
+    {
+      "id": "camp-trap-pond-camp",
+      "name": "Trap Pond Camp",
+      "lat": 30.5307,
+      "lng": -85.48319,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 5 sites.",
+      "mile": 1247
+    },
+    {
+      "id": "camp-longleaf",
+      "name": "Longleaf",
+      "lat": 30.48749,
+      "lng": -85.52205,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Reservation Required.",
+      "mile": 1252
+    },
+    {
+      "id": "camp-seashell",
+      "name": "Seashell",
+      "lat": 30.49,
+      "lng": -85.52195,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Reservation required.",
+      "mile": 1252
+    },
+    {
+      "id": "camp-devils-hole-campsite",
+      "name": "Devils Hole Campsite",
+      "lat": 30.49299,
+      "lng": -85.51969,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Reservation Required.",
+      "mile": 1252
+    },
+    {
+      "id": "camp-walsingham-park",
+      "name": "Walsingham Park",
+      "lat": 30.48291,
+      "lng": -85.52606,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 1 site. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Reservation Required. Portable restrooms, small boat launch, grill available for public use.",
+      "mile": 1253
+    },
+    {
+      "id": "camp-rattlesnake-lake",
+      "name": "Rattlesnake Lake",
+      "lat": 30.45473,
+      "lng": -85.56464,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail, about 0.4 miles from the trail. The Forest Service lists 13 sites. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Picnic pavilion and portable toilets available at this site.",
+      "mile": 1258
+    },
+    {
+      "id": "camp-rattlesnake-north-camp",
+      "name": "Rattlesnake North Camp",
+      "lat": 30.45603,
+      "lng": -85.57064,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on a spur, about 0.2 miles from the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Reservation required.",
+      "mile": 1259
+    },
+    {
+      "id": "camp-little-porter-pond-primitive-campsite",
+      "name": "Little Porter Pond Primitive Campsite",
+      "lat": 30.44212,
+      "lng": -85.58734,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail.",
+      "mile": 1261
+    },
+    {
+      "id": "camp-sand-pond-campground",
+      "name": "Sand Pond Campground",
+      "lat": 30.42951,
+      "lng": -85.88143,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail, about 0.1 miles from the trail. The Forest Service lists 20 sites. The Forest Service lists a fee of $14. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Shower and restroom facilities available.",
+      "mile": 1303
+    },
+    {
+      "id": "camp-leaning-pine-campsite",
+      "name": "Leaning Pine Campsite",
+      "lat": 30.48988,
+      "lng": -85.89079,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1306
+    },
+    {
+      "id": "camp-seven-runs-camp",
+      "name": "Seven Runs Camp",
+      "lat": 30.53609,
+      "lng": -85.91686,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail, about 0.1 miles from the trail. The Forest Service lists a fire ring. The Forest Service notes: Need to verify.",
+      "mile": 1310
+    },
+    {
+      "id": "camp-forgotten-creek-camp",
+      "name": "Forgotten Creek Camp",
+      "lat": 30.51951,
+      "lng": -86.01835,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1325
+    },
+    {
+      "id": "camp-steephead-camp",
+      "name": "Steephead Camp",
+      "lat": 30.54319,
+      "lng": -86.07809,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1334
+    },
+    {
+      "id": "camp-eglin-portal-campsite",
+      "name": "Eglin Portal Campsite",
+      "lat": 30.62993,
+      "lng": -86.14814,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 4 sites. The Forest Service lists a fire ring, and a bench. The Forest Service notes: Ground fire ring and benches.",
+      "mile": 1345
+    },
+    {
+      "id": "camp-alaqua-campsite",
+      "name": "Alaqua Campsite",
+      "lat": 30.67651,
+      "lng": -86.21185,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Grill, benches. Kiosk at this location.",
+      "mile": 1356
+    },
+    {
+      "id": "camp-bull-campsite",
+      "name": "Bull Campsite",
+      "lat": 30.73896,
+      "lng": -86.24495,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, a fire ring, and a bench. The Forest Service notes: Benches.",
+      "mile": 1361
+    },
+    {
+      "id": "camp-red-deer-campsite",
+      "name": "Red Deer Campsite",
+      "lat": 30.7255,
+      "lng": -86.34746,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 1376
+    },
+    {
+      "id": "camp-speck-pond",
+      "name": "Speck Pond",
+      "lat": 30.69785,
+      "lng": -86.38914,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on a spur, about 0.7 miles from the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Campsite shows signs of heavy use, mostly on weekends. Nicest and quietest tent site is to north of entrance road by creek outflow.",
+      "mile": 1382
+    },
+    {
+      "id": "camp-jr-walton-pond",
+      "name": "Jr. Walton Pond",
+      "lat": 30.6953,
+      "lng": -86.46929,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists 5 sites. The Forest Service lists a fee of $5. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1393
+    },
+    {
+      "id": "camp-pearl-campsite",
+      "name": "Pearl Campsite",
+      "lat": 30.6885,
+      "lng": -86.55958,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1397
+    },
+    {
+      "id": "camp-hurricane-lake-north-campground",
+      "name": "Hurricane Lake North Campground",
+      "lat": 30.94417,
+      "lng": -86.7543,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on the trail. The Forest Service lists 18 sites. The Forest Service lists a fee of $15. The Forest Service lists a picnic table, a fire ring, and a bench.",
+      "mile": 1404
+    },
+    {
+      "id": "camp-blackwater-shelter",
+      "name": "Blackwater Shelter",
+      "lat": 30.87577,
+      "lng": -86.74188,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on the trail. The Forest Service lists 12 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 1407
+    },
+    {
+      "id": "camp-blackwater-shelter-2",
+      "name": "Blackwater Shelter 2",
+      "lat": 30.84207,
+      "lng": -86.81105,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on the trail. The Forest Service lists 20 sites. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: Wooden shelter with lots of room for tenting. No water.",
+      "mile": 1419
+    },
+    {
+      "id": "camp-bear-lake-campground",
+      "name": "Bear Lake Campground",
+      "lat": 30.8614,
+      "lng": -86.83362,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 2.5 miles from the trail. The Forest Service lists 40 sites. The Forest Service lists a fee of $14. The Forest Service lists a picnic table, a fire ring, and a swim area. The Forest Service notes: Reservation required.",
+      "mile": 1420
+    },
+    {
+      "id": "camp-guest-lake",
+      "name": "Guest Lake",
+      "lat": 30.65811,
+      "lng": -86.76421,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite off the trail. The Forest Service lists a picnic table, and a fire ring. The Forest Service notes: has water.",
+      "mile": 1426
+    },
+    {
+      "id": "camp-juniper-creek-shelter",
+      "name": "Juniper Creek Shelter",
+      "lat": 30.77341,
+      "lng": -86.89493,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a shelter on the trail. The Forest Service lists 10 sites. The Forest Service lists a fire ring, and a swim area.",
+      "mile": 1435
+    },
+    {
+      "id": "camp-blackwater-river-state-park-campground",
+      "name": "Blackwater River State Park Campground",
+      "lat": 30.71175,
+      "lng": -86.87839,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campground on a spur, about 0.2 miles from the trail. The Forest Service lists 26 sites. The Forest Service lists a fee of $20. The Forest Service lists a picnic table, a fire ring, a bench, and a swim area.",
+      "mile": 1437
+    },
+    {
+      "id": "camp-burnt-grocery-campsite",
+      "name": "Burnt Grocery Campsite",
+      "lat": 30.64957,
+      "lng": -86.86389,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite off the trail, about 0.2 miles from the trail. The Forest Service lists 5 sites. The Forest Service lists a picnic table, and a fire ring.",
+      "mile": 1440
+    },
+    {
+      "id": "camp-wild-azalea-campsite",
+      "name": "Wild Azalea Campsite",
+      "lat": 30.61469,
+      "lng": -86.88263,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1445
+    },
+    {
+      "id": "camp-buck-pond-rec-area",
+      "name": "Buck Pond Rec Area",
+      "lat": 30.55316,
+      "lng": -86.90742,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a campsite on the trail. The Forest Service lists a fee of $5. The Forest Service lists a fire ring.",
+      "mile": 1453
+    },
+    {
+      "id": "camp-dean-campsite",
+      "name": "Dean Campsite",
+      "lat": 30.46117,
+      "lng": -86.88459,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 6 sites. The Forest Service lists a fire ring, and a bench.",
+      "mile": 1457
+    },
+    {
+      "id": "camp-fort-pickens-campground",
+      "name": "Fort Pickens Campground",
+      "lat": 30.32337,
+      "lng": -87.27621,
+      "kind": "camping",
+      "note": "The Forest Service maps this as a designated campsite on the trail. The Forest Service lists 171 sites. The Forest Service lists a fee of $26. The Forest Service lists a picnic table, and a swim area. The Forest Service notes: Restroom and shower facilities available.",
+      "mile": 1500
+    }
+  ],
+  "water": []
+}
