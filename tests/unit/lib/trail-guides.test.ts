@@ -271,9 +271,12 @@ describe('trail guides', () => {
     expect(pnt!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|cache:/i);
     const lists = guideListStops(pnt!.stops);
     expect(lists.resupply.length).toBe(33);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(5);
     expect(lists.camping.length).toBe(60);
-    for (const list of [lists.resupply, lists.camping]) {
+    for (const stop of pnt!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL|cache:/i);
+    }
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
       const ids = list.map((stop) => stop.id);
       expect(new Set(ids).size).toBe(ids.length);
       expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
@@ -301,6 +304,26 @@ describe('trail guides', () => {
     const goat = lists.camping.find((s) => s.name === 'Goat Haunt Shelters');
     const kootenai = lists.camping.find((s) => s.name === 'Kootenai Lake Camp');
     expect(goat?.mile).toBeLessThan(kootenai?.mile ?? 0);
+    expect(lists.water.map((s) => [s.name, s.mile])).toEqual([
+      ['West Sullivan Campground', 378],
+      ['Sullivan Creek', 385],
+      ['Swan Lake Campground', 546],
+      ['Bonaparte Lake Campground', 562],
+      ['Swift Creek', 841],
+    ]);
+    expect(lists.water.find((s) => s.name === 'Swan Lake Campground')?.note).toMatch(
+      /potable water is available/,
+    );
+    expect(lists.water.find((s) => s.name === 'Bonaparte Lake Campground')?.note).toMatch(
+      /May through October/,
+    );
+    expect(lists.water.find((s) => s.name === 'Swift Creek')?.note).toMatch(
+      /Geographic Names Information System mouth/,
+    );
+    expect(lists.water.some((s) => s.name === 'Bonaparte Creek' || s.name === 'Scatter Creek')).toBe(false);
+    expect(pnt!.synopsis).toMatch(/no water report/);
+    expect(pnt!.synopsis).toMatch(/Bonaparte Creek is named/);
+    expect(pnt!.synopsis).toMatch(/Squires Lake/);
   });
 
   it('keeps Potomac Heritage resupply, water, and camping as separate lists from Park Service sources', () => {

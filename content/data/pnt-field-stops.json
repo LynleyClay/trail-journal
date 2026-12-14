@@ -1,5 +1,5 @@
 {
-  "source": "Pacific Northwest Trail Association resupply chart V5.0, still published on the trail towns page, and the association Glacier, North Cascades, and Olympic permit planners. Camp pins are National Park Service wilderness campground waypoints, Recreation.gov facility points, one Forest Service trailhead, and one Census address geocode. Town pins are USGS GNIS populated places. Not FarOut, and not the PNT Digest.",
+  "source": "Pacific Northwest Trail Association resupply chart V5.0, still published on the trail towns page, the association Glacier, North Cascades, and Olympic permit planners, and the association location pages and FAQ for water. Camp pins are National Park Service wilderness campground waypoints, Recreation.gov facility points, one Forest Service trailhead, and one Census address geocode. Town pins are USGS GNIS populated places. Tap pins are Forest Service campground coordinates. Stream pins are USGS mouths. The paid mapset and the digest are not copied.",
   "resupply": [
     {
       "id": "east-glacier",
@@ -841,5 +841,51 @@
       "mile": 1200
     }
   ],
-  "water": []
+  "water": [
+    {
+      "id": "west-sullivan-campground",
+      "name": "West Sullivan Campground",
+      "lat": 48.83922035,
+      "lng": -117.2866735,
+      "note": "The association Sullivan Lake Ranger Station page says West Sullivan Campground has a day use area with water. The Forest Service campground page says potable water is available and publishes 48.83922035, -117.2866735. The association page does not call that water potable. The Forest Service page does. On this corridor the pin is about 2.9 miles off the line.",
+      "kind": "water",
+      "mile": 378
+    },
+    {
+      "id": "sullivan-creek",
+      "name": "Sullivan Creek",
+      "lat": 48.86465,
+      "lng": -117.36776,
+      "note": "The association Gypsy Meadows page says there is no plumbed water, and that you can draw and filter water from Sullivan Creek. This pin is the USGS Geographic Names Information System mouth in Pend Oreille County, Washington, 48.86465, -117.36776. Sullivan Creeks in Grays Harbor and Okanogan counties are not this pin. The mouth is not the draw at the campground. Treat it. Flow is not checked. On this corridor the pin is about 5.1 miles off the line.",
+      "kind": "water",
+      "mile": 385
+    },
+    {
+      "id": "swan-lake-campground",
+      "name": "Swan Lake Campground",
+      "lat": 48.51722,
+      "lng": -118.83694,
+      "note": "The association Swan Lake page lists potable water. The Forest Service campground page publishes 48.51722, -118.83694 and says potable water is available. The same page, updated September 28, 2026, says the water is shut off for the season because of freezing. The campground stays open after that shutoff. On this corridor the pin is about 10.2 miles off the line.",
+      "kind": "water",
+      "mile": 546
+    },
+    {
+      "id": "bonaparte-lake-campground",
+      "name": "Bonaparte Lake Campground",
+      "lat": 48.79246,
+      "lng": -119.05742,
+      "note": "The association Pipsissewa page says potable water is available from May through October at Bonaparte Lake Campground. The Forest Service campground page publishes 48.79246, -119.05742 and says potable water is available at this site. The association map pin is farther west, past Bonaparte Creek, and is not this pin. On this corridor the pin is about 10.1 miles off the line.",
+      "kind": "water",
+      "mile": 562
+    },
+    {
+      "id": "swift-creek",
+      "name": "Swift Creek",
+      "lat": 48.72124,
+      "lng": -121.65016,
+      "note": "The association FAQ names the ford at Swift Creek, south of Mount Baker. This pin is the USGS Geographic Names Information System mouth in Whatcom County, Washington, 48.72124, -121.65016. Another Whatcom County Swift Creek, and streams of that name in other counties, are not this pin. The mouth is not the ford. Treat it. Flow is not checked. On this corridor the pin is about 4.5 miles off the line.",
+      "kind": "water",
+      "mile": 841
+    }
+  ]
 }
