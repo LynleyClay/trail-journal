@@ -463,15 +463,18 @@ describe('trail guides', () => {
     expect(silverton?.mile).toBeLessThan(lists.resupply.find((s) => s.name === 'Durango')?.mile ?? 0);
   });
 
-  it('keeps John Muir Trail resupply and camping separate and leaves water empty', () => {
+  it('keeps John Muir Trail resupply, water, and camping as separate lists', () => {
     const jmt = getTrailGuide('jmt');
     expect(jmt).toBeTruthy();
     expect(jmt!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    for (const stop of jmt!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    }
     const lists = guideListStops(jmt!.stops);
     expect(lists.resupply.length).toBe(8);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(51);
     expect(lists.camping.length).toBe(52);
-    const ids = [...lists.resupply, ...lists.camping].map((stop) => stop.id);
+    const ids = [...lists.resupply, ...lists.camping, ...lists.water].map((stop) => stop.id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
     expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
@@ -518,8 +521,87 @@ describe('trail guides', () => {
     expect(purple?.mile).toBeLessThan(quail?.mile ?? 0);
     expect(quail?.mile).toBeLessThan(evolution?.mile ?? 0);
     expect(evolution?.mile).toBeLessThan(crabtree?.mile ?? 0);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'Merced River',
+      'Sunrise Creek',
+      'Cathedral Lakes',
+      'Rush Creek',
+      'Marie Lakes',
+      'Thousand Island Lake',
+      'Ruby Lake',
+      'Emerald Lake',
+      'Garnet Lake',
+      'Shadow Lake',
+      'Rosalie Lake',
+      'Shadow Creek',
+      'Gladys Lake',
+      'Trinity Lakes',
+      'Johnston Meadow',
+      'Duck Lake',
+      'Purple Lake',
+      'Lake Virginia',
+      'Lake of the Lone Indian',
+      'Chief Lake',
+      'Papoose Lake',
+      'Warrior Lake',
+      'Silver Pass Lake',
+      'Silver Pass Creek',
+      'Rosemarie Meadow',
+      'Marie Lake',
+      'Marshall Lake',
+      'Sallie Keyes Creek',
+      'Senger Creek',
+      'Evolution Lake',
+      'South Fork Kings River',
+      'Goddard Creek',
+      'Palisade Lakes',
+      'Lake Marjorie',
+      'Woods Creek',
+      'Twin Lakes',
+      'Dollar Lake',
+      'Rae Lakes',
+      'Charlotte Lake',
+      'Bullfrog Lake',
+      'Kearsarge Lakes',
+      'Tyndall Creek',
+      'Wallace Creek',
+      'Whitney Creek',
+      'Timberline Lake',
+      'Consultation Lake',
+      'Guitar Lake',
+      'Mirror Lake',
+      'Lone Pine Lake',
+      'Whitney Portal',
+      'Lone Pine Creek',
+    ]);
+    expect(lists.water.map((s) => s.mile)).toEqual([
+      0, 4, 18, 28, 35, 41, 42, 42, 43, 47, 48, 48, 49, 51, 53, 72, 74, 75, 79, 80, 80, 80, 81, 85, 100,
+      102, 102, 108, 108, 127, 148, 150, 152, 166, 168, 171, 178, 180, 183, 184, 186, 202, 205, 208, 210,
+      211, 211, 211, 211, 211, 211,
+    ]);
+    expect(lists.water.every((s) => s.kind === 'water' && s.mile != null)).toBe(true);
+    expect(lists.water.filter((s) => s.name !== 'Whitney Portal').every((s) => /Treat it/.test(s.note))).toBe(true);
+    expect(lists.water.find((s) => s.name === 'Whitney Portal')?.note).toMatch(/potable water is available/);
+    expect(lists.water.find((s) => s.name === 'Merced River')?.note).toMatch(
+      /Geographic Names Information System mouth/,
+    );
+    expect(lists.water.find((s) => s.name === 'Woods Creek')?.note).toMatch(
+      /Geographic Names Information System mouth/,
+    );
+    expect(lists.water.some((s) => s.name === 'Timberline Lake')).toBe(true);
+    expect(
+      lists.water.some((s) =>
+        ['Heart Lake', 'Wanda Lake', 'Deer Creek', 'Duck Creek', 'Bear Creek'].includes(s.name),
+      ),
+    ).toBe(false);
     expect(jmt!.synopsis).toMatch(/45 people a day/);
     expect(jmt!.synopsis).toMatch(/Whitney Portal/);
+    expect(jmt!.synopsis).toMatch(/81\.8 miles/);
+    expect(jmt!.synopsis).toMatch(/Heart Lake is named/);
+    expect(jmt!.synopsis).toMatch(/Wanda Lake is named/);
+    expect(jmt!.synopsis).toMatch(/Deer Creek is named/);
+    expect(jmt!.synopsis).toMatch(/Duck Creek is named/);
+    expect(jmt!.synopsis).toMatch(/Bear Creek is named/);
   });
 
   it('keeps Superior Hiking Trail resupply separate and leaves water and camping empty', () => {

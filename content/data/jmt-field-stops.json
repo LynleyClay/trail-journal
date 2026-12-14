@@ -1,5 +1,5 @@
 {
-  "source": "Pacific Crest Trail Association John Muir Trail resupply, regulations, and maps pages; Yosemite National Park John Muir Trail and Little Yosemite Valley pages; Inyo National Forest John Muir Trail Itinerary locations sheet and Mount Whitney page; Sierra National Forest Vermillion Campground page for the resort pin. Place pins are USGS National Map GNIS except that resort pin. Water sources drawn on paid map sets are not copied. Not a paid phone app.",
+  "source": "Pacific Crest Trail Association John Muir Trail resupply, regulations, and maps pages; Yosemite National Park John Muir Trail and Little Yosemite Valley pages; Inyo National Forest John Muir Trail Itinerary locations sheet, Whitney Portal area page, and Whitney Trail brochure; Sierra National Forest Vermillion Campground page for the resort pin. Lake pins are USGS National Map GNIS. Stream pins are USGS mouths. Whitney Portal is the Forest Service coordinate. Heart Lake, Wanda Lake, Deer Creek, Duck Creek, and Bear Creek are named and are not pinned. Water sources drawn on paid map sets are not copied. Not a paid phone app.",
   "resupply": [
     {
       "id": "yosemite-valley",
@@ -544,5 +544,465 @@
       "mile": 211
     }
   ],
-  "water": []
+  "water": [
+    {
+      "id": "merced-river",
+      "name": "Merced River",
+      "lat": 37.34911,
+      "lng": -120.9755,
+      "kind": "water",
+      "note": "The Yosemite Little Yosemite Valley page says potable water is not available there, and that the Merced River is the water for that area. Treat it. This pin is the USGS Geographic Names Information System mouth. The same point is filed in Mariposa, Madera, Merced, and Stanislaus counties, 37.34911, -120.9755. The mouth is not the river beside Little Yosemite Valley. Flow is not checked. On this corridor the pin is about 81.8 miles off the line.",
+      "mile": 0
+    },
+    {
+      "id": "sunrise-creek",
+      "name": "Sunrise Creek",
+      "lat": 37.73215,
+      "lng": -119.51351,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Sunrise Creek as the far end of the Little Yosemite stretch. This pin is the USGS Geographic Names Information System mouth in Mariposa County, California, 37.73215, -119.51351. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.0 miles off the line.",
+      "mile": 4
+    },
+    {
+      "id": "cathedral-lakes-water",
+      "name": "Cathedral Lakes",
+      "lat": 37.84507,
+      "lng": -119.42436,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Cathedral Lakes. This pin is the USGS lake Cathedral Lakes in Mariposa County, California. Treat it. Flow is not checked. On this corridor the pin is about 4.4 miles off the line.",
+      "mile": 18
+    },
+    {
+      "id": "rush-creek",
+      "name": "Rush Creek",
+      "lat": 37.95465,
+      "lng": -119.05238,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet lists Marie Meadows on Rush Creek. This pin is the USGS Geographic Names Information System mouth in Mono County, California, 37.95465, -119.05238. The mouth is not the meadow. Other California streams named Rush Creek are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 19.2 miles off the line.",
+      "mile": 28
+    },
+    {
+      "id": "marie-lakes",
+      "name": "Marie Lakes",
+      "lat": 37.73855,
+      "lng": -119.24097,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet lists Marie Meadows on Rush Creek. This pin is the USGS lake Marie Lakes in Mono County, California, 37.73855, -119.24097. Marie Lake near Seldon Pass is a different lake. Treat it. Flow is not checked. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 35
+    },
+    {
+      "id": "thousand-island-lake-water",
+      "name": "Thousand Island Lake",
+      "lat": 37.72088,
+      "lng": -119.18334,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Thousand Island Lake. This pin is the USGS lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.0 miles off the line.",
+      "mile": 41
+    },
+    {
+      "id": "ruby-lake-water",
+      "name": "Ruby Lake",
+      "lat": 37.72118,
+      "lng": -119.16103,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Ruby Lake. This pin is the USGS lake in Madera County, California. The Inyo County Ruby Lake is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.9 miles off the line.",
+      "mile": 42
+    },
+    {
+      "id": "emerald-lake-water",
+      "name": "Emerald Lake",
+      "lat": 37.72554,
+      "lng": -119.16509,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Emerald Lake. This pin is the USGS lake in Madera County, California. Emerald Lakes in Mono County and Tulare County are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.9 miles off the line.",
+      "mile": 42
+    },
+    {
+      "id": "garnet-lake-water",
+      "name": "Garnet Lake",
+      "lat": 37.70902,
+      "lng": -119.16262,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Garnet Lake. This pin is the USGS lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.3 miles off the line.",
+      "mile": 43
+    },
+    {
+      "id": "shadow-lake",
+      "name": "Shadow Lake",
+      "lat": 37.694,
+      "lng": -119.13214,
+      "kind": "water",
+      "note": "The association regulations page prohibits camping at Shadow Lake, and prohibits fires at Shadow Lake and Shadow Creek. This pin is the USGS lake in Madera County, California, 37.694, -119.13214. Treat it. Flow is not checked. On this corridor the pin is about 3.8 miles off the line.",
+      "mile": 47
+    },
+    {
+      "id": "rosalie-lake-water",
+      "name": "Rosalie Lake",
+      "lat": 37.68687,
+      "lng": -119.12307,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Rosalie Lake. This pin is the USGS lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.8 miles off the line.",
+      "mile": 48
+    },
+    {
+      "id": "shadow-creek-water",
+      "name": "Shadow Creek",
+      "lat": 37.69411,
+      "lng": -119.11654,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Shadow Creek at its mile 48. The association regulations page prohibits fires there. This pin is the USGS Geographic Names Information System mouth in Madera County, California, 37.69411, -119.11654. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 4.4 miles off the line.",
+      "mile": 48
+    },
+    {
+      "id": "gladys-lake-water",
+      "name": "Gladys Lake",
+      "lat": 37.68233,
+      "lng": -119.11842,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Gladys Lake. This pin is the USGS lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.8 miles off the line.",
+      "mile": 49
+    },
+    {
+      "id": "trinity-lakes-water",
+      "name": "Trinity Lakes",
+      "lat": 37.67022,
+      "lng": -119.10793,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Trinity Lakes. This pin is the USGS lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 51
+    },
+    {
+      "id": "johnston-meadow-water",
+      "name": "Johnston Meadow",
+      "lat": 37.6458,
+      "lng": -119.10252,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Johnston Meadow. USGS classes that record as a lake in Madera County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.7 miles off the line.",
+      "mile": 53
+    },
+    {
+      "id": "duck-lake-water",
+      "name": "Duck Lake",
+      "lat": 37.55088,
+      "lng": -118.96144,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Duck Lake. This pin is the USGS lake in Fresno County, California. The other Fresno Duck Lake, farther south, is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.9 miles off the line.",
+      "mile": 72
+    },
+    {
+      "id": "purple-lake-water",
+      "name": "Purple Lake",
+      "lat": 37.53027,
+      "lng": -118.94688,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Purple Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 74
+    },
+    {
+      "id": "lake-virginia-water",
+      "name": "Lake Virginia",
+      "lat": 37.51124,
+      "lng": -118.93498,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Lake Virginia. This pin is the USGS lake in Fresno County, California. Virginia Lake in Tuolumne County is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.6 miles off the line.",
+      "mile": 75
+    },
+    {
+      "id": "lake-of-the-lone-indian-water",
+      "name": "Lake of the Lone Indian",
+      "lat": 37.47545,
+      "lng": -118.93722,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Lake of the Lone Indian. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.6 miles off the line.",
+      "mile": 79
+    },
+    {
+      "id": "chief-lake-water",
+      "name": "Chief Lake",
+      "lat": 37.47004,
+      "lng": -118.92734,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Chief Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.9 miles off the line.",
+      "mile": 80
+    },
+    {
+      "id": "papoose-lake",
+      "name": "Papoose Lake",
+      "lat": 37.47137,
+      "lng": -118.93332,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Papoose Lake in the Chief Lake area on the Silver Divide. This pin is the USGS lake in Fresno County, California, 37.47137, -118.93332. Treat it. Flow is not checked. On this corridor the pin is about 2.7 miles off the line.",
+      "mile": 80
+    },
+    {
+      "id": "warrior-lake-water",
+      "name": "Warrior Lake",
+      "lat": 37.4742,
+      "lng": -118.91822,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Warrior Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 3.5 miles off the line.",
+      "mile": 80
+    },
+    {
+      "id": "silver-pass-lake-water",
+      "name": "Silver Pass Lake",
+      "lat": 37.459,
+      "lng": -118.92306,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Silver Pass Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.9 miles off the line.",
+      "mile": 81
+    },
+    {
+      "id": "silver-pass-creek-water",
+      "name": "Silver Pass Creek",
+      "lat": 37.43661,
+      "lng": -118.90763,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Silver Pass Creek north of Lake Edison. This pin is the USGS Geographic Names Information System mouth in Fresno County, California, 37.43661, -118.90763. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 3.1 miles off the line.",
+      "mile": 85
+    },
+    {
+      "id": "rosemarie-meadow-water",
+      "name": "Rosemarie Meadow",
+      "lat": 37.31868,
+      "lng": -118.87335,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Rosemarie Meadow. USGS classes that record as a lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 1.8 miles off the line.",
+      "mile": 100
+    },
+    {
+      "id": "marie-lake-water",
+      "name": "Marie Lake",
+      "lat": 37.29686,
+      "lng": -118.8683,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Marie Lake. This pin is the USGS lake in Fresno County, California. Marie Lakes on Rush Creek are a different pin. Treat it. Flow is not checked. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 102
+    },
+    {
+      "id": "marshall-lake-water",
+      "name": "Marshall Lake",
+      "lat": 37.30188,
+      "lng": -118.87607,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Marshall Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 1.3 miles off the line.",
+      "mile": 102
+    },
+    {
+      "id": "sallie-keyes-creek",
+      "name": "Sallie Keyes Creek",
+      "lat": 37.24133,
+      "lng": -118.89124,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Sallie Keyes Lakes near Florence Lake. This survey extract has no lake of that name. This pin is the USGS Geographic Names Information System mouth of Sallie Keyes Creek in Fresno County, California, 37.24133, -118.89124. Treat it. Flow is not checked. On this corridor the pin is about 1.0 miles off the line.",
+      "mile": 108
+    },
+    {
+      "id": "senger-creek-water",
+      "name": "Senger Creek",
+      "lat": 37.24161,
+      "lng": -118.88679,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Senger Creek near the Sallie Keyes lakes and Florence Lake. This pin is the USGS Geographic Names Information System mouth in Fresno County, California, 37.24161, -118.88679. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.8 miles off the line.",
+      "mile": 108
+    },
+    {
+      "id": "evolution-lake-water",
+      "name": "Evolution Lake",
+      "lat": 37.16784,
+      "lng": -118.69505,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Evolution Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 5.3 miles off the line.",
+      "mile": 127
+    },
+    {
+      "id": "south-fork-kings-river",
+      "name": "South Fork Kings River",
+      "lat": 36.83828,
+      "lng": -118.87512,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names the South Fork Kings River in the Upper Basin zone, with Lake Marjorie. This pin is the USGS Geographic Names Information System mouth in Fresno County, California, 36.83828, -118.87512. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 16.6 miles off the line.",
+      "mile": 148
+    },
+    {
+      "id": "goddard-creek",
+      "name": "Goddard Creek",
+      "lat": 36.98189,
+      "lng": -118.62484,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names the Goddard Creek junction in the Goddard zone. This pin is the USGS Geographic Names Information System mouth in Fresno County, California, 36.98189, -118.62484. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "mile": 150
+    },
+    {
+      "id": "palisade-lakes-water",
+      "name": "Palisade Lakes",
+      "lat": 37.05262,
+      "lng": -118.47515,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Palisade Lakes. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 9.8 miles off the line.",
+      "mile": 152
+    },
+    {
+      "id": "lake-marjorie-water",
+      "name": "Lake Marjorie",
+      "lat": 36.94443,
+      "lng": -118.4311,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Lake Marjorie. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 7.0 miles off the line.",
+      "mile": 166
+    },
+    {
+      "id": "woods-creek-water",
+      "name": "Woods Creek",
+      "lat": 36.86661,
+      "lng": -118.52039,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names the Woods Creek junction zone. The association regulations page names Woods Creek on the stretch toward Vidette Meadow. This pin is the USGS Geographic Names Information System mouth in Fresno County, California, 36.86661, -118.52039. A Tuolumne County stream of the same name is not this pin. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.2 miles off the line.",
+      "mile": 168
+    },
+    {
+      "id": "twin-lakes-water",
+      "name": "Twin Lakes",
+      "lat": 36.91168,
+      "lng": -118.39171,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Twin Lakes. This pin is the USGS lake in Fresno County, California. Other Twin Lakes in Mono, Madera, and Tulare counties are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 7.3 miles off the line.",
+      "mile": 171
+    },
+    {
+      "id": "dollar-lake",
+      "name": "Dollar Lake",
+      "lat": 36.83319,
+      "lng": -118.40735,
+      "kind": "water",
+      "note": "The association regulations page names Dollar Lake on the stretch toward Glen Pass. That page spells the pass Glenn. The forest sheet spells it Glen. This pin is the USGS lake in Fresno County, California, 36.83319, -118.40735. Treat it. Flow is not checked. On this corridor the pin is about 3.3 miles off the line.",
+      "mile": 178
+    },
+    {
+      "id": "rae-lakes-water",
+      "name": "Rae Lakes",
+      "lat": 36.80813,
+      "lng": -118.40162,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Rae Lakes. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.6 miles off the line.",
+      "mile": 180
+    },
+    {
+      "id": "charlotte-lake-water",
+      "name": "Charlotte Lake",
+      "lat": 36.77611,
+      "lng": -118.42672,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Charlotte Lake. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "mile": 183
+    },
+    {
+      "id": "bullfrog-lake",
+      "name": "Bullfrog Lake",
+      "lat": 36.7714,
+      "lng": -118.404,
+      "kind": "water",
+      "note": "The association regulations page names Bullfrog Lake and prohibits camping within a quarter mile of it. This pin is the USGS lake in Fresno County, California, 36.7714, -118.404. A different Bullfrog Lake farther north is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 1.2 miles off the line.",
+      "mile": 184
+    },
+    {
+      "id": "kearsarge-lakes-water",
+      "name": "Kearsarge Lakes",
+      "lat": 36.76458,
+      "lng": -118.38863,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Kearsarge Lakes. This pin is the USGS lake in Fresno County, California. Treat it. Flow is not checked. On this corridor the pin is about 1.7 miles off the line.",
+      "mile": 186
+    },
+    {
+      "id": "tyndall-creek-water",
+      "name": "Tyndall Creek",
+      "lat": 36.60466,
+      "lng": -118.41761,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names the Tyndall Creek zone from Forester Pass to Bighorn Plateau. This pin is the USGS Geographic Names Information System mouth in Tulare County, California, 36.60466, -118.41761. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 5.1 miles off the line.",
+      "mile": 202
+    },
+    {
+      "id": "wallace-creek-water",
+      "name": "Wallace Creek",
+      "lat": 36.57522,
+      "lng": -118.41205,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names the Wallace Creek zone. This pin is the USGS Geographic Names Information System mouth in Tulare County, California, 36.57522, -118.41205. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 5.9 miles off the line.",
+      "mile": 205
+    },
+    {
+      "id": "whitney-creek",
+      "name": "Whitney Creek",
+      "lat": 36.55133,
+      "lng": -118.40372,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Whitney Creek in the Crabtree zone. This pin is the USGS Geographic Names Information System mouth in Tulare County, California, 36.55133, -118.40372. The sheet does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 6.3 miles off the line.",
+      "mile": 208
+    },
+    {
+      "id": "timberline-lake",
+      "name": "Timberline Lake",
+      "lat": 36.56722,
+      "lng": -118.33014,
+      "kind": "water",
+      "note": "The association regulations page prohibits camping at Timberline Lake. This pin is the USGS lake in Tulare County, California, 36.56722, -118.33014. Treat it. Flow is not checked. On this corridor the pin is about 2.2 miles off the line.",
+      "mile": 210
+    },
+    {
+      "id": "consultation-lake-water",
+      "name": "Consultation Lake",
+      "lat": 36.56154,
+      "lng": -118.27235,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Consultation Lake. This pin is the USGS lake in Inyo County, California. Treat it. Flow is not checked. On this corridor the pin is about 1.6 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "guitar-lake",
+      "name": "Guitar Lake",
+      "lat": 36.57045,
+      "lng": -118.31356,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Guitar Lake in the Crabtree zone, where the John Muir Trail leaves the Pacific Crest Trail. This pin is the USGS lake in Tulare County, California, 36.57045, -118.31356. Treat it. Flow is not checked. On this corridor the pin is about 1.3 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "mirror-lake",
+      "name": "Mirror Lake",
+      "lat": 36.57077,
+      "lng": -118.26306,
+      "kind": "water",
+      "note": "The Inyo National Forest Whitney Trail brochure names Mirror Lake and says camping is prohibited there. This pin is the USGS lake in Inyo County, California, 36.57077, -118.26306. The Mariposa County Mirror Lake in Yosemite Valley is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 1.7 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "lone-pine-lake-water",
+      "name": "Lone Pine Lake",
+      "lat": 36.57654,
+      "lng": -118.24824,
+      "kind": "water",
+      "note": "The Inyo National Forest itinerary sheet names Lone Pine Lake. This pin is the USGS lake in Inyo County, California. Treat it. Flow is not checked. On this corridor the pin is about 2.4 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "whitney-portal",
+      "name": "Whitney Portal",
+      "lat": 36.5869,
+      "lng": -118.2401,
+      "kind": "water",
+      "note": "The Inyo National Forest Whitney Portal area page, updated May 20, 2025, says potable water is available and publishes 36.5869, -118.2401. The John Muir Trail ends at the summit, so this exit pin falls at the south end of the corridor. Flow is not checked. On this corridor the pin is about 2.9 miles off the line.",
+      "mile": 211
+    },
+    {
+      "id": "lone-pine-creek",
+      "name": "Lone Pine Creek",
+      "lat": 36.60411,
+      "lng": -118.07288,
+      "kind": "water",
+      "note": "The Inyo National Forest Whitney Trail brochure names Lone Pine Creek on that trail. This pin is the USGS Geographic Names Information System mouth in Inyo County, California, 36.60411, -118.07288. A Tulare County stream of the same name is not this pin. The mouth is not the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 12.2 miles off the line.",
+      "mile": 211
+    }
+  ]
 }
