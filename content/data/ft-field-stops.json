@@ -1,7 +1,7 @@
 {
   "source": "USDA Forest Service Florida National Scenic Trail public map: FT Gateway Communities and FT Campsites. Not the Florida Trail Data Book or FarOut. The map has no drinking-water layer.",
   "mileNote": "Miles are south-to-north estimates snapped to this app's Florida corridor (1,500 mi). Data Book miles are a different measurement. The corridor is one line, so the lake sides, the central routes, and the Blackwater choice share it. Okeechobee is about 30 miles east of the line. Inverness is about 47 miles west and falls beside Marion County. Fort Pickens is about 9 miles west of the corridor end.",
-  "coverage": "Resupply is the 17 Florida Trail Gateway Communities on the Forest Service map. Marion County and Glades County are each one community. Camping is the named campsites, designated campsites, shelters, and campgrounds on that map. Two points with no name are left off. Water is not listed. Treat surface water unless a sign says it is potable.",
+  "coverage": "Resupply is the 17 Florida Trail Gateway Communities on the Forest Service map. Marion County and Glades County are each one community. Camping is the named campsites, designated campsites, shelters, and campgrounds on that map. Two points with no name are left off. Water is the same layer: a recorded distance to water above 0 feet, or a comment that names a pump, a spigot, a spring, a creek, a river, a pond, or seasonal water. The pin is the campsite point. Comments that say no water, no drinking water, or that a spring is dry are not listed. Treat surface water unless the note says it is potable.",
   "resupply": [
     {
       "id": "clewiston",
@@ -1734,5 +1734,798 @@
       "mile": 1500
     }
   ],
-  "water": []
+  "water": [
+    {
+      "id": "water-woodpecker-camp",
+      "name": "Woodpecker Camp",
+      "lat": 25.94065,
+      "lng": -81.00765,
+      "kind": "water",
+      "mile": 13,
+      "note": "The Forest Service records water 2112 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 25.94065, -81.00765. On this corridor the pin is about 2.5 miles off the line."
+    },
+    {
+      "id": "water-okalee-wachekaleshke-lightning-bug-camp",
+      "name": "Okalee Wachekaleshke (Lightning Bug Camp)",
+      "lat": 25.96428,
+      "lng": -80.9861,
+      "kind": "water",
+      "mile": 16,
+      "note": "The Forest Service records water 300 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 25.96428, -80.9861. On this corridor the pin is about 4.2 miles off the line."
+    },
+    {
+      "id": "water-oak-hill-camp",
+      "name": "Oak Hill Camp",
+      "lat": 26.08445,
+      "lng": -81.03635,
+      "kind": "water",
+      "mile": 37,
+      "note": "The Forest Service records water 500 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.08445, -81.03635. On this corridor the pin is about 2.8 miles off the line."
+    },
+    {
+      "id": "water-ivy-camp",
+      "name": "Ivy Camp",
+      "lat": 26.12683,
+      "lng": -81.05903,
+      "kind": "water",
+      "mile": 45,
+      "note": "The Forest Service records water 500 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.12683, -81.05903. On this corridor the pin is about 2.1 miles off the line."
+    },
+    {
+      "id": "water-carpenter-camp",
+      "name": "Carpenter Camp",
+      "lat": 26.19256,
+      "lng": -81.05538,
+      "kind": "water",
+      "mile": 56,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: No well or pond, seasonal water. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.19256, -81.05538. On this corridor the pin is about 3.2 miles off the line."
+    },
+    {
+      "id": "water-panther-camp",
+      "name": "Panther Camp",
+      "lat": 26.20951,
+      "lng": -81.02788,
+      "kind": "water",
+      "mile": 58,
+      "note": "The Forest Service records water 20 feet from this campsite point. The Forest Service notes: Small water hole, seasonal. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.20951, -81.02788. On this corridor the pin is about 5.2 miles off the line."
+    },
+    {
+      "id": "water-nobles-campsite",
+      "name": "Nobles Campsite",
+      "lat": 26.23453,
+      "lng": -81.07339,
+      "kind": "water",
+      "mile": 63,
+      "note": "The Forest Service records water 1065 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.23453, -81.07339. On this corridor the pin is about 2.8 miles off the line."
+    },
+    {
+      "id": "water-clewiston-campsite",
+      "name": "Clewiston Campsite",
+      "lat": 26.73227,
+      "lng": -80.86015,
+      "kind": "water",
+      "mile": 139,
+      "note": "The Forest Service records water 30 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.73227, -80.86015. On this corridor the pin is about 22.9 miles off the line."
+    },
+    {
+      "id": "water-liberty-point-campsite",
+      "name": "Liberty Point Campsite",
+      "lat": 26.80497,
+      "lng": -80.97843,
+      "kind": "water",
+      "mile": 155,
+      "note": "The Forest Service records water 30 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.80497, -80.97843. On this corridor the pin is about 16.7 miles off the line."
+    },
+    {
+      "id": "water-port-mayaca-campsite",
+      "name": "Port Mayaca Campsite",
+      "lat": 26.95153,
+      "lng": -80.61101,
+      "kind": "water",
+      "mile": 167,
+      "note": "The Forest Service records water 30 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 26.95153, -80.61101. On this corridor the pin is about 41.1 miles off the line."
+    },
+    {
+      "id": "water-nubbin-slough-camp",
+      "name": "Nubbin Slough Camp",
+      "lat": 27.1965,
+      "lng": -80.77142,
+      "kind": "water",
+      "mile": 226,
+      "note": "The Forest Service records water 1 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.1965, -80.77142. On this corridor the pin is about 33.2 miles off the line."
+    },
+    {
+      "id": "water-yates-marsh-south-camp",
+      "name": "Yates Marsh South Camp",
+      "lat": 27.31333,
+      "lng": -81.00004,
+      "kind": "water",
+      "mile": 248,
+      "note": "The Forest Service records water 200 feet from this campsite point. The Forest Service notes: Nice campsite in Live Oak hammock. Pitcher pump at location. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.31333, -81.00004. On this corridor the pin is about 19.7 miles off the line."
+    },
+    {
+      "id": "water-chandler-slough-south",
+      "name": "Chandler Slough South",
+      "lat": 27.34422,
+      "lng": -81.03221,
+      "kind": "water",
+      "mile": 253,
+      "note": "The Forest Service records water 600 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.34422, -81.03221. On this corridor the pin is about 17.8 miles off the line."
+    },
+    {
+      "id": "water-oak-creek-camp",
+      "name": "Oak Creek Camp",
+      "lat": 27.444,
+      "lng": -81.1428,
+      "kind": "water",
+      "mile": 271,
+      "note": "The Forest Service records water 10 feet from this campsite point. The Forest Service notes: Water from nearby river. Well shaded camp. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.444, -81.1428. On this corridor the pin is about 11.5 miles off the line."
+    },
+    {
+      "id": "water-starvation-slough-north",
+      "name": "Starvation Slough North",
+      "lat": 27.50435,
+      "lng": -81.18813,
+      "kind": "water",
+      "mile": 282,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Surface water located nearby. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.50435, -81.18813. On this corridor the pin is about 8.9 miles off the line."
+    },
+    {
+      "id": "water-town-of-kicco-campground",
+      "name": "Town of KICCO Campground",
+      "lat": 27.66911,
+      "lng": -81.14531,
+      "kind": "water",
+      "mile": 309,
+      "note": "The Forest Service records water 278 feet from this campsite point. The Forest Service notes: Pass of Permit required at this campsite, water available at the river. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.66911, -81.14531. On this corridor the pin is about 12.2 miles off the line."
+    },
+    {
+      "id": "water-rattlesnake-hammock",
+      "name": "Rattlesnake Hammock",
+      "lat": 27.69126,
+      "lng": -81.15351,
+      "kind": "water",
+      "mile": 313,
+      "note": "The Forest Service records water 12672 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.69126, -81.15351. On this corridor the pin is about 11.8 miles off the line."
+    },
+    {
+      "id": "water-long-hammock-campsite",
+      "name": "Long Hammock Campsite",
+      "lat": 27.75252,
+      "lng": -81.18604,
+      "kind": "water",
+      "mile": 324,
+      "note": "The Forest Service records water 7392 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.75252, -81.18604. On this corridor the pin is about 10.1 miles off the line."
+    },
+    {
+      "id": "water-parker-hammock-camp",
+      "name": "Parker Hammock Camp",
+      "lat": 27.90807,
+      "lng": -81.13468,
+      "kind": "water",
+      "mile": 349,
+      "note": "The Forest Service records water 730 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.90807, -81.13468. On this corridor the pin is about 13.9 miles off the line."
+    },
+    {
+      "id": "water-three-lakes-group-campsite",
+      "name": "Three Lakes Group Campsite",
+      "lat": 27.91002,
+      "lng": -81.12586,
+      "kind": "water",
+      "mile": 350,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Bathrooms and pitcher pump available. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 27.91002, -81.12586. On this corridor the pin is about 14.4 miles off the line."
+    },
+    {
+      "id": "water-little-scrub-campsite",
+      "name": "Little Scrub Campsite",
+      "lat": 28.00611,
+      "lng": -80.94866,
+      "kind": "water",
+      "mile": 364,
+      "note": "The Forest Service records water 50 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.00611, -80.94866. On this corridor the pin is about 25.7 miles off the line."
+    },
+    {
+      "id": "water-jane-green-campsite",
+      "name": "Jane Green campsite",
+      "lat": 28.10674,
+      "lng": -80.92761,
+      "kind": "water",
+      "mile": 381,
+      "note": "The Forest Service records water 1 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.10674, -80.92761. On this corridor the pin is about 27.4 miles off the line."
+    },
+    {
+      "id": "water-trial-ford-campsite",
+      "name": "Trial Ford Campsite",
+      "lat": 28.3187,
+      "lng": -82.03257,
+      "kind": "water",
+      "mile": 427,
+      "note": "The Forest Service records water 1000 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.3187, -82.03257. On this corridor the pin is about 39.6 miles off the line."
+    },
+    {
+      "id": "water-tiger-branch-camp",
+      "name": "Tiger Branch Camp",
+      "lat": 28.47779,
+      "lng": -80.95455,
+      "kind": "water",
+      "mile": 452,
+      "note": "The Forest Service records water 10 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.47779, -80.95455. On this corridor the pin is about 27.1 miles off the line."
+    },
+    {
+      "id": "water-hoot-owl-campsite",
+      "name": "Hoot Owl Campsite",
+      "lat": 28.51432,
+      "lng": -80.97839,
+      "kind": "water",
+      "mile": 452,
+      "note": "The Forest Service records water 500 feet from this campsite point. The Forest Service notes: Water source is Tosohatchee Creek. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.51432, -80.97839. On this corridor the pin is about 25.6 miles off the line."
+    },
+    {
+      "id": "water-fern-campsite",
+      "name": "Fern Campsite",
+      "lat": 28.58704,
+      "lng": -81.00931,
+      "kind": "water",
+      "mile": 452,
+      "note": "The Forest Service records water 3168 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.58704, -81.00931. On this corridor the pin is about 24.4 miles off the line."
+    },
+    {
+      "id": "water-joshua-creek-campsite",
+      "name": "Joshua Creek Campsite",
+      "lat": 28.59969,
+      "lng": -81.04574,
+      "kind": "water",
+      "mile": 455,
+      "note": "The Forest Service records water 600 feet from this campsite point. The Forest Service notes: Water source is Joshua Creek, about 500 south on main trail; Camping by permit call (407) 971-3500. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.59969, -81.04574. On this corridor the pin is about 22.5 miles off the line."
+    },
+    {
+      "id": "water-foster-bridge",
+      "name": "Foster Bridge",
+      "lat": 28.39566,
+      "lng": -82.12985,
+      "kind": "water",
+      "mile": 461,
+      "note": "The Forest Service records water 1584 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.39566, -82.12985. On this corridor the pin is about 44.7 miles off the line."
+    },
+    {
+      "id": "water-wiley-dykes-sr-camp",
+      "name": "Wiley Dykes Sr Camp",
+      "lat": 28.6338,
+      "lng": -81.09638,
+      "kind": "water",
+      "mile": 463,
+      "note": "The Forest Service records water 275 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.6338, -81.09638. On this corridor the pin is about 20.1 miles off the line."
+    },
+    {
+      "id": "water-high-bluff-campsite",
+      "name": "High Bluff Campsite",
+      "lat": 28.4492,
+      "lng": -82.14253,
+      "kind": "water",
+      "mile": 470,
+      "note": "The Forest Service records water 1584 feet from this campsite point. The Forest Service notes: Get water from Withlacoochee River where Blue blaze to campsite leaves main trail. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.4492, -82.14253. On this corridor the pin is about 44.5 miles off the line."
+    },
+    {
+      "id": "water-west-camp-2",
+      "name": "West Camp 2",
+      "lat": 28.68535,
+      "lng": -81.15374,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 248 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.68535, -81.15374. On this corridor the pin is about 17.6 miles off the line."
+    },
+    {
+      "id": "water-west-camp-3",
+      "name": "West Camp 3",
+      "lat": 28.68554,
+      "lng": -81.15276,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 185 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.68554, -81.15276. On this corridor the pin is about 17.7 miles off the line."
+    },
+    {
+      "id": "water-west-camp-1",
+      "name": "West Camp 1",
+      "lat": 28.6858,
+      "lng": -81.15559,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 267 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.6858, -81.15559. On this corridor the pin is about 17.5 miles off the line."
+    },
+    {
+      "id": "water-west-camp-6",
+      "name": "West Camp 6",
+      "lat": 28.68608,
+      "lng": -81.14913,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 437 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.68608, -81.14913. On this corridor the pin is about 17.9 miles off the line."
+    },
+    {
+      "id": "water-west-camp-5",
+      "name": "West Camp 5",
+      "lat": 28.68659,
+      "lng": -81.15004,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 475 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.68659, -81.15004. On this corridor the pin is about 17.8 miles off the line."
+    },
+    {
+      "id": "water-west-camp-4",
+      "name": "West Camp 4",
+      "lat": 28.68672,
+      "lng": -81.15121,
+      "kind": "water",
+      "mile": 473,
+      "note": "The Forest Service records water 321 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.68672, -81.15121. On this corridor the pin is about 17.8 miles off the line."
+    },
+    {
+      "id": "water-spring-hammock",
+      "name": "Spring Hammock",
+      "lat": 28.719,
+      "lng": -81.30612,
+      "kind": "water",
+      "mile": 484,
+      "note": "The Forest Service records water 10 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.719, -81.30612. On this corridor the pin is about 9.2 miles off the line."
+    },
+    {
+      "id": "water-colonel-robins-campsite",
+      "name": "Colonel Robins Campsite",
+      "lat": 28.61184,
+      "lng": -82.35235,
+      "kind": "water",
+      "mile": 505,
+      "note": "The Forest Service records water 300 feet from this campsite point. The Forest Service notes: Water source at reservation required site 100 yards South. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.61184, -82.35235. On this corridor the pin is about 54.1 miles off the line."
+    },
+    {
+      "id": "water-black-creek-campsite",
+      "name": "Black Creek Campsite",
+      "lat": 28.85732,
+      "lng": -81.4353,
+      "kind": "water",
+      "mile": 512,
+      "note": "The Forest Service records water 80 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.85732, -81.4353. On this corridor the pin is about 3.9 miles off the line."
+    },
+    {
+      "id": "water-sulphur-campsite",
+      "name": "Sulphur Campsite",
+      "lat": 28.87234,
+      "lng": -81.43944,
+      "kind": "water",
+      "mile": 514,
+      "note": "The Forest Service records water 900 feet from this campsite point. The Forest Service notes: Water at Shartooth Spring, north on trail 330 ft then 600 ft on path. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.87234, -81.43944. On this corridor the pin is about 3.9 miles off the line."
+    },
+    {
+      "id": "water-sawgrass-fill-camp",
+      "name": "Sawgrass Fill Camp",
+      "lat": 28.93928,
+      "lng": -81.49429,
+      "kind": "water",
+      "mile": 527,
+      "note": "The Forest Service records water 60 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 28.93928, -81.49429. On this corridor the pin is about 1.8 miles off the line."
+    },
+    {
+      "id": "water-juniper-springs-recreation-area",
+      "name": "Juniper Springs Recreation Area",
+      "lat": 29.18213,
+      "lng": -81.71229,
+      "kind": "water",
+      "mile": 585,
+      "note": "The Forest Service records water 50 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.18213, -81.71229. On this corridor the pin is about 5.2 miles off the line."
+    },
+    {
+      "id": "water-hopkins-prairie-campground",
+      "name": "Hopkins Prairie Campground",
+      "lat": 29.27587,
+      "lng": -81.69372,
+      "kind": "water",
+      "mile": 593,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Pitcher pump on site. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.27587, -81.69372. On this corridor the pin is about 0.5 miles off the line."
+    },
+    {
+      "id": "water-land-bridge-campsite",
+      "name": "Land Bridge Campsite",
+      "lat": 29.0586,
+      "lng": -82.15767,
+      "kind": "water",
+      "mile": 623,
+      "note": "The Forest Service records water 1000 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.0586, -82.15767. On this corridor the pin is about 28.8 miles off the line."
+    },
+    {
+      "id": "water-sw-49th-ave",
+      "name": "SW 49th Ave",
+      "lat": 29.04092,
+      "lng": -82.20106,
+      "kind": "water",
+      "mile": 626,
+      "note": "The Forest Service records water 528 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.04092, -82.20106. On this corridor the pin is about 31.4 miles off the line."
+    },
+    {
+      "id": "water-rodman-campground",
+      "name": "Rodman Campground",
+      "lat": 29.52102,
+      "lng": -81.79534,
+      "kind": "water",
+      "mile": 631,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Drinking water, restroom facilitites parking available. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.52102, -81.79534. On this corridor the pin is about 9.7 miles off the line."
+    },
+    {
+      "id": "water-oak-hammock-campsite",
+      "name": "Oak Hammock campsite",
+      "lat": 29.67287,
+      "lng": -81.75723,
+      "kind": "water",
+      "mile": 643,
+      "note": "The Forest Service records water 1000 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.67287, -81.75723. On this corridor the pin is about 19.3 miles off the line."
+    },
+    {
+      "id": "water-iron-bridge-shelter",
+      "name": "Iron Bridge Shelter",
+      "lat": 29.7621,
+      "lng": -81.82742,
+      "kind": "water",
+      "mile": 660,
+      "note": "The Forest Service records water 230 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.7621, -81.82742. On this corridor the pin is about 21.3 miles off the line."
+    },
+    {
+      "id": "water-primitive-camp-area",
+      "name": "Primitive Camp Area",
+      "lat": 29.82937,
+      "lng": -81.94134,
+      "kind": "water",
+      "mile": 680,
+      "note": "The Forest Service records water 1300 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.82937, -81.94134. On this corridor the pin is about 20.6 miles off the line."
+    },
+    {
+      "id": "water-mike-roess-gold-head-branch-campground",
+      "name": "Mike Roess Gold Head Branch Campground",
+      "lat": 29.83084,
+      "lng": -81.95004,
+      "kind": "water",
+      "mile": 682,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Three facilities, Sandhill, Turkey Oak and Lakeview, each site has picnic table, firering, grill and potable water. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 29.83084, -81.95004. On this corridor the pin is about 20.3 miles off the line."
+    },
+    {
+      "id": "water-ocean-pond-rec-area",
+      "name": "Ocean Pond Rec Area",
+      "lat": 30.23931,
+      "lng": -82.43531,
+      "kind": "water",
+      "mile": 799,
+      "note": "The Forest Service records water 1 feet from this campsite point. The Forest Service notes: 18 sites electricity & water ($18), 27 sites water ($12), 20 sites primitive ($6); 0.5 miles off the Trail. Restroom/shower facilities. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.23931, -82.43531. On this corridor the pin is about 2.4 miles off the line."
+    },
+    {
+      "id": "water-west-tower-spur",
+      "name": "West Tower spur",
+      "lat": 30.32131,
+      "lng": -82.55604,
+      "kind": "water",
+      "mile": 819,
+      "note": "The Forest Service records water 1125 feet from this campsite point. The Forest Service notes: Public water supply at West Tower. Campsite is just off main trail on blue blaze. Campsite 0.3 miles off the Trail. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.32131, -82.55604. On this corridor the pin is about 7.2 miles off the line."
+    },
+    {
+      "id": "water-west-tower-hunt-camp",
+      "name": "West Tower Hunt Camp",
+      "lat": 30.32279,
+      "lng": -82.55858,
+      "kind": "water",
+      "mile": 819,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Tent camping, toliets, drinking water, parking available. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.32279, -82.55858. On this corridor the pin is about 7.3 miles off the line."
+    },
+    {
+      "id": "water-cable-crossing",
+      "name": "Cable Crossing",
+      "lat": 30.32614,
+      "lng": -82.77201,
+      "kind": "water",
+      "mile": 850,
+      "note": "The Forest Service records water 50 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.32614, -82.77201. On this corridor the pin is about 6 miles off the line."
+    },
+    {
+      "id": "water-suwannee-river-campsite-at-swift-creek",
+      "name": "Suwannee River Campsite at Swift Creek",
+      "lat": 30.34492,
+      "lng": -82.80668,
+      "kind": "water",
+      "mile": 855,
+      "note": "The Forest Service records water 150 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.34492, -82.80668. On this corridor the pin is about 7 miles off the line."
+    },
+    {
+      "id": "water-suwannee-river-farms-campsite",
+      "name": "Suwannee River Farms Campsite",
+      "lat": 30.38671,
+      "lng": -82.88922,
+      "kind": "water",
+      "mile": 868,
+      "note": "The Forest Service records water 300 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.38671, -82.88922. On this corridor the pin is about 9.3 miles off the line."
+    },
+    {
+      "id": "water-suwannee-river-banks-campsite-at-holton-creek",
+      "name": "Suwannee River Banks Campsite at Holton Creek",
+      "lat": 30.42831,
+      "lng": -83.0516,
+      "kind": "water",
+      "mile": 893,
+      "note": "The Forest Service records water 160 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.42831, -83.0516. On this corridor the pin is about 10.9 miles off the line."
+    },
+    {
+      "id": "water-small-campsite-on-suwannee-river",
+      "name": "Small campsite on Suwannee River",
+      "lat": 30.42292,
+      "lng": -83.13356,
+      "kind": "water",
+      "mile": 904,
+      "note": "The Forest Service records water 1 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.42292, -83.13356. On this corridor the pin is about 10 miles off the line."
+    },
+    {
+      "id": "water-campsite-in-celaring-where-road-meets-suwannee-river",
+      "name": "Campsite in celaring where road meets Suwannee River",
+      "lat": 30.42291,
+      "lng": -83.14264,
+      "kind": "water",
+      "mile": 906,
+      "note": "The Forest Service records water 60 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.42291, -83.14264. On this corridor the pin is about 9.9 miles off the line."
+    },
+    {
+      "id": "water-old-suwannee-campsite",
+      "name": "Old Suwannee Campsite",
+      "lat": 30.38624,
+      "lng": -83.17076,
+      "kind": "water",
+      "mile": 909,
+      "note": "The Forest Service records water 100 feet from this campsite point. The Forest Service notes: Water from Withlacoochee River where it joins the Suwannee River. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.38624, -83.17076. On this corridor the pin is about 7.2 miles off the line."
+    },
+    {
+      "id": "water-pipeline-crossing",
+      "name": "Pipeline Crossing",
+      "lat": 30.39243,
+      "lng": -83.16829,
+      "kind": "water",
+      "mile": 909,
+      "note": "The Forest Service records water 100 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.39243, -83.16829. On this corridor the pin is about 7.6 miles off the line."
+    },
+    {
+      "id": "water-coopers-bluff-campsite",
+      "name": "Coopers Bluff Campsite",
+      "lat": 30.38472,
+      "lng": -83.17847,
+      "kind": "water",
+      "mile": 910,
+      "note": "The Forest Service records water 200 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.38472, -83.17847. On this corridor the pin is about 7 miles off the line."
+    },
+    {
+      "id": "water-withlacoochee-camp",
+      "name": "Withlacoochee Camp",
+      "lat": 30.39783,
+      "lng": -83.17499,
+      "kind": "water",
+      "mile": 910,
+      "note": "The Forest Service records water 100 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.39783, -83.17499. On this corridor the pin is about 8 miles off the line."
+    },
+    {
+      "id": "water-black-tract-campsite",
+      "name": "Black Tract Campsite",
+      "lat": 30.34586,
+      "lng": -83.21328,
+      "kind": "water",
+      "mile": 914,
+      "note": "The Forest Service records water 20 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.34586, -83.21328. On this corridor the pin is about 4.1 miles off the line."
+    },
+    {
+      "id": "water-mill-creek-north-campsite",
+      "name": "Mill Creek North Campsite",
+      "lat": 30.30274,
+      "lng": -83.22493,
+      "kind": "water",
+      "mile": 915,
+      "note": "The Forest Service records water 75 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.30274, -83.22493. On this corridor the pin is about 1.1 miles off the line."
+    },
+    {
+      "id": "water-yogi-bear-s-jellystone-park",
+      "name": "Yogi Bear's Jellystone Park",
+      "lat": 30.39641,
+      "lng": -83.36816,
+      "kind": "water",
+      "mile": 938,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: 16 Primative sites, and several others with electricity and water. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.39641, -83.36816. On this corridor the pin is about 6.5 miles off the line."
+    },
+    {
+      "id": "water-pinhook-campsite",
+      "name": "Pinhook Campsite",
+      "lat": 30.12792,
+      "lng": -84.02135,
+      "kind": "water",
+      "mile": 1027,
+      "note": "The Forest Service records water 100 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.12792, -84.02135. On this corridor the pin is about 16.6 miles off the line."
+    },
+    {
+      "id": "water-port-leon-campsite",
+      "name": "Port Leon Campsite",
+      "lat": 30.13229,
+      "lng": -84.19224,
+      "kind": "water",
+      "mile": 1052,
+      "note": "The Forest Service records water 100 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.13229, -84.19224. On this corridor the pin is about 17.6 miles off the line."
+    },
+    {
+      "id": "water-wakulla-field",
+      "name": "Wakulla Field",
+      "lat": 30.12943,
+      "lng": -84.29342,
+      "kind": "water",
+      "mile": 1067,
+      "note": "The Forest Service records water 4400 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.12943, -84.29342. On this corridor the pin is about 18.5 miles off the line."
+    },
+    {
+      "id": "water-marsh-point",
+      "name": "Marsh Point",
+      "lat": 30.07859,
+      "lng": -84.3502,
+      "kind": "water",
+      "mile": 1075,
+      "note": "The Forest Service records water 1000 feet from this campsite point. The Forest Service notes: Pick up water at spring creek to the east. Campsite open only to through hikers by permit. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.07859, -84.3502. On this corridor the pin is about 22.4 miles off the line."
+    },
+    {
+      "id": "water-indian-creek-camp",
+      "name": "Indian Creek Camp",
+      "lat": 30.19778,
+      "lng": -84.72723,
+      "kind": "water",
+      "mile": 1132,
+      "note": "The Forest Service records water 1584 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.19778, -84.72723. On this corridor the pin is about 16.5 miles off the line."
+    },
+    {
+      "id": "water-sapling-head-campsite",
+      "name": "Sapling Head Campsite",
+      "lat": 30.2142,
+      "lng": -84.80248,
+      "kind": "water",
+      "mile": 1143,
+      "note": "The Forest Service records water 1056 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.2142, -84.80248. On this corridor the pin is about 15.9 miles off the line."
+    },
+    {
+      "id": "water-bonnet-pond",
+      "name": "Bonnet Pond",
+      "lat": 30.25711,
+      "lng": -84.95435,
+      "kind": "water",
+      "mile": 1166,
+      "note": "The Forest Service records water 100 feet from this campsite point. The Forest Service notes: water source is Bonnet Pond to the North. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.25711, -84.95435. On this corridor the pin is about 13.9 miles off the line."
+    },
+    {
+      "id": "water-camel-lake-campground",
+      "name": "Camel Lake Campground",
+      "lat": 30.27676,
+      "lng": -84.98656,
+      "kind": "water",
+      "mile": 1171,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: Water spigots in campsites, restrooms with flush toilets and cold showers. Reservation required. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.27676, -84.98656. On this corridor the pin is about 12.7 miles off the line."
+    },
+    {
+      "id": "water-two-penny-bridge-campsite",
+      "name": "Two Penny Bridge Campsite",
+      "lat": 30.5397,
+      "lng": -85.45501,
+      "kind": "water",
+      "mile": 1243,
+      "note": "The Forest Service records water 50 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.5397, -85.45501. On this corridor the pin is about 2.4 miles off the line."
+    },
+    {
+      "id": "water-trap-pond-camp",
+      "name": "Trap Pond Camp",
+      "lat": 30.5307,
+      "lng": -85.48319,
+      "kind": "water",
+      "mile": 1247,
+      "note": "The Forest Service records water 677 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.5307, -85.48319. On this corridor the pin is about 1.6 miles off the line."
+    },
+    {
+      "id": "water-rattlesnake-north-camp",
+      "name": "Rattlesnake North Camp",
+      "lat": 30.45603,
+      "lng": -85.57064,
+      "kind": "water",
+      "mile": 1259,
+      "note": "The Forest Service records water 574 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.45603, -85.57064. On this corridor the pin is about 4.1 miles off the line."
+    },
+    {
+      "id": "water-forgotten-creek-camp",
+      "name": "Forgotten Creek Camp",
+      "lat": 30.51951,
+      "lng": -86.01835,
+      "kind": "water",
+      "mile": 1325,
+      "note": "The Forest Service records water 180 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.51951, -86.01835. On this corridor the pin is about 2.5 miles off the line."
+    },
+    {
+      "id": "water-eglin-portal-campsite",
+      "name": "Eglin Portal Campsite",
+      "lat": 30.62993,
+      "lng": -86.14814,
+      "kind": "water",
+      "mile": 1345,
+      "note": "The Forest Service records water 380 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.62993, -86.14814. On this corridor the pin is about 4.2 miles off the line."
+    },
+    {
+      "id": "water-alaqua-campsite",
+      "name": "Alaqua Campsite",
+      "lat": 30.67651,
+      "lng": -86.21185,
+      "kind": "water",
+      "mile": 1356,
+      "note": "The Forest Service records water 200 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.67651, -86.21185. On this corridor the pin is about 7 miles off the line."
+    },
+    {
+      "id": "water-red-deer-campsite",
+      "name": "Red Deer Campsite",
+      "lat": 30.7255,
+      "lng": -86.34746,
+      "kind": "water",
+      "mile": 1376,
+      "note": "The Forest Service records water 600 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.7255, -86.34746. On this corridor the pin is about 9.6 miles off the line."
+    },
+    {
+      "id": "water-speck-pond",
+      "name": "Speck Pond",
+      "lat": 30.69785,
+      "lng": -86.38914,
+      "kind": "water",
+      "mile": 1382,
+      "note": "The Forest Service records water 10 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.69785, -86.38914. On this corridor the pin is about 7.4 miles off the line."
+    },
+    {
+      "id": "water-jr-walton-pond",
+      "name": "Jr. Walton Pond",
+      "lat": 30.6953,
+      "lng": -86.46929,
+      "kind": "water",
+      "mile": 1393,
+      "note": "The Forest Service records water 440 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.6953, -86.46929. On this corridor the pin is about 6.7 miles off the line."
+    },
+    {
+      "id": "water-pearl-campsite",
+      "name": "Pearl Campsite",
+      "lat": 30.6885,
+      "lng": -86.55958,
+      "kind": "water",
+      "mile": 1397,
+      "note": "The Forest Service records water 1056 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.6885, -86.55958. On this corridor the pin is about 7 miles off the line."
+    },
+    {
+      "id": "water-guest-lake",
+      "name": "Guest Lake",
+      "lat": 30.65811,
+      "lng": -86.76421,
+      "kind": "water",
+      "mile": 1426,
+      "note": "The Forest Service distance field is 0, so this pin is the campsite point and not a separate source coordinate. The Forest Service notes: has water. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.65811, -86.76421. On this corridor the pin is about 10.5 miles off the line."
+    },
+    {
+      "id": "water-burnt-grocery-campsite",
+      "name": "Burnt Grocery Campsite",
+      "lat": 30.64957,
+      "lng": -86.86389,
+      "kind": "water",
+      "mile": 1440,
+      "note": "The Forest Service records water 100 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.64957, -86.86389. On this corridor the pin is about 12.6 miles off the line."
+    },
+    {
+      "id": "water-buck-pond-rec-area",
+      "name": "Buck Pond Rec Area",
+      "lat": 30.55316,
+      "lng": -86.90742,
+      "kind": "water",
+      "mile": 1453,
+      "note": "The Forest Service records water 350 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.55316, -86.90742. On this corridor the pin is about 7.7 miles off the line."
+    },
+    {
+      "id": "water-dean-campsite",
+      "name": "Dean Campsite",
+      "lat": 30.46117,
+      "lng": -86.88459,
+      "kind": "water",
+      "mile": 1457,
+      "note": "The Forest Service records water 2000 feet from this campsite point. The note does not name the source. Treat surface water unless the note says it is potable. Flow is not checked. This pin is the campsite coordinate 30.46117, -86.88459. On this corridor the pin is about 1.5 miles off the line."
+    }
+  ]
 }

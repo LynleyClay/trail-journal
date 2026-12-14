@@ -126,9 +126,9 @@ describe('trail guides', () => {
     expect(ft!.synopsis).not.toMatch(/[—–]/);
     const lists = guideListStops(ft!.stops);
     expect(lists.resupply.length).toBe(17);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(88);
     expect(lists.camping.length).toBe(175);
-    for (const list of [lists.resupply, lists.camping]) {
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
       const ids = list.map((stop) => stop.id);
       expect(new Set(ids).size).toBe(ids.length);
       expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
@@ -137,6 +137,12 @@ describe('trail guides', () => {
     expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
     expect(lists.resupply.some((s) => s.name === 'Clewiston')).toBe(true);
     expect(lists.resupply.some((s) => s.name === 'DeFuniak Springs')).toBe(true);
+    expect(lists.water.find((s) => s.name === 'Yates Marsh South Camp')?.note).toMatch(/Pitcher pump/);
+    expect(lists.water.find((s) => s.name === 'Sulphur Campsite')?.note).toMatch(/Shartooth Spring/);
+    expect(lists.water.find((s) => s.name === 'Carpenter Camp')?.note).toMatch(/seasonal water/);
+    expect(lists.water.some((s) => s.name === 'Spring Park Campsite')).toBe(false);
+    expect(lists.water.some((s) => s.name === 'CCC Camp')).toBe(false);
+    expect(lists.water.every((s) => /On this corridor the pin is/.test(s.note))).toBe(true);
     expect(lists.camping.some((s) => s.name === 'Blackwater Shelter')).toBe(true);
     expect(lists.camping.some((s) => /unnamed/i.test(s.name))).toBe(false);
     const clewiston = lists.resupply.find((s) => s.name === 'Clewiston');
