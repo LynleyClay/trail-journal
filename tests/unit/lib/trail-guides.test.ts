@@ -401,13 +401,16 @@ describe('trail guides', () => {
     expect(lists.resupply.find((s) => s.name === 'Killington')?.mile).toBe(111);
   });
 
-  it('keeps Colorado Trail resupply separate and leaves water and camping empty', () => {
+  it('keeps Colorado Trail resupply and water separate and leaves camping empty', () => {
     const ct = getTrailGuide('ct');
     expect(ct).toBeTruthy();
     expect(ct!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    for (const stop of ct!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    }
     const lists = guideListStops(ct!.stops);
     expect(lists.resupply.length).toBe(21);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(5);
     expect(lists.camping.length).toBe(0);
     const ids = lists.resupply.map((stop) => stop.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -427,6 +430,27 @@ describe('trail guides', () => {
     expect(lists.resupply.find((s) => s.name === 'Monarch Pass')?.note).toMatch(/segment table does not name it/);
     expect(ct!.synopsis).toMatch(/14\.3 miles/);
     expect(ct!.synopsis).toMatch(/first 6\.7 miles/);
+    expect(ct!.synopsis).toMatch(/Lost Creek is not pinned/);
+    expect(ct!.synopsis).toMatch(/Taylor Lake is not pinned/);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'North Fork Volunteer Fire Department',
+      'Cochetopa Creek',
+      'Straight Creek',
+      'Big Bend Creek',
+      'Deer Creek',
+    ]);
+    expect(lists.water.map((s) => s.mile)).toEqual([27, 296, 537, 541, 545]);
+    expect(lists.water.every((s) => s.kind === 'water' && /Treat it/.test(s.note))).toBe(true);
+    expect(lists.water.find((s) => s.name === 'North Fork Volunteer Fire Department')?.note).toMatch(
+      /does not call the spigot potable/,
+    );
+    expect(lists.water.find((s) => s.name === 'Cochetopa Creek')?.note).toMatch(
+      /Geographic Names Information System mouth/,
+    );
+    expect(lists.water.find((s) => s.name === 'Straight Creek')?.note).toMatch(/Dolores County/);
+    expect(lists.water.find((s) => s.name === 'Big Bend Creek')?.note).toMatch(/not that off-trail spot/);
+    expect(lists.water.find((s) => s.name === 'Deer Creek')?.note).toMatch(/La Plata County mouth/);
+    expect(lists.water.some((s) => s.name === 'Lost Creek' || s.name === 'Taylor Lake')).toBe(false);
     const leadville = lists.resupply.find((s) => s.name === 'Leadville');
     const twin = lists.resupply.find((s) => s.name === 'Twin Lakes');
     const salida = lists.resupply.find((s) => s.name === 'Salida');

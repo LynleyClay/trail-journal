@@ -1,5 +1,5 @@
 {
-  "source": "Colorado Trail Foundation segment table at coloradotrail.org/trail/segments-of-the-ct, the collegiate east and west page, and the mountain biking page. Town pins are USGS GNIS populated places, except Mount Princeton Hot Springs, which is the USGS spring of that name, and Monarch Pass, which is the USGS gap. Water and camping charts in the paid databook and guidebook are not copied. Not a paid phone app.",
+  "source": "Colorado Trail Foundation segment table at coloradotrail.org/trail/segments-of-the-ct, the collegiate east and west page, the mountain biking page, and the water page at coloradotrail.org/traveling-the-ct/water-sources. Town pins are USGS GNIS populated places, except Mount Princeton Hot Springs, which is the USGS spring of that name, and Monarch Pass, which is the USGS gap. Stream pins are USGS mouths for the creek the water page names on that stretch. The North Fork spigot is the Census 2020 match of the station address. Lost Creek and Taylor Lake are named on the water page and are not pinned. Water and camping charts in the paid databook and guidebook are not copied. Not a paid phone app.",
   "resupply": [
     {
       "id": "littleton",
@@ -192,5 +192,51 @@
     }
   ],
   "camping": [],
-  "water": []
+  "water": [
+    {
+      "id": "north-fork-spigot",
+      "name": "North Fork Volunteer Fire Department",
+      "lat": 39.367276912347,
+      "lng": -105.246217859105,
+      "kind": "water",
+      "mile": 27,
+      "note": "The water page names an outdoor spigot at the North Fork Volunteer Fire Department building, about 200 yards northwest of the trail at mile 10.1 of segment 2. The building is visible from the trail and is not always manned. The spigot is on the northeast corner of the main building. The page does not call the spigot potable. Treat it. Flow is not checked. Conifer Fire, formed by the unification of the North Fork and Inter-Canyon districts, publishes Conifer West Station 1 at 19384 Co Rd 126, Buffalo Creek, CO 80425. The Census 2020 address-range locator matched that address on the range from 19258 to 19398. The current Census address-range locator returned no match. This pin is the 2020 match, 39.367276912347, -105.246217859105. It is an address-range interpolation, not a surveyed corner of the building. On this corridor the pin is about 5.3 miles off the line."
+    },
+    {
+      "id": "cochetopa-creek",
+      "name": "Cochetopa Creek",
+      "lat": 38.51944,
+      "lng": -106.78894,
+      "kind": "water",
+      "mile": 296,
+      "note": "The water page says the long dry stretch in the Cochetopa Hills usually runs from Lost Creek at mile 9.7 of segment 18 to Cochetopa Creek at mile 7.0 of segment 19, 11.1 miles. The segment table runs segment 18 from Colorado Highway 114 to Saguache Park Road, and segment 19 from Saguache Park Road to the Eddiesville trailhead. Sources in those hills often dry up as early as July. This pin is the USGS Geographic Names Information System mouth. The page does not publish the trail crossing. The same point is filed in Saguache County and Gunnison County, 38.51944, -106.78894. Treat it. Flow is not checked. On this corridor the pin is about 21.6 miles off the line."
+    },
+    {
+      "id": "straight-creek",
+      "name": "Straight Creek",
+      "lat": 37.65084,
+      "lng": -107.9748,
+      "kind": "water",
+      "mile": 537,
+      "note": "The water page calls Straight Creek a reliable source at mile 8.4 of segment 26. The dry stretch from there to Taylor Lake is about 22 miles. The segment table runs segment 26 from Bolam Pass Road to Hotel Draw Road, 10.9 miles. USGS lists two Colorado streams named Straight Creek. The Summit County stream is north of Frisco and is not this one. This pin is the USGS mouth in Dolores County, 37.65084, -107.9748. That mouth is west of the USGS Hotel Draw valley point. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 24.0 miles off the line."
+    },
+    {
+      "id": "big-bend-creek",
+      "name": "Big Bend Creek",
+      "lat": 37.575,
+      "lng": -107.94286,
+      "kind": "water",
+      "mile": 541,
+      "note": "The water page says a possible source at the headwaters of Big Bend Creek sits a short distance off the tread between Straight Creek and Taylor Lake, and that it may be hard to find. Further detail is in the databook, which this list does not copy. USGS lists two Colorado streams named Big Bend Creek. The Saguache County stream is not on segments 26 and 27. This pin is the USGS mouth in La Plata County, 37.575, -107.94286. The page describes the headwaters, and this pin is the mouth, not that off-trail spot. Treat it. Flow is not checked. On this corridor the pin is about 18.8 miles off the line."
+    },
+    {
+      "id": "deer-creek",
+      "name": "Deer Creek",
+      "lat": 37.54639,
+      "lng": -107.94453,
+      "kind": "water",
+      "mile": 545,
+      "note": "The water page says a possible source at the headwaters of Deer Creek sits a short distance off the tread between Straight Creek and Taylor Lake, and that it may be hard to find. USGS lists many Colorado streams named Deer Creek. This pin is the La Plata County mouth, 37.54639, -107.94453, just south of the La Plata County Big Bend Creek mouth, on the stretch from Bolam Pass Road to the Kennebec trailhead. Other streams of this name are not this pin. The page describes the headwaters, and this pin is the mouth, not that off-trail spot. Treat it. Flow is not checked. On this corridor the pin is about 17.3 miles off the line."
+    }
+  ]
 }
