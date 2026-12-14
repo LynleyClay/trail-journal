@@ -643,4 +643,54 @@ describe('trail guides', () => {
     expect(oht!.synopsis).toMatch(/Fairview campground has been decommissioned/);
     expect(oht!.synopsis).toMatch(/10\.5 miles off the line/);
   });
+
+  it('keeps Pinhoti resupply, water, and camping as separate lists', () => {
+    const pinhoti = getTrailGuide('pinhoti');
+    expect(pinhoti).toBeTruthy();
+    expect(pinhoti!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(pinhoti!.sourceUrl).toBe(
+      'https://www.fs.usda.gov/r08/chattahoochee-oconee/recreation/trails/pinhoti-trail-georgia',
+    );
+    for (const stop of pinhoti!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(pinhoti!.stops);
+    expect(lists.resupply.length).toBe(1);
+    expect(lists.water.length).toBe(2);
+    expect(lists.camping.length).toBe(3);
+    const ids = pinhoti!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = pinhoti!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.find((s) => s.name === 'Flagg Mountain')?.mile).toBe(0);
+    expect(lists.resupply.map((s) => s.name)).toEqual(['Cheaha Mountain Store']);
+    expect(lists.resupply.map((s) => s.mile)).toEqual([72]);
+    expect(lists.resupply.find((s) => s.name === 'Cheaha Mountain Store')?.note).toMatch(
+      /19644 Hwy 281/,
+    );
+    expect(lists.water.map((s) => s.mile)).toEqual([72, 124]);
+    expect(lists.water.map((s) => s.name)).toEqual(['Cheaha State Park', 'Coleman Lake']);
+    expect(lists.camping.map((s) => s.mile)).toEqual([72, 114, 124]);
+    expect(lists.camping.map((s) => s.name)).toEqual([
+      'Cheaha State Park',
+      'Pine Glen',
+      'Coleman Lake',
+    ]);
+    expect(lists.camping.find((s) => s.name === 'Pine Glen')?.note).toMatch(
+      /potable water is not available/,
+    );
+    expect(lists.camping.some((s) => s.name === 'Blue Mountain Shelter')).toBe(false);
+    expect(pinhoti!.stops.some((s) => /dalton|springer/i.test(s.name))).toBe(false);
+    expect(highlights.find((s) => s.name === 'Flagg Mountain')?.note).toMatch(
+      /20\.5 miles off the line/,
+    );
+    expect(pinhoti!.synopsis).toMatch(/335 mile corridor/);
+    expect(pinhoti!.synopsis).toMatch(/171 miles/);
+    expect(pinhoti!.synopsis).toMatch(/mile 70\.7/);
+    expect(pinhoti!.synopsis).toMatch(/Blue Mountain Shelter/);
+    expect(pinhoti!.synopsis).toMatch(/20\.5 miles off the line/);
+  });
 });

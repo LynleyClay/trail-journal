@@ -1,0 +1,63 @@
+{
+  "source": "Forever Wild Weogufka State Forest Addition page (copyright 2020) for the Flagg trailhead coordinate; Alabama Department of Conservation and Natural Resources article of October 9, 2025; Alabama State Parks Cheaha page and campgrounds page; Alabama Recreation Trails Cheaha Trailhead to US 431 page; National Forests in Alabama Coleman Lake and Pine Glen pages updated April 30, 2026, Sweetwater Lake page updated April 30, 2026, and Forest Order 2012-05-02 as posted April 2, 2026; Chattahoochee-Oconee National Forest Pinhoti page updated August 10, 2026, Keown Falls page updated May 7, 2025, The Pocket page updated August 3, 2026, and Jacks River Fields page updated August 3, 2026; Benton MacKaye Trail Association access table. A census address-range search for the Cheaha park address returned no match. The old pinhoti.org site, the Georgia club PDF that redirected, private inventories, and hostel lists were not copied.",
+  "resupply": [
+    {
+      "id": "cheaha-store",
+      "name": "Cheaha Mountain Store",
+      "lat": 33.47123,
+      "lng": -85.80637,
+      "kind": "resupply",
+      "note": "Alabama State Parks says the Mountain Store has snacks, camp fare, quick meal options, and a microwave. Campground check-in is inside the store. This is not a grocery. The store section lists winter hours November 22 through March 1, Sunday through Thursday 8 a.m. to 5 p.m. and Friday and Saturday 8 a.m. to 6 p.m., and summer hours March 2 through November 17, Sunday through Thursday 8 a.m. to 7 p.m. and Friday and Saturday 8 a.m. to 9 p.m. The top of the same page lists summer hours as March 1 through November 16. Hours change, so call 256-488-5111. The address on the park page is 19644 Hwy 281, Delta, AL 36258. That page does not publish a coordinate. A census address-range search for that address returned no match. This pin is the Cheaha Trailhead Alabama Recreation Trails publishes at 33.47123, -85.80637. The campgrounds and the spigots use the same pin because those pages do not publish a separate coordinate. The park says day-use areas and trails close at sunset. Day admission for ages 12 and older is $5, with lower fees on the page for children, seniors 62 and older, and veterans and active military. On this corridor the pin is about 4.7 miles off the line.",
+      "mile": 72
+    }
+  ],
+  "camping": [
+    {
+      "id": "cheaha",
+      "name": "Cheaha State Park",
+      "lat": 33.47123,
+      "lng": -85.80637,
+      "kind": "camping",
+      "note": "The conservation department said on October 9, 2025 that the Pinhoti passes through Cheaha State Park. Alabama Recreation Trails titles the next segment Cheaha Trailhead to US 431, 17.6 miles, through the park. The campgrounds page lists 77 improved sites, including 4 ADA sites, with 20, 30, and 50 amp hookups plus water and sewer, and a bathhouse. Upper primitive has 26 tent sites along Tower Road, with shared spigots and no bathhouse. CCC primitive has 28 tent sites, a vault toilet, and community spigots, on the ground used by Civilian Conservation Corps company 2420. The group area has 5 sites for 9 to 25 people, and its lake area has no water or restrooms from November 1 through March. Check-in at the Mountain Store begins at noon and check-out is 11 a.m. Weekends require two nights. Talladega race weekends and holidays require three nights. A site fee covers 4 people, then $3 for each added guest, with an 8 guest limit except in the group area. Primitive sites can buy a shower pass at the store for $5 a person. The campground phone on the park page is 256-488-5115, and the campgrounds page says to call the store at 256-488-5111. Pets must be on a leash of 6 feet or less. Alabama Recreation Trails says Blue Mountain Shelter is 2.1 miles north of this trailhead and does not publish a coordinate, so the shelter is not pinned. The park pages do not publish a campground coordinate. This pin is the state trailhead, 33.47123, -85.80637. On this corridor the pin is about 4.7 miles off the line.",
+      "mile": 72
+    },
+    {
+      "id": "pine-glen",
+      "name": "Pine Glen",
+      "lat": 33.7247323,
+      "lng": -85.6025974,
+      "kind": "camping",
+      "note": "The Forest Service page, updated April 30, 2026, says the area is open, with 21 campsites, cooking grills, and access to the Pinhoti Trail. It is first come, first served, $3 a night, all year. Check-in is 2 p.m. and check-out is noon. Quiet hours are 10 p.m. to 6 a.m. Restrooms are vault toilets. The Water line says potable water is not available, so this list does not count it as drinking water. Forest Order 2012-05-02, posted with an update date of April 2, 2026, limits a stay to 14 days and limits each camp unit to two vehicles, except motorcycles and bicycles. The order spells this name Pine Glenn. The Shoal Creek Ranger District phone is 256-463-2272. This pin is the Forest Service coordinate, 33.7247323, -85.6025974. On this corridor the pin is about 0.4 miles off the line.",
+      "mile": 114
+    },
+    {
+      "id": "coleman",
+      "name": "Coleman Lake",
+      "lat": 33.78490987,
+      "lng": -85.55892072,
+      "kind": "camping",
+      "note": "The Forest Service page, updated April 30, 2026, says the area is open and has 39 campsites with water and electrical hookups, bathhouses, and access to the Pinhoti Trail. A single site is $16 a night. The season is March 15 to December 8. Check-in is 2 p.m. and check-out is noon. Quiet hours are 10 p.m. to 6 a.m. The page says two comfort stations and seven sites are fully accessible, and that most sites take recreational vehicles up to 35 feet. A picnic shelter that seats 40 is $15, first come or reserved. Forest Order 2012-05-02 limits a stay to 14 days and limits each camp unit to two vehicles, except motorcycles and bicycles. The Shoal Creek Ranger District phone is 256-463-2272. This pin is the Forest Service coordinate, 33.78490987, -85.55892072. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 124
+    }
+  ],
+  "water": [
+    {
+      "id": "cheaha-water",
+      "name": "Cheaha State Park",
+      "lat": 33.47123,
+      "lng": -85.80637,
+      "kind": "water",
+      "note": "The campgrounds page says improved sites have water hookups. Upper primitive sites have shared water spigots. CCC primitive sites have community water spigots. Group sites have a community water spigot, and the same paragraph says the lake area has no water or restrooms from November 1 through March. Alabama Recreation Trails lists drinking water on the Cheaha Trailhead segment. The park pages do not publish a spigot coordinate. This pin is the state trailhead, the same point as the store and the campgrounds. Flow is not checked. On this corridor the pin is about 4.7 miles off the line.",
+      "mile": 72
+    },
+    {
+      "id": "coleman-water",
+      "name": "Coleman Lake",
+      "lat": 33.78490987,
+      "lng": -85.55892072,
+      "kind": "water",
+      "note": "The Forest Service page says potable water is available. The campground season on that page is March 15 to December 8. The page does not say the tap is turned off outside that season. Flow is not checked. This pin is the Forest Service coordinate for the recreation area. On this corridor the pin is about 1.5 miles off the line.",
+      "mile": 124
+    }
+  ]
+}
