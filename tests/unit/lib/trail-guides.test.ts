@@ -604,16 +604,19 @@ describe('trail guides', () => {
     expect(jmt!.synopsis).toMatch(/Bear Creek is named/);
   });
 
-  it('keeps Superior Hiking Trail resupply separate and leaves water and camping empty', () => {
+  it('keeps Superior Hiking Trail resupply and water separate and leaves camping empty', () => {
     const sht = getTrailGuide('sht');
     expect(sht).toBeTruthy();
     expect(sht!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    for (const stop of sht!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    }
     expect(sht!.sourceUrl).toBe('https://superiorhiking.org/thru-hiking/');
     const lists = guideListStops(sht!.stops);
     expect(lists.resupply.length).toBe(10);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(53);
     expect(lists.camping.length).toBe(0);
-    const ids = lists.resupply.map((stop) => stop.id);
+    const ids = [...lists.resupply, ...lists.water].map((stop) => stop.id);
     expect(new Set(ids).size).toBe(ids.length);
     expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
     const highlights = sht!.stops.filter((s) => s.kind === 'highlight');
@@ -638,9 +641,86 @@ describe('trail guides', () => {
     const names = ['Duluth', 'Two Harbors', 'Beaver Bay', 'Silver Bay', 'Finland', 'Schroeder', 'Tofte', 'Lutsen', 'Grand Marais', 'Hovland'];
     const miles = names.map((name) => lists.resupply.find((s) => s.name === name)?.mile ?? 0);
     expect(miles).toEqual([...miles].sort((a, b) => a - b));
+    expect(lists.water.map((s) => [s.name, s.mile])).toEqual([
+      ['Silver Creek', 1],
+      ['Lost Lake', 2],
+      ['Gill Creek', 5],
+      ['Mission Creek', 8],
+      ['Sargent Creek', 11],
+      ['Knowlton Creek', 19],
+      ['Kingsbury Creek', 21],
+      ['Keene Creek', 22],
+      ['St. Louis River', 25],
+      ['Chester Creek', 35],
+      ['Amity Creek', 44],
+      ['Knife River', 70],
+      ['West Branch Knife River', 77],
+      ['McCarthy Creek', 82],
+      ['Stewart River', 90],
+      ['Silver Creek', 93],
+      ['Encampment River', 98],
+      ['Crow Creek', 101],
+      ['Gooseberry River', 111],
+      ['Beaver River', 134],
+      ['Bean Lake', 138],
+      ['Bear Lake', 139],
+      ['Baptism River', 148],
+      ['Sawmill Creek', 152],
+      ['East Branch Baptism River', 153],
+      ['Egge Lake', 159],
+      ['Sonju Lake', 163],
+      ['Manitou River', 168],
+      ['Caribou River', 172],
+      ['Two Island River', 185],
+      ['Fredenburg Creek', 185],
+      ['Cross River', 189],
+      ['Temperance River', 191],
+      ['Onion River', 204],
+      ['Poplar River', 211],
+      ['Lutsen Mountains', 212],
+      ['Lake Agnes', 217],
+      ['Jonvick Creek', 219],
+      ['Caribou Lake', 219],
+      ['Indian Camp Creek', 228],
+      ['Cascade River', 231],
+      ['Sundling Creek', 234],
+      ['Devil Track River', 257],
+      ['Durfee Creek', 260],
+      ['Cliff Creek', 264],
+      ['Kadunce River', 267],
+      ['Brule River', 277],
+      ['Judge C.R. Magney State Park', 277],
+      ['Gauthier Creek', 278],
+      ['Flute Reed River', 286],
+      ['Carlson Creek', 291],
+      ['Jackson Lake', 299],
+      ['Swamp River', 308],
+    ]);
+    expect(lists.water.every((s) => s.kind === 'water' && s.mile != null)).toBe(true);
+    expect(
+      lists.water
+        .filter((s) => s.name !== 'Lutsen Mountains' && s.name !== 'Judge C.R. Magney State Park')
+        .every((s) => /Treat it/.test(s.note)),
+    ).toBe(true);
+    expect(lists.water.find((s) => s.name === 'Gooseberry River')?.note).toMatch(
+      /Geographic Names Information System mouth/,
+    );
+    expect(lists.water.find((s) => s.name === 'Lutsen Mountains')?.note).toMatch(/drinking water/);
+    expect(lists.water.find((s) => s.name === 'Judge C.R. Magney State Park')?.note).toMatch(
+      /drinking water spigots/,
+    );
+    expect(lists.water.find((s) => s.name === 'St. Louis River')?.note).toMatch(/not the gorge/);
+    expect(
+      lists.water.some((s) =>
+        ['Split Rock River', 'Red River', 'Sucker River', 'Coffee Creek', 'Trout Creek'].includes(s.name),
+      ),
+    ).toBe(false);
     expect(sht!.synopsis).toMatch(/94 designated sites/);
     expect(sht!.synopsis).toMatch(/300 miles of main trail/);
     expect(sht!.synopsis).toMatch(/February 2025/);
+    expect(sht!.synopsis).toMatch(/Split Rock River/);
+    expect(sht!.synopsis).toMatch(/Coffee Creek is named in Duluth/);
+    expect(sht!.synopsis).toMatch(/South Carlson Pond Camp is gone/);
   });
 
   it('keeps Ouachita resupply, water, and camping as separate lists', () => {

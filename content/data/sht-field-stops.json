@@ -1,5 +1,5 @@
 {
-  "source": "Superior Hiking Trail Association know-before, thru-hike, backpacking, and section pages at superiorhiking.org, the May 2020 town services sheet, and the February 2025 package-hold sheet. Town pins are USGS GNIS populated places. The association does not publish a free coordinate chart of the 94 campsites or a drinking-water chart. Those charts are in the paid guidebook, databook, and map series, which are not copied. Not a paid phone app.",
+  "source": "Superior Hiking Trail Association know-before, thru-hike, backpacking, trail conditions, and section pages at superiorhiking.org, the May 2020 town services sheet, and the February 2025 package-hold sheet. Town pins are USGS GNIS populated places. Stream pins are USGS mouths. Lake pins are USGS lakes. Lutsen Mountains is the Census Bureau match for the resort address. Judge C.R. Magney is the Minnesota DNR park point. The paid guidebook, databook, and map series are not copied. Not a paid phone app.",
   "resupply": [
     {
       "id": "duluth",
@@ -93,5 +93,483 @@
     }
   ],
   "camping": [],
-  "water": []
+  "water": [
+    {
+      "id": "silver-creek-jay-cooke",
+      "name": "Silver Creek",
+      "lat": 46.64523,
+      "lng": -92.35076,
+      "note": "The Jay Cooke section names Silver Creek as a state park backcountry campsite. This pin is the USGS Geographic Names Information System mouth in Carlton County, Minnesota, 46.64523, -92.35076. The page does not publish the trail crossing. Other Carlton County Silver Creeks, and the Lake County Silver Creek near Two Harbors, are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 0.8 miles off the line.",
+      "kind": "water",
+      "mile": 1
+    },
+    {
+      "id": "lost-lake",
+      "name": "Lost Lake",
+      "lat": 46.64052,
+      "lng": -92.33397,
+      "note": "The Jay Cooke section names Lost Lake as a state park backcountry campsite. This pin is the USGS lake in Carlton County, Minnesota, 46.64052, -92.33397. Other Minnesota Lost Lakes are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 1.6 miles off the line.",
+      "kind": "water",
+      "mile": 2
+    },
+    {
+      "id": "gill-creek",
+      "name": "Gill Creek",
+      "lat": 46.66301,
+      "lng": -92.3252,
+      "note": "The Jay Cooke section names Gill Creek Valley. This pin is the USGS Geographic Names Information System mouth in Carlton County, Minnesota, 46.66301, -92.3252. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.6 miles off the line.",
+      "kind": "water",
+      "mile": 5
+    },
+    {
+      "id": "mission-creek",
+      "name": "Mission Creek",
+      "lat": 46.65884,
+      "lng": -92.27603,
+      "note": "The Grand Portage section names the stone bridge over Mission Creek. This pin is the USGS Geographic Names Information System mouth in Carlton and St. Louis counties, Minnesota, 46.65884, -92.27603. The page does not publish the trail crossing. The same point is filed in both counties. Treat it. Flow is not checked. On this corridor the pin is about 2.2 miles off the line.",
+      "kind": "water",
+      "mile": 8
+    },
+    {
+      "id": "sargent-creek",
+      "name": "Sargent Creek",
+      "lat": 46.65328,
+      "lng": -92.22631,
+      "note": "The Fond du Lac section names Sargent Creek valley. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.65328, -92.22631. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 3.9 miles off the line.",
+      "kind": "water",
+      "mile": 11
+    },
+    {
+      "id": "knowlton-creek",
+      "name": "Knowlton Creek",
+      "lat": 46.71439,
+      "lng": -92.19714,
+      "note": "The Spirit Mountain section says the trail runs almost a mile along Knowlton Creek. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.71439, -92.19714. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.4 miles off the line.",
+      "kind": "water",
+      "mile": 19
+    },
+    {
+      "id": "kingsbury-creek",
+      "name": "Kingsbury Creek",
+      "lat": 46.72412,
+      "lng": -92.18159,
+      "note": "The Waseca Street section names Kingsbury Creek. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.72412, -92.18159. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.3 miles off the line.",
+      "kind": "water",
+      "mile": 21
+    },
+    {
+      "id": "keene-creek",
+      "name": "Keene Creek",
+      "lat": 46.72745,
+      "lng": -92.16159,
+      "note": "The Waseca Street and Skyline Parkway sections name Keene Creek. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.72745, -92.16159. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.7 miles off the line.",
+      "kind": "water",
+      "mile": 22
+    },
+    {
+      "id": "st-louis-river",
+      "name": "St. Louis River",
+      "lat": 46.73773,
+      "lng": -92.1402,
+      "note": "The Jay Cooke section names views of the St. Louis River. This pin is the USGS Geographic Names Information System mouth in Carlton and St. Louis counties, Minnesota, 46.73773, -92.1402. The page does not publish the trail crossing. The same point is filed in both counties. The mouth is not the gorge in the park. Treat it. Flow is not checked. On this corridor the pin is about 1.8 miles off the line.",
+      "kind": "water",
+      "mile": 25
+    },
+    {
+      "id": "chester-creek",
+      "name": "Chester Creek",
+      "lat": 46.79745,
+      "lng": -92.07936,
+      "note": "The Rose Garden section names the Chester Creek Trail. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.79745, -92.07936. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.2 miles off the line.",
+      "kind": "water",
+      "mile": 35
+    },
+    {
+      "id": "amity-creek",
+      "name": "Amity Creek",
+      "lat": 46.83884,
+      "lng": -92.00686,
+      "note": "The Hartley section says the trail travels high above Amity Creek. This pin is the USGS Geographic Names Information System mouth in St. Louis County, Minnesota, 46.83884, -92.00686. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is on the line.",
+      "kind": "water",
+      "mile": 44
+    },
+    {
+      "id": "knife-river",
+      "name": "Knife River",
+      "lat": 46.94967,
+      "lng": -91.7788,
+      "note": "The Rossini Road section names the Knife River. This pin is the USGS Geographic Names Information System mouth in Lake and St. Louis counties, Minnesota, 46.94967, -91.7788. The page does not publish the trail crossing. The same point is filed in both counties. A Lake County Knife River farther north is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 0.5 miles off the line.",
+      "kind": "water",
+      "mile": 70
+    },
+    {
+      "id": "west-branch-knife-river",
+      "name": "West Branch Knife River",
+      "lat": 47.00994,
+      "lng": -91.75713,
+      "note": "The Fox Farm section names the West Branch of the Knife River. This pin is the USGS Geographic Names Information System mouth in St. Louis and Lake counties, Minnesota, 47.00994, -91.75713. The page does not publish the trail crossing. The same point is filed in both counties. Treat it. Flow is not checked. On this corridor the pin is about 2.2 miles off the line.",
+      "kind": "water",
+      "mile": 77
+    },
+    {
+      "id": "mccarthy-creek",
+      "name": "McCarthy Creek",
+      "lat": 47.07466,
+      "lng": -91.77518,
+      "note": "The Rossini Road section names tributaries of McCarthy Creek. This pin is the USGS Geographic Names Information System mouth in Lake and St. Louis counties, Minnesota, 47.07466, -91.77518. The page does not publish the trail crossing. The same point is filed in both counties. The mouth is not those tributaries. Treat it. Flow is not checked. On this corridor the pin is about 6.2 miles off the line.",
+      "kind": "water",
+      "mile": 82
+    },
+    {
+      "id": "stewart-river",
+      "name": "Stewart River",
+      "lat": 47.04744,
+      "lng": -91.63046,
+      "note": "The Demonstration Forest section names the Stewart River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.04744, -91.63046. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "kind": "water",
+      "mile": 90
+    },
+    {
+      "id": "silver-creek",
+      "name": "Silver Creek",
+      "lat": 47.06327,
+      "lng": -91.60463,
+      "note": "The Reeves Road section says the trail runs nearly 2 miles along Silver Creek. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.06327, -91.60463. The page does not publish the trail crossing. The Carlton County Silver Creek at Jay Cooke is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "kind": "water",
+      "mile": 93
+    },
+    {
+      "id": "encampment-river",
+      "name": "Encampment River",
+      "lat": 47.09133,
+      "lng": -91.57129,
+      "note": "The Lake County Road 301 section names the Encampment River ford. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.09133, -91.57129. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.7 miles off the line.",
+      "kind": "water",
+      "mile": 98
+    },
+    {
+      "id": "crow-creek",
+      "name": "Crow Creek",
+      "lat": 47.09966,
+      "lng": -91.54491,
+      "note": "The trail conditions page names Crow Creek near West Castle Danger Road. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.09966, -91.54491. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "kind": "water",
+      "mile": 101
+    },
+    {
+      "id": "gooseberry-river",
+      "name": "Gooseberry River",
+      "lat": 47.14271,
+      "lng": -91.45685,
+      "note": "The Castle Danger section says the trail runs 4 miles along the Gooseberry River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.14271, -91.45685. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.2 miles off the line.",
+      "kind": "water",
+      "mile": 111
+    },
+    {
+      "id": "beaver-river",
+      "name": "Beaver River",
+      "lat": 47.2591,
+      "lng": -91.29295,
+      "note": "The Lax Lake Road section says the trail follows the Beaver River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.2591, -91.29295. The page does not publish the trail crossing. St. Louis County streams of the same name are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 0.8 miles off the line.",
+      "kind": "water",
+      "mile": 134
+    },
+    {
+      "id": "bean-lake",
+      "name": "Bean Lake",
+      "lat": 47.30863,
+      "lng": -91.30099,
+      "note": "The Silver Bay section names Bean and Bear Lakes. This pin is the USGS lake in Lake County, Minnesota, 47.30863, -91.30099. A Cook County Bean Lake is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.6 miles off the line.",
+      "kind": "water",
+      "mile": 138
+    },
+    {
+      "id": "bear-lake",
+      "name": "Bear Lake",
+      "lat": 47.3126,
+      "lng": -91.29116,
+      "note": "The Silver Bay section names Bean and Bear Lakes. This pin is the USGS lake in Lake County, Minnesota, 47.3126, -91.29116. Another Lake County Bear Lake, and the St. Louis County lakes of that name, are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.5 miles off the line.",
+      "kind": "water",
+      "mile": 139
+    },
+    {
+      "id": "baptism-river",
+      "name": "Baptism River",
+      "lat": 47.33604,
+      "lng": -91.19767,
+      "note": "The Silver Bay section names the bridge over the High Falls of the Baptism River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.33604, -91.19767. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.6 miles off the line.",
+      "kind": "water",
+      "mile": 148
+    },
+    {
+      "id": "sawmill-creek",
+      "name": "Sawmill Creek",
+      "lat": 47.38159,
+      "lng": -91.20822,
+      "note": "The Lake County Road 6 section names Sawmill Creek valley. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.38159, -91.20822. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 4.1 miles off the line.",
+      "kind": "water",
+      "mile": 152
+    },
+    {
+      "id": "east-branch-baptism-river",
+      "name": "East Branch Baptism River",
+      "lat": 47.41326,
+      "lng": -91.24378,
+      "note": "The trail conditions page names the East Branch Baptism River bridge near Finland. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.41326, -91.24378. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 6.8 miles off the line.",
+      "kind": "water",
+      "mile": 153
+    },
+    {
+      "id": "egge-lake",
+      "name": "Egge Lake",
+      "lat": 47.45824,
+      "lng": -91.21807,
+      "note": "The Lake County Road 7 section names Egge Lake. This pin is the USGS lake in Lake County, Minnesota, 47.45824, -91.21807. Treat it. Flow is not checked. On this corridor the pin is about 8.0 miles off the line.",
+      "kind": "water",
+      "mile": 159
+    },
+    {
+      "id": "sonju-lake",
+      "name": "Sonju Lake",
+      "lat": 47.48335,
+      "lng": -91.20918,
+      "note": "The Lake County Road 7 section names Sonju Lake. This pin is the USGS lake in Lake County, Minnesota, 47.48335, -91.20918. Treat it. Flow is not checked. On this corridor the pin is about 8.8 miles off the line.",
+      "kind": "water",
+      "mile": 163
+    },
+    {
+      "id": "manitou-river",
+      "name": "Manitou River",
+      "lat": 47.4427,
+      "lng": -91.06406,
+      "note": "The Crosby-Manitou section names the bridge over the Manitou River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.4427, -91.06406. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.9 miles off the line.",
+      "kind": "water",
+      "mile": 168
+    },
+    {
+      "id": "caribou-river",
+      "name": "Caribou River",
+      "lat": 47.46186,
+      "lng": -91.02878,
+      "note": "The Crosby-Manitou section names the bridge over the Caribou River. This pin is the USGS Geographic Names Information System mouth in Lake County, Minnesota, 47.46186, -91.02878. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.5 miles off the line.",
+      "kind": "water",
+      "mile": 172
+    },
+    {
+      "id": "two-island-river",
+      "name": "Two Island River",
+      "lat": 47.5238,
+      "lng": -90.92183,
+      "note": "The Caribou Falls section names the Two Island River. This pin is the USGS Geographic Names Information System mouth in Lake and Cook counties, Minnesota, 47.5238, -90.92183. The page does not publish the trail crossing. The same point is filed in both counties. Treat it. Flow is not checked. On this corridor the pin is about 0.7 miles off the line.",
+      "kind": "water",
+      "mile": 185
+    },
+    {
+      "id": "fredenburg-creek",
+      "name": "Fredenburg Creek",
+      "lat": 47.53658,
+      "lng": -90.93877,
+      "note": "The Cook County Road 1 section names Fredenburg Creek. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.53658, -90.93877. The page does not publish the trail crossing. The survey spells that stream Fredenberg Creek. Treat it. Flow is not checked. On this corridor the pin is about 1.9 miles off the line.",
+      "kind": "water",
+      "mile": 185
+    },
+    {
+      "id": "cross-river",
+      "name": "Cross River",
+      "lat": 47.54297,
+      "lng": -90.89183,
+      "note": "The Cook County Road 1 section says the trail follows the Cross River. This pin is the USGS Geographic Names Information System mouth in Lake and Cook counties, Minnesota, 47.54297, -90.89183. The page does not publish the trail crossing. The same point is filed in both counties. A Cook County Cross River farther inland is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 0.5 miles off the line.",
+      "kind": "water",
+      "mile": 189
+    },
+    {
+      "id": "temperance-river",
+      "name": "Temperance River",
+      "lat": 47.55335,
+      "lng": -90.87319,
+      "note": "The Cook County Road 1 section and the Temperance River section name the Temperance River. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.55335, -90.87319. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.4 miles off the line.",
+      "kind": "water",
+      "mile": 191
+    },
+    {
+      "id": "onion-river",
+      "name": "Onion River",
+      "lat": 47.60796,
+      "lng": -90.77098,
+      "note": "The trail conditions page names the Onion River bridge. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.60796, -90.77098. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.1 miles off the line.",
+      "kind": "water",
+      "mile": 204
+    },
+    {
+      "id": "poplar-river",
+      "name": "Poplar River",
+      "lat": 47.63574,
+      "lng": -90.70737,
+      "note": "The Lutsen Mountains section says the trail parallels the Poplar River. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.63574, -90.70737. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "kind": "water",
+      "mile": 211
+    },
+    {
+      "id": "lutsen-mountains",
+      "name": "Lutsen Mountains",
+      "lat": 47.662984898125,
+      "lng": -90.713786813787,
+      "note": "The Temperance to Pincushion section says the Lutsen Mountains Recreation Area trailhead has drinking water. Lutsen Mountains publishes 467 Ski Hill Road, Lutsen, MN 55612. This pin is the Census Bureau address-range match on the range 445 to 499, 47.66298, -90.71379. It is an address-range interpolation, not a surveyed tap. This is the resort address, not the USGS town pin. On this corridor the pin is about 2.1 miles off the line.",
+      "kind": "water",
+      "mile": 212
+    },
+    {
+      "id": "lake-agnes",
+      "name": "Lake Agnes",
+      "lat": 47.69795,
+      "lng": -90.67598,
+      "note": "The Lutsen Mountains section names Lake Agnes. This pin is the USGS lake in Cook County, Minnesota, 47.69795, -90.67598. The St. Louis County Lake Agnes is not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.5 miles off the line.",
+      "kind": "water",
+      "mile": 217
+    },
+    {
+      "id": "jonvick-creek",
+      "name": "Jonvick Creek",
+      "lat": 47.66296,
+      "lng": -90.62792,
+      "note": "The backpacking page names Jonvick Creek. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.66296, -90.62792. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line.",
+      "kind": "water",
+      "mile": 219
+    },
+    {
+      "id": "caribou-lake",
+      "name": "Caribou Lake",
+      "lat": 47.70044,
+      "lng": -90.65953,
+      "note": "The Lutsen Mountains section names the view of Caribou Lake. This pin is the USGS lake in Cook County, Minnesota, 47.70044, -90.65953. Other Minnesota Caribou Lakes are not this pin. Treat it. Flow is not checked. On this corridor the pin is about 3.3 miles off the line.",
+      "kind": "water",
+      "mile": 219
+    },
+    {
+      "id": "indian-camp-creek",
+      "name": "Indian Camp Creek",
+      "lat": 47.69268,
+      "lng": -90.54874,
+      "note": "The trail conditions page names the Indian Camp Creek ford. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.69268, -90.54874. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.6 miles off the line.",
+      "kind": "water",
+      "mile": 228
+    },
+    {
+      "id": "cascade-river",
+      "name": "Cascade River",
+      "lat": 47.70685,
+      "lng": -90.52263,
+      "note": "The Caribou Trail section names the Cascade River. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.70685, -90.52263. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.9 miles off the line.",
+      "kind": "water",
+      "mile": 231
+    },
+    {
+      "id": "sundling-creek",
+      "name": "Sundling Creek",
+      "lat": 47.76434,
+      "lng": -90.52096,
+      "note": "The Bally Creek Road section names Sundling Creek. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.76434, -90.52096. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 4.4 miles off the line.",
+      "kind": "water",
+      "mile": 234
+    },
+    {
+      "id": "devil-track-river",
+      "name": "Devil Track River",
+      "lat": 47.76823,
+      "lng": -90.26122,
+      "note": "The Grand Marais section names the Devil Track River gorge. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.76823, -90.26122. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.7 miles off the line.",
+      "kind": "water",
+      "mile": 257
+    },
+    {
+      "id": "durfee-creek",
+      "name": "Durfee Creek",
+      "lat": 47.77657,
+      "lng": -90.22539,
+      "note": "The trail conditions page names the Durfee Creek bridge. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.77657, -90.22539. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 0.9 miles off the line.",
+      "kind": "water",
+      "mile": 260
+    },
+    {
+      "id": "cliff-creek",
+      "name": "Cliff Creek",
+      "lat": 47.78296,
+      "lng": -90.18372,
+      "note": "The trail conditions page names the Cliff Creek crossing. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.78296, -90.18372. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.4 miles off the line.",
+      "kind": "water",
+      "mile": 264
+    },
+    {
+      "id": "kadunce-river",
+      "name": "Kadunce River",
+      "lat": 47.79351,
+      "lng": -90.15483,
+      "note": "The Cook County Road 58 section names the Kadunce River. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.79351, -90.15483. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.3 miles off the line.",
+      "kind": "water",
+      "mile": 267
+    },
+    {
+      "id": "brule-river",
+      "name": "Brule River",
+      "lat": 47.81657,
+      "lng": -90.05011,
+      "note": "The Judge Magney section says the trail follows the Brule River. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.81657, -90.05011. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 2.1 miles off the line.",
+      "kind": "water",
+      "mile": 277
+    },
+    {
+      "id": "judge-magney",
+      "name": "Judge C.R. Magney State Park",
+      "lat": 47.817415,
+      "lng": -90.053747,
+      "note": "The Judge Magney section says that trailhead has drinking water. This pin is the Minnesota DNR point for the park, 47.817415, -90.053747. The DNR says drinking water spigots are in the campground and the day use area, and that they are turned off for part of the year. The Census Bureau did not match the park address 4051 East Highway 61. On this corridor the pin is about 1.9 miles off the line.",
+      "kind": "water",
+      "mile": 277
+    },
+    {
+      "id": "gauthier-creek",
+      "name": "Gauthier Creek",
+      "lat": 47.82518,
+      "lng": -90.04983,
+      "note": "The Kadunce River section names Gauthier Creek. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.82518, -90.04983. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.5 miles off the line.",
+      "kind": "water",
+      "mile": 278
+    },
+    {
+      "id": "flute-reed-river",
+      "name": "Flute Reed River",
+      "lat": 47.83879,
+      "lng": -89.96621,
+      "note": "The Judge Magney section names the Flute Reed River valley. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.83879, -89.96621. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 2.4 miles off the line.",
+      "kind": "water",
+      "mile": 286
+    },
+    {
+      "id": "carlson-creek",
+      "name": "Carlson Creek",
+      "lat": 47.86129,
+      "lng": -89.92538,
+      "note": "The County Road 70 section names Carlson Creek, and the trail conditions page names a Carlson Creek crossing as a water source. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 47.86129, -89.92538. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 1.9 miles off the line.",
+      "kind": "water",
+      "mile": 291
+    },
+    {
+      "id": "jackson-lake",
+      "name": "Jackson Lake",
+      "lat": 47.92882,
+      "lng": -89.90348,
+      "note": "The Jackson Lake Road section names Jackson Lake. This pin is the USGS lake in Cook County, Minnesota, 47.92882, -89.90348. Treat it. Flow is not checked. On this corridor the pin is about 0.8 miles off the line.",
+      "kind": "water",
+      "mile": 299
+    },
+    {
+      "id": "swamp-river",
+      "name": "Swamp River",
+      "lat": 48.00156,
+      "lng": -89.92704,
+      "note": "The Jackson Lake Road section names the Swamp River valley. This pin is the USGS Geographic Names Information System mouth in Cook County, Minnesota, 48.00156, -89.92704. The page does not publish the trail crossing. Treat it. Flow is not checked. On this corridor the pin is about 3.4 miles off the line.",
+      "kind": "water",
+      "mile": 308
+    }
+  ]
 }
