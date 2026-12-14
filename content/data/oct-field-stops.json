@@ -1,0 +1,503 @@
+{
+  "source": "Oregon State Parks Oregon Coast Trail page and the ten section maps dated August 2020. Section 6 is filed as OCT-Map6.pdf. The older page at oregon.gov/oprd/PRP/Pages/PLA-oct.aspx returns 404. Oregon Coast Trail Action Plan, October 2023, prepared for Oregon Parks and Recreation Department. Oregon Coast Trail Foundation homepage. State parks inventory that fills the public park pages. Tillamook County Barview Jetty campground page and day-use page. Tillamook County day-use page for Webb County Campground. Curry County Boice Cope Park page. Census Bureau address matches. Oregon State Parks hiker/biker FAQ.",
+  "resupply": [],
+  "camping": [
+    {
+      "id": "fort-stevens",
+      "name": "Fort Stevens State Park",
+      "lat": 46.18422,
+      "lng": -123.95682,
+      "kind": "camping",
+      "mile": 2,
+      "note": "The section 1 map, dated August 2020, places the camping symbol at Fort Stevens State Park. The park page lists a hiker/biker camp, flush toilets, hot showers, and electrical sites with water, and it says camping is open year round. The section map uses the camping symbol here. It does not use the hiker/biker symbol at this park. The same map says the trail begins at the Columbia River south jetty and that the trailhead is 4 miles north of this campground. The map does not publish a coordinate for that trailhead, so the jetty is not pinned. This pin is the state parks inventory point, 46.18422, -123.95682. On this corridor the pin is about 0.3 miles off the line."
+    },
+    {
+      "id": "nehalem-bay",
+      "name": "Nehalem Bay State Park",
+      "lat": 45.70911,
+      "lng": -123.93151,
+      "kind": "camping",
+      "mile": 49,
+      "note": "The section 2 map, dated August 2020, places the camping symbol at Nehalem Bay State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 45.70911, -123.93151. On this corridor the pin is about 0.9 miles off the line."
+    },
+    {
+      "id": "barview",
+      "name": "Barview Jetty County Campground",
+      "lat": 45.569297,
+      "lng": -123.944862,
+      "kind": "camping",
+      "mile": 63,
+      "note": "The section 2 map, dated August 2020, places the camping symbol at Barview Jetty. It does not place the drinking water symbol there. The Tillamook County campground page says the campground offers year-round RV and tent camping, with check-in at 3:30 p.m. and check-out at 1:30 p.m. The amenity list includes the word Water. It does not say drinking water or potable water is available, so this list does not count a tap. That page prints 8000 Cedar Street, Rockaway Beach, OR 97136. The county day-use page prints 8000 Cedar Avenue and publishes 45.569297, -123.944862 for this campground. A census search matched neither street spelling. This pin is the day-use coordinate. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "cape-lookout",
+      "name": "Cape Lookout State Park",
+      "lat": 45.36682,
+      "lng": -123.96215,
+      "kind": "camping",
+      "mile": 83,
+      "note": "The section 2 map, dated August 2020, places the camping symbol at Cape Lookout State Park. Section 3 repeats that symbol. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 45.36682, -123.96215. On this corridor the pin is about 0.1 miles off the line."
+    },
+    {
+      "id": "webb",
+      "name": "Webb County Campground",
+      "lat": 45.216059,
+      "lng": -123.969272,
+      "kind": "camping",
+      "mile": 99,
+      "note": "The October 2023 Oregon Coast Trail Action Plan names Webb County Campground as the north end of a camping gap that runs to Devil's Lake, so the campground is an existing stop on the route. The section maps in hand do not place a separate symbol on this name. The Tillamook County day-use page lists the campground at 33005 Cape Kiwanda Drive in Pacific City and publishes 45.216059, -123.969272. That page lists a restroom and showers. It does not say drinking water is available, so this list does not count a tap. A census match of that street address is 45.215527343463, -123.969623620924, about 0.04 miles from this pin. This pin is the county coordinate. On this corridor the pin is about 0.6 miles off the line."
+    },
+    {
+      "id": "devils-lake",
+      "name": "Devil's Lake State Recreation Area",
+      "lat": 44.97131,
+      "lng": -124.0138,
+      "kind": "camping",
+      "mile": 123,
+      "note": "The section 3 map, dated August 2020, places the camping symbol at Devil's Lake State Recreation Area. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 44.97131, -124.01380. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "beverly-beach",
+      "name": "Beverly Beach State Park",
+      "lat": 44.7255,
+      "lng": -124.05836,
+      "kind": "camping",
+      "mile": 148,
+      "note": "The section 4 map, dated August 2020, places the camping symbol at Beverly Beach State Park. A second symbol row farther north on that sheet sits between the Yaquina Head and Devils Punchbowl labels, and that row is not this pin. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 44.72550, -124.05836. On this corridor the pin is about 1.1 miles off the line."
+    },
+    {
+      "id": "south-beach",
+      "name": "South Beach State Park",
+      "lat": 44.59912,
+      "lng": -124.05934,
+      "kind": "camping",
+      "mile": 161,
+      "note": "The section 4 map, dated August 2020, places the camping symbol at South Beach State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 44.59912, -124.05934. On this corridor the pin is about 0.4 miles off the line."
+    },
+    {
+      "id": "beachside",
+      "name": "Beachside State Recreation Site",
+      "lat": 44.38147,
+      "lng": -124.08845,
+      "kind": "camping",
+      "mile": 182,
+      "note": "The section 5 map, dated August 2020, places the camping symbol at Beachside State Recreation Site. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 44.38147, -124.08845. On this corridor the pin is about 0.3 miles off the line."
+    },
+    {
+      "id": "washburne",
+      "name": "Carl G. Washburne Memorial State Park",
+      "lat": 44.16025,
+      "lng": -124.11507,
+      "kind": "camping",
+      "mile": 205,
+      "note": "The section 5 map, dated August 2020, places the camping symbol at Carl G. Washburne Memorial State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 44.16025, -124.11507. On this corridor the pin is about 1.3 miles off the line."
+    },
+    {
+      "id": "honeyman",
+      "name": "Jessie M. Honeyman Memorial State Park",
+      "lat": 43.92995,
+      "lng": -124.1069,
+      "kind": "camping",
+      "mile": 227,
+      "note": "The section 6 map, dated August 2020, places the camping symbol at Jessie M. Honeyman Memorial State Park. Section 6 is the file OCT-Map6.pdf. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 43.92995, -124.10690. On this corridor the pin is about 4 miles off the line."
+    },
+    {
+      "id": "umpqua-lighthouse",
+      "name": "Umpqua Lighthouse State Park",
+      "lat": 43.66261,
+      "lng": -124.19441,
+      "kind": "camping",
+      "mile": 255,
+      "note": "The section 6 map, dated August 2020, places the camping symbol at Umpqua Lighthouse State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 43.66261, -124.19441. On this corridor the pin is about 2.5 miles off the line."
+    },
+    {
+      "id": "tugman",
+      "name": "William M. Tugman State Park",
+      "lat": 43.59904,
+      "lng": -124.18025,
+      "kind": "camping",
+      "mile": 261,
+      "note": "The section 6 map, dated August 2020, places the camping symbol at William M. Tugman State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 43.59904, -124.18025. On this corridor the pin is about 3.8 miles off the line."
+    },
+    {
+      "id": "sunset-bay",
+      "name": "Sunset Bay State Park",
+      "lat": 43.33078,
+      "lng": -124.3714,
+      "kind": "camping",
+      "mile": 289,
+      "note": "The section 7 map, dated August 2020, places the camping symbol and the hiker/biker symbol at Sunset Bay State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 43.33078, -124.37140. On this corridor the pin is about 3.2 miles off the line."
+    },
+    {
+      "id": "bullards",
+      "name": "Bullards Beach State Park",
+      "lat": 43.15195,
+      "lng": -124.39528,
+      "kind": "camping",
+      "mile": 307,
+      "note": "The section 7 map, dated August 2020, places the camping symbol and the hiker/biker symbol at Bullards Beach State Park. Section 8 repeats the camping symbol. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 43.15195, -124.39528. On this corridor the pin is about 3.5 miles off the line."
+    },
+    {
+      "id": "boice-cope",
+      "name": "Boice Cope Park",
+      "lat": 42.903160664398,
+      "lng": -124.500833821855,
+      "kind": "camping",
+      "mile": 333,
+      "note": "The Curry County page for Boice Cope Park prints 92850 Boice Cope Road, Langlois, OR, and describes reservable campsites, check-in at 2:00 p.m., check-out at 11:00 a.m., and a maximum stay of 14 nights. The phone on that page is 541-247-3386. The October 2023 action plan still lists drop-in hiker camping here as a recommendation, so this pin is the county campground, not a hiker/biker area. The section 8 map places the drinking water symbol at Boice Cope and does not publish a tap coordinate. A census match of the street address is 42.903160664398, -124.500833821855, in ZIP 97450. This pin is that match. On this corridor the pin is about 7.6 miles off the line."
+    },
+    {
+      "id": "cape-blanco",
+      "name": "Cape Blanco State Park",
+      "lat": 42.83576,
+      "lng": -124.56078,
+      "kind": "camping",
+      "mile": 340,
+      "note": "The section 8 map, dated August 2020, places the camping symbol at Cape Blanco State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 42.83576, -124.56078. On this corridor the pin is about 10.2 miles off the line."
+    },
+    {
+      "id": "humbug",
+      "name": "Humbug Mountain State Park",
+      "lat": 42.68904,
+      "lng": -124.43124,
+      "kind": "camping",
+      "mile": 354,
+      "note": "The section 9 map, dated August 2020, places the camping symbol at Humbug Mountain State Park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 42.68904, -124.43124. On this corridor the pin is about 3 miles off the line."
+    },
+    {
+      "id": "harris-beach",
+      "name": "Harris Beach State Park",
+      "lat": 42.06497,
+      "lng": -124.30341,
+      "kind": "camping",
+      "mile": 416,
+      "note": "The section 10 map, dated August 2020, places the camping symbol at Harris Beach State Park. The October 2023 action plan says there is no tap along the stretch from Gold Beach to this park. The state parks inventory lists this park as overnight. This pin is the state parks inventory point, 42.06497, -124.30341. On this corridor the pin is about 3.4 miles off the line."
+    }
+  ],
+  "water": [
+    {
+      "id": "fort-stevens-water",
+      "name": "Fort Stevens State Park",
+      "lat": 46.18422,
+      "lng": -123.95682,
+      "kind": "water",
+      "mile": 2,
+      "note": "The section 1 map, dated August 2020, places the drinking water symbol at Fort Stevens State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 46.18422, -123.95682. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.3 miles off the line."
+    },
+    {
+      "id": "ecola-water",
+      "name": "Ecola State Park",
+      "lat": 45.92305,
+      "lng": -123.96777,
+      "kind": "water",
+      "mile": 28,
+      "note": "The section 1 map, dated August 2020, places the drinking water symbol at Ecola State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.92305, -123.96777. The same map names a hiker camp with 3 small shelters, 4 people each, about 4 miles south on the Tillamook Head trail. That camp has no published coordinate, so the shelters are not pinned. This point is the park, not a shelter. Flow is not checked. On this corridor the pin is about 0.8 miles off the line."
+    },
+    {
+      "id": "tolovana-water",
+      "name": "Tolovana Beach State Recreation Site",
+      "lat": 45.87361,
+      "lng": -123.96111,
+      "kind": "water",
+      "mile": 33,
+      "note": "The section 1 map, dated August 2020, places the drinking water symbol at Tolovana Beach State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.87361, -123.96111. Flow is not checked. On this corridor the pin is about 0.5 miles off the line."
+    },
+    {
+      "id": "oswald-west-water",
+      "name": "Oswald West State Park",
+      "lat": 45.77527,
+      "lng": -123.94556,
+      "kind": "water",
+      "mile": 43,
+      "note": "The section 1 map, dated August 2020, places the drinking water symbol at Oswald West State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.77527, -123.94556. The October 2023 action plan says the campground in this park is now closed, and that the old hike-in site at Short Sand Beach was closed because of falling trees. Those sites are not pinned. This point is the park inventory point next to the drinking water symbol. Flow is not checked. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "nehalem-bay-water",
+      "name": "Nehalem Bay State Park",
+      "lat": 45.70911,
+      "lng": -123.93151,
+      "kind": "water",
+      "mile": 49,
+      "note": "The section 2 map, dated August 2020, places the drinking water symbol at Nehalem Bay State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.70911, -123.93151. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.9 miles off the line."
+    },
+    {
+      "id": "cape-lookout-water",
+      "name": "Cape Lookout State Park",
+      "lat": 45.36682,
+      "lng": -123.96215,
+      "kind": "water",
+      "mile": 83,
+      "note": "The section 2 map, dated August 2020, places the drinking water symbol at Cape Lookout State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.36682, -123.96215. Section 3 repeats the symbol. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.1 miles off the line."
+    },
+    {
+      "id": "sitka-sedge-water",
+      "name": "Sitka Sedge State Natural Area",
+      "lat": 45.263,
+      "lng": -123.9539,
+      "kind": "water",
+      "mile": 94,
+      "note": "The section 3 map, dated August 2020, places the drinking water symbol at Sitka Sedge State Natural Area. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.263, -123.9539. Flow is not checked. On this corridor the pin is about 1.1 miles off the line."
+    },
+    {
+      "id": "bob-straub-water",
+      "name": "Bob Straub State Park",
+      "lat": 45.19539,
+      "lng": -123.96634,
+      "kind": "water",
+      "mile": 101,
+      "note": "The section 3 map, dated August 2020, places the drinking water symbol at Bob Straub State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.19539, -123.96634. Flow is not checked. On this corridor the pin is about 0.8 miles off the line."
+    },
+    {
+      "id": "roads-end-water",
+      "name": "Roads End State Recreation Site",
+      "lat": 45.00849,
+      "lng": -124.00803,
+      "kind": "water",
+      "mile": 119,
+      "note": "The section 3 map, dated August 2020, places the drinking water symbol at Roads End State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 45.00849, -124.00803. Flow is not checked. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "devils-lake-water",
+      "name": "Devil's Lake State Recreation Area",
+      "lat": 44.97131,
+      "lng": -124.0138,
+      "kind": "water",
+      "mile": 123,
+      "note": "The section 3 map, dated August 2020, places the drinking water symbol at Devil's Lake State Recreation Area. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.97131, -124.0138. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "gleneden-water",
+      "name": "Gleneden Beach State Recreation Site",
+      "lat": 44.87617,
+      "lng": -124.03863,
+      "kind": "water",
+      "mile": 133,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Gleneden Beach State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.87617, -124.03863. Flow is not checked. On this corridor the pin is about 0.9 miles off the line."
+    },
+    {
+      "id": "boiler-bay-water",
+      "name": "Boiler Bay State Scenic Viewpoint",
+      "lat": 44.82785,
+      "lng": -124.06605,
+      "kind": "water",
+      "mile": 138,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Boiler Bay State Scenic Viewpoint. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.82785, -124.06605. Flow is not checked. On this corridor the pin is about 2 miles off the line."
+    },
+    {
+      "id": "rocky-creek-water",
+      "name": "Rocky Creek State Scenic Viewpoint",
+      "lat": 44.7849,
+      "lng": -124.0728,
+      "kind": "water",
+      "mile": 142,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Rocky Creek State Scenic Viewpoint. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.7849, -124.0728. Flow is not checked. On this corridor the pin is about 2.1 miles off the line."
+    },
+    {
+      "id": "otter-crest-water",
+      "name": "Otter Crest State Scenic Viewpoint",
+      "lat": 44.76081,
+      "lng": -124.0652,
+      "kind": "water",
+      "mile": 144,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Otter Crest State Scenic Viewpoint. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.76081, -124.0652. Flow is not checked. On this corridor the pin is about 1.6 miles off the line."
+    },
+    {
+      "id": "beverly-beach-water",
+      "name": "Beverly Beach State Park",
+      "lat": 44.7255,
+      "lng": -124.05836,
+      "kind": "water",
+      "mile": 148,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Beverly Beach State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.7255, -124.05836. This is the same point as the campground. The symbol row between Yaquina Head and Devils Punchbowl is not this pin. Flow is not checked. On this corridor the pin is about 1.1 miles off the line."
+    },
+    {
+      "id": "agate-beach-water",
+      "name": "Agate Beach State Recreation Site",
+      "lat": 44.65964,
+      "lng": -124.05638,
+      "kind": "water",
+      "mile": 155,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Agate Beach State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.65964, -124.05638. Flow is not checked. On this corridor the pin is about 0.6 miles off the line."
+    },
+    {
+      "id": "south-beach-water",
+      "name": "South Beach State Park",
+      "lat": 44.59912,
+      "lng": -124.05934,
+      "kind": "water",
+      "mile": 161,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at South Beach State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.59912, -124.05934. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.4 miles off the line."
+    },
+    {
+      "id": "brian-booth-water",
+      "name": "Brian Booth State Park",
+      "lat": 44.51861,
+      "lng": -124.07139,
+      "kind": "water",
+      "mile": 169,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Brian Booth State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.51861, -124.07139. The Seal Rock label is farther from this symbol, so Seal Rock is not this pin. Flow is not checked. On this corridor the pin is about 0.2 miles off the line."
+    },
+    {
+      "id": "driftwood-water",
+      "name": "Driftwood Beach State Recreation Site",
+      "lat": 44.46389,
+      "lng": -124.07778,
+      "kind": "water",
+      "mile": 174,
+      "note": "The section 4 map, dated August 2020, places the drinking water symbol at Driftwood Beach State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.46389, -124.07778. Flow is not checked. On this corridor the pin is on the line."
+    },
+    {
+      "id": "beachside-water",
+      "name": "Beachside State Recreation Site",
+      "lat": 44.38147,
+      "lng": -124.08845,
+      "kind": "water",
+      "mile": 182,
+      "note": "The section 5 map, dated August 2020, places the drinking water symbol at Beachside State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.38147, -124.08845. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 0.3 miles off the line."
+    },
+    {
+      "id": "washburne-water",
+      "name": "Carl G. Washburne Memorial State Park",
+      "lat": 44.16025,
+      "lng": -124.11507,
+      "kind": "water",
+      "mile": 205,
+      "note": "The section 5 map, dated August 2020, places the drinking water symbol at Carl G. Washburne Memorial State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.16025, -124.11507. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 1.3 miles off the line."
+    },
+    {
+      "id": "heceta-water",
+      "name": "Heceta Head Lighthouse State Scenic Viewpoint",
+      "lat": 44.1365,
+      "lng": -124.12198,
+      "kind": "water",
+      "mile": 207,
+      "note": "The section 5 map, dated August 2020, places the drinking water symbol at Heceta Head Lighthouse State Scenic Viewpoint. The map does not publish a tap coordinate. This pin is the state parks inventory point, 44.1365, -124.12198. Flow is not checked. On this corridor the pin is about 1.2 miles off the line."
+    },
+    {
+      "id": "honeyman-water",
+      "name": "Jessie M. Honeyman Memorial State Park",
+      "lat": 43.92995,
+      "lng": -124.1069,
+      "kind": "water",
+      "mile": 227,
+      "note": "The section 6 map, dated August 2020, places the drinking water symbol at Jessie M. Honeyman Memorial State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.92995, -124.1069. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 4 miles off the line."
+    },
+    {
+      "id": "umpqua-lighthouse-water",
+      "name": "Umpqua Lighthouse State Park",
+      "lat": 43.66261,
+      "lng": -124.19441,
+      "kind": "water",
+      "mile": 255,
+      "note": "The section 6 map, dated August 2020, places the drinking water symbol at Umpqua Lighthouse State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.66261, -124.19441. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 2.5 miles off the line."
+    },
+    {
+      "id": "tugman-water",
+      "name": "William M. Tugman State Park",
+      "lat": 43.59904,
+      "lng": -124.18025,
+      "kind": "water",
+      "mile": 261,
+      "note": "The section 6 map, dated August 2020, places the drinking water symbol at William M. Tugman State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.59904, -124.18025. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 3.8 miles off the line."
+    },
+    {
+      "id": "sunset-bay-water",
+      "name": "Sunset Bay State Park",
+      "lat": 43.33078,
+      "lng": -124.3714,
+      "kind": "water",
+      "mile": 289,
+      "note": "The section 7 map, dated August 2020, places the drinking water symbol at Sunset Bay State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.33078, -124.3714. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 3.2 miles off the line."
+    },
+    {
+      "id": "shore-acres-water",
+      "name": "Shore Acres State Park",
+      "lat": 43.32367,
+      "lng": -124.38192,
+      "kind": "water",
+      "mile": 290,
+      "note": "The section 7 map, dated August 2020, places the drinking water symbol at Shore Acres State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.32367, -124.38192. Sunset Bay has its own symbol row. This symbol is the separate one nearest the Shore Acres label. Flow is not checked. On this corridor the pin is about 3.7 miles off the line."
+    },
+    {
+      "id": "bullards-water",
+      "name": "Bullards Beach State Park",
+      "lat": 43.15195,
+      "lng": -124.39528,
+      "kind": "water",
+      "mile": 307,
+      "note": "The section 7 map, dated August 2020, places the drinking water symbol at Bullards Beach State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.15195, -124.39528. Section 8 repeats the symbol. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 3.5 miles off the line."
+    },
+    {
+      "id": "face-rock-water",
+      "name": "Face Rock State Scenic Viewpoint",
+      "lat": 43.10553,
+      "lng": -124.43305,
+      "kind": "water",
+      "mile": 312,
+      "note": "The section 8 map, dated August 2020, places the drinking water symbol at Face Rock State Scenic Viewpoint. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.10553, -124.43305. The same sheet also draws a camping symbol beside this viewpoint. The inventory does not list the viewpoint as overnight, so that symbol is not a campground pin. Flow is not checked. On this corridor the pin is about 5.2 miles off the line."
+    },
+    {
+      "id": "bandon-sna-water",
+      "name": "Bandon State Natural Area",
+      "lat": 43.09832,
+      "lng": -124.43048,
+      "kind": "water",
+      "mile": 313,
+      "note": "The section 8 map, dated August 2020, places the drinking water symbol at Bandon State Natural Area. The map does not publish a tap coordinate. This pin is the state parks inventory point, 43.09832, -124.43048. Flow is not checked. On this corridor the pin is about 5 miles off the line."
+    },
+    {
+      "id": "boice-cope-water",
+      "name": "Boice Cope Park",
+      "lat": 42.903160664398,
+      "lng": -124.500833821855,
+      "kind": "water",
+      "mile": 333,
+      "note": "The section 8 map, dated August 2020, places the drinking water symbol at Boice Cope. The map does not publish a tap coordinate. The county page does not say the water is potable. This pin is the census match of 92850 Boice Cope Road, Langlois, OR, the same point as the campground, 42.903160664398, -124.500833821855. Flow is not checked. On this corridor the pin is about 7.6 miles off the line."
+    },
+    {
+      "id": "cape-blanco-water",
+      "name": "Cape Blanco State Park",
+      "lat": 42.83576,
+      "lng": -124.56078,
+      "kind": "water",
+      "mile": 340,
+      "note": "The section 8 map, dated August 2020, places the drinking water symbol at Cape Blanco State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 42.83576, -124.56078. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 10.2 miles off the line."
+    },
+    {
+      "id": "humbug-water",
+      "name": "Humbug Mountain State Park",
+      "lat": 42.68904,
+      "lng": -124.43124,
+      "kind": "water",
+      "mile": 354,
+      "note": "The section 9 map, dated August 2020, places the drinking water symbol at Humbug Mountain State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 42.68904, -124.43124. This is the same point as the campground. Flow is not checked. On this corridor the pin is about 3 miles off the line."
+    },
+    {
+      "id": "arizona-beach-water",
+      "name": "Arizona Beach State Recreation Site",
+      "lat": 42.61448,
+      "lng": -124.3954,
+      "kind": "water",
+      "mile": 361,
+      "note": "The section 9 map, dated August 2020, places the drinking water symbol at Arizona Beach State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 42.61448, -124.3954. The October 2023 action plan still lists a hike-in camp here as a proposal, so this pin is the drinking water symbol only. Flow is not checked. On this corridor the pin is about 0.8 miles off the line."
+    },
+    {
+      "id": "harris-beach-water",
+      "name": "Harris Beach State Park",
+      "lat": 42.06497,
+      "lng": -124.30341,
+      "kind": "water",
+      "mile": 416,
+      "note": "The section 10 map, dated August 2020, places the drinking water symbol at Harris Beach State Park. The map does not publish a tap coordinate. This pin is the state parks inventory point, 42.06497, -124.30341. This is the same point as the campground. The action plan says the stretch from Gold Beach to this park has no tap. Flow is not checked. On this corridor the pin is about 3.4 miles off the line."
+    },
+    {
+      "id": "crissey-water",
+      "name": "Crissey Field State Recreation Site",
+      "lat": 42.00459,
+      "lng": -124.21016,
+      "kind": "water",
+      "mile": 424,
+      "note": "The section 10 map, dated August 2020, places the drinking water symbol at Crissey Field State Recreation Site. The map does not publish a tap coordinate. This pin is the state parks inventory point, 42.00459, -124.21016. Section 10 says the trail ends at the south end of Crissey Fields, which marks the California border. This inventory point is the park, not a separate coordinate for that south end. Flow is not checked. On this corridor the pin is about 0.4 miles off the line."
+    }
+  ]
+}

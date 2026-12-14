@@ -790,4 +790,72 @@ describe('trail guides', () => {
     expect(trt!.synopsis).toMatch(/Marlette Peak/);
     expect(trt!.synopsis).toMatch(/34\.2 miles off this corridor/);
   });
+
+  it('keeps Oregon Coast Trail resupply, water, and camping as separate lists', () => {
+    const oct = getTrailGuide('oct');
+    expect(oct).toBeTruthy();
+    expect(oct!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(oct!.sourceUrl).toBe('https://stateparks.oregon.gov/index.cfm?do=v.page&id=95');
+    expect(oct!.bestSeason).toBe('Depends on tides and gaps');
+    expect(oct!.typicalDuration).toBe('Not stated');
+    for (const stop of oct!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(oct!.stops);
+    expect(lists.resupply.length).toBe(0);
+    expect(lists.water.length).toBe(36);
+    expect(lists.camping.length).toBe(19);
+    const ids = oct!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = oct!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.map((s) => s.name)).toEqual(['Crissey Field']);
+    expect(highlights.map((s) => s.mile)).toEqual([424]);
+    expect(lists.camping.map((s) => s.name)).toEqual([
+      'Fort Stevens State Park',
+      'Nehalem Bay State Park',
+      'Barview Jetty County Campground',
+      'Cape Lookout State Park',
+      'Webb County Campground',
+      "Devil's Lake State Recreation Area",
+      'Beverly Beach State Park',
+      'South Beach State Park',
+      'Beachside State Recreation Site',
+      'Carl G. Washburne Memorial State Park',
+      'Jessie M. Honeyman Memorial State Park',
+      'Umpqua Lighthouse State Park',
+      'William M. Tugman State Park',
+      'Sunset Bay State Park',
+      'Bullards Beach State Park',
+      'Boice Cope Park',
+      'Cape Blanco State Park',
+      'Humbug Mountain State Park',
+      'Harris Beach State Park',
+    ]);
+    expect(lists.camping.map((s) => s.mile)).toEqual([
+      2, 49, 63, 83, 99, 123, 148, 161, 182, 205, 227, 255, 261, 289, 307, 333, 340, 354, 416,
+    ]);
+    expect(lists.water.map((s) => s.mile)).toEqual([
+      2, 28, 33, 43, 49, 83, 94, 101, 119, 123, 133, 138, 142, 144, 148, 155, 161, 169, 174, 182,
+      205, 207, 227, 255, 261, 289, 290, 307, 312, 313, 333, 340, 354, 361, 416, 424,
+    ]);
+    expect(lists.camping.find((s) => s.name === 'Barview Jetty County Campground')?.note).toMatch(
+      /does not say drinking water or potable water/,
+    );
+    expect(oct!.stops.some((s) => /sandbeach|east dunes|manhattan beach|ecola hiker/i.test(s.name))).toBe(
+      false,
+    );
+    expect(highlights.find((s) => s.name === 'Crissey Field')?.note).toMatch(/0\.4 miles off the line/);
+    expect(oct!.synopsis).toMatch(/425 mile corridor/);
+    expect(oct!.synopsis).toMatch(/362 miles/);
+    expect(oct!.synopsis).toMatch(/363-mile/);
+    expect(oct!.synopsis).toMatch(/roughly 400 miles/);
+    expect(oct!.synopsis).toMatch(/10\.2 miles off the line/);
+    expect(oct!.synopsis).toMatch(/3\.2 miles off the line/);
+    expect(oct!.synopsis).toMatch(/Ecola shelters/);
+    expect(oct!.synopsis).toMatch(/Oswald West campground/);
+    expect(oct!.synopsis).toMatch(/returns 404/);
+  });
 });

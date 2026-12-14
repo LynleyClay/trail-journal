@@ -20,6 +20,7 @@ import ohtFieldStops from '../../content/data/oht-field-stops.json';
 import pinhotiFieldStops from '../../content/data/pinhoti-field-stops.json';
 import mstFieldStops from '../../content/data/mst-field-stops.json';
 import trtFieldStops from '../../content/data/trt-field-stops.json';
+import octFieldStops from '../../content/data/oct-field-stops.json';
 
 export type TrailStopKind = 'highlight' | 'resupply' | 'water' | 'camping';
 export type TrailGuideListKind = 'resupply' | 'water' | 'camping';
@@ -74,7 +75,8 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
     guide.trailId === 'oht' ||
     guide.trailId === 'pinhoti' ||
     guide.trailId === 'mst' ||
-    guide.trailId === 'trt'
+    guide.trailId === 'trt' ||
+    guide.trailId === 'oct'
   ) {
     const field = (
       guide.trailId === 'pct'
@@ -111,7 +113,9 @@ function attachOfficialFieldStops(guide: TrailGuide): TrailGuide {
                                       ? pinhotiFieldStops
                                       : guide.trailId === 'mst'
                                         ? mstFieldStops
-                                        : trtFieldStops
+                                        : guide.trailId === 'trt'
+                                          ? trtFieldStops
+                                          : octFieldStops
     ) as {
       resupply: TrailStop[];
       camping: TrailStop[];
