@@ -134,7 +134,11 @@ function TrailDetail({
           <GuideStops
             title="Resupply"
             stops={lists?.resupply ?? []}
-            emptyHint="No town stops in this guide yet. Open the official guide for the full resupply notes."
+            emptyHint={
+              trail.id === 'mst'
+                ? 'No resupply pins. The free segment profiles name towns and do not publish store coordinates or street addresses. The paid segment guides, which list post offices, were not copied.'
+                : 'No town stops in this guide yet. Open the official guide for the full resupply notes.'
+            }
           />
           <GuideStops
             title="Water"

@@ -693,4 +693,55 @@ describe('trail guides', () => {
     expect(pinhoti!.synopsis).toMatch(/Blue Mountain Shelter/);
     expect(pinhoti!.synopsis).toMatch(/20\.5 miles off the line/);
   });
+
+  it('keeps Mountains-to-Sea resupply, water, and camping as separate lists', () => {
+    const mst = getTrailGuide('mst');
+    expect(mst).toBeTruthy();
+    expect(mst!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(mst!.sourceUrl).toBe('https://mountainstosea.org/');
+    expect(mst!.bestSeason).toBe('Spring and fall');
+    expect(mst!.typicalDuration).toBe('3 to 4 months thru-hike');
+    for (const stop of mst!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(mst!.stops);
+    expect(lists.resupply.length).toBe(0);
+    expect(lists.water.length).toBe(4);
+    expect(lists.camping.length).toBe(6);
+    const ids = mst!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = mst!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.map((s) => s.name)).toEqual(['Kuwohi', "Jockey's Ridge"]);
+    expect(highlights.map((s) => s.mile)).toEqual([0, 1175]);
+    expect(lists.camping.map((s) => s.name)).toEqual([
+      'Black Mountain Campground',
+      'Doughton Park Campground',
+      'Pilot Mountain State Park',
+      'Rolling View',
+      'Shinleaf',
+      'Oyster Point Campground',
+    ]);
+    expect(lists.camping.map((s) => s.mile)).toEqual([188, 348, 446, 684, 694, 985]);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'Doughton Park Campground',
+      'Pilot Mountain State Park',
+      'Rolling View',
+      'Shinleaf',
+    ]);
+    expect(lists.water.map((s) => s.mile)).toEqual([348, 446, 684, 694]);
+    expect(lists.camping.find((s) => s.name === 'Oyster Point Campground')?.note).toMatch(
+      /potable water is not available/,
+    );
+    expect(lists.camping.some((s) => /campsite 57|neusiok/i.test(s.name))).toBe(false);
+    expect(mst!.stops.some((s) => /asheville|raleigh/i.test(s.name))).toBe(false);
+    expect(highlights.find((s) => s.name === 'Kuwohi')?.note).toMatch(/on the line/);
+    expect(mst!.synopsis).toMatch(/1,175 mile corridor/);
+    expect(mst!.synopsis).toMatch(/63\.1 miles off the line/);
+    expect(mst!.synopsis).toMatch(/Priddy/);
+    expect(mst!.synopsis).toMatch(/Campsite 57/);
+    expect(mst!.synopsis).toMatch(/three primitive camping shelters/);
+  });
 });

@@ -1,0 +1,98 @@
+{
+  "source": "Friends of the Mountains-to-Sea Trail homepage, trail page, FAQ, and free segment profiles (the paid segment guides were not copied). National Park Service Kuwohi places page updated August 20, 2026, Great Smoky Mountains view-towers open-data table, and a 2024 Kuwohi parking-lot event listing. Forest Service Black Mountain Campground page updated December 9, 2026, and Oyster Point Campground page updated June 12, 2025. Blue Ridge Parkway camping page updated May 19, 2025, and the July 25, 2026 Doughton Park campfire-circle event listing. North Carolina State Parks pages for Pilot Mountain, Hanging Rock, Stone Mountain, Falls Lake (Rolling View and Shinleaf), Jones Lake, and Jockey's Ridge.",
+  "resupply": [],
+  "camping": [
+    {
+      "id": "black-mountain",
+      "name": "Black Mountain Campground",
+      "lat": 35.75272137,
+      "lng": -82.22114213,
+      "kind": "camping",
+      "note": "Friends segment 3 ends here and segment 4 begins here. The segment 4 profile says the trail leaves this campground. The Forest Service page, updated December 9, 2026, publishes 35.75272137, -82.22114213, and lists the elevation as 3,040 feet. A single site is $28 a night and a double site is $56. The page says each campsite has a picnic table, tent pad, lantern post, and a campfire ring with a grill. The amenity block says restrooms are not available. The page does not say drinking water is available, so this list does not count a tap. The Appalachian Ranger District phone is 828-689-9694. The general information line on the page is 828-675-5616. On this corridor the pin is about 6.5 miles off the line.",
+      "mile": 188
+    },
+    {
+      "id": "doughton",
+      "name": "Doughton Park Campground",
+      "lat": 36.430076,
+      "lng": -81.159291,
+      "kind": "camping",
+      "note": "The segment 5 profile names Doughton Park Tent Campground as the end of a day hike from Basin Cove Overlook and the start of the next day hike to Devils Garden Overlook. The Blue Ridge Parkway camping page, updated May 19, 2025, lists this campground at milepost 239.2. Developed campgrounds on that page are open from May through late October, weather permitting, and are closed in winter. A site is $30 a night, first come or reserved up to six months ahead. Each site has a picnic table and a fire ring. Group sites are reservation only, $45 a night, with a limit of 20 people. Showers on that page are at Julian Price and Mount Pisgah, not here. A July 25, 2026 park event listing prints 36.430076, -81.159291 for the campfire circle in C Loop. The campground page does not publish a separate coordinate. This pin is that campfire circle. On this corridor the pin is about 41.8 miles off the line.",
+      "mile": 348
+    },
+    {
+      "id": "pilot-mountain",
+      "name": "Pilot Mountain State Park",
+      "lat": 36.3408,
+      "lng": -80.461,
+      "kind": "camping",
+      "note": "The Pilot Mountain trails page says the Mountains-to-Sea State Trail follows the Corridor, Mountain, and Grindstone trails, and that Grindstone goes toward the campground and then leaves the park to the east below the visitor center. The camping page says the mountain-section campground has 42 sites for tents and trailers, open March 15 to November 30. Each site has a tent pad, table, and fire pit. There are no hookups and no dump station. No more than six people may occupy a site. Two bathhouses with hot showers are nearby. The host at site 36 sells firewood. The home page campground gate is closed in January, February, and December. The camping page address is 1721 Pilot Knob Park Road, Pinnacle, NC 27043, which is the mountain section and visitor center. That page does not publish a campground coordinate. This pin is the mountain-section GPS, 36.3408, -80.461. The visitor center phone is 336-444-5100. On this corridor the pin is about 32.4 miles off the line.",
+      "mile": 446
+    },
+    {
+      "id": "rolling-view",
+      "name": "Rolling View",
+      "lat": 36.0085,
+      "lng": -78.7291,
+      "kind": "camping",
+      "note": "Segment 10 day hikes name Rolling View Recreation Area. The Rolling View access map draws a segment of the Mountains-to-Sea State Trail through this access and prints GPS 36.0085, -78.7291, at 4201 Baptist Road, Durham, NC 27703. The camping page says Rolling View has 115 sites, 80 of them with water and 50 and 30 amp electric hookups, plus a dump station. Each site holds up to 6 people and has a picnic table, grill, and a lantern hook. Four group sites are hike-in only, and the page says water is available on each of those sites. The 2026 home-page schedule keeps day use, Loop A, and the group camp open year round. Loops B and C open June 1, 2026 and close December 1, 2026. All sites are closed December 24 and 25. The park phone is 984-867-8000. On this corridor the pin is about 13.7 miles off the line.",
+      "mile": 684
+    },
+    {
+      "id": "shinleaf",
+      "name": "Shinleaf",
+      "lat": 35.9938,
+      "lng": -78.6595,
+      "kind": "camping",
+      "note": "Segment 10 day hikes name Shinleaf Recreation Area. The Shinleaf access map draws a segment of the Mountains-to-Sea State Trail through this access. The home page prints GPS 35.9938, -78.6595, at 13708 New Light Road, Wake Forest, NC 27587. The map sheet prints 35.9938, -78.6596. This pin is the home-page GPS. The camping page says Shinleaf has 46 hike-in sites, each with a picnic table, grill, and lantern hook, for up to 6 people, and a bathhouse for hike-in campers. It also has nine drive-up group sites for up to 35 people. The 2026 schedule keeps the hike-in campground and the group camp open year round. All sites are closed December 24 and 25. The park phone is 984-867-8000. On this corridor the pin is about 13 miles off the line.",
+      "mile": 694
+    },
+    {
+      "id": "oyster-point",
+      "name": "Oyster Point Campground",
+      "lat": 34.760841,
+      "lng": -76.761708,
+      "kind": "camping",
+      "note": "Segment 16 ends here and segment 17 begins here. The Forest Service page, updated June 12, 2025, says this campground is the trailhead for the Neusiok Trail, which the segment 16 profile uses as the Mountains-to-Sea Trail. The page says there are 15 sites under loblolly pines, each with a picnic table, fire grill, parking spur, tent pad, and lantern post, and two vault toilets. A single site is $10 a night and a double site is $20. It is open year round, first come, with fee envelopes at the entrance. Dogs must be on a leash. Alcohol is not allowed. The page says the area can close ahead of hurricanes, and that hurricane season is typically June to mid-November. The amenity block says potable water is not available, so this list does not count a tap. The same block says restrooms are not available, which conflicts with the two vault toilets in the overview. The Croatan Ranger District phone is 252-638-5628. This pin is the Forest Service coordinate, 34.760841, -76.761708. On this corridor the pin is about 63.1 miles off the line.",
+      "mile": 985
+    }
+  ],
+  "water": [
+    {
+      "id": "doughton-water",
+      "name": "Doughton Park Campground",
+      "lat": 36.430076,
+      "lng": -81.159291,
+      "kind": "water",
+      "note": "The Blue Ridge Parkway camping page says all eight developed campgrounds have potable water, and it lists Doughton Park among them. The season on that page is May through late October. The page does not publish a tap coordinate. This pin is the campfire circle in C Loop, the same point as the campground. Flow is not checked. On this corridor the pin is about 41.8 miles off the line.",
+      "mile": 348
+    },
+    {
+      "id": "pilot-mountain-water",
+      "name": "Pilot Mountain State Park",
+      "lat": 36.3408,
+      "lng": -80.461,
+      "kind": "water",
+      "note": "The camping page says drinking water is available throughout the mountain-section campground. That campground is open March 15 to November 30. The page does not say the taps stay on when the campground is closed. The paddle-in sites on the Yadkin River section have no potable water, and they are not this pin. The page does not publish a tap coordinate. This pin is the mountain-section GPS, the same point as the campground. Flow is not checked. On this corridor the pin is about 32.4 miles off the line.",
+      "mile": 446
+    },
+    {
+      "id": "rolling-view-water",
+      "name": "Rolling View",
+      "lat": 36.0085,
+      "lng": -78.7291,
+      "kind": "water",
+      "note": "The camping page says 80 of the 115 Rolling View sites have water and electric hookups, and that water is available on each of the four group sites. The page does not use the word potable. Loop A and the group camp are scheduled year round in 2026. Loops B and C are scheduled June 1 through December 1, 2026. The page does not publish a tap coordinate. This pin is the access GPS, the same point as the campground. Flow is not checked. On this corridor the pin is about 13.7 miles off the line.",
+      "mile": 684
+    },
+    {
+      "id": "shinleaf-water",
+      "name": "Shinleaf",
+      "lat": 35.9938,
+      "lng": -78.6595,
+      "kind": "water",
+      "note": "The camping page says water is located nearby for the nine drive-up group sites. The hike-in site paragraph does not say those 46 sites have drinking water. It names a bathhouse for hike-in campers and does not describe a tap there. The page does not use the word potable. The page does not publish a tap coordinate. This pin is the access GPS, the same point as the campground. Flow is not checked. On this corridor the pin is about 13 miles off the line.",
+      "mile": 694
+    }
+  ]
+}
