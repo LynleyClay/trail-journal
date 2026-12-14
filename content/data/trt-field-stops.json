@@ -1,5 +1,5 @@
 {
-  "source": "Tahoe Rim Trail Association homepage, maps and segment pages, water chart, resupply page, permits page updated March 20, 2026, backpacking questions, parking page, and trail conditions updated November 17, 2026. Forest Service Mt. Rose Campground page updated October 28, 2026, Echo Chalet page updated October 1, 2026, Watson Lake Campground page updated June 9, 2026, and Barker Pass trailhead page updated June 1, 2026. Forest Service recreation-site inventory for 64 Acres Riverside. Placer County facilities page for 64 Acres Lakeside Park. Alpenglow Sports hiker-box page. Tramway Market page. Echo Chalet resort page. USPS owned-facility inventory and 2021 to 2023 South Lake Tahoe post office releases. Census Bureau address geocodes. Nevada State Parks Spooner Lake page and the May 22, 2026 Hobart dam notice. Nevada Department of Wildlife Hobart Reservoir page.",
+  "source": "Tahoe Rim Trail Association homepage, maps and segment pages, water chart, conditions page updated November 17, 2026, resupply page, permits page, and Forest Service or USGS points for the named lakes and creeks. East Peak Lake is not listed because the chart says that water is not consumable.",
   "resupply": [
     {
       "id": "alpenglow",
@@ -51,6 +51,51 @@
   ],
   "water": [
     {
+      "id": "burton-creek",
+      "name": "Burton Creek",
+      "lat": 39.19436,
+      "lng": -120.15146,
+      "kind": "water",
+      "mile": 3,
+      "note": "The water chart says seasonal sources above Tahoe City include Burton Creek. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Placer County, California, 39.19436, -120.15146. Treat it. Flow is not checked. On this corridor the pin is about 1.5 miles off the line."
+    },
+    {
+      "id": "watson-lake",
+      "name": "Watson Lake",
+      "lat": 39.22483,
+      "lng": -120.13772,
+      "kind": "water",
+      "mile": 8,
+      "note": "The water chart says Watson Lake is reliable. It sits next to a campground, and the chart says some people are uncomfortable filtering it because of waste near that campground. This pin is the USGS Geographic Names Information System point for the lake, in Placer County, California, 39.22483, -120.13772. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 2.3 miles off the line."
+    },
+    {
+      "id": "watson-creek",
+      "name": "Watson Creek",
+      "lat": 39.22297,
+      "lng": -120.11284,
+      "kind": "water",
+      "mile": 10,
+      "note": "The water chart says Watson Creek is reliable. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Placer County, California, 39.22297, -120.11284. Treat it. Flow is not checked. On this corridor the pin is about 1.3 miles off the line."
+    },
+    {
+      "id": "gray-lake",
+      "name": "Gray Lake",
+      "lat": 39.29688,
+      "lng": -119.96194,
+      "kind": "water",
+      "mile": 19,
+      "note": "The water chart says Gray Lake is a reliable source and that it is off the trail. This pin is the USGS Geographic Names Information System point, in Washoe County, Nevada, 39.29688, -119.96194. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 5.7 miles off the line."
+    },
+    {
+      "id": "mud-lake",
+      "name": "Mud Lake",
+      "lat": 39.2937,
+      "lng": -119.95344,
+      "kind": "water",
+      "mile": 21,
+      "note": "The water chart says seasonal Mud Lake may have water or may only have mud. This is the Washoe County lake between Brockway Summit and Mt. Rose, not the other Mud Lakes in California. This pin is the USGS Geographic Names Information System point, 39.2937, -119.95344. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 5.9 miles off the line."
+    },
+    {
       "id": "mt-rose-water",
       "name": "Mt. Rose Campground",
       "lat": 39.3122,
@@ -58,6 +103,204 @@
       "kind": "water",
       "note": "The Forest Service campground page says potable water is available at this site. The season on that page is June to September, as weather allows. The association says the campground water is reliable when the campground is open, often only for several weeks in mid-summer. The page does not publish a tap coordinate. This pin is the campground coordinate, 39.3122, -119.8973, the same point as the campground. The Mt. Rose trailhead inventory point says no water is available, so the tap is the campground and not that trailhead. Flow is not checked. On this corridor the pin is about 9.1 miles off the line.",
       "mile": 23
+    },
+    {
+      "id": "twin-lakes",
+      "name": "Twin Lakes",
+      "lat": 39.21274,
+      "lng": -119.90407,
+      "kind": "water",
+      "mile": 35,
+      "note": "The water chart says Twin Lakes may have water in wet years, on the way from Tahoe Meadows toward Spooner Summit. This pin is the USGS Geographic Names Information System point for the Washoe County lakes, 39.21274, -119.90407. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 4.6 miles off the line."
+    },
+    {
+      "id": "marlette-lake",
+      "name": "Marlette Lake",
+      "lat": 39.17369,
+      "lng": -119.90166,
+      "kind": "water",
+      "mile": 41,
+      "note": "The water chart says Marlette Lake is a 2 mile detour off the trail. The campground pump is not this pin. The chart does not publish a pump coordinate. This pin is the USGS Geographic Names Information System point for the reservoir, in Washoe County and Carson City, 39.17369, -119.90166. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 3 miles off the line."
+    },
+    {
+      "id": "north-canyon-creek",
+      "name": "North Canyon Creek",
+      "lat": 39.12825,
+      "lng": -119.91797,
+      "kind": "water",
+      "mile": 46,
+      "note": "The water chart says water at North Canyon Campground is nearby North Canyon Creek. The campground has no published coordinate. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Carson City and Douglas County, Nevada, 39.12825, -119.91797. Treat it. Flow is not checked. On this corridor the pin is about 0.4 miles off the line."
+    },
+    {
+      "id": "spooner-lake",
+      "name": "Spooner Lake",
+      "lat": 39.10708,
+      "lng": -119.90851,
+      "kind": "water",
+      "mile": 49,
+      "note": "The water chart says Spooner Lake is a 1 mile detour and that the lake can be filtered. A day-use spigot after a park fee is not this pin. The chart does not publish a spigot coordinate. This pin is the USGS Geographic Names Information System point for the reservoir, in Douglas County, Nevada, 39.10708, -119.90851. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 0.1 miles off the line."
+    },
+    {
+      "id": "daggett-creek",
+      "name": "Daggett Creek",
+      "lat": 38.97325,
+      "lng": -119.86089,
+      "kind": "water",
+      "mile": 71,
+      "note": "The water chart says the South Fork of Daggett Creek is seasonal. The USGS name is Daggett Creek, not a separate South Fork point. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Douglas County, Nevada, 38.97325, -119.86089. Treat it. Flow is not checked. On this corridor the pin is about 3.7 miles off the line."
+    },
+    {
+      "id": "edgewood-creek",
+      "name": "Edgewood Creek",
+      "lat": 38.95732,
+      "lng": -119.92399,
+      "kind": "water",
+      "mile": 75,
+      "note": "The water chart says Edgewood Creek is reliable. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Douglas County, Nevada, 38.95732, -119.92399. Treat it. Flow is not checked. On this corridor the pin is about 0.6 miles off the line."
+    },
+    {
+      "id": "cold-creek",
+      "name": "Cold Creek",
+      "lat": 38.89426,
+      "lng": -119.92983,
+      "kind": "water",
+      "mile": 85,
+      "note": "The water chart says the Cold Creek tributary north of Star Lake almost always has water. This pin is Cold Creek, the named stream, not a separate tributary point. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in El Dorado County, California, 38.89426, -119.92983. Treat it. Flow is not checked. On this corridor the pin is about 1.2 miles off the line."
+    },
+    {
+      "id": "saxon-creek",
+      "name": "Saxon Creek",
+      "lat": 38.84769,
+      "lng": -119.96672,
+      "kind": "water",
+      "mile": 91,
+      "note": "The water chart says Saxon Creek is less than a mile off the Saxon Creek Trail toward Tucker Flat. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in El Dorado County, California, 38.84769, -119.96672. Treat it. Flow is not checked. On this corridor the pin is about 3 miles off the line."
+    },
+    {
+      "id": "grass-lake",
+      "name": "Grass Lake",
+      "lat": 38.79437,
+      "lng": -119.96542,
+      "kind": "water",
+      "mile": 94,
+      "note": "The water chart names the Grass Lake spur between Kingsbury South and Big Meadow. This is the El Dorado County lake at 38.79437, -119.96542, not the Grass Lake farther northwest near Fontanillis Lake. This pin is the USGS Geographic Names Information System point. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 6.4 miles off the line."
+    },
+    {
+      "id": "grass-lake-creek",
+      "name": "Grass Lake Creek",
+      "lat": 38.80672,
+      "lng": -119.97825,
+      "kind": "water",
+      "mile": 95,
+      "note": "The water chart says Grass Lake Creek is reliable, with the Grass Lake spur. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in El Dorado County, California, 38.80672, -119.97825. Treat it. Flow is not checked. On this corridor the pin is about 5.3 miles off the line."
+    },
+    {
+      "id": "upper-truckee",
+      "name": "Upper Truckee River",
+      "lat": 38.83263,
+      "lng": -120.00397,
+      "kind": "water",
+      "mile": 96,
+      "note": "The water chart says the Upper Truckee River in Meiss Meadows is reliable. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Alpine and El Dorado counties, 38.83263, -120.00397. Treat it. Flow is not checked. On this corridor the pin is about 3.1 miles off the line."
+    },
+    {
+      "id": "big-meadow-creek",
+      "name": "Big Meadow Creek",
+      "lat": 38.78533,
+      "lng": -119.99533,
+      "kind": "water",
+      "mile": 99,
+      "note": "The water chart says Big Meadow Creek is reliable, 0.5 miles south of the Big Meadow trailhead. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is on the Alpine and El Dorado county line, 38.78533, -119.99533. Treat it. Flow is not checked. On this corridor the pin is about 6.3 miles off the line."
+    },
+    {
+      "id": "lower-echo-lake",
+      "name": "Lower Echo Lake",
+      "lat": 38.8394,
+      "lng": -120.05805,
+      "kind": "water",
+      "mile": 103,
+      "note": "The water chart says Echo Lake has water and that it can be hard to reach after the outlet. The USGS name at the trail is Lower Echo Lake. Upper Echo Lake is a second basin and is not a separate chart entry. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.8394, -120.05805. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 1.6 miles off the line."
+    },
+    {
+      "id": "dardanelles-lake",
+      "name": "Dardanelles Lake",
+      "lat": 38.75988,
+      "lng": -120.02208,
+      "kind": "water",
+      "mile": 104,
+      "note": "The conditions page dated November 17, 2026 says Dardanelles Lake has water and that it is off the trail. The standing water chart does not name this lake. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.75988, -120.02208. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 7.4 miles off the line."
+    },
+    {
+      "id": "showers-lake",
+      "name": "Showers Lake",
+      "lat": 38.74174,
+      "lng": -120.03522,
+      "kind": "water",
+      "mile": 106,
+      "note": "The water chart says Showers Lake is reliable. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.74174, -120.03522. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 8.2 miles off the line."
+    },
+    {
+      "id": "gilmore-lake",
+      "name": "Gilmore Lake",
+      "lat": 38.8958,
+      "lng": -120.11573,
+      "kind": "water",
+      "mile": 115,
+      "note": "The water chart says Gilmore Lake is one of the reliable lakes in southern Desolation Wilderness. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.8958, -120.11573. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 0.7 miles off the line."
+    },
+    {
+      "id": "fontanillis-lake",
+      "name": "Fontanillis Lake",
+      "lat": 38.92056,
+      "lng": -120.15323,
+      "kind": "water",
+      "mile": 121,
+      "note": "The water chart says Fontanillis Lake is one of the reliable lakes in southern Desolation Wilderness. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.92056, -120.15323. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 0.3 miles off the line."
+    },
+    {
+      "id": "middle-velma-lake",
+      "name": "Middle Velma Lake",
+      "lat": 38.93654,
+      "lng": -120.15025,
+      "kind": "water",
+      "mile": 123,
+      "note": "The water chart says Middle Velma Lake is one of the reliable lakes in southern Desolation Wilderness. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 38.93654, -120.15025. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 0.4 miles off the line."
+    },
+    {
+      "id": "phipps-creek",
+      "name": "Phipps Creek",
+      "lat": 38.96315,
+      "lng": -120.17497,
+      "kind": "water",
+      "mile": 129,
+      "note": "The water chart says Phipps Creek is reliable and that a dry year may mean walking upstream from the trail crossing. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in El Dorado County, California, 38.96315, -120.17497. Treat it. Flow is not checked. On this corridor the pin is on the line."
+    },
+    {
+      "id": "richardson-lake",
+      "name": "Richardson Lake",
+      "lat": 39.02286,
+      "lng": -120.21225,
+      "kind": "water",
+      "mile": 139,
+      "note": "The conditions page dated November 17, 2026 says Richardson Lake has water. The standing water chart does not name this lake. It says a reliable creek is 2 miles south of Barker Pass and does not name that creek. This pin is the USGS Geographic Names Information System point, in El Dorado County, California, 39.02286, -120.21225. The chart does not publish its own coordinate. Treat it. Flow is not checked. On this corridor the pin is about 1 mile off the line."
+    },
+    {
+      "id": "blackwood-creek",
+      "name": "Blackwood Creek",
+      "lat": 39.08524,
+      "lng": -120.18233,
+      "kind": "water",
+      "mile": 150,
+      "note": "The conditions page dated November 17, 2026 says the North Fork of Blackwood Creek has water. The USGS name is Blackwood Creek, not a separate North Fork point. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Placer County, California, 39.08524, -120.18233. Treat it. Flow is not checked. On this corridor the pin is about 0.5 miles off the line."
+    },
+    {
+      "id": "ward-creek",
+      "name": "Ward Creek",
+      "lat": 39.12422,
+      "lng": -120.19687,
+      "kind": "water",
+      "mile": 156,
+      "note": "The water chart says Ward Creek is reliable on the way from Barker Pass back toward Tahoe City. This pin is the USGS Geographic Names Information System mouth. The chart does not publish the trail crossing. The point is in Placer County, California, 39.12422, -120.19687. Treat it. Flow is not checked. On this corridor the pin is about 2 miles off the line."
     },
     {
       "id": "sixty-four-acres-water",

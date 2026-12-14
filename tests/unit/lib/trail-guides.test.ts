@@ -775,7 +775,7 @@ describe('trail guides', () => {
     }
     const lists = guideListStops(trt!.stops);
     expect(lists.resupply.length).toBe(4);
-    expect(lists.water.length).toBe(2);
+    expect(lists.water.length).toBe(29);
     expect(lists.camping.length).toBe(1);
     const ids = trt!.stops.map((stop) => stop.id);
     expect(new Set(ids).size).toBe(ids.length);
@@ -795,8 +795,43 @@ describe('trail guides', () => {
     expect(lists.resupply.map((s) => s.mile)).toEqual([1, 72, 80, 101]);
     expect(lists.camping.map((s) => s.name)).toEqual(['Mt. Rose Campground']);
     expect(lists.camping.map((s) => s.mile)).toEqual([23]);
-    expect(lists.water.map((s) => s.name)).toEqual(['Mt. Rose Campground', '64 Acres Riverside']);
-    expect(lists.water.map((s) => s.mile)).toEqual([23, 164]);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'Burton Creek',
+      'Watson Lake',
+      'Watson Creek',
+      'Gray Lake',
+      'Mud Lake',
+      'Mt. Rose Campground',
+      'Twin Lakes',
+      'Marlette Lake',
+      'North Canyon Creek',
+      'Spooner Lake',
+      'Daggett Creek',
+      'Edgewood Creek',
+      'Cold Creek',
+      'Saxon Creek',
+      'Grass Lake',
+      'Grass Lake Creek',
+      'Upper Truckee River',
+      'Big Meadow Creek',
+      'Lower Echo Lake',
+      'Dardanelles Lake',
+      'Showers Lake',
+      'Gilmore Lake',
+      'Fontanillis Lake',
+      'Middle Velma Lake',
+      'Phipps Creek',
+      'Richardson Lake',
+      'Blackwood Creek',
+      'Ward Creek',
+      '64 Acres Riverside',
+    ]);
+    expect(lists.water.find((s) => s.name === 'Watson Lake')?.mile).toBe(8);
+    expect(lists.water.find((s) => s.name === 'Showers Lake')?.mile).toBe(106);
+    expect(lists.water.find((s) => s.name === '64 Acres Riverside')?.mile).toBe(164);
+    expect(lists.water.some((s) => /East Peak|Star Lake|Incline Spring|Lake Aloha/i.test(s.name))).toBe(
+      false,
+    );
     expect(lists.resupply.find((s) => s.name === 'Echo Chalet')?.note).toMatch(
       /potable water is not available/,
     );
