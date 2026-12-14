@@ -215,9 +215,9 @@ describe('trail guides', () => {
     expect(net!.synopsis).not.toMatch(/[—–]/);
     const lists = guideListStops(net!.stops);
     expect(lists.resupply.length).toBe(40);
-    expect(lists.water.length).toBe(0);
+    expect(lists.water.length).toBe(6);
     expect(lists.camping.length).toBe(10);
-    for (const list of [lists.resupply, lists.camping]) {
+    for (const list of [lists.resupply, lists.camping, lists.water]) {
       const ids = list.map((stop) => stop.id);
       expect(new Set(ids).size).toBe(ids.length);
       expect(list.every((s) => s.mile != null && s.kind === list[0].kind)).toBe(true);
@@ -248,6 +248,18 @@ describe('trail guides', () => {
     expect(haddam?.note).toMatch(/section 9/);
     expect(lists.resupply.find((s) => s.name === 'Granby')?.note).toMatch(/Massachusetts/);
     expect(lists.camping.find((s) => s.name === 'Harold Akey Tentsite')?.note).toMatch(/further notice/);
+    expect(lists.water.map((s) => s.name)).toEqual([
+      'Godman streams',
+      'Windsor Locks cache',
+      'Harold Akey water',
+      'Wendell water',
+      'Mt. Grace water',
+      'Falls Brook',
+    ]);
+    expect(lists.water.find((s) => s.name === 'Falls Brook')?.note).toMatch(/directly from Falls Brook/);
+    expect(lists.water.find((s) => s.name === 'Harold Akey water')?.note).toMatch(/not to use/);
+    expect(lists.water.find((s) => s.name === 'Godman streams')?.note).toMatch(/local streams/);
+    expect(lists.water.some((s) => s.name === 'Cattails Shelter')).toBe(false);
     expect(lists.camping.find((s) => s.name === 'Richardson-Zlogar Cabin')?.note).toMatch(/April 1, 2027/);
     expect(lists.camping.find((s) => s.name === 'Godman Group Campsite')?.note).toMatch(/fires are not allowed/);
     expect(lists.camping.some((s) => /FarOut/i.test(s.note))).toBe(false);

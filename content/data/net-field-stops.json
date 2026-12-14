@@ -1,5 +1,5 @@
 {
-  "source": "New England Trail section pages and hike geojson for towns, USGS GNIS populated places, and the association overnight map plus site pages (newenglandtrail.org). The thru-hiking page says there is not a water guide. Not FarOut and not the paid map set.",
+  "source": "New England Trail section pages and hike geojson for towns, USGS GNIS populated places, and the association overnight map plus site pages (newenglandtrail.org). Water is what those overnight pages name, including streams and Falls Brook. The thru-hiking page says there is not a separate water guide. Not FarOut and not the paid map set.",
   "resupply": [
     {
       "id": "guilford",
@@ -454,5 +454,60 @@
       "mile": 213
     }
   ],
-  "water": []
+  "water": [
+    {
+      "id": "godman-streams",
+      "name": "Godman streams",
+      "lat": 41.42061,
+      "lng": -72.67349,
+      "note": "The Godman page says there is no potable water on site and to treat water from local streams. The page does not name the streams or publish a separate coordinate. This pin is the association overnight point, 41.42061, -72.67349. On this corridor the pin is about 5.5 miles off the line.",
+      "kind": "water",
+      "mile": 24
+    },
+    {
+      "id": "windsor-locks-cache",
+      "name": "Windsor Locks cache",
+      "lat": 41.97126,
+      "lng": -72.7395,
+      "note": "The Windsor Locks page says this site does not have a reliable water source. Water has been left in containers. It can run out in hot weather or when use is high. If you empty it, call 860-346-8733. The page prints that phone as 860-346-TREE. This pin is the association overnight point, 41.97126, -72.7395. On this corridor the pin is about 3.6 miles off the line.",
+      "kind": "water",
+      "mile": 100
+    },
+    {
+      "id": "harold-akey-water",
+      "name": "Harold Akey water",
+      "lat": 42.11592,
+      "lng": -72.68335,
+      "note": "The site page and the closures page say not to use the water at this site until further notice. The page also says water is opposite the site, down the embankment, and it does not publish a separate coordinate. This pin is the association overnight point, 42.11592, -72.68335. On this corridor the pin is about 4.4 miles off the line.",
+      "kind": "water",
+      "mile": 122
+    },
+    {
+      "id": "wendell-water",
+      "name": "Wendell water",
+      "lat": 42.55416,
+      "lng": -72.45062,
+      "note": "The Wendell page says water sources are available within a short distance. It does not name them or publish a separate coordinate. This pin is the association overnight point, 42.55416, -72.45062. On this corridor the pin is about 2.5 miles off the line.",
+      "kind": "water",
+      "mile": 190
+    },
+    {
+      "id": "mt-grace-water",
+      "name": "Mt. Grace water",
+      "lat": 42.705,
+      "lng": -72.35381,
+      "note": "The Mt. Grace page says water sources are available within a short distance. It does not name them or publish a separate coordinate. This pin is the association overnight point, 42.705, -72.35381. On this corridor the pin is about 7.4 miles off the line.",
+      "kind": "water",
+      "mile": 211
+    },
+    {
+      "id": "falls-brook",
+      "name": "Falls Brook",
+      "lat": 42.71848,
+      "lng": -72.24991,
+      "note": "The Royalston Falls page says water is available directly from Falls Brook, beside the lean-to. The page does not publish a separate coordinate for the brook. Treat or filter it. This pin is the association overnight point, 42.71848, -72.24991. On this corridor the pin is about 12.7 miles off the line.",
+      "kind": "water",
+      "mile": 213
+    }
+  ]
 }
