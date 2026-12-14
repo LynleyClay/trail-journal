@@ -457,56 +457,20 @@
   },
   {
     "trailId": "trt",
-    "synopsis": "The Tahoe Rim Trail Association publishes a thru-hike planner, water chart, and permit notes for the 165 mi loop around Lake Tahoe.",
-    "bestSeason": "July to September",
-    "typicalDuration": "10 to 14 days",
+    "synopsis": "The Tahoe Rim Trail Association homepage says a thru-hike is 165 miles. The 165-mile club uses that same length. The maps page says the total mileage evolves yearly as the association works on trail projects. The eight segment pages list 20.5, 20.2, 24.1, 19.0, 22.9, 18.3, 32.5, and 16.4 miles. Those add to 173.9. This app draws a 165 mile corridor. Miles on these stops are snapped to that corridor and scaled to 165. They are not segment miles. The line is a clockwise loop, and the first point and the last point are the same: 39.168 N, 120.145 W. Mile 0 is that Tahoe City vertex. The association says most thru-hikers travel clockwise. Clockwise on this corridor: Alpenglow Sports is mile 1 and on the line, Mt. Rose Campground is mile 23 and about 9.1 miles off the line, Tramway Market is mile 72 and about 2.5 miles off the line, the South Lake Tahoe post office is mile 80 and about 1.7 miles off the line, Echo Chalet is mile 101 and about 2.2 miles off the line, and 64 Acres Riverside is mile 164 and on the line. Alpenglow and 64 Acres are about half a mile apart on the ground. The corridor meets itself at Tahoe City, so the shop falls on the opening leg and the trailhead falls on the closing leg. In an average snow year the association says the trail mostly melts out by the end of June, and that higher elevations and north-facing slopes can hold snow into July or early August. The winter page says most of the trail is covered from late October to mid-June. The two guided thru-hikes usually happen around the end of July and the end of August. Summertime highs are in the 70s and lows are in the 40s and 50s, and snow is possible in any month. The association does not give a day count. It says everyone travels at a different pace, and that a hiker should judge from a segment or from comparable mileage. The 165-mile club has no time limit. A finish can be one season or many years. Day-use permits are required only in Desolation Wilderness. They are free and self-issued at the trailhead. Overnight use in Desolation needs a permit. The thru-hike permit is Zone 46, with a quota of 10 a night, a limit of 2 nights, camping within 300 feet of the shared corridor, and no camping in Zone 33 at Lake Aloha. Entry is at Echo Lakes or Richardson. Those permits opened March 20, 2026. Campfires are prohibited along the trail. A California campfire permit is required for a gas or liquid stove, including on the Nevada side. Wood-burning stoves are prohibited in the basin. The permits page says a hard-sided bear canister is required for food and scented items on the whole trail, effective January 2024. The backpacking questions page still says the Forest Service and Nevada State Parks require bear-proof containers or bear-proof techniques, and that the association encourages canisters. Dogs are allowed. The association asks for a leash in high-use areas and voice control elsewhere. Bikes and stock are prohibited on some sections. Electric bikes are not allowed. The maximum group size is 12 in Desolation and Granite Chief, and 15 in the Mt. Rose Wilderness. Water on this list is only where a page says potable water is available, or where the Forest Service recreation-site record says drinking water is available. The water chart describes lakes, creeks, and springs. Those are not listed. Flow is not checked. East Peak Lake is a snowmaking reservoir and the chart says that water is not consumable. Camping on this list is a developed campground with a published coordinate. The association allows dispersed camping 100 to 300 feet from the trail, at least 200 feet from water, except where a land manager restricts it. Those dispersed sites are not listed. Watson Lake Campground is not pinned. The Forest Service page, updated June 9, 2026, says it has six sites, a five-day stay limit per season, no fee, and that potable water is not available. That page does not publish a coordinate. The Forest Service inventory point at 39.132633, -120.81542 lists a capacity of 45 and sits about 34.2 miles off this corridor, so it is not the North Shore campground and it is not used. The association says camping is prohibited near Watson Lake outside the campground. The conditions page says that dispersed area closes November 15 and that no campground water or trash is available after that date. Marlette Peak, Hobart, and North Canyon are the three established campgrounds the permits page names inside Lake Tahoe Nevada State Park. The park page says each has a restroom, picnic tables, and bear boxes, that dispersed camping is not allowed in the park, and that the limit is 14 days in a 30-day period. The only address on that page is P.O. Box 6116, Incline Village, NV 89452. The phone is 775-749-5980. None of the three has a published coordinate, so they are not pinned. The chart says the Marlette Peak pump usually runs from about June through about October. It does not call the pump potable and does not publish a pump coordinate. The conditions page dated November 17, 2026 said the pump was running as of May 28, 2026, and that Marlette Peak is the only designated campground in the park on the trail. Nevada Department of Wildlife says the camping facilities at Hobart Reservoir have a vault toilet and no potable water, and that the reservoir is not accessible from May through fall 2026 for dam repairs. The state parks notice dated May 22, 2026 says that project is scheduled for completion in July 2027. The chart says water at North Canyon is the nearby creek. The Spooner Lake day-use spigot is not pinned. The chart says the lake is a 1 mile detour and can be filtered, and that a spigot at the day-use area is available after a park fee. It does not call that spigot potable and does not publish a coordinate. The park page does not mention the spigot. Kingsbury North bathroom sinks are not pinned. The chart says they have water year-round during daylight and that most bottles cannot fit under the spigot. It does not call that water potable and does not publish a coordinate. The Barker Pass trailhead page publishes 39.076922, -120.23514 and says potable water is not available. It is a trailhead, not a campground, so it is not listed. On this corridor that point is mile 147, about 3.1 miles off the line. Resupply is the shops and the post office that publish a street address. The association names the Tahoe City, Kings Beach, Incline Village, and Zephyr Cove post offices and does not print street addresses. Tahoe City, Kings Beach, and Incline Village do not appear in the USPS owned-facility inventory that lists the South Lake Tahoe main office. A September 7, 2021 USPS release prints Zephyr Cove at 212 Elks Point Road and Stateline at 223 Kingsbury Grade. The owned-facility inventory lists a Stateline branch at 223 Kingsbury Grade under the Zephyr Cove name and does not list 212 Elks Point Road. Those four offices are not pinned. Kings Beach, Incline Village, and Meyers are described as about a 5-mile drive to restaurants and a grocery, without a store name and a street address, so those towns are not pinned.",
+    "bestSeason": "Late June to September",
+    "typicalDuration": "Varies by pace",
     "sourceName": "Tahoe Rim Trail Association",
     "sourceUrl": "https://tahoerimtrail.org/",
     "stops": [
       {
-        "id": "tahoe-city",
-        "name": "Tahoe City, CA",
-        "lat": 39.17,
-        "lng": -120.14,
-        "kind": "resupply",
-        "mile": 0,
-        "note": "Common start. Full grocery and TRTA info."
-      },
-      {
-        "id": "spooner",
-        "name": "Spooner Summit, NV",
-        "lat": 39.1,
-        "lng": -119.9,
-        "kind": "water",
-        "mile": 30,
-        "note": "Highway access and seasonal water."
-      },
-      {
-        "id": "kingsbury",
-        "name": "Kingsbury South / Stateline",
-        "lat": 38.96,
-        "lng": -119.94,
-        "kind": "resupply",
-        "mile": 50,
-        "note": "Casino-town services on the Nevada shore."
-      },
-      {
-        "id": "echo",
-        "name": "Echo Lake",
-        "lat": 38.83,
-        "lng": -120.07,
-        "kind": "resupply",
-        "mile": 90,
-        "note": "Chalet store in season. PCT overlap."
-      },
-      {
-        "id": "barker",
-        "name": "Barker Pass",
-        "lat": 39.07,
-        "lng": -120.23,
-        "kind": "water",
-        "mile": 130,
-        "note": "West-shore access. Treat snowmelt."
+        "id": "sixty-four-acres",
+        "name": "64 Acres",
+        "lat": 39.163133,
+        "lng": -120.1462,
+        "kind": "highlight",
+        "mile": 164,
+        "note": "Loop return at Tahoe City. The association says the trailhead at 64 Acre Park is shared with the Transit Center, and that lodging, restaurants, full-service grocery stores, and gear shops are within walking distance. The Forest Service recreation-site inventory lists 64 Acres Riverside as managed parking for access to the Tahoe Rim Trail, on the west side of Highway 89 at Tahoe City. This pin is that inventory point, 39.163133, -120.1462. The Placer County facilities page names 64 Acres Lakeside Park next to the TART Transit Center and prints a Tahoe City street address. A census match of that address is 39.160625, -120.145237, about 0.2 miles from this pin. On this corridor the pin is on the line."
       }
     ]
   },

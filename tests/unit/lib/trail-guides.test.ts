@@ -744,4 +744,50 @@ describe('trail guides', () => {
     expect(mst!.synopsis).toMatch(/Campsite 57/);
     expect(mst!.synopsis).toMatch(/three primitive camping shelters/);
   });
+
+  it('keeps Tahoe Rim Trail resupply, water, and camping as separate lists', () => {
+    const trt = getTrailGuide('trt');
+    expect(trt).toBeTruthy();
+    expect(trt!.synopsis).not.toMatch(/[—–]|Guthook|Yogi|FarOut|AWOL/i);
+    expect(trt!.sourceUrl).toBe('https://tahoerimtrail.org/');
+    expect(trt!.bestSeason).toBe('Late June to September');
+    expect(trt!.typicalDuration).toBe('Varies by pace');
+    for (const stop of trt!.stops) {
+      expect(`${stop.name} ${stop.note}`).not.toMatch(/[—–]/);
+    }
+    const lists = guideListStops(trt!.stops);
+    expect(lists.resupply.length).toBe(4);
+    expect(lists.water.length).toBe(2);
+    expect(lists.camping.length).toBe(1);
+    const ids = trt!.stops.map((stop) => stop.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    expect(lists.resupply.every((s) => s.mile != null && s.kind === 'resupply')).toBe(true);
+    expect(lists.water.every((s) => s.mile != null && s.kind === 'water')).toBe(true);
+    expect(lists.camping.every((s) => s.mile != null && s.kind === 'camping')).toBe(true);
+    const highlights = trt!.stops.filter((s) => s.kind === 'highlight');
+    expect(highlights.every((s) => guideListCategory(s) == null)).toBe(true);
+    expect(highlights.map((s) => s.name)).toEqual(['64 Acres']);
+    expect(highlights.map((s) => s.mile)).toEqual([164]);
+    expect(lists.resupply.map((s) => s.name)).toEqual([
+      'Alpenglow Sports',
+      'Tramway Market',
+      'South Lake Tahoe Post Office',
+      'Echo Chalet',
+    ]);
+    expect(lists.resupply.map((s) => s.mile)).toEqual([1, 72, 80, 101]);
+    expect(lists.camping.map((s) => s.name)).toEqual(['Mt. Rose Campground']);
+    expect(lists.camping.map((s) => s.mile)).toEqual([23]);
+    expect(lists.water.map((s) => s.name)).toEqual(['Mt. Rose Campground', '64 Acres Riverside']);
+    expect(lists.water.map((s) => s.mile)).toEqual([23, 164]);
+    expect(lists.resupply.find((s) => s.name === 'Echo Chalet')?.note).toMatch(
+      /potable water is not available/,
+    );
+    expect(trt!.stops.some((s) => /watson lake campground/i.test(s.name))).toBe(false);
+    expect(highlights.find((s) => s.name === '64 Acres')?.note).toMatch(/on the line/);
+    expect(trt!.synopsis).toMatch(/165 mile corridor/);
+    expect(trt!.synopsis).toMatch(/173\.9/);
+    expect(trt!.synopsis).toMatch(/9\.1 miles off the line/);
+    expect(trt!.synopsis).toMatch(/Marlette Peak/);
+    expect(trt!.synopsis).toMatch(/34\.2 miles off this corridor/);
+  });
 });

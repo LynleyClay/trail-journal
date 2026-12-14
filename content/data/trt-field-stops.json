@@ -1,0 +1,72 @@
+{
+  "source": "Tahoe Rim Trail Association homepage, maps and segment pages, water chart, resupply page, permits page updated March 20, 2026, backpacking questions, parking page, and trail conditions updated November 17, 2026. Forest Service Mt. Rose Campground page updated October 28, 2026, Echo Chalet page updated October 1, 2026, Watson Lake Campground page updated June 9, 2026, and Barker Pass trailhead page updated June 1, 2026. Forest Service recreation-site inventory for 64 Acres Riverside. Placer County facilities page for 64 Acres Lakeside Park. Alpenglow Sports hiker-box page. Tramway Market page. Echo Chalet resort page. USPS owned-facility inventory and 2021 to 2023 South Lake Tahoe post office releases. Census Bureau address geocodes. Nevada State Parks Spooner Lake page and the May 22, 2026 Hobart dam notice. Nevada Department of Wildlife Hobart Reservoir page.",
+  "resupply": [
+    {
+      "id": "alpenglow",
+      "name": "Alpenglow Sports",
+      "lat": 39.17033279412,
+      "lng": -120.141849645555,
+      "kind": "resupply",
+      "note": "The association resupply page lists Alpenglow Sports in Tahoe City and says the shop may accept packages if you contact them ahead of time. The shop page says it holds hiker boxes at no charge, that the box must be 12 inches on a side or smaller or the shop charges $20, and that shipments must use FedEx or UPS because USPS does not deliver there. The shop address on that page is 415 N. Lake Blvd., Tahoe City, CA 96145. The phone is 530-583-6917. The hours on the contact page are Monday through Friday 10 a.m. to 6 p.m. and Saturday and Sunday 9 a.m. to 6 p.m. This pin is the Census match of that street address, 39.17033279412, -120.141849645555. On this corridor the pin is on the line.",
+      "mile": 1
+    },
+    {
+      "id": "tramway",
+      "name": "Tramway Market",
+      "lat": 38.969002559252,
+      "lng": -119.885878638816,
+      "kind": "resupply",
+      "note": "The association says Tramway Market is a convenience store a 0.8-mile walk from the Kingsbury South trailhead, and that it may accept packages if you call ahead. The store page says it is on top of Kingsbury Grade at 235 Tramway Drive, Stateline, NV 89448, and that it carries groceries, snacks, and drinks. The phone on that page is 775-588-4969. The store page does not itself describe package pickup. A Census search for that street address matched 235 Tramway Drive in ZIP 89449, at 38.969002559252, -119.885878638816. This pin is that match. On this corridor the pin is about 2.5 miles off the line.",
+      "mile": 72
+    },
+    {
+      "id": "south-lake-tahoe-po",
+      "name": "South Lake Tahoe Post Office",
+      "lat": 38.934178125639,
+      "lng": -119.973987459025,
+      "kind": "resupply",
+      "note": "The association lists the South Lake Tahoe post office on Al Tahoe Boulevard as a package pickup, and says a box sent General Delivery can be picked up during business hours. The USPS owned-facility inventory lists the South Lake Tahoe main office at 1046 Al Tahoe Blvd., South Lake Tahoe, CA 96150. USPS news releases in 2021, 2022, and 2023 print the same address. A September 8, 2021 customer update listed retail hours of Monday through Friday 8:30 a.m. to 5 p.m. and Saturday noon to 2 p.m. Those hours are from that update. This pin is the Census match of that address, 38.934178125639, -119.973987459025. On this corridor the pin is about 1.7 miles off the line.",
+      "mile": 80
+    },
+    {
+      "id": "echo-chalet",
+      "name": "Echo Chalet",
+      "lat": 38.83423875,
+      "lng": -120.0445596,
+      "kind": "resupply",
+      "note": "The association says Echo Chalet is a seasonal general store with limited supplies directly next to the trail, and that it does not accept hiker packages. The resort page says the store carries groceries, fresh fruit, frozen items, snacks and trail food, beer, wine, and dairy, that the trail passes in front of the resort, and that the resort can send mail but cannot receive resupply packages. The resort address is 9900 Echo Lakes Road, Echo Lake, CA 95721. The phone is 530-659-7207. The resort page said the chalet was closed for the season. The Forest Service page, updated October 1, 2026, calls it a summer-only resort under a special-use permit and publishes 38.83423875, -120.0445596. That page says potable water is not available, and that camping or overnighting at the trailhead is not allowed, so this list does not count a tap or a campground. A Census match of the resort address is 38.834091120755, -120.043997370181, about 0.03 miles from the Forest Service point. This pin is the Forest Service point. On this corridor the pin is about 2.2 miles off the line.",
+      "mile": 101
+    }
+  ],
+  "camping": [
+    {
+      "id": "mt-rose",
+      "name": "Mt. Rose Campground",
+      "lat": 39.3122,
+      "lng": -119.8973,
+      "kind": "camping",
+      "note": "The association water chart calls this Mount Rose Summit Campground and says it has reliable water when open, often only for several weeks in mid-summer. The conditions page dated November 17, 2026 says reservations run June 24 through September 10, depending on snow, and that first-come sites start June 10. The Forest Service page, updated October 28, 2026, names it Mt. Rose Campground, publishes 39.3122, -119.8973, and lists the elevation as 9,300 feet. The season on that page is June to September. Reservations are described as mid-May to early September. The fee block prints $32 for a single site, $50 for a double site, $6 for an extra vehicle, and both $50 and $55 for a triple site. The summary line is $32 single, $50 double, and $55 triple. Sites have picnic tables and fire rings. Roads and parking spurs are paved. Dogs must be on a leash. The page says potable water is available. The Carson Ranger District address on that page is 1536 South Carson Street, Carson City, NV 89801, phone 775-882-2766. The Recreation.gov listing says drinking water is available, that a single site holds 6 people, a double 12, and a triple 18, and it prints phone 530-694-1002. Its physical address is only Mt. Rose Highway, State Route 431, Reno, NV 89511, which is not a street number, so this pin is the Forest Service coordinate. A separate Forest Service inventory point for the Mt. Rose trailhead, 39.31346, -119.89745, says no water is available. That trailhead is not this pin. On this corridor the pin is about 9.1 miles off the line.",
+      "mile": 23
+    }
+  ],
+  "water": [
+    {
+      "id": "mt-rose-water",
+      "name": "Mt. Rose Campground",
+      "lat": 39.3122,
+      "lng": -119.8973,
+      "kind": "water",
+      "note": "The Forest Service campground page says potable water is available at this site. The season on that page is June to September, as weather allows. The association says the campground water is reliable when the campground is open, often only for several weeks in mid-summer. The page does not publish a tap coordinate. This pin is the campground coordinate, 39.3122, -119.8973, the same point as the campground. The Mt. Rose trailhead inventory point says no water is available, so the tap is the campground and not that trailhead. Flow is not checked. On this corridor the pin is about 9.1 miles off the line.",
+      "mile": 23
+    },
+    {
+      "id": "sixty-four-acres-water",
+      "name": "64 Acres Riverside",
+      "lat": 39.163133,
+      "lng": -120.1462,
+      "kind": "water",
+      "note": "The Forest Service recreation-site inventory, the record that fills the public recreation pages, lists 64 Acres Riverside at 39.163133, -120.1462 and says drinking water is available from faucets. The same record says the site is day use and that overnight camping is not allowed, so this list does not count a campground. A separate public article for this picnic site was not found. The inventory description says the site is managed parking for access to the Tahoe Rim Trail, on the west side of Highway 89 at Tahoe City. Flow is not checked. On this corridor the pin is on the line.",
+      "mile": 164
+    }
+  ]
+}
